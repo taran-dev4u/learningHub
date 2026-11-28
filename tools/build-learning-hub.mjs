@@ -3777,6 +3777,41 @@ const redisSearchItems = redisConcepts.map((item) => ({
   a: `tech_redis.html`,
 }));
 
+const javaConcepts = [
+  { cid: "14.1.1", t: "ClassLoader Subsystem, Bytecode Execution, JIT Compiler (C1/C2) & GraalVM Native Image" },
+  { cid: "14.1.2", t: "JVM Runtime Data Areas: Heap, Thread Stacks, Metaspace, Code Cache & Direct Memory" },
+  { cid: "14.1.3", t: "Garbage Collection Internals: Generational Hypothesis, G1 GC, Generational ZGC & Shenandoah" },
+  { cid: "14.1.4", t: "Modern Java (17/21): Records, Sealed Classes, Pattern Matching & Stream Collectors" },
+  { cid: "14.2.1", t: "Java Memory Model (JMM): Happens-Before, volatile, synchronized Monitors & CAS Atomics" },
+  { cid: "14.2.2", t: "Concurrent Primitives: ThreadPoolExecutor Sizing, ForkJoinPool, ReentrantLock & StampedLock" },
+  { cid: "14.2.3", t: "Async Composition: CompletableFuture Pipelines & Project Reactor (Mono / Flux)" },
+  { cid: "14.2.4", t: "Project Loom (Java 21): Virtual Threads, Carrier Pinning & Structured Concurrency" },
+  { cid: "14.3.1", t: "Spring IoC Container & Bean Lifecycle: ApplicationContext, BeanPostProcessor & Scopes" },
+  { cid: "14.3.2", t: "Spring AOP & Dynamic Proxies: JDK Dynamic Proxy vs CGLIB Subclassing & Self-Invocation" },
+  { cid: "14.3.3", t: "Spring Boot Auto-Configuration Internals: @SpringBootApplication, AutoConfiguration.imports & @Conditional" },
+  { cid: "14.3.4", t: "Configuration, Validation & Observability: @ConfigurationProperties, Actuator & Micrometer OTel" },
+  { cid: "14.4.1", t: "Spring Web MVC vs WebFlux: Tomcat Thread-Per-Request vs Netty Event Loop & @RestControllerAdvice" },
+  { cid: "14.4.2", t: "Spring Data JPA & Hibernate Internals: Persistence Context, Dirty Checking & HikariCP Pool Tuning" },
+  { cid: "14.4.3", t: "Eliminating the N+1 Query Problem: JOIN FETCH, @EntityGraph, @BatchSize & DTO Projections" },
+  { cid: "14.4.4", t: "Declarative Transactions (@Transactional): Propagation Levels, Rollback Rules & Locking" },
+  { cid: "14.5.1", t: "Spring Security Architecture: SecurityFilterChain, DelegatingFilterProxy & Method Security" },
+  { cid: "14.5.2", t: "Stateless JWT, OAuth2 Resource Server & OIDC Integration: JWKS, RBAC & CORS/CSRF" },
+  { cid: "14.5.3", t: "Inter-Service Communication & API Gateways: RestClient, OpenFeign, WebClient, gRPC & Spring Cloud Gateway" },
+  { cid: "14.5.4", t: "Resilience4j Fault Tolerance: Circuit Breakers, Retries, Bulkheads, Rate Limiters & TimeLimiters" },
+  { cid: "14.6.1", t: "Distributed Data Consistency: Transactional Outbox (Debezium/Kafka), Sagas & Idempotent Consumers" },
+  { cid: "14.6.2", t: "Spring Boot Testing Pyramid: @WebMvcTest/@DataJpaTest Slices, Context Caching & Testcontainers" },
+  { cid: "14.6.3", t: "Containerized JVM & Cloud-Native Packaging: Buildpacks/Jib, MaxRAMPercentage, AppCDS & Graceful Shutdown" },
+  { cid: "14.6.4", t: "Production JVM Diagnostics: Java Flight Recorder (JFR), jcmd Heap Dumps & Flame Graphs" },
+];
+
+const javaSearchItems = javaConcepts.map((item) => ({
+  k: "cloud",
+  c: `java-${item.cid}`,
+  t: `Java & Spring Boot · ${item.cid}: ${item.t}`,
+  s: "Java & Spring Boot Microservices",
+  a: `tech_java.html`,
+}));
+
 const allSearchItems = [
   ...data.items.map((item) => ({
     k: item.domain,
@@ -3796,6 +3831,7 @@ const allSearchItems = [
   ...sparkSearchItems,
   ...postgresSearchItems,
   ...redisSearchItems,
+  ...javaSearchItems,
 ];
 
 write(

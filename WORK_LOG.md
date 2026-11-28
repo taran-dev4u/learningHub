@@ -27,7 +27,7 @@
 | `index.html` | Universal landing hub, 7 site cards, global catalog search | ✅ Up to date | `build-learning-hub.mjs` |
 | `DSA_Ultimate_Index.html` | 47 patterns, 219 subpatterns, 940 problems, default-collapsed pattern sidebar & full-width layout | ✅ Upgraded & Verified | Playwright + Audit |
 | `cloud_aws_azure.html` | **Cloud Platforms Hub**: AWS (55 concepts), Microsoft Azure (19 concepts), GCP (14 concepts) — 18 subsections, 88 concepts, Multi-Cloud Command Deck, sticky domain switcher, focused view isolation | ✅ Redesigned & Active | Playwright + Audit |
-| `all_tech.html` | **All-in-One Tech & Software Engineering Portal**: 13 disciplines (Linux, Git, Docker, K8s, Terraform, CI/CD, Kafka, Spark, PostgreSQL, Redis, Java, FastAPI, APIs) — 74 subsections, 300 concepts | ✅ Redesigned & Active | Playwright + Audit |
+| `all_tech.html` | **All-in-One Tech & Software Engineering Portal**: 13 disciplines (Linux, Git, Docker, K8s, Terraform, CI/CD, Kafka, Spark, PostgreSQL, Redis, Java, FastAPI, APIs) — 76 subsections, 308 concepts | ✅ Redesigned & Active | Playwright + Audit |
 | `ai_data.html` | **AI & Data Hub**: 4 tracks (AI Engineering, Machine Learning Engineering, Data Science, Data Engineering) — 24 subsections, 96 concepts, Command Deck, sticky pill bar, Domain Isolation Engine | ✅ Redesigned & Active | Playwright + Audit |
 | `ai_engineering.html` | **AI Engineering from Scratch Masterclass**: 20 phases, 542 lessons, full MIT curriculum snapshot, direct link integration | ✅ Active with Hub Breadcrumb | Playwright + Audit |
 | `tech_aws.html` | Standalone AWS Cloud Architecture Masterclass (11 subsections, 55 concepts, Complete Enterprise Services Inventory) | ✅ Deployed & Verified | Playwright + Audit |
@@ -44,7 +44,7 @@
 | `tech_kafka.html` | Standalone Apache Kafka Distributed Streaming Masterclass (6 subsections, 24 concepts, Commit Log/Zero-Copy, KRaft, ISR/ELR/Compaction, Idempotent EOS Producers, CooperativeSticky/KIP-848, Schema Registry, Debezium CDC, Kafka Streams, Tiered Storage KIP-405, MirrorMaker 2, TLS/SASL/ACLs & Observability) | ✅ Expanded & Verified | Playwright + Audit |
 | `tech_postgres.html` | Standalone Database Engineering & PostgreSQL Internals Masterclass (6 subsections, 24 concepts, Partitioning, JSONB/pgvector, Slotted Pages, MVCC/HOT, WAL/ARIES, Autovacuum, SSI/Locks, Zero-Downtime DDL, B-Tree/GIN/GiST/BRIN, CBO/EXPLAIN, Replication, PgBouncer, Patroni HA, PITR, RLS & Linux Tuning) | ✅ Expanded & Verified | Playwright + Audit |
 | `tech_redis.html` | Standalone In-Memory Caching with Redis Masterclass (6 subsections, 24 concepts, Event Loop, RESP3, jemalloc/Listpack, SDS/Skiplist/HyperLogLog/Streams, LRU/LFU, Stampede Defense, RDB/AOF, Sentinel, Cluster 16,384 Slots, Lua/Functions, Redlock, CLIENT TRACKING, ACLs & Linux Tuning) | ✅ Expanded & Verified | Playwright + Audit |
-| `tech_java.html` | Standalone Java & Spring Boot Microservices Masterclass (4 subsections, 16 concepts) | ✅ Deployed | Playwright + Audit |
+| `tech_java.html` | Standalone Java & Spring Boot Microservices Masterclass (6 subsections, 24 concepts, ClassLoader/JIT/GraalVM, G1/ZGC, JMM & Virtual Threads, Spring IoC/AOP/Auto-Config, Hibernate N+1 & @Transactional, OAuth2/JWT, Resilience4j, Outbox CDC, Testcontainers, AppCDS & JFR) | ✅ Expanded & Verified | Playwright + Audit |
 | `tech_fastapi.html` | Standalone Python & FastAPI Backend Engineering Masterclass (2 subsections, 8 concepts) | ✅ Deployed | Playwright + Audit |
 | `tech_apis.html` | Standalone Production API Design & Architecture Masterclass (6 subsections, 24 concepts, All Protocols & Architecture Types) | ✅ Deployed & Verified | Playwright + Audit |
 | `tech_ml.html` | Standalone Machine Learning Engineering Masterclass (6 subsections, 24 concepts) | ✅ Deployed | Playwright + Audit |
@@ -936,3 +936,51 @@ The autonomous agent is scheduled via recurring cron notification (`0 */3 * * *`
     - Verified 24 concepts, 6 subsections, 17 sister links, progress toggle, and study-rail mount (3 buttons) in `tech_redis.html`.
     - Verified 300 total concepts, 74 subsections, and `switchDomain('redis')` isolation in `all_tech.html`.
     - Verified 24 Redis entries in `search-index.json`, zero page/console errors, and zero horizontal overflow (`scrollWidth === clientWidth === 1440px`) across Light and Black themes.
+
+### [2026-11-28 18:15 EST] Daily Expansion: Java & Spring Boot Microservices Deep Expansion (6 Subsections, 24 Concepts)
+- **Domain Sequence Identification**:
+  - Identified Java & Spring Boot Microservices (Domain 11 in `all_tech.html` / Section 14) as the next domain in sequence following Linux (Domain 01), Git (Domain 02), Docker (Domain 03), Kubernetes (Domain 04), Terraform (Domain 05), CI/CD (Domain 06), Apache Kafka (Domain 07), Apache Spark (Domain 08), PostgreSQL (Domain 09), and Redis (Domain 10).
+  - Synchronized across standalone masterclass `tech_java.html` and central portal `all_tech.html` (Section 14).
+- **Java & Spring Boot Microservices Curriculum Architecture (6 Subsections, 24 Concepts: 14.1.1 to 14.6.4)**:
+  - `14.1 JVM Internals, Memory Architecture, Garbage Collection & Modern Java`:
+    - `14.1.1` ClassLoader Subsystem, Bytecode Execution, JIT Compiler (C1/C2) & GraalVM Native Image
+    - `14.1.2` JVM Runtime Data Areas: Heap, Thread Stacks, Metaspace, Code Cache & Direct Memory
+    - `14.1.3` Garbage Collection Internals: Generational Hypothesis, G1 GC, Generational ZGC & Shenandoah
+    - `14.1.4` Modern Java (17/21): Records, Sealed Classes, Pattern Matching & Stream Collectors
+  - `14.2 Java Memory Model (JMM), Concurrency & Project Loom Virtual Threads`:
+    - `14.2.1` Java Memory Model (JMM): Happens-Before, volatile, synchronized Monitors & CAS Atomics
+    - `14.2.2` Concurrent Primitives: ThreadPoolExecutor Sizing, ForkJoinPool, ReentrantLock & StampedLock
+    - `14.2.3` Async Composition: CompletableFuture Pipelines & Project Reactor (Mono / Flux)
+    - `14.2.4` Project Loom (Java 21): Virtual Threads, Carrier Pinning & Structured Concurrency
+  - `14.3 Spring Core Container, AOP Proxies & Spring Boot Auto-Configuration`:
+    - `14.3.1` Spring IoC Container & Bean Lifecycle: ApplicationContext, BeanPostProcessor & Scopes
+    - `14.3.2` Spring AOP & Dynamic Proxies: JDK Dynamic Proxy vs CGLIB Subclassing & Self-Invocation
+    - `14.3.3` Spring Boot Auto-Configuration Internals: @SpringBootApplication, AutoConfiguration.imports & @Conditional
+    - `14.3.4` Configuration, Validation & Observability: @ConfigurationProperties, Actuator & Micrometer OTel
+  - `14.4 Spring Web MVC, WebFlux, Spring Data JPA & Transaction Internals`:
+    - `14.4.1` Spring Web MVC vs WebFlux: Tomcat Thread-Per-Request vs Netty Event Loop & @RestControllerAdvice
+    - `14.4.2` Spring Data JPA & Hibernate Internals: Persistence Context, Dirty Checking & HikariCP Pool Tuning
+    - `14.4.3` Eliminating the N+1 Query Problem: JOIN FETCH, @EntityGraph, @BatchSize & DTO Projections
+    - `14.4.4` Declarative Transactions (@Transactional): Propagation Levels, Rollback Rules & Locking
+  - `14.5 Spring Security, OAuth2/OIDC & Microservice Resilience Patterns`:
+    - `14.5.1` Spring Security Architecture: SecurityFilterChain, DelegatingFilterProxy & Method Security
+    - `14.5.2` Stateless JWT, OAuth2 Resource Server & OIDC Integration: JWKS, RBAC & CORS/CSRF
+    - `14.5.3` Inter-Service Communication & API Gateways: RestClient, OpenFeign, WebClient, gRPC & Spring Cloud Gateway
+    - `14.5.4` Resilience4j Fault Tolerance: Circuit Breakers, Retries, Bulkheads, Rate Limiters & TimeLimiters
+  - `14.6 Distributed Microservices, Testing, Container Tuning & Diagnostics`:
+    - `14.6.1` Distributed Data Consistency: Transactional Outbox (Debezium/Kafka), Sagas & Idempotent Consumers
+    - `14.6.2` Spring Boot Testing Pyramid: @WebMvcTest/@DataJpaTest Slices, Context Caching & Testcontainers
+    - `14.6.3` Containerized JVM & Cloud-Native Packaging: Buildpacks/Jib, MaxRAMPercentage, AppCDS & Graceful Shutdown
+    - `14.6.4` Production JVM Diagnostics: Java Flight Recorder (JFR), jcmd Heap Dumps & Flame Graphs
+- **Portal, Masterclass & Search Synchronization**:
+  - `tech_java.html`: Expanded from 4 subsections (16 concepts) to **6 subsections (24 concepts)** with 24 unique oEmbed-verified YouTube walkthroughs and HTTP-200 verified official documentation URLs; removed stale `.focus-bar-right` buttons, updated `sister-guides-card` to all 17 links, and delegated `#theme-toggle` to shared navbar control.
+  - `all_tech.html`: Expanded Section 14 (Java & Spring Boot) to 24 concepts and updated `card-java` and portal totals to **13 Disciplines · 76 Subsections · 308 Concepts**.
+  - `tools/build-learning-hub.mjs` & `search-index.json`: Added all 24 Java & Spring Boot concepts to the global search catalog.
+  - `tools/expand_java_masterclass.py`: Atomic, idempotent builder script created.
+- **Verification Suite**:
+  - `python tools/audit_site.py`: **0 findings** across all 792 scanned pages.
+  - `node tools/verify-learning-hub.mjs`: All 16 hub pages passed with all checks green.
+  - Headless Playwright test suite (`scratch/test_java_expansion_playwright.py`):
+    - Verified 24 concepts, 6 subsections, 17 sister links, progress toggle, and study-rail mount (3 buttons) in `tech_java.html`.
+    - Verified 308 total concepts, 76 subsections, and `switchDomain('java')` isolation in `all_tech.html`.
+    - Verified 24 Java entries in `search-index.json`, zero page/console errors, and zero horizontal overflow (`scrollWidth === clientWidth === 1440px`) across Light and Black themes.
