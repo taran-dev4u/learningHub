@@ -27,7 +27,7 @@
 | `index.html` | Universal landing hub, 7 site cards, global catalog search | ✅ Up to date | `build-learning-hub.mjs` |
 | `DSA_Ultimate_Index.html` | 47 patterns, 219 subpatterns, 940 problems, default-collapsed pattern sidebar & full-width layout | ✅ Upgraded & Verified | Playwright + Audit |
 | `cloud_aws_azure.html` | **Cloud Platforms Hub**: AWS (55 concepts), Microsoft Azure (19 concepts), GCP (14 concepts) — 18 subsections, 88 concepts, Multi-Cloud Command Deck, sticky domain switcher, focused view isolation | ✅ Redesigned & Active | Playwright + Audit |
-| `all_tech.html` | **All-in-One Tech & Software Engineering Portal**: 13 disciplines (Linux, Git, Docker, K8s, Terraform, CI/CD, Kafka, Spark, PostgreSQL, Redis, Java, FastAPI, APIs) — 76 subsections, 308 concepts | ✅ Redesigned & Active | Playwright + Audit |
+| `all_tech.html` | **All-in-One Tech & Software Engineering Portal**: 13 disciplines (Linux, Git, Docker, K8s, Terraform, CI/CD, Kafka, Spark, PostgreSQL, Redis, Java, FastAPI, APIs) — 80 subsections, 324 concepts | ✅ Redesigned & Active | Playwright + Audit |
 | `ai_data.html` | **AI & Data Hub**: 4 tracks (AI Engineering, Machine Learning Engineering, Data Science, Data Engineering) — 24 subsections, 96 concepts, Command Deck, sticky pill bar, Domain Isolation Engine | ✅ Redesigned & Active | Playwright + Audit |
 | `ai_engineering.html` | **AI Engineering from Scratch Masterclass**: 20 phases, 542 lessons, full MIT curriculum snapshot, direct link integration | ✅ Active with Hub Breadcrumb | Playwright + Audit |
 | `tech_aws.html` | Standalone AWS Cloud Architecture Masterclass (11 subsections, 55 concepts, Complete Enterprise Services Inventory) | ✅ Deployed & Verified | Playwright + Audit |
@@ -45,7 +45,7 @@
 | `tech_postgres.html` | Standalone Database Engineering & PostgreSQL Internals Masterclass (6 subsections, 24 concepts, Partitioning, JSONB/pgvector, Slotted Pages, MVCC/HOT, WAL/ARIES, Autovacuum, SSI/Locks, Zero-Downtime DDL, B-Tree/GIN/GiST/BRIN, CBO/EXPLAIN, Replication, PgBouncer, Patroni HA, PITR, RLS & Linux Tuning) | ✅ Expanded & Verified | Playwright + Audit |
 | `tech_redis.html` | Standalone In-Memory Caching with Redis Masterclass (6 subsections, 24 concepts, Event Loop, RESP3, jemalloc/Listpack, SDS/Skiplist/HyperLogLog/Streams, LRU/LFU, Stampede Defense, RDB/AOF, Sentinel, Cluster 16,384 Slots, Lua/Functions, Redlock, CLIENT TRACKING, ACLs & Linux Tuning) | ✅ Expanded & Verified | Playwright + Audit |
 | `tech_java.html` | Standalone Java & Spring Boot Microservices Masterclass (6 subsections, 24 concepts, ClassLoader/JIT/GraalVM, G1/ZGC, JMM & Virtual Threads, Spring IoC/AOP/Auto-Config, Hibernate N+1 & @Transactional, OAuth2/JWT, Resilience4j, Outbox CDC, Testcontainers, AppCDS & JFR) | ✅ Expanded & Verified | Playwright + Audit |
-| `tech_fastapi.html` | Standalone Python & FastAPI Backend Engineering Masterclass (2 subsections, 8 concepts) | ✅ Deployed | Playwright + Audit |
+| `tech_fastapi.html` | Standalone Python & FastAPI Backend Engineering Masterclass (6 subsections, 24 concepts, GIL/PEP 703, asyncio/uvloop, ASGI/Uvicorn, Depends() DI, Pydantic v2 Rust, Async SQLAlchemy 2.0, Alembic, OAuth2/JWT, Celery/ARQ, WebSockets/SSE, Pytest/Testcontainers, OpenTelemetry & Docker uv) | ✅ Expanded & Verified | Playwright + Audit |
 | `tech_apis.html` | Standalone Production API Design & Architecture Masterclass (6 subsections, 24 concepts, All Protocols & Architecture Types) | ✅ Deployed & Verified | Playwright + Audit |
 | `tech_ml.html` | Standalone Machine Learning Engineering Masterclass (6 subsections, 24 concepts) | ✅ Deployed | Playwright + Audit |
 | `tech_data_science.html` | Standalone Data Science & Applied Analytics Masterclass (5 subsections, 20 concepts) | ✅ Deployed | Playwright + Audit |
@@ -984,3 +984,51 @@ The autonomous agent is scheduled via recurring cron notification (`0 */3 * * *`
     - Verified 24 concepts, 6 subsections, 17 sister links, progress toggle, and study-rail mount (3 buttons) in `tech_java.html`.
     - Verified 308 total concepts, 76 subsections, and `switchDomain('java')` isolation in `all_tech.html`.
     - Verified 24 Java entries in `search-index.json`, zero page/console errors, and zero horizontal overflow (`scrollWidth === clientWidth === 1440px`) across Light and Black themes.
+
+### [2026-11-29 13:48 EST] Daily Expansion: Python & FastAPI Backend Engineering Deep Expansion (6 Subsections, 24 Concepts)
+- **Domain Sequence Identification**:
+  - Identified Python & FastAPI Backend Engineering (Domain 12 in `all_tech.html` / Section 15) as the next domain in sequence following Linux (Domain 01), Git (Domain 02), Docker (Domain 03), Kubernetes (Domain 04), Terraform (Domain 05), CI/CD (Domain 06), Apache Kafka (Domain 07), Apache Spark (Domain 08), PostgreSQL (Domain 09), Redis (Domain 10), and Java & Spring Boot (Domain 11).
+  - Synchronized across standalone masterclass `tech_fastapi.html` and central portal `all_tech.html` (Section 15).
+- **Python & FastAPI Backend Engineering Curriculum Architecture (6 Subsections, 24 Concepts: 15.1.1 to 15.6.4)**:
+  - `15.1 Python Runtime, GIL, AsyncIO Event Loop & Concurrency Internals`:
+    - `15.1.1` CPython Internals, Memory Management, Reference Counting & Global Interpreter Lock (GIL / PEP 703)
+    - `15.1.2` AsyncIO Event Loop Internals: Coroutines, Tasks, Futures, epoll/kqueue & uvloop
+    - `15.1.3` Blocking Event Loops vs Thread/Process Executors: anyio.to_thread, Multiprocessing & TaskGroups
+    - `15.1.4` Modern Python Typing & Packaging: TypeVar/ParamSpec, Generics, Ruff, Mypy/Pyright & uv
+  - `15.2 ASGI Architecture, FastAPI Core, Routing & Lifespan Management`:
+    - `15.2.1` WSGI vs ASGI Protocol: Starlette, Uvicorn/Hypercorn & Gunicorn Worker Topologies
+    - `15.2.2` FastAPI Routing, Path/Query/Header Extraction & OpenAPI 3.1 Schema Generation
+    - `15.2.3` Dependency Injection (Depends) Graph, Yield Dependencies & Sub-Dependency Caching
+    - `15.2.4` ASGI Middleware Stack, Lifespan Context Managers, BackgroundTasks & StreamingResponse
+  - `15.3 Pydantic v2 Validation, Serialization & Domain Modeling`:
+    - `15.3.1` Pydantic v2 Rust Core (pydantic-core), BaseModel Validation & Performance Internals
+    - `15.3.2` Strict Mode, Field Validators, Model Validators & Discriminated Unions
+    - `15.3.3` Custom Serialization, Aliases (populate_by_name), TypeAdapter & Zero-Copy JSON (orjson)
+    - `15.3.4` 12-Factor Configuration with pydantic-settings, Nested Env Parsing & SecretStr
+  - `15.4 Async SQLAlchemy 2.0, Database Engines & Alembic Migrations`:
+    - `15.4.1` Async Database Drivers (asyncpg / psycopg3), create_async_engine & Connection Pool Sizing
+    - `15.4.2` SQLAlchemy 2.0 Mapped Declarations, AsyncSession Unit of Work & expire_on_commit Traps
+    - `15.4.3` Eliminating Async N+1 Queries: selectinload, joinedload, MissingGreenlet & Bulk Core Queries
+    - `15.4.4` Alembic Schema Migrations: Async env.py, Autogenerate Diffs & Zero-Downtime Rollouts
+  - `15.5 Authentication, Security, Caching & Background Job Queues`:
+    - `15.5.1` OAuth2 Password/Bearer Flows, Asymmetric JWT Verification (RS256/JWKS) & Argon2id Hashing
+    - `15.5.2` Fine-Grained RBAC Dependencies, API Keys, CORS Hardening & Rate Limiting (redis.asyncio)
+    - `15.5.3` Distributed Task Queues Beyond BackgroundTasks: Celery, ARQ, Taskiq & Redis/RabbitMQ Brokers
+    - `15.5.4` Real-Time FastAPI: WebSockets Connection Managers, Pub/Sub Fanout & Server-Sent Events (SSE)
+  - `15.6 Testing, OpenTelemetry Observability, Dockerization & Production Tuning`:
+    - `15.6.1` Pytest Async Testing Pyramid: httpx.AsyncClient, ASGITransport, Overrides & Transactional Rollbacks
+    - `15.6.2` Integration Testing with Testcontainers, Polyfactory & Contract Verification
+    - `15.6.3` Structured Logging (structlog), Correlation IDs, Prometheus Metrics & OpenTelemetry Tracing
+    - `15.6.4` Multi-Stage Docker Builds with uv, Uvicorn Workers, Graceful SIGTERM & Profiling (py-spy)
+- **Portal, Masterclass & Search Synchronization**:
+  - `tech_fastapi.html`: Expanded from 2 subsections (8 concepts) to **6 subsections (24 concepts)** with 24 unique oEmbed-verified YouTube walkthroughs and HTTP-200 verified official documentation URLs; removed stale `.focus-bar-right` buttons, updated `sister-guides-card` to all 17 links, added `data-site="cloud"`, and delegated `#theme-toggle` to shared navbar control.
+  - `all_tech.html`: Expanded Section 15 (Python & FastAPI) to 24 concepts and updated `card-python` and portal totals to **13 Disciplines · 80 Subsections · 324 Concepts**.
+  - `tools/build-learning-hub.mjs` & `search-index.json`: Added all 24 Python & FastAPI concepts to the global search catalog.
+  - `tools/expand_fastapi_masterclass.py`: Atomic, idempotent builder script created.
+- **Verification Suite**:
+  - `python tools/audit_site.py`: **0 findings** across all 792 scanned pages.
+  - `node tools/verify-learning-hub.mjs`: All 16 hub pages passed with all checks green.
+  - Headless Playwright test suite (`scratch/test_fastapi_expansion_playwright.py`):
+    - Verified 24 concepts, 6 subsections, 17 sister links, progress toggle, and study-rail mount (3 buttons) in `tech_fastapi.html`.
+    - Verified 324 total concepts, 80 subsections, and `switchDomain('python')` isolation in `all_tech.html`.
+    - Verified 24 Python & FastAPI entries in `search-index.json`, zero page/console errors, and zero horizontal overflow (`scrollWidth === clientWidth === 1440px`) across Light and Black themes.

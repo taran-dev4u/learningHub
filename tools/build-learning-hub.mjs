@@ -3812,6 +3812,41 @@ const javaSearchItems = javaConcepts.map((item) => ({
   a: `tech_java.html`,
 }));
 
+const fastapiConcepts = [
+  { cid: "15.1.1", t: "CPython Internals, Memory Management, Reference Counting & Global Interpreter Lock (GIL / PEP 703)" },
+  { cid: "15.1.2", t: "AsyncIO Event Loop Internals: Coroutines, Tasks, Futures, epoll/kqueue & uvloop" },
+  { cid: "15.1.3", t: "Blocking Event Loops vs Thread/Process Executors: anyio.to_thread, Multiprocessing & TaskGroups" },
+  { cid: "15.1.4", t: "Modern Python Typing & Packaging: TypeVar/ParamSpec, Generics, Ruff, Mypy/Pyright & uv" },
+  { cid: "15.2.1", t: "WSGI vs ASGI Protocol: Starlette, Uvicorn/Hypercorn & Gunicorn Worker Topologies" },
+  { cid: "15.2.2", t: "FastAPI Routing, Path/Query/Header Extraction & OpenAPI 3.1 Schema Generation" },
+  { cid: "15.2.3", t: "Dependency Injection (Depends) Graph, Yield Dependencies & Sub-Dependency Caching" },
+  { cid: "15.2.4", t: "ASGI Middleware Stack, Lifespan Context Managers, BackgroundTasks & StreamingResponse" },
+  { cid: "15.3.1", t: "Pydantic v2 Rust Core (pydantic-core), BaseModel Validation & Performance Internals" },
+  { cid: "15.3.2", t: "Strict Mode, Field Validators, Model Validators & Discriminated Unions" },
+  { cid: "15.3.3", t: "Custom Serialization, Aliases (populate_by_name), TypeAdapter & Zero-Copy JSON (orjson)" },
+  { cid: "15.3.4", t: "12-Factor Configuration with pydantic-settings, Nested Env Parsing & SecretStr" },
+  { cid: "15.4.1", t: "Async Database Drivers (asyncpg / psycopg3), create_async_engine & Connection Pool Sizing" },
+  { cid: "15.4.2", t: "SQLAlchemy 2.0 Mapped Declarations, AsyncSession Unit of Work & expire_on_commit Traps" },
+  { cid: "15.4.3", t: "Eliminating Async N+1 Queries: selectinload, joinedload, MissingGreenlet & Bulk Core Queries" },
+  { cid: "15.4.4", t: "Alembic Schema Migrations: Async env.py, Autogenerate Diffs & Zero-Downtime Rollouts" },
+  { cid: "15.5.1", t: "OAuth2 Password/Bearer Flows, Asymmetric JWT Verification (RS256/JWKS) & Argon2id Hashing" },
+  { cid: "15.5.2", t: "Fine-Grained RBAC Dependencies, API Keys, CORS Hardening & Rate Limiting (redis.asyncio)" },
+  { cid: "15.5.3", t: "Distributed Task Queues Beyond BackgroundTasks: Celery, ARQ, Taskiq & Redis/RabbitMQ Brokers" },
+  { cid: "15.5.4", t: "Real-Time FastAPI: WebSockets Connection Managers, Pub/Sub Fanout & Server-Sent Events (SSE)" },
+  { cid: "15.6.1", t: "Pytest Async Testing Pyramid: httpx.AsyncClient, ASGITransport, Overrides & Transactional Rollbacks" },
+  { cid: "15.6.2", t: "Integration Testing with Testcontainers, Polyfactory & Contract Verification" },
+  { cid: "15.6.3", t: "Structured Logging (structlog), Correlation IDs, Prometheus Metrics & OpenTelemetry Tracing" },
+  { cid: "15.6.4", t: "Multi-Stage Docker Builds with uv, Uvicorn Workers, Graceful SIGTERM & Profiling (py-spy)" },
+];
+
+const fastapiSearchItems = fastapiConcepts.map((item) => ({
+  k: "cloud",
+  c: `fastapi-${item.cid}`,
+  t: `Python & FastAPI · ${item.cid}: ${item.t}`,
+  s: "Python & FastAPI Backend Engineering",
+  a: `tech_fastapi.html`,
+}));
+
 const allSearchItems = [
   ...data.items.map((item) => ({
     k: item.domain,
@@ -3832,6 +3867,7 @@ const allSearchItems = [
   ...postgresSearchItems,
   ...redisSearchItems,
   ...javaSearchItems,
+  ...fastapiSearchItems,
 ];
 
 write(
