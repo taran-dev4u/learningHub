@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-29T09:18:47.374Z",
+  "generatedAt": "2026-12-01T16:03:13.253Z",
   "stats": {
     "domains": 7,
     "sections": 124,
@@ -143168,9 +143168,17 @@
       "domainTitle": "Cloud & DevOps Engineering"
     },
     {
-      "id": "cloud:microsoft-learn-azure-fundamentals:https-learn-microsoft-com-en-us-azure",
-      "title": "Microsoft Learn: Azure Fundamentals",
+      "id": "cloud:microsoft-learn-azure-documentation-hub:https-learn-microsoft-com-en-us-azure",
+      "title": "Microsoft Learn: Azure Documentation Hub",
       "url": "https://learn.microsoft.com/en-us/azure/",
+      "source": "Microsoft",
+      "domain": "cloud",
+      "domainTitle": "Cloud & DevOps Engineering"
+    },
+    {
+      "id": "cloud:azure-architecture-center-reference-topologies:https-learn-microsoft-com-en-us-azure-architecture",
+      "title": "Azure Architecture Center & Reference Topologies",
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/",
       "source": "Microsoft",
       "domain": "cloud",
       "domainTitle": "Cloud & DevOps Engineering"
@@ -143184,26 +143192,18 @@
       "domainTitle": "Cloud & DevOps Engineering"
     },
     {
-      "id": "cloud:az-900-full-course-3hr:https-www-youtube-com-watch-v-nkefwyqj5xa",
-      "title": "AZ-900 Full Course (3hr)",
-      "url": "https://www.youtube.com/watch?v=NKEFWyqJ5XA",
-      "source": "freeCodeCamp",
-      "domain": "cloud",
-      "domainTitle": "Cloud & DevOps Engineering"
-    },
-    {
-      "id": "cloud:azure-architecture-center:https-learn-microsoft-com-en-us-azure-architecture",
-      "title": "Azure Architecture Center",
-      "url": "https://learn.microsoft.com/en-us/azure/architecture/",
+      "id": "cloud:cloud-adoption-framework-landing-zones:https-learn-microsoft-com-en-us-azure-cloud-adoption-framework",
+      "title": "Cloud Adoption Framework & Landing Zones",
+      "url": "https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/",
       "source": "Microsoft",
       "domain": "cloud",
       "domainTitle": "Cloud & DevOps Engineering"
     },
     {
-      "id": "cloud:microsoft-entra-id-azure-ad-architecture:https-learn-microsoft-com-en-us-entra-identity",
-      "title": "Microsoft Entra ID (Azure AD) Architecture",
-      "url": "https://learn.microsoft.com/en-us/entra/identity/",
-      "source": "Microsoft",
+      "id": "cloud:john-savill-s-azure-master-class-v3-playlist:https-www-youtube-com-playlist-list-pllvtbbg169ngccbp8vspaozu3w9xsqjoy",
+      "title": "John Savill's Azure Master Class v3 Playlist",
+      "url": "https://www.youtube.com/playlist?list=PLlVtbbG169nGccbp8VSpAozu3w9xSQJoY",
+      "source": "YouTube",
       "domain": "cloud",
       "domainTitle": "Cloud & DevOps Engineering"
     },

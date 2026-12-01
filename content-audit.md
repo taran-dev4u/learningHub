@@ -1,6 +1,6 @@
 # Taran's Learning Hub Content Audit
 
-Generated: 2026-10-29T09:18:47.374Z
+Generated: 2026-12-01T16:03:13.253Z
 
 ## Research References
 

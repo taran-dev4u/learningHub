@@ -26,12 +26,12 @@
 |---|---|---|---|
 | `index.html` | Universal landing hub, 7 site cards, global catalog search | ✅ Up to date | `build-learning-hub.mjs` |
 | `DSA_Ultimate_Index.html` | 47 patterns, 219 subpatterns, 940 problems, default-collapsed pattern sidebar & full-width layout | ✅ Upgraded & Verified | Playwright + Audit |
-| `cloud_aws_azure.html` | **Cloud Platforms Hub**: AWS (55 concepts), Microsoft Azure (19 concepts), GCP (14 concepts) — 18 subsections, 88 concepts, Multi-Cloud Command Deck, sticky domain switcher, focused view isolation | ✅ Redesigned & Active | Playwright + Audit |
+| `cloud_aws_azure.html` | **Cloud Platforms Hub**: AWS (55 concepts), Microsoft Azure (55 concepts), GCP (14 concepts) — 25 subsections, 124 concepts, Multi-Cloud Command Deck, sticky domain switcher, focused view isolation | ✅ Expanded & Active | Playwright + Audit |
 | `all_tech.html` | **All-in-One Tech & Software Engineering Portal**: 13 disciplines (Linux, Git, Docker, K8s, Terraform, CI/CD, Kafka, Spark, PostgreSQL, Redis, Java, FastAPI, APIs) — 80 subsections, 324 concepts | ✅ Redesigned & Active | Playwright + Audit |
 | `ai_data.html` | **AI & Data Hub**: 4 tracks (AI Engineering, Machine Learning Engineering, Data Science, Data Engineering) — 24 subsections, 96 concepts, Command Deck, sticky pill bar, Domain Isolation Engine | ✅ Redesigned & Active | Playwright + Audit |
 | `ai_engineering.html` | **AI Engineering from Scratch Masterclass**: 20 phases, 542 lessons, full MIT curriculum snapshot, direct link integration | ✅ Active with Hub Breadcrumb | Playwright + Audit |
 | `tech_aws.html` | Standalone AWS Cloud Architecture Masterclass (11 subsections, 55 concepts, Complete Enterprise Services Inventory) | ✅ Deployed & Verified | Playwright + Audit |
-| `tech_azure.html` | Standalone Microsoft Azure Cloud Architecture Masterclass (4 subsections, 19 concepts) | ✅ Deployed | Playwright + Audit |
+| `tech_azure.html` | Standalone Microsoft Azure Cloud Architecture Masterclass (11 subsections, 55 concepts, Entra ID, VNet/Private Link, VMSS/Functions, ADLS Gen2, SQL Hyperscale/Cosmos DB, AKS/ACA, Service Bus/Event Hubs/APIM, Fabric/OpenAI, Defender/Sentinel, Monitor KQL, Bicep/Terraform/Arc/FinOps) | ✅ Expanded & Verified | Playwright + Audit |
 | `tech_gcp.html` | Standalone Google Cloud Platform Architecture Masterclass (3 subsections, 14 concepts) | ✅ Deployed | Playwright + Audit |
 | `tech_spark.html` | Standalone Apache Spark Big Data Processing Masterclass (6 subsections, 24 concepts, Driver/Executors, Spark Connect, RDD Lineage, Catalyst/Tungsten/AQE, Joins/Memory/Skew, PySpark Arrow, Parquet/Iceberg/Delta, Structured Streaming, Spark UI) | ✅ Expanded & Verified | Playwright + Audit |
 | `tech_linux.html` | Standalone Linux & Terminal Power Engineering Masterclass (6 subsections, 24 concepts, VFS, ACLs, CFS, Memory & Networking) | ✅ Deployed & Verified | Playwright + Audit |
@@ -1032,3 +1032,87 @@ The autonomous agent is scheduled via recurring cron notification (`0 */3 * * *`
     - Verified 24 concepts, 6 subsections, 17 sister links, progress toggle, and study-rail mount (3 buttons) in `tech_fastapi.html`.
     - Verified 324 total concepts, 80 subsections, and `switchDomain('python')` isolation in `all_tech.html`.
     - Verified 24 Python & FastAPI entries in `search-index.json`, zero page/console errors, and zero horizontal overflow (`scrollWidth === clientWidth === 1440px`) across Light and Black themes.
+
+### [2026-12-01 11:05 EST] Daily Expansion: Microsoft Azure Cloud Architecture Masterclass Deep Expansion (11 Subsections, 55 Concepts)
+- **Domain Sequence Identification**:
+  - Identified Microsoft Azure Cloud (`tech_azure.html` & `cloud_aws_azure.html` Domain 02) as the next domain in sequence following completion of all 13 disciplines in `all_tech.html` and AWS Cloud (`tech_aws.html`, 11 subsections, 55 concepts) in `cloud_aws_azure.html`.
+  - Synchronized across standalone masterclass `tech_azure.html` and central portal `cloud_aws_azure.html` (Section 2).
+- **Microsoft Azure Curriculum Architecture (11 Subsections, 55 Concepts: 2.1.1 to 2.11.5)**:
+  - `2.1 Azure Foundations, Resource Governance & Entra ID (IAM)`:
+    - `2.1.1` Azure Global Infrastructure: Regions, Availability Zones, Region Pairs & Geographies
+    - `2.1.2` Resource Hierarchy & ARM: Tenants, Management Groups, Subscriptions & Resource Groups
+    - `2.1.3` Microsoft Entra ID (Azure AD): Users, Groups, App Registrations, Service Principals & RBAC
+    - `2.1.4` Passwordless Auth & Zero Trust: Managed Identities (System/User), Workload Identity & PIM
+    - `2.1.5` Governance at Scale: Azure Policy, Initiatives, Resource Locks, Resource Graph & Landing Zones
+  - `2.2 Azure Virtual Networks (VNet), Hybrid Connectivity & Traffic Management`:
+    - `2.2.1` VNet Architecture: CIDR Planning, Subnets, Route Tables (UDRs) & Virtual Network Peering
+    - `2.2.2` Network Security: NSGs, Application Security Groups (ASGs) & Azure Firewall (IDPS/FQDN)
+    - `2.2.3` Private Connectivity: Service Endpoints vs Azure Private Link & Private Endpoints (DNS Zones)
+    - `2.2.4` Hybrid & Hub-Spoke Topologies: ExpressRoute, VPN Gateway, Virtual WAN & Azure Bastion
+    - `2.2.5` Global & Regional Load Balancing: Azure Load Balancer (L4), Application Gateway (L7 WAF) & Front Door
+  - `2.3 Azure Compute: Virtual Machines, App Service & Serverless Functions`:
+    - `2.3.1` Azure Virtual Machines: VM Families, Managed Disks, Proximity Placement & Spot VMs
+    - `2.3.2` Resilient VM Scaling: Availability Sets (Fault/Update Domains) & VM Scale Sets (VMSS Flex)
+    - `2.3.3` Azure App Service: App Service Plans, Deployment Slots, VNet Integration & ASE v3
+    - `2.3.4` Azure Functions: Hosting Plans (Consumption, Flex Consumption, Premium), Triggers & Bindings
+    - `2.3.5` Durable Functions & Stateful Workflows: Orchestrator Patterns, Fan-Out/Fan-In & Logic Apps
+  - `2.4 Azure Storage & Enterprise Data Lakes`:
+    - `2.4.1` Azure Storage Accounts & Redundancy: LRS, ZRS, GRS, GZRS & RA-GZRS Replication
+    - `2.4.2` Azure Blob Storage: Hot, Cool, Cold, Archive Tiers, Lifecycle Policies & Immutable Storage
+    - `2.4.3` Azure Data Lake Storage Gen2 (ADLS): Hierarchical Namespaces, POSIX ACLs & ABFS Driver
+    - `2.4.4` Azure Files & NetApp Files: SMB/NFSv4.1 Cloud Shares, AD Integration & Azure File Sync
+    - `2.4.5` Storage Security & Data Movement: SAS Tokens, Entra RBAC, Customer-Managed Keys & AzCopy
+  - `2.5 Azure Relational & Distributed NoSQL Databases`:
+    - `2.5.1` Azure SQL Database: vCore vs DTU, Serverless Auto-Pause, Elastic Pools & Hyperscale
+    - `2.5.2` Azure SQL Managed Instance & SQL HA: Zone-Redundant Failover Groups & Active Geo-Replication
+    - `2.5.3` Azure Cosmos DB Core Architecture: Multi-Model APIs, Partition Keys, RUs & Change Feed
+    - `2.5.4` Cosmos DB Five Consistency Levels: Strong, Bounded Staleness, Session, Consistent Prefix & Eventual
+    - `2.5.5` Managed Open-Source Databases & Caching: Azure Database for PostgreSQL Flexible Server & Azure Managed Redis
+  - `2.6 Azure Containers & Kubernetes Service (AKS)`:
+    - `2.6.1` Azure Kubernetes Service (AKS) Architecture: Managed Control Plane, System vs User Node Pools & HA
+    - `2.6.2` AKS Networking Models: Kubenet, Azure CNI Overlay, CNI Powered by Cilium & Gateway API
+    - `2.6.3` AKS Identity, Secrets & Policy: Entra Workload Identity, Key Vault CSI Driver & Azure Policy
+    - `2.6.4` Azure Container Apps (ACA): Serverless Microservices, Dapr Sidecars & KEDA Event Autoscaling
+    - `2.6.5` Azure Container Registry (ACR) & Container Instances (ACI): Geo-Replication, ACR Tasks & Bursting
+  - `2.7 Azure Messaging, Event Streaming & API Management`:
+    - `2.7.1` Azure Service Bus: Enterprise Queues, Topics/Subscriptions, Sessions (FIFO) & Dead-Lettering
+    - `2.7.2` Azure Event Hubs: Partitioned Kafka-Compatible Ingestion, Consumer Groups & Capture to ADLS
+    - `2.7.3` Azure Event Grid: Reactive Event Routing, System Topics, CloudEvents & Pull/Push Delivery
+    - `2.7.4` Azure Storage Queues vs Service Bus vs Event Hubs vs Event Grid: Architectural Decision Matrix
+    - `2.7.5` Azure API Management (APIM): Gateways, Policies (Rate Limit/JWT), Developer Portal & GenAI Gateway
+  - `2.8 Azure Data Analytics, Fabric, Databricks & AI Services`:
+    - `2.8.1` Microsoft Fabric & OneLake: Lakehouse Architecture, Delta Parquet, Direct Lake & Capacities
+    - `2.8.2` Azure Databricks: Unity Catalog, Photon Vectorized Engine, Medallion Lakehouse & VNet Injection
+    - `2.8.3` Azure Data Factory (ADF) & Synapse Analytics: Integration Runtimes, Mapping Data Flows & Serverless SQL
+    - `2.8.4` Azure AI Foundry & Azure OpenAI Service: Managed Endpoints, PTU vs PayGo, Content Safety & Private RAG
+    - `2.8.5` Azure AI Search & Document Intelligence: Hybrid Vector + BM25 Semantic Ranking & Indexer Pipelines
+  - `2.9 Azure Security, Key Vault, Defender & Sentinel`:
+    - `2.9.1` Azure Key Vault & Managed HSM: Secrets, Keys, Certificates, Rotation & Private Endpoint Access
+    - `2.9.2` Microsoft Defender for Cloud: CSPM Secure Score, CWPP Container/VM Agents & Multi-Cloud Security
+    - `2.9.3` Microsoft Sentinel (Cloud SIEM/SOAR): Data Connectors, KQL Analytics Rules & Automated Playbooks
+    - `2.9.4` Azure DDoS Protection, Web Application Firewall (WAF) & Confidential Computing (SEV-SNP/TDX)
+    - `2.9.5` Microsoft Entra Conditional Access, MFA Enforcement & Identity Protection Risk Policies
+  - `2.10 Azure Observability, Reliability & Disaster Recovery`:
+    - `2.10.1` Azure Monitor Architecture: Platform Metrics, Activity Logs, Azure Monitor Agent (AMA) & DCRs
+    - `2.10.2` Log Analytics Workspaces & KQL: Kusto Query Language Aggregations, Joins & Alert Processing Rules
+    - `2.10.3` Application Insights & OpenTelemetry: Distributed Tracing, Application Map, Live Metrics & Smart Detection
+    - `2.10.4` Business Continuity & DR: Azure Backup, Azure Site Recovery (ASR) & RPO/RTO Architecture Patterns
+    - `2.10.5` Chaos Engineering & Resiliency: Azure Chaos Studio Fault Injection & Well-Architected Reliability Review
+  - `2.11 Azure Infrastructure as Code (Bicep/Terraform), DevOps & FinOps`:
+    - `2.11.1` Azure Resource Manager (ARM) Templates vs Bicep: Declarative DSL, Modules, What-If & Template Specs
+    - `2.11.2` Terraform on Azure: azurerm/azapi Providers, Remote State in Blob Storage & Entra OIDC Federation
+    - `2.11.3` Azure DevOps & GitHub Actions: YAML Pipelines, Environments, Federated Service Connections & OIDC
+    - `2.11.4` Azure Arc & Hybrid Multi-Cloud: Arc-Enabled Servers, Kubernetes GitOps & Custom Locations
+    - `2.11.5` Azure FinOps & Cost Optimization: Cost Management Budgets, Advisor, Reservations vs Azure Savings Plans
+- **Portal, Masterclass & Search Synchronization**:
+  - `tech_azure.html`: Expanded from 4 subsections (19 concepts) to **11 subsections (55 concepts)** with 55 unique oEmbed-verified YouTube walkthroughs and 55 unique HTTP-200 verified official Microsoft Learn URLs; cleaned stray `.focus-bar-right` markup and wired inline `#theme-toggle`.
+  - `cloud_aws_azure.html`: Expanded Section 2 (Microsoft Azure) to 55 concepts and updated `card-azure` and portal totals to **3 Cloud Titans · 25 Subsections · 124 Concepts**.
+  - `tools/build-learning-hub.mjs` & `search-index.json`: Added all 55 Microsoft Azure concepts to the global search catalog.
+  - `tools/expand_azure_masterclass.py`: Atomic, idempotent builder script created.
+- **Verification Suite**:
+  - `python tools/audit_site.py`: **0 findings** across all 792 scanned pages.
+  - `node tools/verify-learning-hub.mjs`: All 16 hub pages passed with all checks green.
+  - Headless Playwright test suite (`test_azure_expansion_playwright.py`):
+    - Verified 55 concepts, 11 subsections, 17 sister links, progress toggle, and study-rail mount (3 buttons) in `tech_azure.html`.
+    - Verified 124 total concepts, 25 subsections, and `switchDomain('azure')` isolation in `cloud_aws_azure.html`.
+    - Verified 55 Microsoft Azure entries in `search-index.json`, zero page/console errors, and zero horizontal overflow (`scrollWidth === clientWidth === 1440px`) across Light and Black themes.

@@ -716,15 +716,15 @@ body {
 <body data-site="cloud">
 <div class="wrap">
   <div class="hero">
-    <div class="edition">v4 · Cloud Platforms Hub · AWS · Azure · GCP · 14 Subsections · 69 Concepts</div>
+    <div class="edition">v4 · Cloud Platforms Hub · AWS · Azure · GCP · 25 Subsections · 124 Concepts</div>
     <h1>Cloud Platforms Hub (AWS · Azure · GCP)</h1>
     <p class="subtitle">Production enterprise multi-cloud engineering: AWS, Microsoft Azure, and Google Cloud Platform (GCP) architectures, IAM least privilege, global VPC networks, managed databases, and serverless computing.</p>
   </div>
 
   <div class="stats">
     <div class="stat"><div class="n">3</div><div class="l">Cloud Titans</div></div>
-    <div class="stat"><div class="n">18</div><div class="l">Subsections</div></div>
-    <div class="stat"><div class="n">88</div><div class="l">Concepts</div></div>
+    <div class="stat"><div class="n">25</div><div class="l">Subsections</div></div>
+    <div class="stat"><div class="n">124</div><div class="l">Concepts</div></div>
     <div class="stat"><div class="n">3</div><div class="l">Masterclasses</div></div>
     <div class="stat"><div class="n">35+</div><div class="l">Resources</div></div>
   </div>
@@ -732,7 +732,7 @@ body {
   <div class="overall-progress">
     <span class="lbl">Your Progress</span>
     <div class="bar-track"><div class="bar-fill" id="overall-bar"></div></div>
-    <span class="pct" id="overall-pct">0 / 69</span>
+    <span class="pct" id="overall-pct">0 / 124</span>
   </div>
 
   <div class="controls">
@@ -742,7 +742,7 @@ body {
       <button class="filter-btn" data-filter="status" data-val="undone">Not Done</button>
       <button class="filter-btn status-bookmarked" data-filter="status" data-val="bookmarked">★ Bookmarked</button>
       <span class="sep"></span>
-      <div class="search"><input id="search-input" placeholder="Search 69 cloud architecture concepts…" type="search"/></div>
+      <div class="search"><input id="search-input" placeholder="Search 124 cloud architecture concepts…" type="search"/></div>
       <button class="icon-btn" id="random-btn" title="Random concept">🎲</button>
       <button class="icon-btn" id="theme-toggle" title="Toggle theme">🌓</button>
       <button class="icon-btn" onclick="window.print()" title="Print">🖨️</button>
@@ -781,9 +781,11 @@ body {
 <h3 class="domain-card-title">Microsoft Azure Cloud</h3>
 </div>
 </div>
-<p class="domain-card-desc">Entra ID, Virtual Machines, App Services, Blob Storage, Cosmos DB, Azure SQL, VNet, AKS container orchestration & Event Grid.</p>
+<p class="domain-card-desc">Entra ID &amp; Managed Identities, VNet &amp; Private Link, VMSS/App Service/Functions, ADLS Gen2, SQL Hyperscale &amp; Cosmos DB, AKS &amp; Container Apps, Service Bus/Event Hubs/APIM, Fabric, AI Foundry, Sentinel &amp; Bicep.</p>
 <div class="domain-card-chips">
-<span class="domain-card-chip highlight">Enterprise Identity, Microservices & Data</span>
+<span class="domain-card-chip">11 Subsections</span>
+<span class="domain-card-chip">55 Concepts</span>
+<span class="domain-card-chip highlight">Entra ID, Networking, AKS, Cosmos DB, Fabric &amp; AI</span>
 </div>
 <div class="domain-card-actions">
 <button class="domain-btn-view" onclick="event.stopPropagation(); switchDomain('azure')" type="button">Focus Domain</button>
@@ -1481,7 +1483,7 @@ body {
 <div class="focus-bar-left">
 <span class="focus-bar-pill">Domain 2 of 16</span>
 <span class="focus-bar-title">Microsoft Azure Cloud</span>
-<span class="focus-bar-stats">19 concepts • 4 subsections</span>
+<span class="focus-bar-stats">55 concepts &bull; 11 subsections</span>
 </div>
 <div class="focus-bar-right">
 <button class="focus-btn" onclick="navigateDomain(-1)" type="button">← Prev Domain</button>
@@ -1494,17 +1496,17 @@ body {
 <div class="info">
 <div class="label">Section 2 of 16</div>
 <h2>2. Microsoft Azure Masterclass</h2>
-<div class="meta">4 subsections · 19 concepts</div>
+<div class="meta">11 subsections · 55 concepts</div>
 </div>
 <div class="ppg">
-<div class="pct-text" data-pp-text="2">0 / 19</div>
+<div class="pct-text" data-pp-text="2">0 / 55</div>
 <div class="pp-track"><div class="pp-fill" data-pp-fill="2"></div></div>
 </div>
 </div>
 <div class="section-desc">
-<div class="tagline">Enterprise cloud governance, identity management with Entra ID, hybrid networking, and PaaS architectures.</div>
-<div class="row"><b>Core Focus:</b> Subscription management groups, Entra ID SSO/RBAC, Azure VNets &amp; ExpressRoute, Azure SQL, and Cosmos DB.</div>
-<div class="row"><b>Production Trade-offs:</b> Azure-native integrations vs CNCF open standards, multi-tenant PaaS vs isolated dedicated environments.</div>
+<div class="tagline">Enterprise Microsoft Azure architecture: Entra ID zero-trust governance, hub-spoke VNet &amp; Private Link networking, VMSS/App Service/Functions compute, ADLS Gen2 storage, SQL Hyperscale &amp; Cosmos DB, AKS &amp; Container Apps, Service Bus/Event Hubs/APIM, Microsoft Fabric &amp; Azure OpenAI, Sentinel security, OpenTelemetry observability, and Bicep/Terraform/Arc IaC.</div>
+<div class="row"><b>Core Focus:</b> Management groups &amp; Azure Policy, Managed Identities &amp; Entra OIDC, Private Endpoints DNS, Cosmos DB 5 consistency levels, AKS Cilium + Workload Identity, Event Grid vs Service Bus vs Event Hubs, and Log Analytics KQL.</div>
+<div class="row"><b>Production Trade-offs:</b> Service Endpoints vs Private Link NICs, Consumption vs Flex/Premium Functions, AKS vs Azure Container Apps, Strong vs Session consistency RU cost, and Bicep Deployment Stacks vs Terraform + azapi.</div>
 </div>
 <div class="resources-section">
 <div class="head" onclick="this.parentElement.classList.toggle('open')">
@@ -1513,11 +1515,11 @@ body {
 </div>
 <div class="resources-body">
 <div class="res-grid">
-<a class="res-link" href="https://learn.microsoft.com/en-us/azure/" rel="noopener" target="_blank"><span class="res-icon">📖</span><span class="res-title">Microsoft Learn: Azure Fundamentals</span><span class="res-source">Microsoft</span></a>
-<a class="res-link" href="https://learn.microsoft.com/en-us/azure/well-architected/" rel="noopener" target="_blank"><span class="res-icon">📖</span><span class="res-title">Azure Well-Architected Framework</span><span class="res-source">Microsoft</span></a>
-<a class="res-link" href="https://www.youtube.com/watch?v=NKEFWyqJ5XA" rel="noopener" target="_blank"><span class="res-icon">🎥</span><span class="res-title">AZ-900 Full Course (3hr)</span><span class="res-source">freeCodeCamp</span></a>
-<a class="res-link" href="https://learn.microsoft.com/en-us/azure/architecture/" rel="noopener" target="_blank"><span class="res-icon">📝</span><span class="res-title">Azure Architecture Center</span><span class="res-source">Microsoft</span></a>
-<a class="res-link" href="https://learn.microsoft.com/en-us/entra/identity/" rel="noopener" target="_blank"><span class="res-icon">🔐</span><span class="res-title">Microsoft Entra ID (Azure AD) Architecture</span><span class="res-source">Microsoft</span></a>
+<a class="res-link" href="https://learn.microsoft.com/en-us/azure/" rel="noopener" target="_blank"><span class="res-icon">📖</span><span class="res-title">Microsoft Learn: Azure Documentation Hub</span><span class="res-source">Microsoft</span></a>
+<a class="res-link" href="https://learn.microsoft.com/en-us/azure/architecture/" rel="noopener" target="_blank"><span class="res-icon">🏛️</span><span class="res-title">Azure Architecture Center &amp; Reference Topologies</span><span class="res-source">Microsoft</span></a>
+<a class="res-link" href="https://learn.microsoft.com/en-us/azure/well-architected/" rel="noopener" target="_blank"><span class="res-icon">📐</span><span class="res-title">Azure Well-Architected Framework</span><span class="res-source">Microsoft</span></a>
+<a class="res-link" href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/" rel="noopener" target="_blank"><span class="res-icon">🧭</span><span class="res-title">Cloud Adoption Framework &amp; Landing Zones</span><span class="res-source">Microsoft</span></a>
+<a class="res-link" href="https://www.youtube.com/playlist?list=PLlVtbbG169nGccbp8VSpAozu3w9xSQJoY" rel="noopener" target="_blank"><span class="res-icon">🎥</span><span class="res-title">John Savill's Azure Master Class v3 Playlist</span><span class="res-source">YouTube</span></a>
 <a class="res-link" href="https://learn.microsoft.com/en-us/azure/architecture/aws-professional/services" rel="noopener" target="_blank"><span class="res-icon">🗺️</span><span class="res-title">Azure vs AWS Service Comparison Map</span><span class="res-source">Microsoft</span></a>
 </div>
 </div>
@@ -1525,211 +1527,605 @@ body {
 <div class="subsection">
 <div class="subsection-head">
 <span class="subsection-tag">2.1</span>
-<h3>Azure Foundations, Resource Governance &amp; Entra ID</h3>
-<span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+<h3>Azure Foundations, Resource Governance &amp; Entra ID (IAM)</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
 </div>
-<div class="subsection-desc">Masterclass lessons covering Azure Foundations, Resource Governance &amp; Entra ID architecture, operational mechanisms, and failure modes.</div>
+<div class="subsection-desc">Global regions and availability zones, ARM resource hierarchy, Microsoft Entra ID service principals and RBAC, passwordless Managed Identities, and enterprise governance via Azure Policy &amp; Landing Zones.</div>
 <ol class="concepts">
-<li data-cid="2.1.1" data-name="azure resource hierarchy  management groups  subscriptions   resource groups">
+<li data-cid="2.1.1" data-name="azure global infrastructure regions availability zones region pairs geographies">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Azure Resource Hierarchy: Management Groups, Subscriptions &amp; Resource Groups</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Azure Resource Hierarchy: Management Groups, Subscriptions &amp; Resource Groups.</div>
+<div class="cname">Azure Global Infrastructure: Regions, Availability Zones, Region Pairs &amp; Geographies</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Geographies for data residency, 3+ physically isolated Availability Zones per supported region with &lt;2ms fiber RTT, subscription logical-to-physical zone mapping, and paired-region sequential maintenance &amp; geo-replication.</div>
 </div>
-<div class="res-links"><a class="video" data-start="9607" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Azure Resource Hierarchy: Management Groups, Subscriptions &amp; Resource Groups" href="https://www.youtube.com/watch?v=NKEFWyqJ5XA&amp;t=9607s" rel="noopener" target="_blank" title="Watch walkthrough: Azure Resource Hierarchy: Management Groups, Subscriptions &amp; Resource Groups">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/" rel="noopener" target="_blank" title="Microsoft Azure Fundamentals (AZ-900) Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=4nDRvZR2EjU" data-vtitle="Azure Global Infrastructure: Regions, Availability Zones, Region Pairs &amp; Geographies" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Global Infrastructure: Regions, Availability Zones, Region Pairs &amp; Geographies">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/reliability/regions-overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="2.1.2" data-name="azure entra id  azure ad  users  groups  service principals   rbac">
+<li data-cid="2.1.2" data-name="resource hierarchy arm tenants management groups subscriptions resource groups">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Azure Entra ID (Azure AD): Users, Groups, Service Principals &amp; RBAC</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Azure Entra ID (Azure AD): Users, Groups, Service Principals &amp; RBAC.</div>
+<div class="cname">Resource Hierarchy &amp; ARM: Tenants, Management Groups, Subscriptions &amp; Resource Groups</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Four-level governance scope (Tenant Root -&gt; Management Groups up to 6 levels -&gt; Subscriptions as billing/quota boundaries -&gt; Resource Groups), Azure Resource Manager (ARM) control plane validation, and policy inheritance.</div>
 </div>
-<div class="res-links"><a class="video" data-start="8365" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Azure Entra ID (Azure AD): Users, Groups, Service Principals &amp; RBAC" href="https://www.youtube.com/watch?v=NKEFWyqJ5XA&amp;t=8365s" rel="noopener" target="_blank" title="Watch walkthrough: Azure Entra ID (Azure AD): Users, Groups, Service Principals &amp; RBAC">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/" rel="noopener" target="_blank" title="Microsoft Azure Fundamentals (AZ-900) Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=sXurr46f3HA" data-vtitle="Resource Hierarchy &amp; ARM: Tenants, Management Groups, Subscriptions &amp; Resource Groups" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Resource Hierarchy &amp; ARM: Tenants, Management Groups, Subscriptions &amp; Resource Groups">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-setup-guide/organize-resources" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="2.1.3" data-name="managed identities  system assigned vs user assigned identities">
+<li data-cid="2.1.3" data-name="microsoft entra id azure ad users groups app registrations service principals rbac">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Managed Identities: System-Assigned vs User-Assigned Identities</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Managed Identities: System-Assigned vs User-Assigned Identities.</div>
+<div class="cname">Microsoft Entra ID (Azure AD): Users, Groups, App Registrations, Service Principals &amp; RBAC</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Entra tenant directory plane vs ARM data/control plane, multi-tenant App Registrations vs local Service Principals, Azure RBAC role assignments (Security Principal + Role Definition + Scope), and ABAC conditions.</div>
 </div>
-<div class="res-links"><a class="video" data-start="8800" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Managed Identities: System-Assigned vs User-Assigned Identities" href="https://www.youtube.com/watch?v=NKEFWyqJ5XA&amp;t=8800s" rel="noopener" target="_blank" title="Watch walkthrough: Managed Identities: System-Assigned vs User-Assigned Identities">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/" rel="noopener" target="_blank" title="Microsoft Azure Fundamentals (AZ-900) Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=WVNvoiA_ktw" data-vtitle="Microsoft Entra ID (Azure AD): Users, Groups, App Registrations, Service Principals &amp; RBAC" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Microsoft Entra ID (Azure AD): Users, Groups, App Registrations, Service Principals &amp; RBAC">🎬YT</a><a href="https://learn.microsoft.com/en-us/entra/fundamentals/whatis" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="2.1.4" data-name="azure policy  blueprints   resource locks for cloud governance">
+<li data-cid="2.1.4" data-name="passwordless auth zero trust managed identities system user workload identity pim">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Azure Policy, Blueprints &amp; Resource Locks for Cloud Governance</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Azure Policy, Blueprints &amp; Resource Locks for Cloud Governance.</div>
+<div class="cname">Passwordless Auth &amp; Zero Trust: Managed Identities (System/User), Workload Identity &amp; PIM</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating hardcoded secrets with IMDS-backed System-Assigned (lifecycle-coupled) vs User-Assigned (shared) Managed Identities, OIDC Workload Identity Federation for GitHub/AKS, and Just-In-Time Privileged Identity Management (PIM).</div>
 </div>
-<div class="res-links"><a class="video" data-start="9344" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Azure Policy, Blueprints &amp; Resource Locks for Cloud Governance" href="https://www.youtube.com/watch?v=NKEFWyqJ5XA&amp;t=9344s" rel="noopener" target="_blank" title="Watch walkthrough: Azure Policy, Blueprints &amp; Resource Locks for Cloud Governance">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/" rel="noopener" target="_blank" title="Microsoft Azure Fundamentals (AZ-900) Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=rC1TV0_sIrM" data-vtitle="Passwordless Auth &amp; Zero Trust: Managed Identities (System/User), Workload Identity &amp; PIM" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Passwordless Auth &amp; Zero Trust: Managed Identities (System/User), Workload Identity &amp; PIM">🎬YT</a><a href="https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.1.5" data-name="governance at scale azure policy initiatives resource locks resource graph landing zones">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Governance at Scale: Azure Policy, Initiatives, Resource Locks, Resource Graph &amp; Landing Zones</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Declarative JSON guardrails with Deny/Audit/DeployIfNotExists/Modify effects, Policy Initiatives, CanNotDelete vs ReadOnly resource locks, KQL cross-subscription querying via Resource Graph, and Cloud Adoption Framework Landing Zones.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=4wGns611G4w" data-vtitle="Governance at Scale: Azure Policy, Initiatives, Resource Locks, Resource Graph &amp; Landing Zones" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Governance at Scale: Azure Policy, Initiatives, Resource Locks, Resource Graph &amp; Landing Zones">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/governance/policy/overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
 </li>
 </ol>
 </div>
 <div class="subsection">
 <div class="subsection-head">
 <span class="subsection-tag">2.2</span>
-<h3>Azure Compute &amp; Virtual Networks (VNets)</h3>
+<h3>Azure Virtual Networks (VNet), Hybrid Connectivity &amp; Traffic Management</h3>
 <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
 </div>
-<div class="subsection-desc">Masterclass lessons covering Azure Compute &amp; Virtual Networks (VNets) architecture, operational mechanisms, and failure modes.</div>
+<div class="subsection-desc">Software-defined VNet topologies, NSG/Azure Firewall segmentation, Private Link private endpoints, ExpressRoute &amp; Virtual WAN hybrid routing, and Layer 4/Layer 7/Global load balancing.</div>
 <ol class="concepts">
-<li data-cid="2.2.1" data-name="azure virtual machines  vms  availability sets   vm scale sets  vmss">
+<li data-cid="2.2.1" data-name="vnet architecture cidr planning subnets route tables udrs virtual network peering">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Azure Virtual Machines (VMs), Availability Sets &amp; VM Scale Sets (VMSS)</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Azure Virtual Machines (VMs), Availability Sets &amp; VM Scale Sets (VMSS).</div>
+<div class="cname">VNet Architecture: CIDR Planning, Subnets, Route Tables (UDRs) &amp; Virtual Network Peering</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Non-overlapping RFC 1918 CIDR design (5 Azure reserved IPs per subnet), system routes vs User-Defined Routes (0.0.0.0/0 NVA forcing), global/regional non-transitive VNet Peering, and Gateway Transit.</div>
 </div>
-<div class="res-links"><a class="video" data-start="2533" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Azure Virtual Machines (VMs), Availability Sets &amp; VM Scale Sets (VMSS)" href="https://www.youtube.com/watch?v=NKEFWyqJ5XA&amp;t=2533s" rel="noopener" target="_blank" title="Watch walkthrough: Azure Virtual Machines (VMs), Availability Sets &amp; VM Scale Sets (VMSS)">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/virtual-machines/" rel="noopener" target="_blank" title="Azure Virtual Machines Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=nDtCSQyG_I8" data-vtitle="VNet Architecture: CIDR Planning, Subnets, Route Tables (UDRs) &amp; Virtual Network Peering" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: VNet Architecture: CIDR Planning, Subnets, Route Tables (UDRs) &amp; Virtual Network Peering">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/virtual-network/virtual-networks-overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="2.2.2" data-name="azure virtual network  vnet  architecture  subnets   peering">
+<li data-cid="2.2.2" data-name="network security nsgs application security groups asgs azure firewall idps fqdn">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Azure Virtual Network (VNet) Architecture, Subnets &amp; Peering</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Azure Virtual Network (VNet) Architecture, Subnets &amp; Peering.</div>
+<div class="cname">Network Security: NSGs, Application Security Groups (ASGs) &amp; Azure Firewall (IDPS/FQDN)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">5-tuple stateful Network Security Groups evaluated at NIC/Subnet boundaries, logical workload grouping with ASGs, and managed stateful Azure Firewall Premium for L7 FQDN filtering, TLS inspection, and IDPS.</div>
 </div>
-<div class="res-links"><a class="video" data-start="5102" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Azure Virtual Network (VNet) Architecture, Subnets &amp; Peering" href="https://www.youtube.com/watch?v=NKEFWyqJ5XA&amp;t=5102s" rel="noopener" target="_blank" title="Watch walkthrough: Azure Virtual Network (VNet) Architecture, Subnets &amp; Peering">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/virtual-machines/" rel="noopener" target="_blank" title="Azure Virtual Machines Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=JiUerkqyW0g" data-vtitle="Network Security: NSGs, Application Security Groups (ASGs) &amp; Azure Firewall (IDPS/FQDN)" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Network Security: NSGs, Application Security Groups (ASGs) &amp; Azure Firewall (IDPS/FQDN)">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/firewall/overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="2.2.3" data-name="network security groups  nsgs    application security groups  asgs">
+<li data-cid="2.2.3" data-name="private connectivity service endpoints vs azure private link private endpoints dns zones">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Network Security Groups (NSGs) &amp; Application Security Groups (ASGs)</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Network Security Groups (NSGs) &amp; Application Security Groups (ASGs).</div>
+<div class="cname">Private Connectivity: Service Endpoints vs Azure Private Link &amp; Private Endpoints (DNS Zones)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why Service Endpoints keep public IPs over Azure backbone vs Private Link projecting a dedicated VNet NIC IP into PaaS/custom services, plus privatelink.* Azure Private DNS Zones split-horizon resolution.</div>
 </div>
-<div class="res-links"><a class="video" data-start="5400" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Network Security Groups (NSGs) &amp; Application Security Groups (ASGs)" href="https://www.youtube.com/watch?v=NKEFWyqJ5XA&amp;t=5400s" rel="noopener" target="_blank" title="Watch walkthrough: Network Security Groups (NSGs) &amp; Application Security Groups (ASGs)">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/virtual-machines/" rel="noopener" target="_blank" title="Azure Virtual Machines Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=57ZwdztCx2w" data-vtitle="Private Connectivity: Service Endpoints vs Azure Private Link &amp; Private Endpoints (DNS Zones)" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Private Connectivity: Service Endpoints vs Azure Private Link &amp; Private Endpoints (DNS Zones)">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/private-link/private-link-overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="2.2.4" data-name="azure load balancer  layer 4  vs application gateway  layer 7 waf">
+<li data-cid="2.2.4" data-name="hybrid hub spoke topologies expressroute vpn gateway virtual wan azure bastion">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Azure Load Balancer (Layer 4) vs Application Gateway (Layer 7 WAF)</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Layer 4 ultra-low latency Azure Load Balancer vs Layer 7 Application Gateway featuring Web Application Firewall (WAF) inspections and SSL offloading.</div>
+<div class="cname">Hybrid &amp; Hub-Spoke Topologies: ExpressRoute, VPN Gateway, Virtual WAN &amp; Azure Bastion</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Dedicated private fiber ExpressRoute (Private vs Microsoft peering, BGP + BFD), IPSec S2S/P2S VPN Gateway, Virtual WAN automated any-to-any hub routing, and zero-public-IP SSH/RDP access via Azure Bastion.</div>
 </div>
-<div class="res-links"><a class="video" data-start="5612" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Azure Load Balancer (Layer 4) vs Application Gateway (Layer 7 WAF)" href="https://www.youtube.com/watch?v=NKEFWyqJ5XA&amp;t=5612s" rel="noopener" target="_blank" title="Watch walkthrough: Azure Load Balancer (Layer 4) vs Application Gateway (Layer 7 WAF)">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/virtual-machines/" rel="noopener" target="_blank" title="Azure Virtual Machines Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=oevwZZ1YFS0" data-vtitle="Hybrid &amp; Hub-Spoke Topologies: ExpressRoute, VPN Gateway, Virtual WAN &amp; Azure Bastion" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Hybrid &amp; Hub-Spoke Topologies: ExpressRoute, VPN Gateway, Virtual WAN &amp; Azure Bastion">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/expressroute/expressroute-introduction" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="2.2.5" data-name="azure app service  consumption plans   azure functions serverless">
+<li data-cid="2.2.5" data-name="global regional load balancing azure load balancer l4 application gateway l7 waf front door">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Azure App Service, Consumption Plans &amp; Azure Functions Serverless</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Azure App Service, Consumption Plans &amp; Azure Functions Serverless.</div>
+<div class="cname">Global &amp; Regional Load Balancing: Azure Load Balancer (L4), Application Gateway (L7 WAF) &amp; Front Door</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Ultra-low latency L4 Azure Load Balancer (Standard zone-redundant, outbound SNAT/NAT Gateway), regional L7 Application Gateway (URL/host routing, TLS offload, OWASP WAF), and global anycast edge Azure Front Door.</div>
 </div>
-<div class="res-links"><a class="video" data-start="2692" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Azure App Service, Consumption Plans &amp; Azure Functions Serverless" href="https://www.youtube.com/watch?v=NKEFWyqJ5XA&amp;t=2692s" rel="noopener" target="_blank" title="Watch walkthrough: Azure App Service, Consumption Plans &amp; Azure Functions Serverless">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/virtual-machines/" rel="noopener" target="_blank" title="Azure Virtual Machines Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=DHiZbIks9i0" data-vtitle="Global &amp; Regional Load Balancing: Azure Load Balancer (L4), Application Gateway (L7 WAF) &amp; Front Door" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Global &amp; Regional Load Balancing: Azure Load Balancer (L4), Application Gateway (L7 WAF) &amp; Front Door">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/frontdoor/front-door-overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
 </li>
 </ol>
 </div>
 <div class="subsection">
 <div class="subsection-head">
 <span class="subsection-tag">2.3</span>
-<h3>Azure Storage, Azure SQL &amp; Cosmos DB</h3>
+<h3>Azure Compute: Virtual Machines, App Service &amp; Serverless Functions</h3>
 <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
 </div>
-<div class="subsection-desc">Masterclass lessons covering Azure Storage, Azure SQL &amp; Cosmos DB architecture, operational mechanisms, and failure modes.</div>
+<div class="subsection-desc">VM SKU families and Managed Disks, Fault/Update Domains and VMSS Flex scaling, App Service blue-green slots and ASE v3, Azure Functions hosting plans, and stateful Durable Functions.</div>
 <ol class="concepts">
-<li data-cid="2.3.1" data-name="azure blob storage  hot  cool  cold  archive access tiers   lifecycle management">
+<li data-cid="2.3.1" data-name="azure virtual machines vm families managed disks proximity placement spot vms">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Azure Blob Storage: Hot, Cool, Cold, Archive Access Tiers &amp; Lifecycle Management</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Azure Blob Storage: Hot, Cool, Cold, Archive Access Tiers &amp; Lifecycle Management.</div>
+<div class="cname">Azure Virtual Machines: VM Families, Managed Disks, Proximity Placement &amp; Spot VMs</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Compute sizing across B/D/E/F/L/N families, Premium SSD v2 vs Ultra Disks IOPS/throughput decoupling, Proximity Placement Groups for ultra-low inter-VM latency, and Spot VM eviction handling.</div>
 </div>
-<div class="res-links"><a class="video" data-start="4221" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Azure Blob Storage: Hot, Cool, Cold, Archive Access Tiers &amp; Lifecycle Management" href="https://www.youtube.com/watch?v=NKEFWyqJ5XA&amp;t=4221s" rel="noopener" target="_blank" title="Watch walkthrough: Azure Blob Storage: Hot, Cool, Cold, Archive Access Tiers &amp; Lifecycle Management">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/storage/blobs/" rel="noopener" target="_blank" title="Azure Blob Storage Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=KRBFVqgxyo4" data-vtitle="Azure Virtual Machines: VM Families, Managed Disks, Proximity Placement &amp; Spot VMs" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Virtual Machines: VM Families, Managed Disks, Proximity Placement &amp; Spot VMs">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/virtual-machines/overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="2.3.2" data-name="azure data lake storage gen2  adls    hierarchical namespaces">
+<li data-cid="2.3.2" data-name="resilient vm scaling availability sets fault update domains vm scale sets vmss flex">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Azure Data Lake Storage Gen2 (ADLS) &amp; Hierarchical Namespaces</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Azure Data Lake Storage Gen2 (ADLS) &amp; Hierarchical Namespaces.</div>
+<div class="cname">Resilient VM Scaling: Availability Sets (Fault/Update Domains) &amp; VM Scale Sets (VMSS Flex)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Rack-isolated Fault Domains &amp; planned-reboot Update Domains vs Availability Zones, VMSS Uniform vs Flexible Orchestration (mixing Spot &amp; On-Demand), and predictive/metric-driven autoscale rules.</div>
 </div>
-<div class="res-links"><a class="video" data-start="4350" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Azure Data Lake Storage Gen2 (ADLS) &amp; Hierarchical Namespaces" href="https://www.youtube.com/watch?v=NKEFWyqJ5XA&amp;t=4350s" rel="noopener" target="_blank" title="Watch walkthrough: Azure Data Lake Storage Gen2 (ADLS) &amp; Hierarchical Namespaces">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/storage/blobs/" rel="noopener" target="_blank" title="Azure Blob Storage Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=2BrckSF7ICI" data-vtitle="Resilient VM Scaling: Availability Sets (Fault/Update Domains) &amp; VM Scale Sets (VMSS Flex)" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Resilient VM Scaling: Availability Sets (Fault/Update Domains) &amp; VM Scale Sets (VMSS Flex)">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/virtual-machine-scale-sets/overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="2.3.3" data-name="azure sql database  single db  elastic pools   sql managed instances">
+<li data-cid="2.3.3" data-name="azure app service app service plans deployment slots vnet integration ase v3">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Azure SQL Database: Single DB, Elastic Pools &amp; SQL Managed Instances</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Azure SQL Database: Single DB, Elastic Pools &amp; SQL Managed Instances.</div>
+<div class="cname">Azure App Service: App Service Plans, Deployment Slots, VNet Integration &amp; ASE v3</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Managed PaaS web hosting, zero-downtime staging-to-production Deployment Slots with warmup probes, Regional VNet Integration + Private Endpoints, and single-tenant App Service Environment (ASE v3).</div>
 </div>
-<div class="res-links"><a class="video" data-start="4442" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Azure SQL Database: Single DB, Elastic Pools &amp; SQL Managed Instances" href="https://www.youtube.com/watch?v=NKEFWyqJ5XA&amp;t=4442s" rel="noopener" target="_blank" title="Watch walkthrough: Azure SQL Database: Single DB, Elastic Pools &amp; SQL Managed Instances">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/storage/blobs/" rel="noopener" target="_blank" title="Azure Blob Storage Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=LxfCMQBn9MQ" data-vtitle="Azure App Service: App Service Plans, Deployment Slots, VNet Integration &amp; ASE v3" data-vchannel="Microsoft Learn" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure App Service: App Service Plans, Deployment Slots, VNet Integration &amp; ASE v3">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/app-service/overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="2.3.4" data-name="azure cosmos db  multi model api   global data distribution">
+<li data-cid="2.3.4" data-name="azure functions hosting plans consumption flex consumption premium triggers bindings">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Azure Cosmos DB: Multi-Model API &amp; Global Data Distribution</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Azure Cosmos DB: Multi-Model API &amp; Global Data Distribution.</div>
+<div class="cname">Azure Functions: Hosting Plans (Consumption, Flex Consumption, Premium), Triggers &amp; Bindings</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Scale-to-zero Consumption vs Flex Consumption (fast cold-start + VNet) vs always-warm Elastic Premium plans, declarative input/output bindings, and Scale Controller event polling.</div>
 </div>
-<div class="res-links"><a class="video" data-start="4580" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Azure Cosmos DB: Multi-Model API &amp; Global Data Distribution" href="https://www.youtube.com/watch?v=NKEFWyqJ5XA&amp;t=4580s" rel="noopener" target="_blank" title="Watch walkthrough: Azure Cosmos DB: Multi-Model API &amp; Global Data Distribution">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/storage/blobs/" rel="noopener" target="_blank" title="Azure Blob Storage Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=B0vg8Bxbw3c" data-vtitle="Azure Functions: Hosting Plans (Consumption, Flex Consumption, Premium), Triggers &amp; Bindings" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Functions: Hosting Plans (Consumption, Flex Consumption, Premium), Triggers &amp; Bindings">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/azure-functions/functions-overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="2.3.5" data-name="cosmos db consistency levels  strong  bounded staleness  session  consistent prefix   eventual">
+<li data-cid="2.3.5" data-name="durable functions stateful workflows orchestrator patterns fan out fan in logic apps">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Cosmos DB Consistency Levels: Strong, Bounded Staleness, Session, Consistent Prefix &amp; Eventual</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Cosmos DB Consistency Levels: Strong, Bounded Staleness, Session, Consistent Prefix &amp; Eventual.</div>
+<div class="cname">Durable Functions &amp; Stateful Workflows: Orchestrator Patterns, Fan-Out/Fan-In &amp; Logic Apps</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Deterministic event-sourced replay via Durable Task Framework (Function Chaining, Fan-Out/Fan-In, Async HTTP APIs, Human Interaction), Entity Actors, and low-code B2B/SaaS workflows in Azure Logic Apps.</div>
 </div>
-<div class="res-links"><a class="video" data-start="4700" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Cosmos DB Consistency Levels: Strong, Bounded Staleness, Session, Consistent Prefix &amp; Eventual" href="https://www.youtube.com/watch?v=NKEFWyqJ5XA&amp;t=4700s" rel="noopener" target="_blank" title="Watch walkthrough: Cosmos DB Consistency Levels: Strong, Bounded Staleness, Session, Consistent Prefix &amp; Eventual">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/storage/blobs/" rel="noopener" target="_blank" title="Azure Blob Storage Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=SJTnCGPo6qk" data-vtitle="Durable Functions &amp; Stateful Workflows: Orchestrator Patterns, Fan-Out/Fan-In &amp; Logic Apps" data-vchannel="Nick Proud" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Durable Functions &amp; Stateful Workflows: Orchestrator Patterns, Fan-Out/Fan-In &amp; Logic Apps">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/azure-functions/durable/durable-functions-overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
 </li>
 </ol>
 </div>
 <div class="subsection">
 <div class="subsection-head">
 <span class="subsection-tag">2.4</span>
-<h3>Azure Containers, Messaging &amp; Observability</h3>
+<h3>Azure Storage &amp; Enterprise Data Lakes</h3>
 <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
 </div>
-<div class="subsection-desc">Masterclass lessons covering Azure Containers, Messaging &amp; Observability architecture, operational mechanisms, and failure modes.</div>
+<div class="subsection-desc">Storage redundancy guarantees (LRS to RA-GZRS), Blob tiers and immutability, ADLS Gen2 hierarchical namespaces, SMB/NFS Azure Files &amp; NetApp Files, and Zero-Trust storage security.</div>
 <ol class="concepts">
-<li data-cid="2.4.1" data-name="azure kubernetes service  aks  architecture  node pools   azure cni">
+<li data-cid="2.4.1" data-name="azure storage accounts redundancy lrs zrs grs gzrs ra gzrs replication">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Azure Kubernetes Service (AKS): Architecture, Node Pools &amp; Azure CNI</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Azure Kubernetes Service (AKS): Architecture, Node Pools &amp; Azure CNI.</div>
+<div class="cname">Azure Storage Accounts &amp; Redundancy: LRS, ZRS, GRS, GZRS &amp; RA-GZRS Replication</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Synchronous 3-copy single-datacenter LRS vs 3-AZ ZRS (12 9s durability) vs asynchronous cross-region paired replication (GRS/GZRS) and read-access secondary endpoints (RA-GRS/RA-GZRS).</div>
 </div>
-<div class="res-links"><a class="video" data-start="2618" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Azure Kubernetes Service (AKS): Architecture, Node Pools &amp; Azure CNI" href="https://www.youtube.com/watch?v=NKEFWyqJ5XA&amp;t=2618s" rel="noopener" target="_blank" title="Watch walkthrough: Azure Kubernetes Service (AKS): Architecture, Node Pools &amp; Azure CNI">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/aks/" rel="noopener" target="_blank" title="Azure Kubernetes Service (AKS) Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=y2rfyV2sQag" data-vtitle="Azure Storage Accounts &amp; Redundancy: LRS, ZRS, GRS, GZRS &amp; RA-GZRS Replication" data-vchannel="DevOps Simplified" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Storage Accounts &amp; Redundancy: LRS, ZRS, GRS, GZRS &amp; RA-GZRS Replication">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-redundancy" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="2.4.2" data-name="azure container apps  aca    microservices with keda autoscaling">
+<li data-cid="2.4.2" data-name="azure blob storage hot cool cold archive tiers lifecycle policies immutable storage">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Azure Container Apps (ACA) &amp; Microservices with KEDA Autoscaling</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Azure Container Apps (ACA) &amp; Microservices with KEDA Autoscaling.</div>
+<div class="cname">Azure Blob Storage: Hot, Cool, Cold, Archive Tiers, Lifecycle Policies &amp; Immutable Storage</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Storage vs transaction cost optimization across Hot, Cool (30-day min), Cold (90-day min), and offline Archive (180-day min) tiers, automated Lifecycle Management rules, soft delete, and WORM legal holds.</div>
 </div>
-<div class="res-links"><a class="video" data-start="2660" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Azure Container Apps (ACA) &amp; Microservices with KEDA Autoscaling" href="https://www.youtube.com/watch?v=NKEFWyqJ5XA&amp;t=2660s" rel="noopener" target="_blank" title="Watch walkthrough: Azure Container Apps (ACA) &amp; Microservices with KEDA Autoscaling">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/aks/" rel="noopener" target="_blank" title="Azure Kubernetes Service (AKS) Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=YnFkgLxqrKQ" data-vtitle="Azure Blob Storage: Hot, Cool, Cold, Archive Tiers, Lifecycle Policies &amp; Immutable Storage" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Blob Storage: Hot, Cool, Cold, Archive Tiers, Lifecycle Policies &amp; Immutable Storage">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="2.4.3" data-name="azure service bus  queues  topics  subscriptions   dead lettering">
+<li data-cid="2.4.3" data-name="azure data lake storage gen2 adls hierarchical namespaces posix acls abfs driver">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Azure Service Bus: Queues, Topics, Subscriptions &amp; Dead-Lettering</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Azure Service Bus: Queues, Topics, Subscriptions &amp; Dead-Lettering.</div>
+<div class="cname">Azure Data Lake Storage Gen2 (ADLS): Hierarchical Namespaces, POSIX ACLs &amp; ABFS Driver</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enabling Hierarchical Namespace (HNS) for atomic O(1) directory renames and deletes instead of O(N) flat-blob prefix scans, fine-grained POSIX ACLs, and high-throughput abfss:// analytics access.</div>
 </div>
-<div class="res-links"><a class="video" data-start="4600" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Azure Service Bus: Queues, Topics, Subscriptions &amp; Dead-Lettering" href="https://www.youtube.com/watch?v=NKEFWyqJ5XA&amp;t=4600s" rel="noopener" target="_blank" title="Watch walkthrough: Azure Service Bus: Queues, Topics, Subscriptions &amp; Dead-Lettering">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/aks/" rel="noopener" target="_blank" title="Azure Kubernetes Service (AKS) Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=NHn5GAkvlwg" data-vtitle="Azure Data Lake Storage Gen2 (ADLS): Hierarchical Namespaces, POSIX ACLs &amp; ABFS Driver" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Data Lake Storage Gen2 (ADLS): Hierarchical Namespaces, POSIX ACLs &amp; ABFS Driver">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/storage/blobs/data-lake-storage-introduction" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="2.4.4" data-name="azure event grid   event hubs for reactive messaging and streaming">
+<li data-cid="2.4.4" data-name="azure files netapp files smb nfsv4 1 cloud shares ad integration azure file sync">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Azure Event Grid &amp; Event Hubs for Reactive Messaging and Streaming</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Azure Event Grid &amp; Event Hubs for Reactive Messaging and Streaming.</div>
+<div class="cname">Azure Files &amp; NetApp Files: SMB/NFSv4.1 Cloud Shares, AD Integration &amp; Azure File Sync</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Managed multi-protocol SMB 3.1.1 &amp; NFS 4.1 file shares with Entra Kerberos/AD DS ACLs, cloud tiering via Azure File Sync, and bare-metal sub-millisecond Azure NetApp Files for SAP/HPC.</div>
 </div>
-<div class="res-links"><a class="video" data-start="4650" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Azure Event Grid &amp; Event Hubs for Reactive Messaging and Streaming" href="https://www.youtube.com/watch?v=NKEFWyqJ5XA&amp;t=4650s" rel="noopener" target="_blank" title="Watch walkthrough: Azure Event Grid &amp; Event Hubs for Reactive Messaging and Streaming">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/aks/" rel="noopener" target="_blank" title="Azure Kubernetes Service (AKS) Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=LWKkva4ksdg" data-vtitle="Azure Files &amp; NetApp Files: SMB/NFSv4.1 Cloud Shares, AD Integration &amp; Azure File Sync" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Files &amp; NetApp Files: SMB/NFSv4.1 Cloud Shares, AD Integration &amp; Azure File Sync">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/storage/files/storage-files-introduction" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="2.4.5" data-name="azure monitor  log analytics  kql    application insights apm">
+<li data-cid="2.4.5" data-name="storage security data movement sas tokens entra rbac customer managed keys azcopy">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Azure Monitor, Log Analytics (KQL) &amp; Application Insights APM</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Azure Monitor, Log Analytics (KQL) &amp; Application Insights APM.</div>
+<div class="cname">Storage Security &amp; Data Movement: SAS Tokens, Entra RBAC, Customer-Managed Keys &amp; AzCopy</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Disabling shared key access in favor of Entra ID RBAC + User Delegation SAS tokens, Storage Firewall + Private Endpoints, Key Vault Customer-Managed Keys (CMK), and high-parallelism AzCopy transfers.</div>
 </div>
-<div class="res-links"><a class="video" data-start="9658" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Azure Monitor, Log Analytics (KQL) &amp; Application Insights APM" href="https://www.youtube.com/watch?v=NKEFWyqJ5XA&amp;t=9658s" rel="noopener" target="_blank" title="Watch walkthrough: Azure Monitor, Log Analytics (KQL) &amp; Application Insights APM">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/aks/" rel="noopener" target="_blank" title="Azure Kubernetes Service (AKS) Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=iIUF2E-Ogaw" data-vtitle="Storage Security &amp; Data Movement: SAS Tokens, Entra RBAC, Customer-Managed Keys &amp; AzCopy" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Storage Security &amp; Data Movement: SAS Tokens, Entra RBAC, Customer-Managed Keys &amp; AzCopy">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/storage/common/storage-security-guide" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">2.5</span>
+<h3>Azure Relational &amp; Distributed NoSQL Databases</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Azure SQL vCore/Serverless/Hyperscale internals, SQL Managed Instance HA, Cosmos DB partitioning and Request Units, five tunable consistency models, and managed PostgreSQL &amp; Redis.</div>
+<ol class="concepts">
+<li data-cid="2.5.1" data-name="azure sql database vcore vs dtu serverless auto pause elastic pools hyperscale">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure SQL Database: vCore vs DTU, Serverless Auto-Pause, Elastic Pools &amp; Hyperscale</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Compute-storage separation in Hyperscale (Page Servers + RBPEX cache + Log Service up to 100TB with rapid scale-out read replicas), Elastic Pools for multi-tenant SaaS sharing, and Serverless per-second auto-pause.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=S674gxeQr1s" data-vtitle="Azure SQL Database: vCore vs DTU, Serverless Auto-Pause, Elastic Pools &amp; Hyperscale" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure SQL Database: vCore vs DTU, Serverless Auto-Pause, Elastic Pools &amp; Hyperscale">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/azure-sql/database/sql-database-paas-overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.5.2" data-name="azure sql managed instance sql ha zone redundant failover groups active geo replication">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure SQL Managed Instance &amp; SQL HA: Zone-Redundant Failover Groups &amp; Active Geo-Replication</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Near-100% SQL Server instance compatibility (SQL Agent, Service Broker, cross-DB queries) inside VNet subnets, Always On availability group HA, Active Geo-Replication, and Auto-Failover Groups.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=-HTYxfXW3Fo" data-vtitle="Azure SQL Managed Instance &amp; SQL HA: Zone-Redundant Failover Groups &amp; Active Geo-Replication" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure SQL Managed Instance &amp; SQL HA: Zone-Redundant Failover Groups &amp; Active Geo-Replication">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/azure-sql/managed-instance/sql-managed-instance-paas-overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.5.3" data-name="azure cosmos db core architecture multi model apis partition keys rus change feed">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure Cosmos DB Core Architecture: Multi-Model APIs, Partition Keys, RUs &amp; Change Feed</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Single-digit millisecond SLA across NoSQL/MongoDB/Cassandra/Gremlin/Table APIs, physical vs logical partition key cardinality (20GB limit, avoiding hot partitions), Request Unit (RU/s) budgeting, and event-driven Change Feed.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=RbH5F_3w47E" data-vtitle="Azure Cosmos DB Core Architecture: Multi-Model APIs, Partition Keys, RUs &amp; Change Feed" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Cosmos DB Core Architecture: Multi-Model APIs, Partition Keys, RUs &amp; Change Feed">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/cosmos-db/introduction" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.5.4" data-name="cosmos db five consistency levels strong bounded staleness session consistent prefix eventual">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Cosmos DB Five Consistency Levels: Strong, Bounded Staleness, Session, Consistent Prefix &amp; Eventual</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">PACELC trade-offs across 5 tunable models: linearizable Strong (2x RU reads), Bounded Staleness (K versions / T seconds lag), read-your-own-writes Session (default), ordered Consistent Prefix, and Eventual.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=t1--kZjrG-o" data-vtitle="Cosmos DB Five Consistency Levels: Strong, Bounded Staleness, Session, Consistent Prefix &amp; Eventual" data-vchannel="Azure Cosmos DB" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cosmos DB Five Consistency Levels: Strong, Bounded Staleness, Session, Consistent Prefix &amp; Eventual">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/cosmos-db/consistency-levels" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.5.5" data-name="managed open source databases caching azure database for postgresql flexible server azure managed redis">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Managed Open-Source Databases &amp; Caching: Azure Database for PostgreSQL Flexible Server &amp; Azure Managed Redis</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Zone-redundant PostgreSQL Flexible Server (PgBouncer, pgvector, Burstable/General/Memory-Optimized SKUs) paired with Azure Managed Redis (Enterprise/Cluster active geo-replication, RediSearch &amp; vector similarity).</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=aP-kn76-emI" data-vtitle="Managed Open-Source Databases &amp; Caching: Azure Database for PostgreSQL Flexible Server &amp; Azure Managed Redis" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Managed Open-Source Databases &amp; Caching: Azure Database for PostgreSQL Flexible Server &amp; Azure Managed Redis">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">2.6</span>
+<h3>Azure Containers &amp; Kubernetes Service (AKS)</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">AKS control plane and node pools, CNI Overlay and Cilium eBPF networking, Entra Workload Identity and Key Vault CSI secrets, serverless Container Apps with KEDA, and ACR geo-replication.</div>
+<ol class="concepts">
+<li data-cid="2.6.1" data-name="azure kubernetes service aks architecture managed control plane system vs user node pools ha">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure Kubernetes Service (AKS) Architecture: Managed Control Plane, System vs User Node Pools &amp; HA</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Free vs Uptime-SLA (99.95% AZ) managed control plane, isolating kube-system pods onto System Node Pools, scaling stateless/GPU/Spot User Node Pools across Availability Zones, and Node Autoprovisioning (Karpenter).</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=gksFrKiZjMc" data-vtitle="Azure Kubernetes Service (AKS) Architecture: Managed Control Plane, System vs User Node Pools &amp; HA" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Kubernetes Service (AKS) Architecture: Managed Control Plane, System vs User Node Pools &amp; HA">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/aks/what-is-aks" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.6.2" data-name="aks networking models kubenet azure cni overlay cni powered by cilium gateway api">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">AKS Networking Models: Kubenet, Azure CNI Overlay, CNI Powered by Cilium &amp; Gateway API</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Preventing VNet IP exhaustion with Azure CNI Overlay (private pod CIDR + VNet nodes), eBPF high-performance kube-proxy replacement &amp; NetworkPolicy enforcement via Cilium, and Managed Gateway API / AGIC ingress.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=6TZsd4toIbg" data-vtitle="AKS Networking Models: Kubenet, Azure CNI Overlay, CNI Powered by Cilium &amp; Gateway API" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: AKS Networking Models: Kubenet, Azure CNI Overlay, CNI Powered by Cilium &amp; Gateway API">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/aks/concepts-network" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.6.3" data-name="aks identity secrets policy entra workload identity key vault csi driver azure policy">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">AKS Identity, Secrets &amp; Policy: Entra Workload Identity, Key Vault CSI Driver &amp; Azure Policy</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Federating Kubernetes ServiceAccount OIDC tokens directly to Entra Managed Identities (replacing deprecated aad-pod-identity), mounting Key Vault secrets via Secrets Store CSI Driver, and OPA Gatekeeper policy guardrails.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Xr6mHiki9yc" data-vtitle="AKS Identity, Secrets &amp; Policy: Entra Workload Identity, Key Vault CSI Driver &amp; Azure Policy" data-vchannel="Azure Kubernetes Service (AKS)" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: AKS Identity, Secrets &amp; Policy: Entra Workload Identity, Key Vault CSI Driver &amp; Azure Policy">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/aks/workload-identity-overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.6.4" data-name="azure container apps aca serverless microservices dapr sidecars keda event autoscaling">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure Container Apps (ACA): Serverless Microservices, Dapr Sidecars &amp; KEDA Event Autoscaling</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Kubernetes-powered PaaS without cluster management: scale-to-zero HTTP/event workloads via KEDA (Service Bus/Kafka/HTTP), Dapr pub/sub &amp; state sidecars, traffic-splitting revisions, and GPU serverless workloads.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=0HwQfsa03K8" data-vtitle="Azure Container Apps (ACA): Serverless Microservices, Dapr Sidecars &amp; KEDA Event Autoscaling" data-vchannel="Microsoft DevRadio" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Container Apps (ACA): Serverless Microservices, Dapr Sidecars &amp; KEDA Event Autoscaling">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/container-apps/overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.6.5" data-name="azure container registry acr container instances aci geo replication acr tasks bursting">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure Container Registry (ACR) &amp; Container Instances (ACI): Geo-Replication, ACR Tasks &amp; Bursting</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Premium OCI artifact registries with multi-region geo-replication, Private Link, automated OS/base-image patch rebuilds via ACR Tasks, Artifact Streaming, and AKS Virtual Nodes bursting to serverless ACI.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=OL9T6ovxzAE" data-vtitle="Azure Container Registry (ACR) &amp; Container Instances (ACI): Geo-Replication, ACR Tasks &amp; Bursting" data-vchannel="Microsoft Learn" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Container Registry (ACR) &amp; Container Instances (ACI): Geo-Replication, ACR Tasks &amp; Bursting">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/container-registry/container-registry-intro" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">2.7</span>
+<h3>Azure Messaging, Event Streaming &amp; API Management</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Enterprise Service Bus queues and FIFO sessions, Event Hubs Kafka-compatible high-throughput ingestion, reactive Event Grid routing, messaging selection patterns, and APIM gateway governance.</div>
+<ol class="concepts">
+<li data-cid="2.7.1" data-name="azure service bus enterprise queues topics subscriptions sessions fifo dead lettering">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure Service Bus: Enterprise Queues, Topics/Subscriptions, Sessions (FIFO) &amp; Dead-Lettering</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">AMQP 1.0 enterprise broker: point-to-point Queues vs filtered pub/sub Topics, ordered FIFO message Sessions, Peek-Lock at-least-once leases, duplicate detection, and Dead-Letter Queue (DLQ) poison-message isolation.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=HrK1UlPBkEY" data-vtitle="Azure Service Bus: Enterprise Queues, Topics/Subscriptions, Sessions (FIFO) &amp; Dead-Lettering" data-vchannel="Nick Chapsas" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Service Bus: Enterprise Queues, Topics/Subscriptions, Sessions (FIFO) &amp; Dead-Lettering">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/service-bus-messaging/service-bus-messaging-overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.7.2" data-name="azure event hubs partitioned kafka compatible ingestion consumer groups capture to adls">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure Event Hubs: Partitioned Kafka-Compatible Ingestion, Consumer Groups &amp; Capture to ADLS</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Append-only partitioned telemetry stream handling millions of events/sec, partition key ordering, independent Consumer Groups with checkpoint offsets, Kafka protocol head-end compatibility, and zero-code ADLS Capture.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=358TuU88Nvg" data-vtitle="Azure Event Hubs: Partitioned Kafka-Compatible Ingestion, Consumer Groups &amp; Capture to ADLS" data-vchannel="Azure Messaging &amp; Stream Processing - &quot;Subscribe!&quot;" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Event Hubs: Partitioned Kafka-Compatible Ingestion, Consumer Groups &amp; Capture to ADLS">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/event-hubs/event-hubs-about" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.7.3" data-name="azure event grid reactive event routing system topics cloudevents pull push delivery">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure Event Grid: Reactive Event Routing, System Topics, CloudEvents &amp; Pull/Push Delivery</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Serverless event broker for discrete state-change notifications (BlobCreated, ResourceWriteSuccess), CNCF CloudEvents v1.0 schema, subject/attribute filtering, and webhook push retries or MQTT/HTTP pull delivery.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=TujzkSxJzIA" data-vtitle="Azure Event Grid: Reactive Event Routing, System Topics, CloudEvents &amp; Pull/Push Delivery" data-vchannel="Adam Marczak - Azure for Everyone" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Event Grid: Reactive Event Routing, System Topics, CloudEvents &amp; Pull/Push Delivery">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/event-grid/overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.7.4" data-name="azure storage queues vs service bus vs event hubs vs event grid architectural decision matrix">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure Storage Queues vs Service Bus vs Event Hubs vs Event Grid: Architectural Decision Matrix</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Choosing the right primitive: Commands/transactions with DLQ &amp; ordering (Service Bus) vs 64KB simple backlog (Storage Queues) vs high-throughput time-series streams (Event Hubs) vs reactive pub/sub discrete events (Event Grid).</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=MQrDqIj2GXY" data-vtitle="Azure Storage Queues vs Service Bus vs Event Hubs vs Event Grid: Architectural Decision Matrix" data-vchannel="Azure Counsel" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Storage Queues vs Service Bus vs Event Hubs vs Event Grid: Architectural Decision Matrix">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/event-grid/compare-messaging-services" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.7.5" data-name="azure api management apim gateways policies rate limit jwt developer portal genai gateway">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure API Management (APIM): Gateways, Policies (Rate Limit/JWT), Developer Portal &amp; GenAI Gateway</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Centralized API facade with inbound/outbound XML policies (validate-jwt, rate-limit-by-key, Azure OpenAI token-limit/semantic caching), VNet internal mode, Developer Portal, and containerized Self-Hosted Gateways.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=PXtFq5wmGt0" data-vtitle="Azure API Management (APIM): Gateways, Policies (Rate Limit/JWT), Developer Portal &amp; GenAI Gateway" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure API Management (APIM): Gateways, Policies (Rate Limit/JWT), Developer Portal &amp; GenAI Gateway">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/api-management/api-management-key-concepts" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">2.8</span>
+<h3>Azure Data Analytics, Fabric, Databricks &amp; AI Services</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Microsoft Fabric &amp; OneLake lakehouse unification, Azure Databricks Unity Catalog &amp; Photon, Data Factory &amp; Synapse pipelines, Azure AI Foundry / OpenAI resiliency, and Azure AI Search hybrid RAG.</div>
+<ol class="concepts">
+<li data-cid="2.8.1" data-name="microsoft fabric onelake lakehouse architecture delta parquet direct lake capacities">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Microsoft Fabric &amp; OneLake: Lakehouse Architecture, Delta Parquet, Direct Lake &amp; Capacities</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Unified SaaS analytics platform sharing a single OneLake Delta-Parquet copy across Spark, Warehouse, Real-Time Intelligence, and Power BI Direct Lake mode (zero-copy memory loading) governed by F-SKU capacities.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=GbxVsi94DrE" data-vtitle="Microsoft Fabric &amp; OneLake: Lakehouse Architecture, Delta Parquet, Direct Lake &amp; Capacities" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Microsoft Fabric &amp; OneLake: Lakehouse Architecture, Delta Parquet, Direct Lake &amp; Capacities">🎬YT</a><a href="https://learn.microsoft.com/en-us/fabric/fundamentals/microsoft-fabric-overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.8.2" data-name="azure databricks unity catalog photon vectorized engine medallion lakehouse vnet injection">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure Databricks: Unity Catalog, Photon Vectorized Engine, Medallion Lakehouse &amp; VNet Injection</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Control-plane vs VNet-injected data-plane architecture, C++ vectorized Photon engine, Bronze/Silver/Gold Delta Lake medallion pipelines, and centralized Unity Catalog fine-grained ACLs, lineage &amp; audit logging.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=p73ud9kjujI" data-vtitle="Azure Databricks: Unity Catalog, Photon Vectorized Engine, Medallion Lakehouse &amp; VNet Injection" data-vchannel="Sunny Savita" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Databricks: Unity Catalog, Photon Vectorized Engine, Medallion Lakehouse &amp; VNet Injection">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/databricks/introduction/" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.8.3" data-name="azure data factory adf synapse analytics integration runtimes mapping data flows serverless sql">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure Data Factory (ADF) &amp; Synapse Analytics: Integration Runtimes, Mapping Data Flows &amp; Serverless SQL</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Orchestrating hybrid ETL/ELT pipelines using Azure, Self-Hosted (on-prem private network), and Managed VNet Integration Runtimes, Spark-backed Mapping Data Flows, and pay-per-TB Synapse Serverless SQL queries.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=weiHOeje-QA" data-vtitle="Azure Data Factory (ADF) &amp; Synapse Analytics: Integration Runtimes, Mapping Data Flows &amp; Serverless SQL" data-vchannel="Adam Marczak - Azure for Everyone" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Data Factory (ADF) &amp; Synapse Analytics: Integration Runtimes, Mapping Data Flows &amp; Serverless SQL">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/data-factory/introduction" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.8.4" data-name="azure ai foundry azure openai service managed endpoints ptu vs paygo content safety private rag">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure AI Foundry &amp; Azure OpenAI Service: Managed Endpoints, PTU vs PayGo, Content Safety &amp; Private RAG</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enterprise LLM hosting with Entra RBAC, Private Endpoints, Provisioned Throughput Units (PTU) for deterministic latency vs Global/DataZone Standard PayGo, APIM spillover routing, and Azure AI Content Safety guardrails.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=HnUNi1RMMTA" data-vtitle="Azure AI Foundry &amp; Azure OpenAI Service: Managed Endpoints, PTU vs PayGo, Content Safety &amp; Private RAG" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure AI Foundry &amp; Azure OpenAI Service: Managed Endpoints, PTU vs PayGo, Content Safety &amp; Private RAG">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/ai-services/openai/overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.8.5" data-name="azure ai search document intelligence hybrid vector bm25 semantic ranking indexer pipelines">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure AI Search &amp; Document Intelligence: Hybrid Vector + BM25 Semantic Ranking &amp; Indexer Pipelines</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Production RAG retrieval combining HNSW vector similarity with BM25 lexical search via Reciprocal Rank Fusion (RRF), L2 transformer Semantic Ranker reranking, document chunking skillsets, and document-level ACL trimming.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=RwF7iPnIbOw" data-vtitle="Azure AI Search &amp; Document Intelligence: Hybrid Vector + BM25 Semantic Ranking &amp; Indexer Pipelines" data-vchannel="Cloud + AI Architect" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure AI Search &amp; Document Intelligence: Hybrid Vector + BM25 Semantic Ranking &amp; Indexer Pipelines">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/search/search-what-is-azure-search" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">2.9</span>
+<h3>Azure Security, Key Vault, Defender &amp; Sentinel</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Key Vault and Managed HSM secret lifecycle, Defender for Cloud CSPM/CWPP posture, Microsoft Sentinel KQL SIEM/SOAR automation, DDoS/WAF/Confidential Compute, and Entra Conditional Access.</div>
+<ol class="concepts">
+<li data-cid="2.9.1" data-name="azure key vault managed hsm secrets keys certificates rotation private endpoint access">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure Key Vault &amp; Managed HSM: Secrets, Keys, Certificates, Rotation &amp; Private Endpoint Access</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">RBAC data-plane permissions vs legacy access policies, FIPS 140-3 Level 3 Managed HSM for CMK BYOK, automated TLS certificate renewal, soft-delete + purge protection, and Private Link isolation.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=kP7KpfToMkg" data-vtitle="Azure Key Vault &amp; Managed HSM: Secrets, Keys, Certificates, Rotation &amp; Private Endpoint Access" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Key Vault &amp; Managed HSM: Secrets, Keys, Certificates, Rotation &amp; Private Endpoint Access">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/key-vault/general/overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.9.2" data-name="microsoft defender for cloud cspm secure score cwpp container vm agents multi cloud security">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Microsoft Defender for Cloud: CSPM Secure Score, CWPP Container/VM Agents &amp; Multi-Cloud Security</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Cloud Security Posture Management (CSPM) attack-path analysis &amp; Secure Score across Azure/AWS/GCP, Just-in-Time VM access, agentless vulnerability scanning, and Cloud Workload Protection (CWPP) for Storage/SQL/AKS.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=eWcoMi_nQt4" data-vtitle="Microsoft Defender for Cloud: CSPM Secure Score, CWPP Container/VM Agents &amp; Multi-Cloud Security" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Microsoft Defender for Cloud: CSPM Secure Score, CWPP Container/VM Agents &amp; Multi-Cloud Security">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/defender-for-cloud/defender-for-cloud-introduction" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.9.3" data-name="microsoft sentinel cloud siem soar data connectors kql analytics rules automated playbooks">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Microsoft Sentinel (Cloud SIEM/SOAR): Data Connectors, KQL Analytics Rules &amp; Automated Playbooks</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Cloud-native SIEM built on Log Analytics: ingesting Entra/Defender/firewall telemetry, scheduled KQL threat detection rules, MITRE ATT&amp;CK entity graphs, and Logic Apps SOAR automated containment playbooks.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=rE-qgIgDCq8" data-vtitle="Microsoft Sentinel (Cloud SIEM/SOAR): Data Connectors, KQL Analytics Rules &amp; Automated Playbooks" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Microsoft Sentinel (Cloud SIEM/SOAR): Data Connectors, KQL Analytics Rules &amp; Automated Playbooks">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/sentinel/overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.9.4" data-name="azure ddos protection web application firewall waf confidential computing sev snp tdx">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure DDoS Protection, Web Application Firewall (WAF) &amp; Confidential Computing (SEV-SNP/TDX)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Volumetric L3/L4 Azure DDoS Network/IP Protection with adaptive tuning, L7 OWASP CRS WAF bot/SQLi mitigation on Front Door/App Gateway, and hardware-encrypted memory enclaves (AMD SEV-SNP / Intel TDX).</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=q8DuY7zYfS4" data-vtitle="Azure DDoS Protection, Web Application Firewall (WAF) &amp; Confidential Computing (SEV-SNP/TDX)" data-vchannel="Microsoft Azure" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure DDoS Protection, Web Application Firewall (WAF) &amp; Confidential Computing (SEV-SNP/TDX)">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/ddos-protection/ddos-protection-overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.9.5" data-name="microsoft entra conditional access mfa enforcement identity protection risk policies">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Microsoft Entra Conditional Access, MFA Enforcement &amp; Identity Protection Risk Policies</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Zero-Trust policy decision engine evaluating user/sign-in risk, device compliance (Intune), location, and auth strength (FIDO2 passkeys) before issuing tokens, plus token protection &amp; Continuous Access Evaluation (CAE).</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=DFwERh9Xxk0" data-vtitle="Microsoft Entra Conditional Access, MFA Enforcement &amp; Identity Protection Risk Policies" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Microsoft Entra Conditional Access, MFA Enforcement &amp; Identity Protection Risk Policies">🎬YT</a><a href="https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">2.10</span>
+<h3>Azure Observability, Reliability &amp; Disaster Recovery</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Azure Monitor metrics &amp; Data Collection Rules, Log Analytics KQL pipelines, Application Insights with OpenTelemetry, Azure Backup &amp; Site Recovery RPO/RTO patterns, and Chaos Studio fault injection.</div>
+<ol class="concepts">
+<li data-cid="2.10.1" data-name="azure monitor architecture platform metrics activity logs azure monitor agent ama dcrs">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure Monitor Architecture: Platform Metrics, Activity Logs, Azure Monitor Agent (AMA) &amp; DCRs</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Unified telemetry pipeline: real-time time-series Platform Metrics, Subscription Activity Logs, Resource Diagnostic Settings, and unified Azure Monitor Agent (AMA) filtering/routing via Data Collection Rules (DCRs).</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Z1zDlXCwI9k" data-vtitle="Azure Monitor Architecture: Platform Metrics, Activity Logs, Azure Monitor Agent (AMA) &amp; DCRs" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Monitor Architecture: Platform Metrics, Activity Logs, Azure Monitor Agent (AMA) &amp; DCRs">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.10.2" data-name="log analytics workspaces kql kusto query language aggregations joins alert processing rules">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Log Analytics Workspaces &amp; KQL: Kusto Query Language Aggregations, Joins &amp; Alert Processing Rules</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Analytics vs Basic vs Auxiliary log table tiers for cost control, high-speed KQL pipeline queries (`where`, `summarize`, `join`, `render`), Action Groups, and Alert Processing Rules for maintenance suppression.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Pl8n6GaWEo0" data-vtitle="Log Analytics Workspaces &amp; KQL: Kusto Query Language Aggregations, Joins &amp; Alert Processing Rules" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Log Analytics Workspaces &amp; KQL: Kusto Query Language Aggregations, Joins &amp; Alert Processing Rules">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/logs/log-query-overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.10.3" data-name="application insights opentelemetry distributed tracing application map live metrics smart detection">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Application Insights &amp; OpenTelemetry: Distributed Tracing, Application Map, Live Metrics &amp; Smart Detection</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Azure Monitor OpenTelemetry Distro auto-instrumentation, W3C TraceContext end-to-end dependency correlation across microservices, Application Map bottleneck detection, tail-based sampling, and Live Metrics Stream.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=YlbQZCJjRZU" data-vtitle="Application Insights &amp; OpenTelemetry: Distributed Tracing, Application Map, Live Metrics &amp; Smart Detection" data-vchannel="Milan Jovanović" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Application Insights &amp; OpenTelemetry: Distributed Tracing, Application Map, Live Metrics &amp; Smart Detection">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.10.4" data-name="business continuity dr azure backup azure site recovery asr rpo rto architecture patterns">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Business Continuity &amp; DR: Azure Backup, Azure Site Recovery (ASR) &amp; RPO/RTO Architecture Patterns</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Immutable Recovery Services &amp; Backup Vaults for ransomware-resilient snapshots vs continuous block replication via Azure Site Recovery (ASR) across regions, recovery plans, non-disruptive DR drills, and RPO/RTO SLAs.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8fvO3WArG-Y" data-vtitle="Business Continuity &amp; DR: Azure Backup, Azure Site Recovery (ASR) &amp; RPO/RTO Architecture Patterns" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Business Continuity &amp; DR: Azure Backup, Azure Site Recovery (ASR) &amp; RPO/RTO Architecture Patterns">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/site-recovery/site-recovery-overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.10.5" data-name="chaos engineering resiliency azure chaos studio fault injection well architected reliability review">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Chaos Engineering &amp; Resiliency: Azure Chaos Studio Fault Injection &amp; Well-Architected Reliability Review</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Controlled fault-injection experiments (AKS pod kills, NSG blackholes, Key Vault throttling, Cosmos DB failovers) with target permissions and automated stop criteria to validate composite SLAs before outages hit.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=IkEQm6m46Ow" data-vtitle="Chaos Engineering &amp; Resiliency: Azure Chaos Studio Fault Injection &amp; Well-Architected Reliability Review" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Chaos Engineering &amp; Resiliency: Azure Chaos Studio Fault Injection &amp; Well-Architected Reliability Review">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/chaos-studio/chaos-studio-overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">2.11</span>
+<h3>Azure Infrastructure as Code (Bicep/Terraform), DevOps &amp; FinOps</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Bicep declarative IaC and Deployment Stacks, Terraform azurerm/azapi with Entra OIDC, Azure DevOps &amp; GitHub Actions delivery, Azure Arc hybrid fleet control, and Azure FinOps cost engineering.</div>
+<ol class="concepts">
+<li data-cid="2.11.1" data-name="azure resource manager arm templates vs bicep declarative dsl modules what if template specs">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure Resource Manager (ARM) Templates vs Bicep: Declarative DSL, Modules, What-If &amp; Template Specs</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Transpiling clean Bicep DSL to ARM JSON with zero-day resource API support, Azure Container Registry private Bicep modules, pre-flight What-If drift previews, Template Specs, and Deployment Stacks lifecycle ownership.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=_yvb6NVx61Y" data-vtitle="Azure Resource Manager (ARM) Templates vs Bicep: Declarative DSL, Modules, What-If &amp; Template Specs" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Resource Manager (ARM) Templates vs Bicep: Declarative DSL, Modules, What-If &amp; Template Specs">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.11.2" data-name="terraform on azure azurerm azapi providers remote state in blob storage entra oidc federation">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Terraform on Azure: azurerm/azapi Providers, Remote State in Blob Storage &amp; Entra OIDC Federation</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Combining azurerm stability with azapi zero-day ARM schema coverage, Blob Storage remote backend with blob lease locking, and secretless CI/CD authentication using Entra Workload Identity OIDC.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=JKVkblsp3cM" data-vtitle="Terraform on Azure: azurerm/azapi Providers, Remote State in Blob Storage &amp; Entra OIDC Federation" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Terraform on Azure: azurerm/azapi Providers, Remote State in Blob Storage &amp; Entra OIDC Federation">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/developer/terraform/overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.11.3" data-name="azure devops github actions yaml pipelines environments federated service connections oidc">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure DevOps &amp; GitHub Actions: YAML Pipelines, Environments, Federated Service Connections &amp; OIDC</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Multi-stage YAML CI/CD with approval gates and Workload Identity Federation (no expiring client secrets), Managed DevOps Pools, and progressive Blue/Green or Canary rollouts to App Service and AKS.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=FeSMRFkaRIU" data-vtitle="Azure DevOps &amp; GitHub Actions: YAML Pipelines, Environments, Federated Service Connections &amp; OIDC" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure DevOps &amp; GitHub Actions: YAML Pipelines, Environments, Federated Service Connections &amp; OIDC">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/devops/pipelines/get-started/what-is-azure-pipelines" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.11.4" data-name="azure arc hybrid multi cloud arc enabled servers kubernetes gitops custom locations">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure Arc &amp; Hybrid Multi-Cloud: Arc-Enabled Servers, Kubernetes GitOps &amp; Custom Locations</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Projecting on-premises, AWS, and GCP VMs and Kubernetes clusters into ARM as first-class resources with Azure Policy, Flux v2 GitOps cluster configs, Defender for Cloud, and Arc-enabled data services.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=lF3ok3FU5IE" data-vtitle="Azure Arc &amp; Hybrid Multi-Cloud: Arc-Enabled Servers, Kubernetes GitOps &amp; Custom Locations" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure Arc &amp; Hybrid Multi-Cloud: Arc-Enabled Servers, Kubernetes GitOps &amp; Custom Locations">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/azure-arc/overview" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.11.5" data-name="azure finops cost optimization cost management budgets advisor reservations vs azure savings plans">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Azure FinOps &amp; Cost Optimization: Cost Management Budgets, Advisor, Reservations vs Azure Savings Plans</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating cloud waste: tagging/Cost Analysis, automated budget alerts, Azure Hybrid Benefit BYOL licensing, 1-3yr specific Reserved Instances vs flexible cross-family Azure Savings Plans for Compute, and Spot capacity.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=lBnKBV2r6lI" data-vtitle="Azure FinOps &amp; Cost Optimization: Cost Management Budgets, Advisor, Reservations vs Azure Savings Plans" data-vchannel="John Savill&#x27;s Technical Training" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Azure FinOps &amp; Cost Optimization: Cost Management Budgets, Advisor, Reservations vs Azure Savings Plans">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/overview-cost-management" target="_blank" rel="noopener" title="Official Microsoft Learn Documentation">🌐Doc</a></div>
 </li>
 </ol>
 </div>
