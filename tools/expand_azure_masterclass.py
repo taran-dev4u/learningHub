@@ -346,9 +346,9 @@ def update_section_2(sec2_text, standalone=False):
     sec2_new = sec2_text
 
     if standalone:
-        # Clean stray focus-bar-right block and fix missing domain-focus-bar wrapper
+        # Clean stray focus-bar-right block / unmatched closing div before section-banner
         sec2_new = re.sub(
-            r'<div id="azure"></div>\s*(?:<div class="domain-focus-bar">[\s\S]*?</div>\s*)?(?:<div class="focus-bar-right">[\s\S]*?</div>\s*</div>)?',
+            r'<div id="azure"></div>[\s\S]*?(?=<div class="section-banner")',
             '''<div id="azure"></div>
 <div class="domain-focus-bar">
 <div class="focus-bar-left">
