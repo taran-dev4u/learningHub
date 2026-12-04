@@ -716,15 +716,15 @@ body {
 <body data-site="cloud">
 <div class="wrap">
   <div class="hero">
-    <div class="edition">v4 · Cloud Platforms Hub · AWS · Azure · GCP · 25 Subsections · 124 Concepts</div>
+    <div class="edition">v4 · Cloud Platforms Hub · AWS · Azure · GCP · 33 Subsections · 165 Concepts</div>
     <h1>Cloud Platforms Hub (AWS · Azure · GCP)</h1>
     <p class="subtitle">Production enterprise multi-cloud engineering: AWS, Microsoft Azure, and Google Cloud Platform (GCP) architectures, IAM least privilege, global VPC networks, managed databases, and serverless computing.</p>
   </div>
 
   <div class="stats">
     <div class="stat"><div class="n">3</div><div class="l">Cloud Titans</div></div>
-    <div class="stat"><div class="n">25</div><div class="l">Subsections</div></div>
-    <div class="stat"><div class="n">124</div><div class="l">Concepts</div></div>
+    <div class="stat"><div class="n">33</div><div class="l">Subsections</div></div>
+    <div class="stat"><div class="n">165</div><div class="l">Concepts</div></div>
     <div class="stat"><div class="n">3</div><div class="l">Masterclasses</div></div>
     <div class="stat"><div class="n">35+</div><div class="l">Resources</div></div>
   </div>
@@ -732,7 +732,7 @@ body {
   <div class="overall-progress">
     <span class="lbl">Your Progress</span>
     <div class="bar-track"><div class="bar-fill" id="overall-bar"></div></div>
-    <span class="pct" id="overall-pct">0 / 124</span>
+    <span class="pct" id="overall-pct">0 / 165</span>
   </div>
 
   <div class="controls">
@@ -742,7 +742,7 @@ body {
       <button class="filter-btn" data-filter="status" data-val="undone">Not Done</button>
       <button class="filter-btn status-bookmarked" data-filter="status" data-val="bookmarked">★ Bookmarked</button>
       <span class="sep"></span>
-      <div class="search"><input id="search-input" placeholder="Search 124 cloud architecture concepts…" type="search"/></div>
+      <div class="search"><input id="search-input" placeholder="Search 165 cloud architecture concepts…" type="search"/></div>
       <button class="icon-btn" id="random-btn" title="Random concept">🎲</button>
       <button class="icon-btn" id="theme-toggle" title="Toggle theme">🌓</button>
       <button class="icon-btn" onclick="window.print()" title="Print">🖨️</button>
@@ -799,9 +799,11 @@ body {
 <h3 class="domain-card-title">Google Cloud Platform (GCP)</h3>
 </div>
 </div>
-<p class="domain-card-desc">Compute Engine, GKE, Cloud Run, Cloud Functions, Cloud Storage, BigQuery data analytics, Cloud Spanner & VPC networking.</p>
+<p class="domain-card-desc">Cloud IAM &amp; Workload Identity, Andromeda Global VPC &amp; Private Service Connect, GCE/Cloud Run/Eventarc, GCS, AlloyDB &amp; Cloud Spanner, GKE Dataplane V2, Pub/Sub &amp; Apigee, BigQuery/Dataflow/Vertex AI, KMS/SCC/IAP &amp; Terraform.</p>
 <div class="domain-card-chips">
-<span class="domain-card-chip highlight">Containers, Serverless, Big Data & Analytics</span>
+<span class="domain-card-chip">11 Subsections</span>
+<span class="domain-card-chip">55 Concepts</span>
+<span class="domain-card-chip highlight">GKE, Cloud Run, Spanner, BigQuery, Vertex AI &amp; VPC</span>
 </div>
 <div class="domain-card-actions">
 <button class="domain-btn-view" onclick="event.stopPropagation(); switchDomain('gcp')" type="button">Focus Domain</button>
@@ -2135,7 +2137,7 @@ body {
 <div class="focus-bar-left">
 <span class="focus-bar-pill">Domain 3 of 16</span>
 <span class="focus-bar-title">Google Cloud Platform (GCP)</span>
-<span class="focus-bar-stats">14 concepts • 3 subsections</span>
+<span class="focus-bar-stats">55 concepts &bull; 11 subsections</span>
 </div>
 <div class="focus-bar-right">
 <button class="focus-btn" onclick="navigateDomain(-1)" type="button">← Prev Domain</button>
@@ -2148,186 +2150,636 @@ body {
 <div class="info">
 <div class="label">Section 3 of 16</div>
 <h2>3. Google Cloud Platform (GCP) Masterclass</h2>
-<div class="meta">3 subsections · 14 concepts</div>
+<div class="meta">11 subsections · 55 concepts</div>
 </div>
 <div class="ppg">
-<div class="pct-text" data-pp-text="3">0 / 14</div>
+<div class="pct-text" data-pp-text="3">0 / 55</div>
 <div class="pp-track"><div class="pp-fill" data-pp-fill="3"></div></div>
 </div>
 </div>
 <div class="section-desc">
-<div class="tagline">Global-scale cloud infrastructure, zero-ops serverless compute, and planetary distributed storage.</div>
-<div class="row"><b>Core Focus:</b> Resource hierarchy, Cloud IAM, Andromeda global VPC, GKE, Cloud Run, and Cloud Spanner TrueTime replication.</div>
-<div class="row"><b>Production Trade-offs:</b> TrueTime atomic clocks vs traditional consensus, fully-managed serverless vs container orchestration control.</div>
+<div class="tagline">Enterprise Google Cloud Platform (GCP) architecture: Resource Hierarchy &amp; Workload Identity Federation, VPC Service Controls, Global Andromeda VPC &amp; Private Service Connect, Compute Engine/Cloud Run/Eventarc, GCS &amp; Filestore, AlloyDB &amp; Cloud Spanner TrueTime, GKE Autopilot &amp; Dataplane V2, Pub/Sub &amp; Apigee, BigQuery/Dataflow/Vertex AI, Cloud KMS/SCC/IAP, OpenTelemetry Observability, and Terraform/Cloud Deploy/FinOps.</div>
+<div class="row"><b>Core Focus:</b> Global VPC vs Shared VPC, Workload Identity Federation, Cloud Run concurrency &amp; Direct VPC egress, Spanner TrueTime &amp; Bigtable row keys, GKE Dataplane V2 (eBPF/Cilium), BigQuery Dremel/Capacitor &amp; Slots, and Cloud KMS/IAP zero-trust.</div>
+<div class="row"><b>Production Trade-offs:</b> GKE Autopilot vs Standard vs Cloud Run, Cloud SQL vs AlloyDB vs Cloud Spanner, Shared VPC vs VPC Peering vs Private Service Connect, Pub/Sub vs Managed Kafka, and Spend-Based vs Resource-Based CUDs.</div>
 </div>
 <div class="resources-section">
 <div class="head" onclick="this.parentElement.classList.toggle('open')">
 <h4>📚 Learn this domain</h4>
-<div><span class="count">5 curated resources</span><span class="chevron">▶</span></div>
+<div><span class="count">6 curated resources</span><span class="chevron">▶</span></div>
 </div>
 <div class="resources-body">
 <div class="res-grid">
-<a class="res-link" href="https://cloud.google.com/docs" rel="noopener" target="_blank"><span class="res-icon">📖</span><span class="res-title">Google Cloud Documentation</span><span class="res-source">Google</span></a>
-<a class="res-link" href="https://cloud.google.com/architecture" rel="noopener" target="_blank"><span class="res-icon">📝</span><span class="res-title">GCP Architecture Center</span><span class="res-source">Google</span></a>
-<a class="res-link" href="https://www.youtube.com/watch?v=jpno8FSqpc8" rel="noopener" target="_blank"><span class="res-icon">🎥</span><span class="res-title">Google Cloud Digital Leader Full Course (6hr)</span><span class="res-source">freeCodeCamp</span></a>
-<a class="res-link" href="https://cloud.google.com/spanner/docs/whitepapers" rel="noopener" target="_blank"><span class="res-icon">📖</span><span class="res-title">Google Cloud Spanner: Architectural Whitepaper</span><span class="res-source">Google</span></a>
-<a class="res-link" href="https://cloud.google.com/kubernetes-engine/docs/best-practices" rel="noopener" target="_blank"><span class="res-icon">🛠️</span><span class="res-title">Google Kubernetes Engine (GKE) Best Practices</span><span class="res-source">Google</span></a>
+<a class="res-link" href="https://cloud.google.com/docs" rel="noopener" target="_blank"><span class="res-icon">📖</span><span class="res-title">Google Cloud Documentation Hub</span><span class="res-source">Google</span></a>
+<a class="res-link" href="https://cloud.google.com/architecture" rel="noopener" target="_blank"><span class="res-icon">🏛️</span><span class="res-title">Google Cloud Architecture Center</span><span class="res-source">Google</span></a>
+<a class="res-link" href="https://cloud.google.com/architecture/framework" rel="noopener" target="_blank"><span class="res-icon">📐</span><span class="res-title">Google Cloud Architecture Framework</span><span class="res-source">Google</span></a>
+<a class="res-link" href="https://cloud.google.com/spanner/docs/whitepapers" rel="noopener" target="_blank"><span class="res-icon">📄</span><span class="res-title">Google Cloud Spanner: TrueTime &amp; Paxos Whitepaper</span><span class="res-source">Google</span></a>
+<a class="res-link" href="https://cloud.google.com/kubernetes-engine/docs/best-practices" rel="noopener" target="_blank"><span class="res-icon">☸️</span><span class="res-title">Google Kubernetes Engine (GKE) Best Practices</span><span class="res-source">Google</span></a>
+<a class="res-link" href="https://www.youtube.com/watch?v=jpno8FSqpc8" rel="noopener" target="_blank"><span class="res-icon">🎥</span><span class="res-title">Google Cloud Associate Cloud Engineer Full Course</span><span class="res-source">freeCodeCamp</span></a>
 </div>
 </div>
 </div>
 <div class="subsection">
 <div class="subsection-head">
 <span class="subsection-tag">3.1</span>
-<h3>GCP Resource Hierarchy, Cloud IAM &amp; Global VPC</h3>
-<span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+<h3>GCP Foundations, Resource Hierarchy &amp; Cloud IAM</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
 </div>
-<div class="subsection-desc">Masterclass lessons covering GCP Resource Hierarchy, Cloud IAM &amp; Global VPC architecture, operational mechanisms, and failure modes.</div>
+<div class="subsection-desc">Google global backbone &amp; multi-region infrastructure, 4-tier resource hierarchy, IAM roles &amp; Deny policies, Workload Identity Federation, and zero-trust data perimeters with VPC Service Controls.</div>
 <ol class="concepts">
-<li data-cid="3.1.1" data-name="gcp resource hierarchy  organizations  folders  projects   service accounts">
+<li data-cid="3.1.1" data-name="gcp global infrastructure regions zones edge points of presence google backbone">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">GCP Resource Hierarchy: Organizations, Folders, Projects &amp; Service Accounts</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Four-tier resource containment (Organization -&gt; Folders -&gt; Projects -&gt; Resources); billing accounts and IAM roles inherit downward deterministically.</div>
+<div class="cname">GCP Global Infrastructure: Regions, Zones, Edge Points of Presence &amp; Google Backbone</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">40+ regions and 120+ zones interconnected over Google&#x27;s private Jupiter/B4 subsea fiber backbone, single-zone vs multi-zone vs dual/multi-region fault domains, and Cloud CDN edge PoPs.</div>
 </div>
-<div class="res-links"><a class="video" data-start="5936" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="GCP Resource Hierarchy: Organizations, Folders, Projects &amp; Service Accounts" href="https://www.youtube.com/watch?v=jpno8FSqpc8&amp;t=5936s" rel="noopener" target="_blank" title="Watch walkthrough: GCP Resource Hierarchy: Organizations, Folders, Projects &amp; Service Accounts">🎬YT</a><a href="https://cloud.google.com/resource-manager/docs/cloud-platform-resource-hierarchy" rel="noopener" target="_blank" title="Google Cloud Resource Manager">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=_DNJn_DXfG8" data-vtitle="GCP Global Infrastructure: Regions, Zones, Edge Points of Presence &amp; Google Backbone" data-vchannel="IT Learning" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: GCP Global Infrastructure: Regions, Zones, Edge Points of Presence &amp; Google Backbone">🎬YT</a><a href="https://cloud.google.com/about/locations" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="3.1.2" data-name="gcp cloud iam  predefined roles  custom roles   workload identity federation">
+<li data-cid="3.1.2" data-name="resource hierarchy projects organization folders projects labels billing accounts">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">GCP Cloud IAM: Predefined Roles, Custom Roles &amp; Workload Identity Federation</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for GCP Cloud IAM: Predefined Roles, Custom Roles &amp; Workload Identity Federation.</div>
+<div class="cname">Resource Hierarchy &amp; Projects: Organization, Folders, Projects, Labels &amp; Billing Accounts</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Four-tier containment tree (Organization -&gt; Folders -&gt; Projects -&gt; Resources) with downward IAM/Org Policy inheritance, Project IDs vs Numbers, Billing Accounts, and FinOps cost-allocation labels.</div>
 </div>
-<div class="res-links"><a class="video" data-start="15655" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="GCP Cloud IAM: Predefined Roles, Custom Roles &amp; Workload Identity Federation" href="https://www.youtube.com/watch?v=jpno8FSqpc8&amp;t=15655s" rel="noopener" target="_blank" title="Watch walkthrough: GCP Cloud IAM: Predefined Roles, Custom Roles &amp; Workload Identity Federation">🎬YT</a><a href="https://cloud.google.com/resource-manager/docs/cloud-platform-resource-hierarchy" rel="noopener" target="_blank" title="Google Cloud Resource Manager">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=x2z11Z-HsXU" data-vtitle="Resource Hierarchy &amp; Projects: Organization, Folders, Projects, Labels &amp; Billing Accounts" data-vchannel="TechTrapture" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Resource Hierarchy &amp; Projects: Organization, Folders, Projects, Labels &amp; Billing Accounts">🎬YT</a><a href="https://cloud.google.com/resource-manager/docs/cloud-platform-resource-hierarchy" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="3.1.3" data-name="gcp global vpc  subnets  shared vpc   vpc network peering">
+<li data-cid="3.1.3" data-name="cloud iam internals principals basic predefined custom roles iam conditions deny policies">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">GCP Global VPC: Subnets, Shared VPC &amp; VPC Network Peering</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for GCP Global VPC: Subnets, Shared VPC &amp; VPC Network Peering.</div>
+<div class="cname">Cloud IAM Internals: Principals, Basic/Predefined/Custom Roles, IAM Conditions &amp; Deny Policies</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Least-privilege access modeling with Predefined vs Custom roles instead of broad Basic roles, CEL-based IAM Conditions (time/IP/resource tags), and Org/Folder/Project-level IAM Deny policies.</div>
 </div>
-<div class="res-links"><a class="video" data-start="22719" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="GCP Global VPC: Subnets, Shared VPC &amp; VPC Network Peering" href="https://www.youtube.com/watch?v=jpno8FSqpc8&amp;t=22719s" rel="noopener" target="_blank" title="Watch walkthrough: GCP Global VPC: Subnets, Shared VPC &amp; VPC Network Peering">🎬YT</a><a href="https://cloud.google.com/resource-manager/docs/cloud-platform-resource-hierarchy" rel="noopener" target="_blank" title="Google Cloud Resource Manager">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=v7XxsM7oxJs" data-vtitle="Cloud IAM Internals: Principals, Basic/Predefined/Custom Roles, IAM Conditions &amp; Deny Policies" data-vchannel="Rahul Wagh" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud IAM Internals: Principals, Basic/Predefined/Custom Roles, IAM Conditions &amp; Deny Policies">🎬YT</a><a href="https://cloud.google.com/iam/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="3.1.4" data-name="cloud load balancing  global http s  load balancing   cloud cdn">
+<li data-cid="3.1.4" data-name="service accounts zero trust auth short lived credentials impersonation workload identity federation">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Cloud Load Balancing: Global HTTP(S) Load Balancing &amp; Cloud CDN</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Cloud Load Balancing: Global HTTP(S) Load Balancing &amp; Cloud CDN.</div>
+<div class="cname">Service Accounts &amp; Zero-Trust Auth: Short-Lived Credentials, Impersonation &amp; Workload Identity Federation</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating downloadable JSON service account keys via metadata server tokens, Service Account Impersonation, and OIDC/SAML Workload Identity Federation for GitHub Actions, AWS, and Azure workloads.</div>
 </div>
-<div class="res-links"><a class="video" data-start="48801" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Cloud Load Balancing: Global HTTP(S) Load Balancing &amp; Cloud CDN" href="https://www.youtube.com/watch?v=jpno8FSqpc8&amp;t=48801s" rel="noopener" target="_blank" title="Watch walkthrough: Cloud Load Balancing: Global HTTP(S) Load Balancing &amp; Cloud CDN">🎬YT</a><a href="https://cloud.google.com/resource-manager/docs/cloud-platform-resource-hierarchy" rel="noopener" target="_blank" title="Google Cloud Resource Manager">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=XcKT_0kFqBw" data-vtitle="Service Accounts &amp; Zero-Trust Auth: Short-Lived Credentials, Impersonation &amp; Workload Identity Federation" data-vchannel="George Alonge" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Service Accounts &amp; Zero-Trust Auth: Short-Lived Credentials, Impersonation &amp; Workload Identity Federation">🎬YT</a><a href="https://cloud.google.com/iam/docs/workload-identity-federation" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.1.5" data-name="enterprise governance at scale organization policies vpc service controls cloud asset inventory">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Enterprise Governance at Scale: Organization Policies, VPC Service Controls &amp; Cloud Asset Inventory</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Preventative Organization Policy constraints (disable external IPs, restrict regions), VPC Service Controls security perimeters blocking data exfiltration from Cloud Storage/BigQuery, and Cloud Asset Inventory.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=TD06WkY1zLs" data-vtitle="Enterprise Governance at Scale: Organization Policies, VPC Service Controls &amp; Cloud Asset Inventory" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Enterprise Governance at Scale: Organization Policies, VPC Service Controls &amp; Cloud Asset Inventory">🎬YT</a><a href="https://cloud.google.com/vpc-service-controls/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
 </li>
 </ol>
 </div>
 <div class="subsection">
 <div class="subsection-head">
 <span class="subsection-tag">3.2</span>
-<h3>GCP Compute Engine, GKE &amp; Cloud Run</h3>
-<span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+<h3>Google Cloud VPC Networking, Hybrid Connectivity &amp; Cloud Load Balancing</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
 </div>
-<div class="subsection-desc">Masterclass lessons covering GCP Compute Engine, GKE &amp; Cloud Run architecture, operational mechanisms, and failure modes.</div>
+<div class="subsection-desc">Global Andromeda SDN VPCs with regional subnets, Shared VPC hub-spoke architectures, Private Service Connect &amp; Cloud Armor, Dedicated Interconnect/HA VPN, and anycast global load balancing.</div>
 <ol class="concepts">
-<li data-cid="3.2.1" data-name="compute engine  vms  managed instance groups  migs    preemptible spot vms">
+<li data-cid="3.2.1" data-name="global andromeda vpc architecture regional subnets dynamic bgp routing custom ip ranges">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Compute Engine: VMs, Managed Instance Groups (MIGs) &amp; Preemptible Spot VMs</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Compute Engine: VMs, Managed Instance Groups (MIGs) &amp; Preemptible Spot VMs.</div>
+<div class="cname">Global Andromeda VPC Architecture: Regional Subnets, Dynamic BGP Routing &amp; Custom IP Ranges</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Unlike regional VPCs in other clouds, a single GCP VPC spans all regions globally while subnets remain regional; Andromeda SDN packet forwarding, secondary alias IP ranges, and firewall rule evaluation.</div>
 </div>
-<div class="res-links"><a class="video" data-start="35961" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Compute Engine: VMs, Managed Instance Groups (MIGs) &amp; Preemptible Spot VMs" href="https://www.youtube.com/watch?v=jpno8FSqpc8&amp;t=35961s" rel="noopener" target="_blank" title="Watch walkthrough: Compute Engine: VMs, Managed Instance Groups (MIGs) &amp; Preemptible Spot VMs">🎬YT</a><a href="https://cloud.google.com/compute/docs" rel="noopener" target="_blank" title="Google Compute Engine Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=XLaFU1t9pM8" data-vtitle="Global Andromeda VPC Architecture: Regional Subnets, Dynamic BGP Routing &amp; Custom IP Ranges" data-vchannel="Tech Tutorials with Piyush" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Global Andromeda VPC Architecture: Regional Subnets, Dynamic BGP Routing &amp; Custom IP Ranges">🎬YT</a><a href="https://cloud.google.com/vpc/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="3.2.2" data-name="google kubernetes engine  gke  standard vs autopilot clusters">
+<li data-cid="3.2.2" data-name="multi project networking shared vpc host service projects vpc peering network connectivity center">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Google Kubernetes Engine (GKE): Standard vs Autopilot Clusters</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Google Kubernetes Engine (GKE): Standard vs Autopilot Clusters.</div>
+<div class="cname">Multi-Project Networking: Shared VPC (Host/Service Projects), VPC Peering &amp; Network Connectivity Center</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Centralizing IPAM and firewall governance in a Shared VPC Host Project attached to Service Projects vs non-transitive VPC Network Peering and hub-and-spoke Network Connectivity Center topologies.</div>
 </div>
-<div class="res-links"><a class="video" data-start="52490" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Google Kubernetes Engine (GKE): Standard vs Autopilot Clusters" href="https://www.youtube.com/watch?v=jpno8FSqpc8&amp;t=52490s" rel="noopener" target="_blank" title="Watch walkthrough: Google Kubernetes Engine (GKE): Standard vs Autopilot Clusters">🎬YT</a><a href="https://cloud.google.com/compute/docs" rel="noopener" target="_blank" title="Google Compute Engine Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=HAY19rbl7hc" data-vtitle="Multi-Project Networking: Shared VPC (Host/Service Projects), VPC Peering &amp; Network Connectivity Center" data-vchannel="Piw Course" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multi-Project Networking: Shared VPC (Host/Service Projects), VPC Peering &amp; Network Connectivity Center">🎬YT</a><a href="https://cloud.google.com/vpc/docs/shared-vpc" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="3.2.3" data-name="cloud run  fully managed serverless containers with scale to zero">
+<li data-cid="3.2.3" data-name="private access perimeter security cloud nat private google access private service connect psc cloud armor">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Cloud Run: Fully Managed Serverless Containers with Scale-to-Zero</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Cloud Run: Fully Managed Serverless Containers with Scale-to-Zero.</div>
+<div class="cname">Private Access &amp; Perimeter Security: Cloud NAT, Private Google Access, Private Service Connect (PSC) &amp; Cloud Armor</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Outbound internet via Cloud NAT without public VM IPs, Private Google Access for Google APIs, Private Service Connect producer-consumer endpoints across VPCs, and Cloud Armor L7 DDoS/WAF protection.</div>
 </div>
-<div class="res-links"><a class="video" data-start="62500" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Cloud Run: Fully Managed Serverless Containers with Scale-to-Zero" href="https://www.youtube.com/watch?v=jpno8FSqpc8&amp;t=62500s" rel="noopener" target="_blank" title="Watch walkthrough: Cloud Run: Fully Managed Serverless Containers with Scale-to-Zero">🎬YT</a><a href="https://cloud.google.com/compute/docs" rel="noopener" target="_blank" title="Google Compute Engine Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=L0lD-VgFItw" data-vtitle="Private Access &amp; Perimeter Security: Cloud NAT, Private Google Access, Private Service Connect (PSC) &amp; Cloud Armor" data-vchannel="Rahul Wagh" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Private Access &amp; Perimeter Security: Cloud NAT, Private Google Access, Private Service Connect (PSC) &amp; Cloud Armor">🎬YT</a><a href="https://cloud.google.com/vpc/docs/private-service-connect" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="3.2.4" data-name="cloud functions gen 2   eventarc event driven architecture">
+<li data-cid="3.2.4" data-name="hybrid connectivity dedicated partner interconnect ha cloud vpn bgp cloud router">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Cloud Functions Gen 2 &amp; Eventarc Event-Driven Architecture</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Cloud Functions Gen 2 &amp; Eventarc Event-Driven Architecture.</div>
+<div class="cname">Hybrid Connectivity: Dedicated &amp; Partner Interconnect, HA Cloud VPN (BGP) &amp; Cloud Router</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">99.99% SLA Dedicated Interconnect (10/100 Gbps colocation) and Partner Interconnect, 99.99% dual-tunnel HA Cloud VPN over IPSec, and dynamic ASN route exchange via Cloud Router BGP.</div>
 </div>
-<div class="res-links"><a class="video" data-start="63049" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Cloud Functions Gen 2 &amp; Eventarc Event-Driven Architecture" href="https://www.youtube.com/watch?v=jpno8FSqpc8&amp;t=63049s" rel="noopener" target="_blank" title="Watch walkthrough: Cloud Functions Gen 2 &amp; Eventarc Event-Driven Architecture">🎬YT</a><a href="https://cloud.google.com/compute/docs" rel="noopener" target="_blank" title="Google Compute Engine Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=obBV6JA7S5s" data-vtitle="Hybrid Connectivity: Dedicated &amp; Partner Interconnect, HA Cloud VPN (BGP) &amp; Cloud Router" data-vchannel="Cloud Learning with me" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Hybrid Connectivity: Dedicated &amp; Partner Interconnect, HA Cloud VPN (BGP) &amp; Cloud Router">🎬YT</a><a href="https://cloud.google.com/network-connectivity/docs/interconnect/concepts/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.2.5" data-name="global regional load balancing anycast global http s lb internal l7 l4 passthrough lb cloud cdn">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Global &amp; Regional Load Balancing: Anycast Global HTTP(S) LB, Internal L7/L4 Passthrough LB &amp; Cloud CDN</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Single global Anycast IP routing users to the closest healthy backend region via Envoy-based Global External Application Load Balancer, Internal L4/L7 load balancers, and edge Cloud CDN caching.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=h8EqM6Xt3MA" data-vtitle="Global &amp; Regional Load Balancing: Anycast Global HTTP(S) LB, Internal L7/L4 Passthrough LB &amp; Cloud CDN" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Global &amp; Regional Load Balancing: Anycast Global HTTP(S) LB, Internal L7/L4 Passthrough LB &amp; Cloud CDN">🎬YT</a><a href="https://cloud.google.com/load-balancing/docs/load-balancing-overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
 </li>
 </ol>
 </div>
 <div class="subsection">
 <div class="subsection-head">
 <span class="subsection-tag">3.3</span>
-<h3>GCP Storage, Cloud Spanner &amp; Big Data</h3>
-<span style="font-size:11px;color:var(--text-faint);">6 concepts</span>
+<h3>GCP Compute: Compute Engine, Serverless Cloud Run &amp; Cloud Functions</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
 </div>
-<div class="subsection-desc">Masterclass lessons covering GCP Storage, Cloud Spanner &amp; Big Data architecture, operational mechanisms, and failure modes.</div>
+<div class="subsection-desc">Compute Engine families &amp; Hyperdisk, Managed Instance Groups autoscaling, Cloud Run serverless containers, Cloud Run Jobs &amp; Direct VPC Egress, and Cloud Run Functions Gen 2 with Eventarc.</div>
 <ol class="concepts">
-<li data-cid="3.3.1" data-name="google cloud storage  gcs  standard  nearline  coldline  archive tiers">
+<li data-cid="3.3.1" data-name="compute engine gce machine families e2 n2 c3 a3 persistent disks hyperdisk spot vms">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Google Cloud Storage (GCS): Standard, Nearline, Coldline, Archive Tiers</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Google Cloud Storage (GCS): Standard, Nearline, Coldline, Archive Tiers.</div>
+<div class="cname">Compute Engine (GCE): Machine Families (E2/N2/C3/A3), Persistent Disks, Hyperdisk &amp; Spot VMs</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Selecting E2 cost-optimized, N2/C3 Titanium-offloaded general compute, or A3 GPU VMs; Hyperdisk dynamic IOPS/throughput provisioning, live migration maintenance, and 60-91% discounted Spot VMs.</div>
 </div>
-<div class="res-links"><a class="video" data-start="64186" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Google Cloud Storage (GCS): Standard, Nearline, Coldline, Archive Tiers" href="https://www.youtube.com/watch?v=jpno8FSqpc8&amp;t=64186s" rel="noopener" target="_blank" title="Watch walkthrough: Google Cloud Storage (GCS): Standard, Nearline, Coldline, Archive Tiers">🎬YT</a><a href="https://cloud.google.com/storage/docs" rel="noopener" target="_blank" title="Google Cloud Storage Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=h6TwTx4Bup0" data-vtitle="Compute Engine (GCE): Machine Families (E2/N2/C3/A3), Persistent Disks, Hyperdisk &amp; Spot VMs" data-vchannel="CodeLucky" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Compute Engine (GCE): Machine Families (E2/N2/C3/A3), Persistent Disks, Hyperdisk &amp; Spot VMs">🎬YT</a><a href="https://cloud.google.com/compute/docs/instances" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="3.3.2" data-name="cloud sql  managed postgres mysql  vs memorystore for redis">
+<li data-cid="3.3.2" data-name="resilient vm scaling managed instance groups migs instance templates stateful migs sole tenant nodes">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Cloud SQL (Managed Postgres/MySQL) vs Memorystore for Redis</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Cloud SQL (Managed Postgres/MySQL) vs Memorystore for Redis.</div>
+<div class="cname">Resilient VM Scaling: Managed Instance Groups (MIGs), Instance Templates, Stateful MIGs &amp; Sole-Tenant Nodes</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Immutable Instance Templates powering regional multi-zone MIGs with auto-healing health checks, predictive CPU/LB autoscaling, rolling canary updates, and per-instance disks in Stateful MIGs.</div>
 </div>
-<div class="res-links"><a class="video" data-start="67580" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Cloud SQL (Managed Postgres/MySQL) vs Memorystore for Redis" href="https://www.youtube.com/watch?v=jpno8FSqpc8&amp;t=67580s" rel="noopener" target="_blank" title="Watch walkthrough: Cloud SQL (Managed Postgres/MySQL) vs Memorystore for Redis">🎬YT</a><a href="https://cloud.google.com/storage/docs" rel="noopener" target="_blank" title="Google Cloud Storage Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=mNJJKFHZuqo" data-vtitle="Resilient VM Scaling: Managed Instance Groups (MIGs), Instance Templates, Stateful MIGs &amp; Sole-Tenant Nodes" data-vchannel="AWS-Azure-GCP Beginner Tutorial" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Resilient VM Scaling: Managed Instance Groups (MIGs), Instance Templates, Stateful MIGs &amp; Sole-Tenant Nodes">🎬YT</a><a href="https://cloud.google.com/compute/docs/instance-groups" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="3.3.3" data-name="cloud spanner  globally distributed relational db with truetime atomic clocks">
+<li data-cid="3.3.3" data-name="cloud run architecture serverless containers concurrency scale to zero cpu allocation sidecars">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Cloud Spanner: Globally Distributed Relational DB with TrueTime Atomic Clocks</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Cloud Spanner: Globally Distributed Relational DB with TrueTime Atomic Clocks.</div>
+<div class="cname">Cloud Run Architecture: Serverless Containers, Concurrency, Scale-to-Zero, CPU Allocation &amp; Sidecars</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Knative-compatible stateless container runtime handling up to 1,000 concurrent requests per instance, sub-second scale-to-zero cold starts, request-based vs always-allocated CPU billing, and multi-container sidecars.</div>
 </div>
-<div class="res-links"><a class="video" data-start="68631" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Cloud Spanner: Globally Distributed Relational DB with TrueTime Atomic Clocks" href="https://www.youtube.com/watch?v=jpno8FSqpc8&amp;t=68631s" rel="noopener" target="_blank" title="Watch walkthrough: Cloud Spanner: Globally Distributed Relational DB with TrueTime Atomic Clocks">🎬YT</a><a href="https://cloud.google.com/storage/docs" rel="noopener" target="_blank" title="Google Cloud Storage Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zihPR6TeqjY" data-vtitle="Cloud Run Architecture: Serverless Containers, Concurrency, Scale-to-Zero, CPU Allocation &amp; Sidecars" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud Run Architecture: Serverless Containers, Concurrency, Scale-to-Zero, CPU Allocation &amp; Sidecars">🎬YT</a><a href="https://cloud.google.com/run/docs/overview/what-is-cloud-run" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="3.3.4" data-name="cloud bigtable  high throughput nosql wide column engine">
+<li data-cid="3.3.4" data-name="cloud run jobs direct vpc egress multi region traffic splitting">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Cloud Bigtable: High-Throughput NoSQL Wide-Column Engine</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Cloud Bigtable: High-Throughput NoSQL Wide-Column Engine.</div>
+<div class="cname">Cloud Run Jobs, Direct VPC Egress &amp; Multi-Region Traffic Splitting</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Executing bounded batch scripts to completion via Cloud Run Jobs, low-latency Direct VPC Egress without Serverless VPC Access connectors, and gradual percentage revision traffic splitting.</div>
 </div>
-<div class="res-links"><a class="video" data-start="69100" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Cloud Bigtable: High-Throughput NoSQL Wide-Column Engine" href="https://www.youtube.com/watch?v=jpno8FSqpc8&amp;t=69100s" rel="noopener" target="_blank" title="Watch walkthrough: Cloud Bigtable: High-Throughput NoSQL Wide-Column Engine">🎬YT</a><a href="https://cloud.google.com/storage/docs" rel="noopener" target="_blank" title="Google Cloud Storage Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=wCRA7HnZf0g" data-vtitle="Cloud Run Jobs, Direct VPC Egress &amp; Multi-Region Traffic Splitting" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud Run Jobs, Direct VPC Egress &amp; Multi-Region Traffic Splitting">🎬YT</a><a href="https://cloud.google.com/run/docs/create-jobs" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="3.3.5" data-name="bigquery  serverless columnar data warehouse   sql analytics">
+<li data-cid="3.3.5" data-name="cloud run functions gen 2 eventarc cloudevents pub sub triggers workflow orchestration">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">BigQuery: Serverless Columnar Data Warehouse &amp; SQL Analytics</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for BigQuery: Serverless Columnar Data Warehouse &amp; SQL Analytics.</div>
+<div class="cname">Cloud Run Functions (Gen 2) &amp; Eventarc: CloudEvents, Pub/Sub Triggers &amp; Workflow Orchestration</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Built atop Cloud Run and Eventarc for up to 60-minute HTTP timeouts, 32 GiB RAM, concurrency &gt; 1, and CloudEvents triggers across 125+ Google Cloud sources and Cloud Audit Logs.</div>
 </div>
-<div class="res-links"><a class="video" data-start="69844" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="BigQuery: Serverless Columnar Data Warehouse &amp; SQL Analytics" href="https://www.youtube.com/watch?v=jpno8FSqpc8&amp;t=69844s" rel="noopener" target="_blank" title="Watch walkthrough: BigQuery: Serverless Columnar Data Warehouse &amp; SQL Analytics">🎬YT</a><a href="https://cloud.google.com/storage/docs" rel="noopener" target="_blank" title="Google Cloud Storage Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ATBDTTM-Ohk" data-vtitle="Cloud Run Functions (Gen 2) &amp; Eventarc: CloudEvents, Pub/Sub Triggers &amp; Workflow Orchestration" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud Run Functions (Gen 2) &amp; Eventarc: CloudEvents, Pub/Sub Triggers &amp; Workflow Orchestration">🎬YT</a><a href="https://cloud.google.com/functions/docs/concepts/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
 </li>
-<li data-cid="3.3.6" data-name="cloud pub sub distributed messaging   cloud monitoring observability">
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">3.4</span>
+<h3>Google Cloud Storage (GCS) &amp; File/Block Storage Systems</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Strongly consistent Cloud Storage buckets, storage classes &amp; Autoclass, Bucket Lock WORM &amp; CMEK encryption, Filestore/Cloud Storage FUSE/Parallelstore, and petabyte Storage Transfer Service.</div>
+<ol class="concepts">
+<li data-cid="3.4.1" data-name="cloud storage gcs architecture location types region dual region multi region strong consistency">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Cloud Pub/Sub Distributed Messaging &amp; Cloud Monitoring Observability</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comprehensive production architecture, core execution mechanisms, and operational trade-offs for Cloud Pub/Sub Distributed Messaging &amp; Cloud Monitoring Observability.</div>
+<div class="cname">Cloud Storage (GCS) Architecture: Location Types (Region/Dual-Region/Multi-Region) &amp; Strong Consistency</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Global flat-namespace object store offering immediate strong read-after-write consistency for all operations, single-region vs turbo-replicated dual-region vs geo-redundant multi-region buckets.</div>
 </div>
-<div class="res-links"><a class="video" data-start="71436" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Cloud Pub/Sub Distributed Messaging &amp; Cloud Monitoring Observability" href="https://www.youtube.com/watch?v=jpno8FSqpc8&amp;t=71436s" rel="noopener" target="_blank" title="Watch walkthrough: Cloud Pub/Sub Distributed Messaging &amp; Cloud Monitoring Observability">🎬YT</a><a href="https://cloud.google.com/storage/docs" rel="noopener" target="_blank" title="Google Cloud Storage Documentation">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=2DuF8-UIoU4" data-vtitle="Cloud Storage (GCS) Architecture: Location Types (Region/Dual-Region/Multi-Region) &amp; Strong Consistency" data-vchannel="theAI Dev" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud Storage (GCS) Architecture: Location Types (Region/Dual-Region/Multi-Region) &amp; Strong Consistency">🎬YT</a><a href="https://cloud.google.com/storage/docs/introduction" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.4.2" data-name="gcs storage classes lifecycle automation standard nearline coldline archive autoclass">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">GCS Storage Classes &amp; Lifecycle Automation: Standard, Nearline, Coldline, Archive &amp; Autoclass</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Balancing storage GiB cost vs minimum storage durations (30d Nearline, 90d Coldline, 365d Archive) and retrieval fees, Object Lifecycle Management JSON rules, and hands-free ML-driven Autoclass.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=gOKC4RBoV1k" data-vtitle="GCS Storage Classes &amp; Lifecycle Automation: Standard, Nearline, Coldline, Archive &amp; Autoclass" data-vchannel="TechTrapture" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: GCS Storage Classes &amp; Lifecycle Automation: Standard, Nearline, Coldline, Archive &amp; Autoclass">🎬YT</a><a href="https://cloud.google.com/storage/docs/storage-classes" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.4.3" data-name="gcs security retention data integrity uniform bucket level access signed urls cmek bucket lock worm">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">GCS Security, Retention &amp; Data Integrity: Uniform Bucket-Level Access, Signed URLs, CMEK &amp; Bucket Lock (WORM)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enforcing Uniform Bucket-Level Access over legacy object ACLs, time-limited V4 Signed URLs, Cloud KMS Customer-Managed Encryption Keys, Object Versioning, and locked compliance retention policies.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=X9RXk1oJOiQ" data-vtitle="GCS Security, Retention &amp; Data Integrity: Uniform Bucket-Level Access, Signed URLs, CMEK &amp; Bucket Lock (WORM)" data-vchannel="Nodematic Tutorials" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: GCS Security, Retention &amp; Data Integrity: Uniform Bucket-Level Access, Signed URLs, CMEK &amp; Bucket Lock (WORM)">🎬YT</a><a href="https://cloud.google.com/storage/docs/bucket-lock" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.4.4" data-name="managed file high performance storage filestore nfs cloud storage fuse parallelstore lustre">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Managed File &amp; High-Performance Storage: Filestore (NFS), Cloud Storage FUSE &amp; Parallelstore (Lustre)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">POSIX-compliant managed NFSv3/v4.1 Filestore tiers for GKE RWX volumes, mounting GCS buckets as local filesystems with Cloud Storage FUSE caching for ML training, and Lustre-based Parallelstore.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=JuP3mEcZBGg" data-vtitle="Managed File &amp; High-Performance Storage: Filestore (NFS), Cloud Storage FUSE &amp; Parallelstore (Lustre)" data-vchannel="SAP on Cloud" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Managed File &amp; High-Performance Storage: Filestore (NFS), Cloud Storage FUSE &amp; Parallelstore (Lustre)">🎬YT</a><a href="https://cloud.google.com/filestore/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.4.5" data-name="large scale data migration storage transfer service transfer appliance parallel composite uploads">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Large-Scale Data Migration: Storage Transfer Service, Transfer Appliance &amp; Parallel Composite Uploads</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Serverless petabyte-scale replication from AWS S3, Azure Blob, or on-prem POSIX agents via Storage Transfer Service, offline encrypted Transfer Appliance, and parallel composite object chunking.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=1oIw2mT_4-M" data-vtitle="Large-Scale Data Migration: Storage Transfer Service, Transfer Appliance &amp; Parallel Composite Uploads" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Large-Scale Data Migration: Storage Transfer Service, Transfer Appliance &amp; Parallel Composite Uploads">🎬YT</a><a href="https://cloud.google.com/storage-transfer/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">3.5</span>
+<h3>GCP Relational, Distributed &amp; NoSQL Databases</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Managed Cloud SQL, AlloyDB disaggregated PostgreSQL, Cloud Spanner TrueTime global transactions, Cloud Bigtable wide-column LSM storage, and Firestore/Memorystore real-time &amp; caching tiers.</div>
+<ol class="concepts">
+<li data-cid="3.5.1" data-name="cloud sql postgresql mysql sql server high availability read replicas auth proxy private ip">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Cloud SQL (PostgreSQL/MySQL/SQL Server): High Availability, Read Replicas, Auth Proxy &amp; Private IP</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Regional HA primary/standby synchronous replication with automatic failover, cross-region read replicas, IAM database authentication via Cloud SQL Auth Proxy, and Private Services Access VPC peering.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=NGkO5YMQctU" data-vtitle="Cloud SQL (PostgreSQL/MySQL/SQL Server): High Availability, Read Replicas, Auth Proxy &amp; Private IP" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud SQL (PostgreSQL/MySQL/SQL Server): High Availability, Read Replicas, Auth Proxy &amp; Private IP">🎬YT</a><a href="https://cloud.google.com/sql/docs/introduction" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.5.2" data-name="alloydb for postgresql disaggregated storage compute columnar engine vector search performance">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">AlloyDB for PostgreSQL: Disaggregated Storage/Compute, Columnar Engine &amp; Vector Search Performance</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Google-engineered PostgreSQL decoupling compute from distributed log-structured storage (4x faster OLTP, 100x faster analytics via in-memory columnar engine) with ScaNN pgvector indexing.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=o5pKfH0Tonw" data-vtitle="AlloyDB for PostgreSQL: Disaggregated Storage/Compute, Columnar Engine &amp; Vector Search Performance" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: AlloyDB for PostgreSQL: Disaggregated Storage/Compute, Columnar Engine &amp; Vector Search Performance">🎬YT</a><a href="https://cloud.google.com/alloydb/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.5.3" data-name="cloud spanner internals truetime atomic clocks paxos consensus interleaved tables external consistency">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Cloud Spanner Internals: TrueTime Atomic Clocks, Paxos Consensus, Interleaved Tables &amp; External Consistency</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Breaking CAP trade-offs at global scale: GPS + atomic clock TrueTime bounded uncertainty, multi-region Paxos split groups, parent-child interleaved tables for locality, and strict external consistency.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=QPpSzxs_8bc" data-vtitle="Cloud Spanner Internals: TrueTime Atomic Clocks, Paxos Consensus, Interleaved Tables &amp; External Consistency" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud Spanner Internals: TrueTime Atomic Clocks, Paxos Consensus, Interleaved Tables &amp; External Consistency">🎬YT</a><a href="https://cloud.google.com/spanner/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.5.4" data-name="cloud bigtable architecture lsm tree wide column engine row key design tablet splits hotspotting">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Cloud Bigtable Architecture: LSM-Tree Wide-Column Engine, Row Key Design, Tablet Splits &amp; Hotspotting</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">HBase-compatible petabyte NoSQL engine separating stateless compute nodes from Colossus SSTable storage; designing salted/reverse-timestamp row keys to eliminate single-tablet hotspotting.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=SvN5n46gX84" data-vtitle="Cloud Bigtable Architecture: LSM-Tree Wide-Column Engine, Row Key Design, Tablet Splits &amp; Hotspotting" data-vchannel="GCP Study Hub" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud Bigtable Architecture: LSM-Tree Wide-Column Engine, Row Key Design, Tablet Splits &amp; Hotspotting">🎬YT</a><a href="https://cloud.google.com/bigtable/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.5.5" data-name="firestore native datastore mode memorystore for redis valkey real time sync cluster slots caching">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Firestore (Native/Datastore Mode) &amp; Memorystore for Redis/Valkey: Real-Time Sync, Cluster Slots &amp; Caching</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Serverless document database with offline mobile/web real-time listeners and ACID transactions vs sub-millisecond Memorystore for Redis Cluster &amp; Valkey in-memory caching.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=dObsPD-zXCg" data-vtitle="Firestore (Native/Datastore Mode) &amp; Memorystore for Redis/Valkey: Real-Time Sync, Cluster Slots &amp; Caching" data-vchannel="WingsOfTechnology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Firestore (Native/Datastore Mode) &amp; Memorystore for Redis/Valkey: Real-Time Sync, Cluster Slots &amp; Caching">🎬YT</a><a href="https://cloud.google.com/firestore/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">3.6</span>
+<h3>Google Kubernetes Engine (GKE) &amp; Cloud-Native Containers</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">GKE Standard vs Autopilot clusters, VPC-native Dataplane V2 eBPF/Cilium networking, Workload Identity &amp; Binary Authorization, multi-dimensional autoscaling, and Artifact Registry/Cloud Build.</div>
+<ol class="concepts">
+<li data-cid="3.6.1" data-name="gke control plane modes gke standard vs autopilot release channels regional multi zone clusters">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">GKE Control Plane &amp; Modes: GKE Standard vs Autopilot, Release Channels &amp; Regional Multi-Zone Clusters</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comparing node-managed GKE Standard against Google-managed pod-billed GKE Autopilot; Rapid/Regular/Stable release channels, control plane HA across 3 zones, and Container-Optimized OS.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=6Zr0PlJRajE" data-vtitle="GKE Control Plane &amp; Modes: GKE Standard vs Autopilot, Release Channels &amp; Regional Multi-Zone Clusters" data-vchannel="TechTrapture" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: GKE Control Plane &amp; Modes: GKE Standard vs Autopilot, Release Channels &amp; Regional Multi-Zone Clusters">🎬YT</a><a href="https://cloud.google.com/kubernetes-engine/docs/concepts/autopilot-overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.6.2" data-name="gke networking vpc native alias ips dataplane v2 ebpf cilium gateway api multi cluster ingress">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">GKE Networking: VPC-Native Alias IPs, Dataplane V2 (eBPF/Cilium), Gateway API &amp; Multi-Cluster Ingress</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Direct pod-to-pod routability via secondary VPC Alias IPs without overlay NAT, eBPF-powered Dataplane V2 replacing kube-proxy iptables, Kubernetes Gateway API, and multi-region GKE Ingress.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=W2NF8T_lVSQ" data-vtitle="GKE Networking: VPC-Native Alias IPs, Dataplane V2 (eBPF/Cilium), Gateway API &amp; Multi-Cluster Ingress" data-vchannel="Google Developer Communities North America" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: GKE Networking: VPC-Native Alias IPs, Dataplane V2 (eBPF/Cilium), Gateway API &amp; Multi-Cluster Ingress">🎬YT</a><a href="https://cloud.google.com/kubernetes-engine/docs/concepts/dataplane-v2" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.6.3" data-name="gke identity security supply chain workload identity binary authorization shielded gke nodes">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">GKE Identity, Security &amp; Supply Chain: Workload Identity, Binary Authorization &amp; Shielded GKE Nodes</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Binding Kubernetes ServiceAccounts to IAM ServiceAccounts via Workload Identity Federation for GKE, cryptographic attestations with Binary Authorization, and vTPM-verified Shielded Nodes.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=4OzbPaJCUr8" data-vtitle="GKE Identity, Security &amp; Supply Chain: Workload Identity, Binary Authorization &amp; Shielded GKE Nodes" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: GKE Identity, Security &amp; Supply Chain: Workload Identity, Binary Authorization &amp; Shielded GKE Nodes">🎬YT</a><a href="https://cloud.google.com/kubernetes-engine/docs/how-to/workload-identity" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.6.4" data-name="gke autoscaling cost efficiency hpa vpa cluster autoscaler node auto provisioning spot pods">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">GKE Autoscaling &amp; Cost Efficiency: HPA, VPA, Cluster Autoscaler, Node Auto-Provisioning &amp; Spot Pods</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Four-dimensional scaling: Horizontal/Vertical Pod Autoscalers paired with Cluster Autoscaler and Node Auto-Provisioning (NAP) dynamically creating right-sized Spot or GPU node pools.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=vDTz16lA_HE" data-vtitle="GKE Autoscaling &amp; Cost Efficiency: HPA, VPA, Cluster Autoscaler, Node Auto-Provisioning &amp; Spot Pods" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: GKE Autoscaling &amp; Cost Efficiency: HPA, VPA, Cluster Autoscaler, Node Auto-Provisioning &amp; Spot Pods">🎬YT</a><a href="https://cloud.google.com/kubernetes-engine/docs/concepts/cluster-autoscaler" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.6.5" data-name="artifact registry cloud build gke fleet management multi cluster config sync policy controller">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Artifact Registry, Cloud Build &amp; GKE Fleet Management: Multi-Cluster Config Sync &amp; Policy Controller</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Regional Docker/OCI/language repositories with automated OS/language vulnerability scanning, Cloud Build remote runners, and GitOps Config Sync across GKE fleets.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=712Y0KpeHok" data-vtitle="Artifact Registry, Cloud Build &amp; GKE Fleet Management: Multi-Cluster Config Sync &amp; Policy Controller" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Artifact Registry, Cloud Build &amp; GKE Fleet Management: Multi-Cluster Config Sync &amp; Policy Controller">🎬YT</a><a href="https://cloud.google.com/artifact-registry/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">3.7</span>
+<h3>GCP Messaging, Event Streaming &amp; API Management</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Global Cloud Pub/Sub delivery guarantees, Managed Service for Apache Kafka &amp; schemas, Eventarc/Cloud Tasks/Scheduler, serverless Cloud Workflows, and Apigee enterprise API management.</div>
+<ol class="concepts">
+<li data-cid="3.7.1" data-name="cloud pub sub internals topics subscriptions pull vs push at least once vs exactly once dead letters">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Cloud Pub/Sub Internals: Topics, Subscriptions, Pull vs Push, At-Least-Once vs Exactly-Once &amp; Dead Letters</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Global serverless event bus decoupling producers and consumers, Pull vs StreamingPull vs Push HTTP subscriptions, regional exactly-once delivery, ordering keys, BigQuery/GCS direct subscriptions, and DLQs.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=5NjH6ikuoLo" data-vtitle="Cloud Pub/Sub Internals: Topics, Subscriptions, Pull vs Push, At-Least-Once vs Exactly-Once &amp; Dead Letters" data-vchannel="Google Cloud" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud Pub/Sub Internals: Topics, Subscriptions, Pull vs Push, At-Least-Once vs Exactly-Once &amp; Dead Letters">🎬YT</a><a href="https://cloud.google.com/pubsub/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.7.2" data-name="cloud pub sub lite managed service for apache kafka schema validation avro protobuf">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Cloud Pub/Sub Lite, Managed Service for Apache Kafka &amp; Schema Validation (Avro/Protobuf)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Deploying fully managed Apache Kafka clusters inside your VPC with Private Service Connect vs regional Pub/Sub and enforcing Avro/Protobuf backward compatibility via Pub/Sub Schemas.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=QE0RhsBLKn8" data-vtitle="Cloud Pub/Sub Lite, Managed Service for Apache Kafka &amp; Schema Validation (Avro/Protobuf)" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud Pub/Sub Lite, Managed Service for Apache Kafka &amp; Schema Validation (Avro/Protobuf)">🎬YT</a><a href="https://cloud.google.com/managed-service-for-apache-kafka/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.7.3" data-name="eventarc cloud tasks vs cloud scheduler cloudevents routing rate limited queues cron triggers">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Eventarc &amp; Cloud Tasks vs Cloud Scheduler: CloudEvents Routing, Rate-Limited Queues &amp; Cron Triggers</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Event-driven Pub/Sub vs Eventarc Audit Log routing, vs explicit task dispatch in Cloud Tasks (rate limits, retry backoff, future schedule) and cron orchestration via Cloud Scheduler.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=B4v-2xjk1c8" data-vtitle="Eventarc &amp; Cloud Tasks vs Cloud Scheduler: CloudEvents Routing, Rate-Limited Queues &amp; Cron Triggers" data-vchannel="CodeFlow Daily" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Eventarc &amp; Cloud Tasks vs Cloud Scheduler: CloudEvents Routing, Rate-Limited Queues &amp; Cron Triggers">🎬YT</a><a href="https://cloud.google.com/eventarc/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.7.4" data-name="cloud workflows application integration serverless state machines retries saga orchestration">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Cloud Workflows &amp; Application Integration: Serverless State Machines, Retries &amp; Saga Orchestration</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Stateful YAML/JSON service orchestration across Cloud Run, HTTP APIs, and BigQuery with exponential retry policies, compensating Saga error handlers, and 1-year execution pauses.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=bwg19N-w0LU" data-vtitle="Cloud Workflows &amp; Application Integration: Serverless State Machines, Retries &amp; Saga Orchestration" data-vchannel="Google Cloud Architecture" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud Workflows &amp; Application Integration: Serverless State Machines, Retries &amp; Saga Orchestration">🎬YT</a><a href="https://cloud.google.com/workflows/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.7.5" data-name="apigee api management api gateway oauth2 jwt policies quota rate limiting analytics monetization">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Apigee API Management &amp; API Gateway: OAuth2/JWT Policies, Quota Rate Limiting, Analytics &amp; Monetization</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Full-lifecycle enterprise API proxy layer (Apigee) for spike arrest, OAuth2/JWT mediation, GraphQL/REST transformation, developer portals, and API monetization vs lightweight API Gateway.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=vGe38icp0n4" data-vtitle="Apigee API Management &amp; API Gateway: OAuth2/JWT Policies, Quota Rate Limiting, Analytics &amp; Monetization" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Apigee API Management &amp; API Gateway: OAuth2/JWT Policies, Quota Rate Limiting, Analytics &amp; Monetization">🎬YT</a><a href="https://cloud.google.com/apigee/docs/api-platform/get-started/what-apigee" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">3.8</span>
+<h3>BigQuery, Data Analytics, Dataflow &amp; Vertex AI Platform</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">BigQuery Dremel &amp; Capacitor internals, partitioning/clustering/Slots &amp; BigLake, Cloud Dataflow Apache Beam streaming, Dataproc/Cloud Composer, and Vertex AI Gemini/Vector Search.</div>
+<ol class="concepts">
+<li data-cid="3.8.1" data-name="bigquery internals dremel execution tree capacitor columnar storage colossus jupiter network">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">BigQuery Internals: Dremel Execution Tree, Capacitor Columnar Storage, Colossus &amp; Jupiter Network</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Serverless separation of petabit Jupiter-connected compute (Dremel multi-level shuffle tree) and Colossus distributed storage (Capacitor compressed columnar blocks) with zero cluster ops.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=9kf3AF9EAVg" data-vtitle="BigQuery Internals: Dremel Execution Tree, Capacitor Columnar Storage, Colossus &amp; Jupiter Network" data-vchannel="TechDataEngineer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: BigQuery Internals: Dremel Execution Tree, Capacitor Columnar Storage, Colossus &amp; Jupiter Network">🎬YT</a><a href="https://cloud.google.com/bigquery/docs/introduction" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.8.2" data-name="bigquery optimization governance partitioning clustering slots editions bi engine biglake">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">BigQuery Optimization &amp; Governance: Partitioning, Clustering, Slots (Editions), BI Engine &amp; BigLake</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating full-table scans using time/integer partitioning + 4-column clustering, On-Demand TiB billing vs Autoscaling Slot Editions, sub-second BI Engine cache, and Iceberg/GCS BigLake tables.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=hwxn9Wxq5U4" data-vtitle="BigQuery Optimization &amp; Governance: Partitioning, Clustering, Slots (Editions), BI Engine &amp; BigLake" data-vchannel="SkillCurb" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: BigQuery Optimization &amp; Governance: Partitioning, Clustering, Slots (Editions), BI Engine &amp; BigLake">🎬YT</a><a href="https://cloud.google.com/bigquery/docs/partitioned-tables" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.8.3" data-name="cloud dataflow apache beam unified batch streaming dags watermarks windowing autoscaling">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Cloud Dataflow (Apache Beam): Unified Batch/Streaming DAGs, Watermarks, Windowing &amp; Autoscaling</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Serverless Apache Beam runner executing PCollection pipelines with Streaming Engine, event-time watermarks, fixed/sliding/session windows, allowed lateness, and dynamic work rebalancing.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=65lmwL7rSy4" data-vtitle="Cloud Dataflow (Apache Beam): Unified Batch/Streaming DAGs, Watermarks, Windowing &amp; Autoscaling" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud Dataflow (Apache Beam): Unified Batch/Streaming DAGs, Watermarks, Windowing &amp; Autoscaling">🎬YT</a><a href="https://cloud.google.com/dataflow/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.8.4" data-name="dataproc cloud composer managed airflow ephemeral spark clusters serverless spark dag orchestration">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Dataproc &amp; Cloud Composer (Managed Airflow): Ephemeral Spark Clusters, Serverless Spark &amp; DAG Orchestration</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Running job-scoped ephemeral Hadoop/Spark clusters backed by GCS instead of HDFS, Dataproc Serverless batches, and managed Apache Airflow 2 pipelines in Cloud Composer.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=2Pp9iINCPfM" data-vtitle="Dataproc &amp; Cloud Composer (Managed Airflow): Ephemeral Spark Clusters, Serverless Spark &amp; DAG Orchestration" data-vchannel="TechTrapture" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Dataproc &amp; Cloud Composer (Managed Airflow): Ephemeral Spark Clusters, Serverless Spark &amp; DAG Orchestration">🎬YT</a><a href="https://cloud.google.com/dataproc/docs/concepts/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.8.5" data-name="vertex ai gemini enterprise feature store model registry vector search pipelines grounding">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Vertex AI &amp; Gemini Enterprise: Feature Store, Model Registry, Vector Search, Pipelines &amp; Grounding</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Unified ML/GenAI platform: Kubeflow-backed Vertex AI Pipelines, low-latency Feature Store, ScaNN-powered Vertex AI Vector Search for enterprise RAG, and Gemini grounding with Google Search/private data.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=OHDeG-531qE" data-vtitle="Vertex AI &amp; Gemini Enterprise: Feature Store, Model Registry, Vector Search, Pipelines &amp; Grounding" data-vchannel="London School of Emerging Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Vertex AI &amp; Gemini Enterprise: Feature Store, Model Registry, Vector Search, Pipelines &amp; Grounding">🎬YT</a><a href="https://cloud.google.com/vertex-ai/docs/start/introduction-unified-platform" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">3.9</span>
+<h3>GCP Security, KMS, Secret Manager &amp; Zero-Trust Operations</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Cloud KMS/HSM/External Key Manager, Secret Manager &amp; Private PKI, Security Command Center CSPM/ETD, Identity-Aware Proxy (IAP) BeyondCorp, and Confidential VMs with Assured Workloads.</div>
+<ol class="concepts">
+<li data-cid="3.9.1" data-name="cloud key management service kms cmek cloud hsm cloud ekm external keys key rotation">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Cloud Key Management Service (KMS): CMEK, Cloud HSM, Cloud EKM External Keys &amp; Key Rotation</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Envelope encryption hierarchy over Google-managed defaults: Customer-Managed Encryption Keys (CMEK), FIPS 140-2 Level 3 Cloud HSM, External Key Manager (EKM) sovereign hold, and automatic rotation.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=WKZC93y-aWI" data-vtitle="Cloud Key Management Service (KMS): CMEK, Cloud HSM, Cloud EKM External Keys &amp; Key Rotation" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud Key Management Service (KMS): CMEK, Cloud HSM, Cloud EKM External Keys &amp; Key Rotation">🎬YT</a><a href="https://cloud.google.com/kms/docs" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.9.2" data-name="secret manager certificate authority service cas versioned secrets private pki workload rotation">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Secret Manager &amp; Certificate Authority Service (CAS): Versioned Secrets, Private PKI &amp; Workload Rotation</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Centralized IAM-gated secret storage with immutable versions, automatic Pub/Sub rotation triggers, and scalable internal mTLS certificate issuance via Certificate Authority Service.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=JIE89dneaGo" data-vtitle="Secret Manager &amp; Certificate Authority Service (CAS): Versioned Secrets, Private PKI &amp; Workload Rotation" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Secret Manager &amp; Certificate Authority Service (CAS): Versioned Secrets, Private PKI &amp; Workload Rotation">🎬YT</a><a href="https://cloud.google.com/secret-manager/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.9.3" data-name="security command center scc posture management vulnerability findings event threat detection attack paths">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Security Command Center (SCC): Posture Management, Vulnerability Findings, Event Threat Detection &amp; Attack Paths</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Organization-wide CSPM &amp; CWPP: Security Health Analytics misconfiguration checks, Event Threat Detection for cryptomining/exfiltration, Container Threat Detection, and Attack Path Simulation.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=oL8nB5GHbd0" data-vtitle="Security Command Center (SCC): Posture Management, Vulnerability Findings, Event Threat Detection &amp; Attack Paths" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Security Command Center (SCC): Posture Management, Vulnerability Findings, Event Threat Detection &amp; Attack Paths">🎬YT</a><a href="https://cloud.google.com/security-command-center/docs/concepts-security-command-center-overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.9.4" data-name="identity aware proxy iap beyondcorp enterprise context aware zero trust access without vpns">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Identity-Aware Proxy (IAP) &amp; BeyondCorp Enterprise: Context-Aware Zero-Trust Access Without VPNs</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enforcing identity + device posture authentication at Google&#x27;s global edge before requests reach Cloud Run, GKE, App Engine, or SSH/RDP TCP-forwarded VMs without traditional corporate VPNs.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=YLz3Xtf8LTc" data-vtitle="Identity-Aware Proxy (IAP) &amp; BeyondCorp Enterprise: Context-Aware Zero-Trust Access Without VPNs" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Identity-Aware Proxy (IAP) &amp; BeyondCorp Enterprise: Context-Aware Zero-Trust Access Without VPNs">🎬YT</a><a href="https://cloud.google.com/iap/docs/concepts-overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.9.5" data-name="confidential computing assured workloads amd sev snp intel tdx memory encryption compliance controls">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Confidential Computing &amp; Assured Workloads: AMD SEV-SNP / Intel TDX Memory Encryption &amp; Compliance Controls</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Hardware-isolated encryption-in-use for Confidential VMs &amp; Confidential GKE Nodes, paired with Assured Workloads enforcing FedRAMP/HIPAA/EU data residency and US/EU support personnel controls.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=pv1E8Shrbvg" data-vtitle="Confidential Computing &amp; Assured Workloads: AMD SEV-SNP / Intel TDX Memory Encryption &amp; Compliance Controls" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Confidential Computing &amp; Assured Workloads: AMD SEV-SNP / Intel TDX Memory Encryption &amp; Compliance Controls">🎬YT</a><a href="https://cloud.google.com/assured-workloads/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">3.10</span>
+<h3>GCP Observability, SRE &amp; Disaster Recovery</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Cloud Monitoring &amp; Managed Prometheus PromQL, Cloud Logging router sinks &amp; Log Analytics, Cloud Trace/Profiler OpenTelemetry, Cloud DNS/Service Mesh, and multi-region DR planning.</div>
+<ol class="concepts">
+<li data-cid="3.10.1" data-name="cloud monitoring promql metrics scopes uptime checks slo burn rate alerts managed prometheus">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Cloud Monitoring &amp; PromQL: Metrics Scopes, Uptime Checks, SLO Burn-Rate Alerts &amp; Managed Prometheus</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Multi-project Metrics Scopes, error-budget burn-rate alerting policies for SRE golden signals, synthetic global uptime checks, and drop-in Google Cloud Managed Service for Prometheus.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=xScfavWAeJk" data-vtitle="Cloud Monitoring &amp; PromQL: Metrics Scopes, Uptime Checks, SLO Burn-Rate Alerts &amp; Managed Prometheus" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud Monitoring &amp; PromQL: Metrics Scopes, Uptime Checks, SLO Burn-Rate Alerts &amp; Managed Prometheus">🎬YT</a><a href="https://cloud.google.com/monitoring/docs/monitoring-overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.10.2" data-name="cloud logging log analytics log router sinks exclusion filters bigquery analytics audit logs">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Cloud Logging &amp; Log Analytics: Log Router Sinks, Exclusion Filters, BigQuery Analytics &amp; Audit Logs</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">High-volume log ingestion pipeline: Log Router filtering into Cloud Logging buckets, BigQuery for SQL analytics, GCS cold archives, Pub/Sub SIEM exports, and immutable Admin Activity Audit Logs.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=3Wtbde9fB_Y" data-vtitle="Cloud Logging &amp; Log Analytics: Log Router Sinks, Exclusion Filters, BigQuery Analytics &amp; Audit Logs" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud Logging &amp; Log Analytics: Log Router Sinks, Exclusion Filters, BigQuery Analytics &amp; Audit Logs">🎬YT</a><a href="https://cloud.google.com/logging/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.10.3" data-name="cloud trace cloud profiler error reporting opentelemetry distributed tracing continuous flamegraphs">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Cloud Trace, Cloud Profiler &amp; Error Reporting: OpenTelemetry Distributed Tracing &amp; Continuous Flamegraphs</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Capturing end-to-end microservice latency spans via OpenTelemetry SDKs, continuous low-overhead (&lt;0.5% CPU) production flamegraphs in Cloud Profiler, and deduplicated stack-trace Error Reporting.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=CjGv1bDy9rI" data-vtitle="Cloud Trace, Cloud Profiler &amp; Error Reporting: OpenTelemetry Distributed Tracing &amp; Continuous Flamegraphs" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud Trace, Cloud Profiler &amp; Error Reporting: OpenTelemetry Distributed Tracing &amp; Continuous Flamegraphs">🎬YT</a><a href="https://cloud.google.com/trace/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.10.4" data-name="cloud dns traffic director private dns zones dnssec forwarding envoy based service mesh">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Cloud DNS &amp; Traffic Director: Private DNS Zones, DNSSEC, Forwarding &amp; Envoy-Based Service Mesh</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Anycast authoritative public DNS with DNSSEC, Private/Peering/Forwarding DNS zones for hybrid resolution, and global xDS control plane Cloud Service Mesh (Traffic Director) for Envoy/proxyless gRPC.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=n4EI5jOveMk" data-vtitle="Cloud DNS &amp; Traffic Director: Private DNS Zones, DNSSEC, Forwarding &amp; Envoy-Based Service Mesh" data-vchannel="Nodematic Tutorials" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud DNS &amp; Traffic Director: Private DNS Zones, DNSSEC, Forwarding &amp; Envoy-Based Service Mesh">🎬YT</a><a href="https://cloud.google.com/dns/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.10.5" data-name="multi region reliability dr rpo rto tiers active active spanner cloud run backup and dr service">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Multi-Region Reliability &amp; DR: RPO/RTO Tiers, Active-Active Spanner/Cloud Run &amp; Backup and DR Service</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Architecting cold, warm, and active-active topologies across GCP regions using Global HTTP(S) LB failover, Spanner multi-region configs, and centralized immutable Backup and DR Service.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=AxGTdOpdBx4" data-vtitle="Multi-Region Reliability &amp; DR: RPO/RTO Tiers, Active-Active Spanner/Cloud Run &amp; Backup and DR Service" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multi-Region Reliability &amp; DR: RPO/RTO Tiers, Active-Active Spanner/Cloud Run &amp; Backup and DR Service">🎬YT</a><a href="https://cloud.google.com/architecture/dr-scenarios-planning-guide" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">3.11</span>
+<h3>GCP Infrastructure as Code (Terraform), Cloud Deploy &amp; FinOps</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Terraform &amp; Infrastructure Manager on GCP, Cloud Foundation Toolkit landing zones, Cloud Build &amp; Cloud Deploy canary delivery, GKE Enterprise (Anthos) fleets, and FinOps CUDs optimization.</div>
+<ol class="concepts">
+<li data-cid="3.11.1" data-name="terraform on google cloud google google beta providers gcs remote state locking infrastructure manager">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Terraform on Google Cloud: google/google-beta Providers, GCS Remote State Locking &amp; Infrastructure Manager</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Managing GCP resources declaratively with Terraform GCS backend native object locking, google vs google-beta provider resource maturity, and managed Cloud Build execution via Infrastructure Manager.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=QM611eyKw7E" data-vtitle="Terraform on Google Cloud: google/google-beta Providers, GCS Remote State Locking &amp; Infrastructure Manager" data-vchannel="Cloud Advocate" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Terraform on Google Cloud: google/google-beta Providers, GCS Remote State Locking &amp; Infrastructure Manager">🎬YT</a><a href="https://cloud.google.com/docs/terraform" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.11.2" data-name="cloud foundation toolkit blueprints modular landing zones policy validation terraform vet">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Cloud Foundation Toolkit &amp; Blueprints: Modular Landing Zones, Policy Validation &amp; Terraform Vet</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Google-maintained Enterprise Foundations Blueprint (bootstrap -&gt; org -&gt; environments -&gt; networks -&gt; projects) paired with gcloud beta terraform vet to enforce Org Policies before apply.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=hMotgYsA6OA" data-vtitle="Cloud Foundation Toolkit &amp; Blueprints: Modular Landing Zones, Policy Validation &amp; Terraform Vet" data-vchannel="Google Cloud Architecture" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud Foundation Toolkit &amp; Blueprints: Modular Landing Zones, Policy Validation &amp; Terraform Vet">🎬YT</a><a href="https://cloud.google.com/architecture/landing-zones" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.11.3" data-name="cloud build cloud deploy declarative delivery pipelines skaffold canary rollouts rollbacks">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Cloud Build &amp; Cloud Deploy: Declarative Delivery Pipelines, Skaffold Canary Rollouts &amp; Rollbacks</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Serverless CI builds with Cloud Build triggers and managed continuous delivery to GKE and Cloud Run via Cloud Deploy delivery pipelines, promotion gates, Skaffold canary phases, and 1-click rollbacks.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=L_1qbt-Iii0" data-vtitle="Cloud Build &amp; Cloud Deploy: Declarative Delivery Pipelines, Skaffold Canary Rollouts &amp; Rollbacks" data-vchannel="TechTrapture" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud Build &amp; Cloud Deploy: Declarative Delivery Pipelines, Skaffold Canary Rollouts &amp; Rollbacks">🎬YT</a><a href="https://cloud.google.com/deploy/docs/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.11.4" data-name="gke enterprise anthos hybrid multi cloud fleet management connect gateway cloud service mesh">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">GKE Enterprise (Anthos) &amp; Hybrid Multi-Cloud: Fleet Management, Connect Gateway &amp; Cloud Service Mesh</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Unifying multi-cluster, AWS/Azure, and bare-metal Kubernetes clusters into GKE Fleets with Connect Gateway authentication, Fleet-wide Config Sync, and managed Istio Cloud Service Mesh.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=IUQZbUgCiWs" data-vtitle="GKE Enterprise (Anthos) &amp; Hybrid Multi-Cloud: Fleet Management, Connect Gateway &amp; Cloud Service Mesh" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: GKE Enterprise (Anthos) &amp; Hybrid Multi-Cloud: Fleet Management, Connect Gateway &amp; Cloud Service Mesh">🎬YT</a><a href="https://cloud.google.com/kubernetes-engine/enterprise/docs/concepts/overview" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.11.5" data-name="gcp finops cost engineering committed use discounts cuds active assist recommender billing bigquery export">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">GCP FinOps &amp; Cost Engineering: Committed Use Discounts (CUDs), Active Assist Recommender &amp; Billing BigQuery Export</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Maximizing unit economics: Sustained Use Discounts vs 1-3yr Spend-Based &amp; Resource-Based CUDs, idle VM/disk rightsizing via Active Assist, Billing Budgets, and BigQuery detailed cost export.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ADvYbCf13vU" data-vtitle="GCP FinOps &amp; Cost Engineering: Committed Use Discounts (CUDs), Active Assist Recommender &amp; Billing BigQuery Export" data-vchannel="Google Cloud FinOps Lens" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: GCP FinOps &amp; Cost Engineering: Committed Use Discounts (CUDs), Active Assist Recommender &amp; Billing BigQuery Export">🎬YT</a><a href="https://cloud.google.com/architecture/framework/cost-optimization" target="_blank" rel="noopener" title="Official Google Cloud Documentation">🌐Doc</a></div>
 </li>
 </ol>
 </div>

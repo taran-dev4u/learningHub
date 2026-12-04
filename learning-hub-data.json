@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:03:13.253Z",
+  "generatedAt": "2026-12-04T14:24:58.962Z",
   "stats": {
     "domains": 7,
     "sections": 124,
@@ -7,8 +7,8 @@
     "items": 4259,
     "problems": 940,
     "concepts": 3319,
-    "resources": 3031,
-    "resourceEntries": 3481,
+    "resources": 3032,
+    "resourceEntries": 3482,
     "additions": 5
   },
   "sources": [
@@ -19214,7 +19214,7 @@
       ],
       "sections": [],
       "itemCount": 0,
-      "resourceCount": 17,
+      "resourceCount": 18,
       "progressLabel": "concepts",
       "coverage": {
         "title": "Cloud & DevOps Coverage Check",
@@ -143216,32 +143216,32 @@
       "domainTitle": "Cloud & DevOps Engineering"
     },
     {
-      "id": "cloud:google-cloud-documentation:https-cloud-google-com-docs",
-      "title": "Google Cloud Documentation",
+      "id": "cloud:google-cloud-documentation-hub:https-cloud-google-com-docs",
+      "title": "Google Cloud Documentation Hub",
       "url": "https://cloud.google.com/docs",
       "source": "Google",
       "domain": "cloud",
       "domainTitle": "Cloud & DevOps Engineering"
     },
     {
-      "id": "cloud:gcp-architecture-center:https-cloud-google-com-architecture",
-      "title": "GCP Architecture Center",
+      "id": "cloud:google-cloud-architecture-center:https-cloud-google-com-architecture",
+      "title": "Google Cloud Architecture Center",
       "url": "https://cloud.google.com/architecture",
       "source": "Google",
       "domain": "cloud",
       "domainTitle": "Cloud & DevOps Engineering"
     },
     {
-      "id": "cloud:google-cloud-digital-leader-full-course-6hr:https-www-youtube-com-watch-v-jpno8fsqpc8",
-      "title": "Google Cloud Digital Leader Full Course (6hr)",
-      "url": "https://www.youtube.com/watch?v=jpno8FSqpc8",
-      "source": "freeCodeCamp",
+      "id": "cloud:google-cloud-architecture-framework:https-cloud-google-com-architecture-framework",
+      "title": "Google Cloud Architecture Framework",
+      "url": "https://cloud.google.com/architecture/framework",
+      "source": "Google",
       "domain": "cloud",
       "domainTitle": "Cloud & DevOps Engineering"
     },
     {
-      "id": "cloud:google-cloud-spanner-architectural-whitepaper:https-cloud-google-com-spanner-docs-whitepapers",
-      "title": "Google Cloud Spanner: Architectural Whitepaper",
+      "id": "cloud:google-cloud-spanner-truetime-paxos-whitepaper:https-cloud-google-com-spanner-docs-whitepapers",
+      "title": "Google Cloud Spanner: TrueTime & Paxos Whitepaper",
       "url": "https://cloud.google.com/spanner/docs/whitepapers",
       "source": "Google",
       "domain": "cloud",
@@ -143252,6 +143252,14 @@
       "title": "Google Kubernetes Engine (GKE) Best Practices",
       "url": "https://cloud.google.com/kubernetes-engine/docs/best-practices",
       "source": "Google",
+      "domain": "cloud",
+      "domainTitle": "Cloud & DevOps Engineering"
+    },
+    {
+      "id": "cloud:google-cloud-associate-cloud-engineer-full-course:https-www-youtube-com-watch-v-jpno8fsqpc8",
+      "title": "Google Cloud Associate Cloud Engineer Full Course",
+      "url": "https://www.youtube.com/watch?v=jpno8FSqpc8",
+      "source": "freeCodeCamp",
       "domain": "cloud",
       "domainTitle": "Cloud & DevOps Engineering"
     },

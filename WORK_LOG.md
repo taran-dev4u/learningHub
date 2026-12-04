@@ -26,13 +26,13 @@
 |---|---|---|---|
 | `index.html` | Universal landing hub, 7 site cards, global catalog search | ✅ Up to date | `build-learning-hub.mjs` |
 | `DSA_Ultimate_Index.html` | 47 patterns, 219 subpatterns, 940 problems, default-collapsed pattern sidebar & full-width layout | ✅ Upgraded & Verified | Playwright + Audit |
-| `cloud_aws_azure.html` | **Cloud Platforms Hub**: AWS (55 concepts), Microsoft Azure (55 concepts), GCP (14 concepts) — 25 subsections, 124 concepts, Multi-Cloud Command Deck, sticky domain switcher, focused view isolation | ✅ Expanded & Active | Playwright + Audit |
+| `cloud_aws_azure.html` | **Cloud Platforms Hub**: AWS (55 concepts), Microsoft Azure (55 concepts), GCP (55 concepts) — 33 subsections, 165 concepts, Multi-Cloud Command Deck, sticky domain switcher, focused view isolation | ✅ Expanded & Active | Playwright + Audit |
 | `all_tech.html` | **All-in-One Tech & Software Engineering Portal**: 13 disciplines (Linux, Git, Docker, K8s, Terraform, CI/CD, Kafka, Spark, PostgreSQL, Redis, Java, FastAPI, APIs) — 80 subsections, 324 concepts | ✅ Redesigned & Active | Playwright + Audit |
 | `ai_data.html` | **AI & Data Hub**: 4 tracks (AI Engineering, Machine Learning Engineering, Data Science, Data Engineering) — 24 subsections, 96 concepts, Command Deck, sticky pill bar, Domain Isolation Engine | ✅ Redesigned & Active | Playwright + Audit |
 | `ai_engineering.html` | **AI Engineering from Scratch Masterclass**: 20 phases, 542 lessons, full MIT curriculum snapshot, direct link integration | ✅ Active with Hub Breadcrumb | Playwright + Audit |
 | `tech_aws.html` | Standalone AWS Cloud Architecture Masterclass (11 subsections, 55 concepts, Complete Enterprise Services Inventory) | ✅ Deployed & Verified | Playwright + Audit |
 | `tech_azure.html` | Standalone Microsoft Azure Cloud Architecture Masterclass (11 subsections, 55 concepts, Entra ID, VNet/Private Link, VMSS/Functions, ADLS Gen2, SQL Hyperscale/Cosmos DB, AKS/ACA, Service Bus/Event Hubs/APIM, Fabric/OpenAI, Defender/Sentinel, Monitor KQL, Bicep/Terraform/Arc/FinOps) | ✅ Expanded & Verified | Playwright + Audit |
-| `tech_gcp.html` | Standalone Google Cloud Platform Architecture Masterclass (3 subsections, 14 concepts) | ✅ Deployed | Playwright + Audit |
+| `tech_gcp.html` | Standalone Google Cloud Platform Architecture Masterclass (11 subsections, 55 concepts, Resource Hierarchy/IAM/Workload Identity, Andromeda Global VPC/PSC, GCE/Cloud Run/Eventarc, GCS/Filestore, Cloud SQL/AlloyDB/Spanner/Bigtable/Firestore, GKE Autopilot/Dataplane V2, Pub/Sub/Managed Kafka/Apigee, BigQuery/Dataflow/Vertex AI, KMS/SCC/IAP/Confidential Computing, Monitoring/Trace/DR, Terraform/Cloud Deploy/GKE Enterprise/FinOps) | ✅ Expanded & Verified | Playwright + Audit |
 | `tech_spark.html` | Standalone Apache Spark Big Data Processing Masterclass (6 subsections, 24 concepts, Driver/Executors, Spark Connect, RDD Lineage, Catalyst/Tungsten/AQE, Joins/Memory/Skew, PySpark Arrow, Parquet/Iceberg/Delta, Structured Streaming, Spark UI) | ✅ Expanded & Verified | Playwright + Audit |
 | `tech_linux.html` | Standalone Linux & Terminal Power Engineering Masterclass (6 subsections, 24 concepts, VFS, ACLs, CFS, Memory & Networking) | ✅ Deployed & Verified | Playwright + Audit |
 | `tech_git.html` | Standalone Git & GitHub Architecture Masterclass (6 subsections, 28 concepts, Beej's Guide integration) | ✅ Deployed | Playwright + Audit |
@@ -1116,3 +1116,87 @@ The autonomous agent is scheduled via recurring cron notification (`0 */3 * * *`
     - Verified 55 concepts, 11 subsections, 17 sister links, progress toggle, and study-rail mount (3 buttons) in `tech_azure.html`.
     - Verified 124 total concepts, 25 subsections, and `switchDomain('azure')` isolation in `cloud_aws_azure.html`.
     - Verified 55 Microsoft Azure entries in `search-index.json`, zero page/console errors, and zero horizontal overflow (`scrollWidth === clientWidth === 1440px`) across Light and Black themes.
+
+### [2026-12-04 09:26 EST] Daily Expansion: Google Cloud Platform (GCP) Architecture Masterclass Deep Expansion (11 Subsections, 55 Concepts)
+- **Domain Sequence Identification**:
+  - Identified Google Cloud Platform (`tech_gcp.html` & `cloud_aws_azure.html` Domain 03) as the next domain in sequence following completion of all 13 disciplines in `all_tech.html`, AWS (`tech_aws.html`, 11 subsections, 55 concepts), and Microsoft Azure (`tech_azure.html`, 11 subsections, 55 concepts).
+  - Synchronized across standalone masterclass `tech_gcp.html` and central portal `cloud_aws_azure.html` (Section 3).
+- **Google Cloud Platform Curriculum Architecture (11 Subsections, 55 Concepts: 3.1.1 to 3.11.5)**:
+  - `3.1 GCP Foundations, Resource Hierarchy & Cloud IAM`:
+    - `3.1.1` GCP Global Infrastructure: Regions, Zones, Edge Points of Presence & Google Backbone
+    - `3.1.2` Resource Hierarchy & Projects: Organization, Folders, Projects, Labels & Billing Accounts
+    - `3.1.3` Cloud IAM Internals: Principals, Basic/Predefined/Custom Roles, IAM Conditions & Deny Policies
+    - `3.1.4` Service Accounts & Zero-Trust Auth: Short-Lived Credentials, Impersonation & Workload Identity Federation
+    - `3.1.5` Enterprise Governance at Scale: Organization Policies, VPC Service Controls & Cloud Asset Inventory
+  - `3.2 Google Cloud VPC Networking, Hybrid Connectivity & Cloud Load Balancing`:
+    - `3.2.1` Global Andromeda VPC Architecture: Regional Subnets, Dynamic BGP Routing & Custom IP Ranges
+    - `3.2.2` Multi-Project Networking: Shared VPC (Host/Service Projects), VPC Peering & Network Connectivity Center
+    - `3.2.3` Private Access & Perimeter Security: Cloud NAT, Private Google Access, Private Service Connect (PSC) & Cloud Armor
+    - `3.2.4` Hybrid Connectivity: Dedicated & Partner Interconnect, HA Cloud VPN (BGP) & Cloud Router
+    - `3.2.5` Global & Regional Load Balancing: Anycast Global HTTP(S) LB, Internal L7/L4 Passthrough LB & Cloud CDN
+  - `3.3 GCP Compute: Compute Engine, Serverless Cloud Run & Cloud Functions`:
+    - `3.3.1` Compute Engine (GCE): Machine Families (E2/N2/C3/A3), Persistent Disks, Hyperdisk & Spot VMs
+    - `3.3.2` Resilient VM Scaling: Managed Instance Groups (MIGs), Instance Templates, Stateful MIGs & Sole-Tenant Nodes
+    - `3.3.3` Cloud Run Architecture: Serverless Containers, Concurrency, Scale-to-Zero, CPU Allocation & Sidecars
+    - `3.3.4` Cloud Run Jobs, Direct VPC Egress & Multi-Region Traffic Splitting
+    - `3.3.5` Cloud Run Functions (Gen 2) & Eventarc: CloudEvents, Pub/Sub Triggers & Workflow Orchestration
+  - `3.4 Google Cloud Storage (GCS) & File/Block Storage Systems`:
+    - `3.4.1` Cloud Storage (GCS) Architecture: Location Types (Region/Dual-Region/Multi-Region) & Strong Consistency
+    - `3.4.2` GCS Storage Classes & Lifecycle Automation: Standard, Nearline, Coldline, Archive & Autoclass
+    - `3.4.3` GCS Security, Retention & Data Integrity: Uniform Bucket-Level Access, Signed URLs, CMEK & Bucket Lock (WORM)
+    - `3.4.4` Managed File & High-Performance Storage: Filestore (NFS), Cloud Storage FUSE & Parallelstore (Lustre)
+    - `3.4.5` Large-Scale Data Migration: Storage Transfer Service, Transfer Appliance & Parallel Composite Uploads
+  - `3.5 GCP Relational, Distributed & NoSQL Databases`:
+    - `3.5.1` Cloud SQL (PostgreSQL/MySQL/SQL Server): High Availability, Read Replicas, Auth Proxy & Private IP
+    - `3.5.2` AlloyDB for PostgreSQL: Disaggregated Storage/Compute, Columnar Engine & Vector Search Performance
+    - `3.5.3` Cloud Spanner Internals: TrueTime Atomic Clocks, Paxos Consensus, Interleaved Tables & External Consistency
+    - `3.5.4` Cloud Bigtable Architecture: LSM-Tree Wide-Column Engine, Row Key Design, Tablet Splits & Hotspotting
+    - `3.5.5` Firestore (Native/Datastore Mode) & Memorystore for Redis/Valkey: Real-Time Sync, Cluster Slots & Caching
+  - `3.6 Google Kubernetes Engine (GKE) & Cloud-Native Containers`:
+    - `3.6.1` GKE Control Plane & Modes: GKE Standard vs Autopilot, Release Channels & Regional Multi-Zone Clusters
+    - `3.6.2` GKE Networking: VPC-Native Alias IPs, Dataplane V2 (eBPF/Cilium), Gateway API & Multi-Cluster Ingress
+    - `3.6.3` GKE Identity, Security & Supply Chain: Workload Identity, Binary Authorization & Shielded GKE Nodes
+    - `3.6.4` GKE Autoscaling & Cost Efficiency: HPA, VPA, Cluster Autoscaler, Node Auto-Provisioning & Spot Pods
+    - `3.6.5` Artifact Registry, Cloud Build & GKE Fleet Management: Multi-Cluster Config Sync & Policy Controller
+  - `3.7 GCP Messaging, Event Streaming & API Management`:
+    - `3.7.1` Cloud Pub/Sub Internals: Topics, Subscriptions, Pull vs Push, At-Least-Once vs Exactly-Once & Dead Letters
+    - `3.7.2` Cloud Pub/Sub Lite, Managed Service for Apache Kafka & Schema Validation (Avro/Protobuf)
+    - `3.7.3` Eventarc & Cloud Tasks vs Cloud Scheduler: CloudEvents Routing, Rate-Limited Queues & Cron Triggers
+    - `3.7.4` Cloud Workflows & Application Integration: Serverless State Machines, Retries & Saga Orchestration
+    - `3.7.5` Apigee API Management & API Gateway: OAuth2/JWT Policies, Quota Rate Limiting, Analytics & Monetization
+  - `3.8 BigQuery, Data Analytics, Dataflow & Vertex AI Platform`:
+    - `3.8.1` BigQuery Internals: Dremel Execution Tree, Capacitor Columnar Storage, Colossus & Jupiter Network
+    - `3.8.2` BigQuery Optimization & Governance: Partitioning, Clustering, Slots (Editions), BI Engine & BigLake
+    - `3.8.3` Cloud Dataflow (Apache Beam): Unified Batch/Streaming DAGs, Watermarks, Windowing & Autoscaling
+    - `3.8.4` Dataproc & Cloud Composer (Managed Airflow): Ephemeral Spark Clusters, Serverless Spark & DAG Orchestration
+    - `3.8.5` Vertex AI & Gemini Enterprise: Feature Store, Model Registry, Vector Search, Pipelines & Grounding
+  - `3.9 GCP Security, KMS, Secret Manager & Zero-Trust Operations`:
+    - `3.9.1` Cloud Key Management Service (KMS): CMEK, Cloud HSM, Cloud EKM External Keys & Key Rotation
+    - `3.9.2` Secret Manager & Certificate Authority Service (CAS): Versioned Secrets, Private PKI & Workload Rotation
+    - `3.9.3` Security Command Center (SCC): Posture Management, Vulnerability Findings, Event Threat Detection & Attack Paths
+    - `3.9.4` Identity-Aware Proxy (IAP) & BeyondCorp Enterprise: Context-Aware Zero-Trust Access Without VPNs
+    - `3.9.5` Confidential Computing & Assured Workloads: AMD SEV-SNP / Intel TDX Memory Encryption & Compliance Controls
+  - `3.10 GCP Observability, SRE & Disaster Recovery`:
+    - `3.10.1` Cloud Monitoring & PromQL: Metrics Scopes, Uptime Checks, SLO Burn-Rate Alerts & Managed Prometheus
+    - `3.10.2` Cloud Logging & Log Analytics: Log Router Sinks, Exclusion Filters, BigQuery Analytics & Audit Logs
+    - `3.10.3` Cloud Trace, Cloud Profiler & Error Reporting: OpenTelemetry Distributed Tracing & Continuous Flamegraphs
+    - `3.10.4` Cloud DNS & Traffic Director: Private DNS Zones, DNSSEC, Forwarding & Envoy-Based Service Mesh
+    - `3.10.5` Multi-Region Reliability & DR: RPO/RTO Tiers, Active-Active Spanner/Cloud Run & Backup and DR Service
+  - `3.11 GCP Infrastructure as Code (Terraform), Cloud Deploy & FinOps`:
+    - `3.11.1` Terraform on Google Cloud: google/google-beta Providers, GCS Remote State Locking & Infrastructure Manager
+    - `3.11.2` Cloud Foundation Toolkit & Blueprints: Modular Landing Zones, Policy Validation & Terraform Vet
+    - `3.11.3` Cloud Build & Cloud Deploy: Declarative Delivery Pipelines, Skaffold Canary Rollouts & Rollbacks
+    - `3.11.4` GKE Enterprise (Anthos) & Hybrid Multi-Cloud: Fleet Management, Connect Gateway & Cloud Service Mesh
+    - `3.11.5` GCP FinOps & Cost Engineering: Committed Use Discounts (CUDs), Active Assist Recommender & Billing BigQuery Export
+- **Portal, Masterclass & Search Synchronization**:
+  - `tech_gcp.html`: Expanded from 3 subsections (14 concepts) to **11 subsections (55 concepts)** with 55 unique oEmbed-verified YouTube walkthroughs and 55 unique HTTP-200 verified official Google Cloud documentation URLs; removed stray `.focus-bar-right` and unmatched closing div markup, and wired `#theme-toggle` to shared navbar control.
+  - `cloud_aws_azure.html`: Expanded Section 3 (Google Cloud Platform) to 55 concepts and updated `card-gcp` and portal totals to **3 Cloud Titans · 33 Subsections · 165 Concepts** (all 3 cloud providers now at uniform 11-subsection / 55-concept parity).
+  - `tools/build-learning-hub.mjs` & `search-index.json`: Added all 55 Google Cloud Platform concepts to the global search catalog.
+  - `tools/expand_gcp_masterclass.py`: Atomic, idempotent builder script created.
+- **Verification Suite**:
+  - `python tools/audit_site.py`: **0 findings** across all 792 scanned pages.
+  - `node tools/verify-learning-hub.mjs`: All 16 hub pages passed with all checks green.
+  - Headless Playwright test suite (`test_gcp_expansion_playwright.py`):
+    - Verified 55 concepts, 11 subsections, 17 sister links, progress toggle (`hub_done_cloud`), and study-rail mount (3 buttons) in `tech_gcp.html`.
+    - Verified 165 total concepts, 33 subsections, and `switchDomain('gcp')` isolation in `cloud_aws_azure.html`.
+    - Verified 55 Google Cloud Platform entries in `search-index.json`, zero page/console errors, and zero horizontal overflow (`scrollWidth === clientWidth === 1440px`) across Light and Black themes.
