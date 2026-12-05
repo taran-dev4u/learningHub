@@ -28,7 +28,7 @@
 | `DSA_Ultimate_Index.html` | 47 patterns, 219 subpatterns, 940 problems, default-collapsed pattern sidebar & full-width layout | ✅ Upgraded & Verified | Playwright + Audit |
 | `cloud_aws_azure.html` | **Cloud Platforms Hub**: AWS (55 concepts), Microsoft Azure (55 concepts), GCP (55 concepts) — 33 subsections, 165 concepts, Multi-Cloud Command Deck, sticky domain switcher, focused view isolation | ✅ Expanded & Active | Playwright + Audit |
 | `all_tech.html` | **All-in-One Tech & Software Engineering Portal**: 13 disciplines (Linux, Git, Docker, K8s, Terraform, CI/CD, Kafka, Spark, PostgreSQL, Redis, Java, FastAPI, APIs) — 80 subsections, 324 concepts | ✅ Redesigned & Active | Playwright + Audit |
-| `ai_data.html` | **AI & Data Hub**: 4 tracks (AI Engineering, Machine Learning Engineering, Data Science, Data Engineering) — 24 subsections, 96 concepts, Command Deck, sticky pill bar, Domain Isolation Engine | ✅ Redesigned & Active | Playwright + Audit |
+| `ai_data.html` | **AI & Data Hub**: 4 tracks (AI Engineering, Machine Learning Engineering, Data Science, Data Engineering) — 29 subsections, 127 concepts, Command Deck, sticky pill bar, Domain Isolation Engine | ✅ Expanded & Active | Playwright + Audit |
 | `ai_engineering.html` | **AI Engineering from Scratch Masterclass**: 20 phases, 542 lessons, full MIT curriculum snapshot, direct link integration | ✅ Active with Hub Breadcrumb | Playwright + Audit |
 | `tech_aws.html` | Standalone AWS Cloud Architecture Masterclass (11 subsections, 55 concepts, Complete Enterprise Services Inventory) | ✅ Deployed & Verified | Playwright + Audit |
 | `tech_azure.html` | Standalone Microsoft Azure Cloud Architecture Masterclass (11 subsections, 55 concepts, Entra ID, VNet/Private Link, VMSS/Functions, ADLS Gen2, SQL Hyperscale/Cosmos DB, AKS/ACA, Service Bus/Event Hubs/APIM, Fabric/OpenAI, Defender/Sentinel, Monitor KQL, Bicep/Terraform/Arc/FinOps) | ✅ Expanded & Verified | Playwright + Audit |
@@ -47,7 +47,7 @@
 | `tech_java.html` | Standalone Java & Spring Boot Microservices Masterclass (6 subsections, 24 concepts, ClassLoader/JIT/GraalVM, G1/ZGC, JMM & Virtual Threads, Spring IoC/AOP/Auto-Config, Hibernate N+1 & @Transactional, OAuth2/JWT, Resilience4j, Outbox CDC, Testcontainers, AppCDS & JFR) | ✅ Expanded & Verified | Playwright + Audit |
 | `tech_fastapi.html` | Standalone Python & FastAPI Backend Engineering Masterclass (6 subsections, 24 concepts, GIL/PEP 703, asyncio/uvloop, ASGI/Uvicorn, Depends() DI, Pydantic v2 Rust, Async SQLAlchemy 2.0, Alembic, OAuth2/JWT, Celery/ARQ, WebSockets/SSE, Pytest/Testcontainers, OpenTelemetry & Docker uv) | ✅ Expanded & Verified | Playwright + Audit |
 | `tech_apis.html` | Standalone Production API Design & Architecture Masterclass (6 subsections, 24 concepts, All Protocols & Architecture Types) | ✅ Deployed & Verified | Playwright + Audit |
-| `tech_ml.html` | Standalone Machine Learning Engineering Masterclass (6 subsections, 24 concepts) | ✅ Deployed | Playwright + Audit |
+| `tech_ml.html` | Standalone Machine Learning Engineering Masterclass (11 subsections, 55 concepts, Math/Optimizers, Linear/SVM/GBDTs, Clustering/PCA/UMAP, Leak-Free Pipelines, PyTorch/Transformers/ViT/GNNs, SHAP/Optuna, DDP/FSDP/ZeRO, MLflow/Feast/Kubeflow, Triton/ONNX/TensorRT/vLLM & Drift) | ✅ Expanded & Verified | Playwright + Audit |
 | `tech_data_science.html` | Standalone Data Science & Applied Analytics Masterclass (5 subsections, 20 concepts) | ✅ Deployed | Playwright + Audit |
 | `tech_data_eng.html` | Standalone Data Engineering & Lakehouse Architecture Masterclass (6 subsections, 24 concepts) | ✅ Deployed | Playwright + Audit |
 | `system_design.html` | 15 topics, 62 subtopics, 322 concepts + video panels & direct timestamps | ✅ Active | Audit + Verify |
@@ -1200,3 +1200,87 @@ The autonomous agent is scheduled via recurring cron notification (`0 */3 * * *`
     - Verified 55 concepts, 11 subsections, 17 sister links, progress toggle (`hub_done_cloud`), and study-rail mount (3 buttons) in `tech_gcp.html`.
     - Verified 165 total concepts, 33 subsections, and `switchDomain('gcp')` isolation in `cloud_aws_azure.html`.
     - Verified 55 Google Cloud Platform entries in `search-index.json`, zero page/console errors, and zero horizontal overflow (`scrollWidth === clientWidth === 1440px`) across Light and Black themes.
+
+### [2026-12-05 15:23 EST] Daily Expansion: Machine Learning Engineering (MLE) Masterclass Deep Expansion (11 Subsections, 55 Concepts)
+- **Domain Sequence Identification**:
+  - Identified Machine Learning Engineering (`tech_ml.html` & `ai_data.html` Track 2) as the next domain in sequence following completion of all 13 disciplines in `all_tech.html` and all 3 cloud providers (AWS, Azure, GCP) in `cloud_aws_azure.html`.
+  - Synchronized across standalone masterclass `tech_ml.html` and central portal `ai_data.html` (Section 2).
+- **Machine Learning Engineering Curriculum Architecture (11 Subsections, 55 Concepts: 2.1.1 to 2.11.5)**:
+  - `2.1 Mathematical Foundations, Optimization & Loss Landscapes`:
+    - `2.1.1` Linear Algebra for ML: Matrices, Eigenvalues, SVD, Norms & Projections
+    - `2.1.2` Multivariate Calculus & Automatic Differentiation: Gradients, Jacobians, Hessians & Backprop Chain Rule
+    - `2.1.3` Convex vs Non-Convex Optimization: Saddle Points, Condition Numbers & Gradient Descent Variants
+    - `2.1.4` Adaptive Optimizers: Momentum, RMSprop, Adam, AdamW Decoupled Weight Decay & Learning Rate Schedules
+    - `2.1.5` Information Theory & Loss Functions: Entropy, KL Divergence, Cross-Entropy, Huber & Focal Loss
+  - `2.2 Supervised Learning: Linear Models, SVMs & Instance-Based Methods`:
+    - `2.2.1` Linear Regression: OLS Normal Equations, Ridge (L2), Lasso (L1) & ElasticNet Regularization
+    - `2.2.2` Generalized Linear Models & Logistic Regression: Logit Link, MLE, Softmax & Calibration
+    - `2.2.3` Support Vector Machines (SVMs): Maximum Margin Hyperplanes, Hinge Loss & Kernel Trick (RBF)
+    - `2.2.4` Non-Parametric & Generative Classifiers: k-Nearest Neighbors (k-NN), KD-Trees & Naive Bayes
+    - `2.2.5` Bias-Variance Decomposition: Irreducible Error, Double Descent & Capacity Learning Curves
+  - `2.3 Tree-Based Models, Ensemble Methods & Tabular Mastery`:
+    - `2.3.1` Decision Trees (CART): Gini Impurity, Information Gain, Variance Reduction & Cost-Complexity Pruning
+    - `2.3.2` Bagging & Random Forests: Bootstrap Aggregating, Out-of-Bag (OOB) Error & Feature Subsampling
+    - `2.3.3` Gradient Boosted Decision Trees (GBDT): Functional Gradient Descent, Residuals & Shrinkage
+    - `2.3.4` XGBoost & LightGBM Internals: Second-Order Taylor Splits, Histogram Binning, GOSS & EFB
+    - `2.3.5` CatBoost & Tabular Deep Learning: Ordered Target Statistics, Oblivious Trees & TabNet/FT-Transformer
+  - `2.4 Unsupervised Learning, Clustering & Dimensionality Reduction`:
+    - `2.4.1` Centroid & Density Clustering: K-Means++, Lloyd's Algorithm, DBSCAN & HDBSCAN
+    - `2.4.2` Probabilistic & Hierarchical Clustering: Gaussian Mixture Models (GMM), EM Algorithm & Agglomerative Trees
+    - `2.4.3` Linear Dimensionality Reduction: Principal Component Analysis (PCA), SVD & Whitening
+    - `2.4.4` Non-Linear Manifold Learning: t-SNE, UMAP Topological Graphs & Autoencoder Bottlenecks
+    - `2.4.5` Anomaly & Outlier Detection: Isolation Forests, Local Outlier Factor (LOF) & One-Class SVM
+  - `2.5 Feature Engineering, Preprocessing, Imbalance & Validation`:
+    - `2.5.1` Encoding & Scaling Pipelines: Target/WOE Encoding, Splines, Quantile & Robust Scalers
+    - `2.5.2` Missingness Mechanisms (MCAR/MAR/MNAR), Iterative Imputation (MICE) & Scikit-Learn ColumnTransformer
+    - `2.5.3` Class Imbalance Engineering: Stratified Splits, Class Weights, SMOTE/ADASYN & Threshold Moving
+    - `2.5.4` Cross-Validation Topologies: Stratified K-Fold, GroupKFold, Nested CV & TimeSeriesSplit
+    - `2.5.5` Data Leakage Prevention: Target Leakage, Temporal Leakage & Fit/Transform Pipeline Boundaries
+  - `2.6 Deep Learning Core, PyTorch Internals & Training Dynamics`:
+    - `2.6.1` PyTorch Architecture: Strided Tensors, Autograd Computation Graphs, nn.Module & Custom Hooks
+    - `2.6.2` Activation & Normalization Layers: ReLU, GELU, SwiGLU, BatchNorm vs LayerNorm & RMSNorm
+    - `2.6.3` Stability & Initialization: Xavier/Kaiming Init, Residual Skip Connections, Dropout & Gradient Clipping
+    - `2.6.4` Data Loading & Acceleration: DataLoader Workers, Pin Memory, Mixed Precision (AMP FP16/BF16) & torch.compile
+    - `2.6.5` Transfer Learning & Self-Supervised Pretraining: Linear Probing, Contrastive Learning (SimCLR/CLIP) & MAE
+  - `2.7 Modern Neural Architectures: Vision, Sequences, Transformers & GNNs`:
+    - `2.7.1` Convolutional Neural Networks (CNNs): Receptive Fields, Depthwise Separable Convs, ResNet & ConvNeXt
+    - `2.7.2` Sequence Modeling: RNN Vanishing Gradients, LSTM/GRU Gating & Bidirectional Sequence Encoders
+    - `2.7.3` Transformer Architecture: Scaled Dot-Product Attention, Multi-Head Attention, RoPE & KV Caching
+    - `2.7.4` Vision Transformers (ViT) & Diffusion Models: Patch Embeddings, U-Net Denoising & Latent Diffusion
+    - `2.7.5` Graph Neural Networks (GNNs) & Recommenders: Message Passing (GCN/GAT), Two-Tower & Matrix Factorization
+  - `2.8 Model Evaluation, Calibration, Explainability & Experimentation`:
+    - `2.8.1` Classification & Ranking Metrics: ROC-AUC vs PR-AUC, Matthews Correlation (MCC), NDCG & MRR
+    - `2.8.2` Regression & Probabilistic Metrics: RMSE, MAE, MAPE, Quantile Pinball Loss & Brier Score
+    - `2.8.3` Probability Calibration: Reliability Diagrams, Platt Scaling, Isotonic Regression & Temperature Scaling
+    - `2.8.4` Model Explainability (XAI): Shapley Values (SHAP), LIME, Permutation Importance & Partial Dependence
+    - `2.8.5` Hyperparameter Optimization: Bayesian Search (Optuna TPE), Hyperband, Successive Halving & Population-Based Training
+  - `2.9 Distributed Training, GPU Systems & Hardware Scaling`:
+    - `2.9.1` GPU Architecture for ML: Tensor Cores, HBM Memory Bandwidth, Arithmetic Intensity & FlashAttention
+    - `2.9.2` Data Parallelism: PyTorch DistributedDataParallel (DDP), Ring-AllReduce & Gradient Accumulation
+    - `2.9.3` Sharded & Model Parallelism: PyTorch FSDP, DeepSpeed ZeRO (Stages 1-3), Tensor & Pipeline Parallelism
+    - `2.9.4` Distributed Computing Frameworks: Ray Train/Tune, Horovod & Elastic Fault-Tolerant Checkpointing
+    - `2.9.5` Profiling & Bottleneck Diagnostics: PyTorch Profiler, NVIDIA Nsight Systems & Memory Snapshot Analysis
+  - `2.10 MLOps: Experiment Tracking, Feature Stores & Orchestration`:
+    - `2.10.1` Experiment Tracking & Model Registry: MLflow, Weights & Biases, Model Lineage & Stage Promotion
+    - `2.10.2` Data & Artifact Versioning: DVC, LakeFS Content-Addressable Storage & Deterministic Reproducibility
+    - `2.10.3` Feature Stores Architecture: Feast, Tecton, Online vs Offline Parity & Point-in-Time Correct Joins
+    - `2.10.4` ML Pipeline Orchestration: Kubeflow Pipelines, ZenML, Metaflow & Continuous Training (CT) Triggers
+    - `2.10.5` CI/CD/CT for ML: Automated Data Validation (Great Expectations), Shadow Eval Gates & Model Cards
+  - `2.11 Production Inference, Optimization, Monitoring & Responsible AI`:
+    - `2.11.1` Serving Topologies: FastAPI Async Batching, Triton Inference Server, TorchServe & Ray Serve
+    - `2.11.2` Model Compression & Quantization: Post-Training Quantization (INT8/FP8/AWQ), QAT, Pruning & Distillation
+    - `2.11.3` High-Throughput Runtimes: ONNX Runtime, TensorRT Graph Fusion, vLLM PagedAttention & Speculative Decoding
+    - `2.11.4` Production ML Monitoring: Data Drift (KS/PSI/MMD), Concept Drift, Delayed Labels & Prediction Logging
+    - `2.11.5` Safe Rollouts & Responsible AI: Shadow Deployments, Multi-Armed Bandits, Fairness Metrics & Adversarial Robustness
+- **Portal, Masterclass & Search Synchronization**:
+  - `tech_ml.html`: Expanded from 6 subsections (24 concepts) to **11 subsections (55 concepts)** with 55 unique oEmbed-verified YouTube walkthroughs and 55 HTTP-200 verified official documentation URLs (replacing Wikipedia stubs); added `.section-banner`, `.section-desc`, `.resources-section`, `.subsection-head`, banner progress bar sync, and `#theme-toggle` handler.
+  - `ai_data.html`: Expanded Section 2 (Machine Learning Engineering) to 55 concepts, updated `card-ml-eng` and portal totals to **4 Strategic Tracks · 29 Subsections · 127 Concepts**, and synced banner progress and `#theme-toggle`.
+  - `tools/build-learning-hub.mjs` & `search-index.json`: Added all 55 Machine Learning Engineering concepts (`ml-2.1.1` to `ml-2.11.5`) to the global search catalog.
+  - `tools/expand_ml_masterclass.py`: Atomic, idempotent builder script created.
+- **Verification Suite**:
+  - `python tools/audit_site.py`: **0 findings** across all 792 scanned pages.
+  - `node tools/verify-learning-hub.mjs`: All 16 hub pages passed with all checks green.
+  - Headless Playwright test suite (`scratch/test_ml_expansion_playwright.py`):
+    - Verified 55 concepts, 11 subsections, 0 Wikipedia stubs, progress toggle (`hub_done_ai_data`) syncing both `#overall-pct` and `[data-pp-text="2"]`, and study-rail mount (3 buttons) in `tech_ml.html`.
+    - Verified 127 total concepts, 29 subsections, synced progress, and `switchDomain('ml-eng')` isolation in `ai_data.html`.
+    - Verified 55 Machine Learning Engineering entries in `search-index.json`, zero page/console errors, and zero horizontal overflow (`scrollWidth === clientWidth === 1440px`) across Light and Black themes.

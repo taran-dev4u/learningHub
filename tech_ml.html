@@ -635,22 +635,22 @@ body {
   </div>
 
   <div class="hero">
-    <div class="edition">Algorithms, PyTorch, MLOps & Production Serving · 6 Subsections · 24 Concepts</div>
+    <div class="edition">Algorithms, PyTorch, Distributed GPU, MLOps &amp; Serving &middot; 11 Subsections &middot; 55 Concepts</div>
     <h1>Machine Learning Engineering Masterclass</h1>
-    <p class="subtitle">Production machine learning architecture: classical algorithms, PyTorch deep learning, feature pipelines, cross-validation, MLOps tracking, and low-latency Triton/vLLM serving.</p>
+    <p class="subtitle">End-to-end production machine learning engineering: mathematical foundations &amp; optimizers, linear/SVM models, XGBoost/LightGBM/CatBoost, clustering &amp; PCA/UMAP, leak-free feature pipelines, PyTorch autograd &amp; Transformers/ViT/GNNs, calibration/SHAP/Optuna, DDP/FSDP/ZeRO GPU scaling, MLflow/Feast/Kubeflow MLOps, and Triton/ONNX/TensorRT/vLLM low-latency serving &amp; drift monitoring.</p>
   </div>
 
   <div class="stats">
-    <div class="stat"><div class="n">6</div><div class="l">Subsections</div></div>
-    <div class="stat"><div class="n">24</div><div class="l">Concepts</div></div>
+    <div class="stat"><div class="n">11</div><div class="l">Subsections</div></div>
+    <div class="stat"><div class="n">55</div><div class="l">Concepts</div></div>
     <div class="stat"><div class="n">100%</div><div class="l">Curated</div></div>
-    <div class="stat"><div class="n">15+</div><div class="l">Verified Docs &amp; Labs</div></div>
+    <div class="stat"><div class="n">60+</div><div class="l">Verified Docs &amp; Labs</div></div>
   </div>
 
   <div class="overall-progress">
     <span class="lbl">Masterclass Progress</span>
     <div class="bar-track"><div class="bar-fill" id="overall-bar"></div></div>
-    <span class="pct" id="overall-pct">0 / 24</span>
+    <span class="pct" id="overall-pct">0 / 55</span>
   </div>
 
   <div class="controls">
@@ -660,7 +660,7 @@ body {
       <button class="filter-btn" data-filter="status" data-val="undone">Not Done</button>
       <button class="filter-btn status-bookmarked" data-filter="status" data-val="bookmarked">★ Bookmarked</button>
       <span class="sep"></span>
-      <div class="search"><input id="search-input" placeholder="Search 24 concepts…" type="search"/></div>
+      <div class="search"><input id="search-input" placeholder="Search 55 concepts…" type="search"/></div>
       <button class="icon-btn" id="random-btn" title="Random concept">🎲</button>
       <button class="icon-btn" id="theme-toggle" title="Toggle theme">🌓</button>
       <button class="icon-btn" onclick="window.print()" title="Print">🖨️</button>
@@ -669,231 +669,642 @@ body {
   </div>
 
   <section class="section domain-section" id="section-2" data-domain="ml-eng" style="--section-color:hsl(280, 80%, 50%)">
-<h2>Machine Learning Engineering (MLE)</h2>
-<div class="sec-desc">
-<p><strong>Core Focus:</strong> Classical supervised & unsupervised algorithms, Deep Learning with PyTorch, feature pipelines, MLOps, model registries, serving & drift.</p>
-<p><strong>Track Key:</strong> Algorithms, PyTorch, MLOps & Production Serving</p>
+<div id="ml-eng"></div>
+<div class="section-banner" style="background:linear-gradient(135deg, hsl(272, 75%, 45%), hsl(305, 70%, 36%))">
+<div class="num">2</div>
+<div class="info">
+<div class="label">Track 2 of 4</div>
+<h2>2. Machine Learning Engineering (MLE)</h2>
+<div class="meta">11 subsections · 55 concepts</div>
+</div>
+<div class="ppg">
+<div class="pct-text" data-pp-text="2">0 / 55</div>
+<div class="pp-track"><div class="pp-fill" data-pp-fill="2"></div></div>
+</div>
+</div>
+<div class="section-desc">
+<div class="tagline">End-to-end production machine learning engineering: mathematical foundations &amp; AdamW optimization, linear/SVM/kernel models, XGBoost/LightGBM/CatBoost tabular mastery, clustering &amp; PCA/UMAP, leak-free validation pipelines, PyTorch internals &amp; Transformers/ViT/GNNs, calibration/SHAP/Optuna, DDP/FSDP/ZeRO GPU scaling, MLflow/Feast/Kubeflow MLOps, and Triton/ONNX/TensorRT/vLLM serving &amp; drift monitoring.</div>
+<div class="row"><b>Core Focus:</b> Second-order GBDT splitting vs CatBoost ordered boosting, leak-free ColumnTransformer CV pipelines, PyTorch Autograd/AMP/torch.compile, FlashAttention &amp; FSDP/ZeRO-3 memory sharding, Feast point-in-time joins, and Triton dynamic batching with INT8/FP8 quantization.</div>
+<div class="row"><b>Production Trade-offs:</b> Tabular GBDTs vs deep learning, ROC-AUC vs PR-AUC under severe imbalance, Platt/Isotonic calibration cost, DDP vs FSDP communication overhead, and accuracy vs latency in ONNX/TensorRT/vLLM compression.</div>
+</div>
+<div class="resources-section">
+<div class="head" onclick="this.parentElement.classList.toggle('open')">
+<h4>📚 Learn this domain</h4>
+<div><span class="count">6 curated resources</span><span class="chevron">▶</span></div>
+</div>
+<div class="resources-body">
+<div class="res-grid">
+<a class="res-link" href="https://scikit-learn.org/stable/user_guide.html" rel="noopener" target="_blank"><span class="res-icon">📖</span><span class="res-title">Scikit-Learn Official User Guide</span><span class="res-source">Scikit-Learn</span></a>
+<a class="res-link" href="https://pytorch.org/docs/stable/index.html" rel="noopener" target="_blank"><span class="res-icon">🔥</span><span class="res-title">PyTorch Official Documentation</span><span class="res-source">PyTorch</span></a>
+<a class="res-link" href="https://xgboost.readthedocs.io/en/stable/" rel="noopener" target="_blank"><span class="res-icon">🌲</span><span class="res-title">XGBoost Official Documentation</span><span class="res-source">XGBoost</span></a>
+<a class="res-link" href="https://mlflow.org/docs/latest/index.html" rel="noopener" target="_blank"><span class="res-icon">🧪</span><span class="res-title">MLflow MLOps &amp; Registry Docs</span><span class="res-source">MLflow</span></a>
+<a class="res-link" href="https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/index.html" rel="noopener" target="_blank"><span class="res-icon">⚡</span><span class="res-title">NVIDIA Triton Inference Server Docs</span><span class="res-source">NVIDIA</span></a>
+<a class="res-link" href="https://www.youtube.com/watch?v=i_LwzRVP7bg" rel="noopener" target="_blank"><span class="res-icon">🎥</span><span class="res-title">Machine Learning for Everybody – Full Course</span><span class="res-source">freeCodeCamp.org</span></a>
+</div>
+</div>
 </div>
 <div class="subsection">
-<h3>1.1 Supervised & Unsupervised Learning Algorithms</h3>
+<div class="subsection-head">
+<span class="subsection-tag">2.1</span>
+<h3>Mathematical Foundations, Optimization &amp; Loss Landscapes</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Linear algebra decompositions (eigenvalues, SVD), vector calculus &amp; automatic differentiation, convex vs non-convex loss geometry, adaptive optimizers (AdamW), and information-theoretic loss functions.</div>
 <ol class="concepts">
-<li data-cid="ml-linear-logistic" data-name="linear & logistic regression: cost functions, gradient descent & odds ratios">
+<li data-cid="2.1.1" data-name="linear algebra for ml matrices eigenvalues svd norms projections">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Linear & Logistic Regression: Cost Functions, Gradient Descent & Odds Ratios</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Ordinary least squares, sigmoid activation, log-loss cross-entropy, decision boundaries, and interpretability in linear modeling.</div>
+<div class="cname">Linear Algebra for ML: Matrices, Eigenvalues, SVD, Norms &amp; Projections</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Vector spaces, L1/L2/Frobenius norms, orthogonal projections, eigendecomposition of symmetric matrices, and Singular Value Decomposition (SVD) powering low-rank approximations and pseudoinverses.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Linear & Logistic Regression: Cost Functions, Gradient Descent & Odds Ratios" href="https://www.youtube.com/watch?v=nk2CQITm_eo" rel="noopener" target="_blank" title="Watch walkthrough: Linear & Logistic Regression: Cost Functions, Gradient Descent & Odds Ratios">🎬YT</a><a href="https://en.wikipedia.org/wiki/Linear" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ml-trees-ensembles" data-name="decision trees, bagging & random forest ensembles">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=hCqhIwb4TtU" data-vtitle="Linear Algebra for ML: Matrices, Eigenvalues, SVD, Norms &amp; Projections" data-vchannel="Luis Serrano Academy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Linear Algebra for ML: Matrices, Eigenvalues, SVD, Norms &amp; Projections">🎬YT</a><a href="https://numpy.org/doc/stable/reference/routines.linalg.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.1.2" data-name="multivariate calculus automatic differentiation gradients jacobians hessians backprop chain rule">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Decision Trees, Bagging & Random Forest Ensembles</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Gini impurity, entropy information gain, tree pruning, bootstrap aggregating (bagging), and feature subspace random forests.</div>
+<div class="cname">Multivariate Calculus &amp; Automatic Differentiation: Gradients, Jacobians, Hessians &amp; Backprop Chain Rule</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Partial derivatives, Jacobian and Hessian curvature matrices, reverse-mode vs forward-mode automatic differentiation, and computational graph vector-Jacobian products (VJPs).</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Decision Trees, Bagging & Random Forest Ensembles" href="https://www.youtube.com/watch?v=J4Wdy0Wc_xQ" rel="noopener" target="_blank" title="Watch walkthrough: Decision Trees, Bagging & Random Forest Ensembles">🎬YT</a><a href="https://en.wikipedia.org/wiki/Decision" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ml-gradient-boosting" data-name="gradient boosting: xgboost, lightgbm & catboost internals">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=tIeHLnjs5U8" data-vtitle="Multivariate Calculus &amp; Automatic Differentiation: Gradients, Jacobians, Hessians &amp; Backprop Chain Rule" data-vchannel="3Blue1Brown" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multivariate Calculus &amp; Automatic Differentiation: Gradients, Jacobians, Hessians &amp; Backprop Chain Rule">🎬YT</a><a href="https://pytorch.org/docs/stable/autograd.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.1.3" data-name="convex vs non convex optimization saddle points condition numbers gradient descent variants">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Gradient Boosting: XGBoost, LightGBM & CatBoost Internals</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Sequential residual fitting, shrinkage learning rate, histogram-based splitting, leaf-wise vs depth-wise tree growth, and categorical features.</div>
+<div class="cname">Convex vs Non-Convex Optimization: Saddle Points, Condition Numbers &amp; Gradient Descent Variants</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Convexity guarantees vs high-dimensional saddle points, ill-conditioned Hessian ravines, and trade-offs between Batch GD, Stochastic Gradient Descent (SGD), and Mini-Batch SGD.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Gradient Boosting: XGBoost, LightGBM & CatBoost Internals" href="https://www.youtube.com/watch?v=OtD8wVaFm6E" rel="noopener" target="_blank" title="Watch walkthrough: Gradient Boosting: XGBoost, LightGBM & CatBoost Internals">🎬YT</a><a href="https://en.wikipedia.org/wiki/Gradient" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ml-unsupervised-clustering" data-name="unsupervised learning: k-means clustering, hierarchical & pca">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=sDv4f4s2SB8" data-vtitle="Convex vs Non-Convex Optimization: Saddle Points, Condition Numbers &amp; Gradient Descent Variants" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Convex vs Non-Convex Optimization: Saddle Points, Condition Numbers &amp; Gradient Descent Variants">🎬YT</a><a href="https://pytorch.org/docs/stable/optim.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.1.4" data-name="adaptive optimizers momentum rmsprop adam adamw decoupled weight decay learning rate schedules">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Unsupervised Learning: K-Means Clustering, Hierarchical & PCA</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Centroid convergence, inertia elbow method, silhouette analysis, dendrograms, and orthogonal variance projection via PCA.</div>
+<div class="cname">Adaptive Optimizers: Momentum, RMSprop, Adam, AdamW Decoupled Weight Decay &amp; Learning Rate Schedules</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">First/second moment exponential moving averages, bias correction, why Adam couples L2 penalty poorly vs AdamW decoupled weight decay, and cosine annealing with linear warmup.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Unsupervised Learning: K-Means Clustering, Hierarchical & PCA" href="https://www.youtube.com/watch?v=4b5d3muPQmA" rel="noopener" target="_blank" title="Watch walkthrough: Unsupervised Learning: K-Means Clustering, Hierarchical & PCA">🎬YT</a><a href="https://en.wikipedia.org/wiki/Unsupervised" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=MD2fYip6QsQ" data-vtitle="Adaptive Optimizers: Momentum, RMSprop, Adam, AdamW Decoupled Weight Decay &amp; Learning Rate Schedules" data-vchannel="Sourish Kundu" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Adaptive Optimizers: Momentum, RMSprop, Adam, AdamW Decoupled Weight Decay &amp; Learning Rate Schedules">🎬YT</a><a href="https://pytorch.org/docs/stable/generated/torch.optim.AdamW.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.1.5" data-name="information theory loss functions entropy kl divergence cross entropy huber focal loss">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Information Theory &amp; Loss Functions: Entropy, KL Divergence, Cross-Entropy, Huber &amp; Focal Loss</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Shannon entropy, relative entropy (KL divergence) asymmetry, log-loss cross-entropy for classification, robust Huber loss for outlier regression, and Focal Loss for extreme class imbalance.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ErfnhcEV1O8" data-vtitle="Information Theory &amp; Loss Functions: Entropy, KL Divergence, Cross-Entropy, Huber &amp; Focal Loss" data-vchannel="Aurélien Géron" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Information Theory &amp; Loss Functions: Entropy, KL Divergence, Cross-Entropy, Huber &amp; Focal Loss">🎬YT</a><a href="https://pytorch.org/docs/stable/generated/torch.nn.CrossEntropyLoss.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
-</div><div class="subsection">
-<h3>1.2 Deep Learning Architectures & PyTorch</h3>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">2.2</span>
+<h3>Supervised Learning: Linear Models, SVMs &amp; Instance-Based Methods</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Classical parametric and non-parametric predictors: regularized regression (Ridge/Lasso/ElasticNet), logistic GLMs, maximum-margin SVMs with RBF kernels, k-NN/Naive Bayes, and double-descent bias-variance curves.</div>
 <ol class="concepts">
-<li data-cid="ml-neural-networks-backprop" data-name="multilayer perceptrons (mlp), activation functions & backpropagation">
+<li data-cid="2.2.1" data-name="linear regression ols normal equations ridge l2 lasso l1 elasticnet regularization">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Multilayer Perceptrons (MLP), Activation Functions & Backpropagation</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Forward pass, chain rule derivative calculation, vanishing and exploding gradients, ReLU, LeakyReLU, GELU, and weight initialization.</div>
+<div class="cname">Linear Regression: OLS Normal Equations, Ridge (L2), Lasso (L1) &amp; ElasticNet Regularization</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Closed-form normal equations vs coordinate/gradient descent, multicollinearity stabilization via L2 Ridge shrinkage, sparse feature selection via L1 Lasso geometry, and combined ElasticNet.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="3Blue1Brown" data-vdur="20:00" data-vtitle="Multilayer Perceptrons (MLP), Activation Functions & Backpropagation" href="https://www.youtube.com/watch?v=aircAruvnKk" rel="noopener" target="_blank" title="Watch walkthrough: Multilayer Perceptrons (MLP), Activation Functions & Backpropagation">🎬YT</a><a href="https://en.wikipedia.org/wiki/Multilayer" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ml-optimization-adam" data-name="loss functions & optimization: sgd with momentum, rmsprop & adam">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ctmNq7FgbvI" data-vtitle="Linear Regression: OLS Normal Equations, Ridge (L2), Lasso (L1) &amp; ElasticNet Regularization" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Linear Regression: OLS Normal Equations, Ridge (L2), Lasso (L1) &amp; ElasticNet Regularization">🎬YT</a><a href="https://scikit-learn.org/stable/modules/linear_model.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.2.2" data-name="generalized linear models logistic regression logit link mle softmax calibration">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Loss Functions & Optimization: SGD with Momentum, RMSprop & Adam</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Convex vs non-convex optimization, exponential moving average of gradients, adaptive learning rates, weight decay, and learning rate warmups.</div>
+<div class="cname">Generalized Linear Models &amp; Logistic Regression: Logit Link, MLE, Softmax &amp; Calibration</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Canonical link functions, log-odds linearity, maximum likelihood estimation (IRLS / L-BFGS), multinomial Softmax cross-entropy, and naturally calibrated posterior probabilities.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Loss Functions & Optimization: SGD with Momentum, RMSprop & Adam" href="https://www.youtube.com/watch?v=IHZwWFHWa-w" rel="noopener" target="_blank" title="Watch walkthrough: Loss Functions & Optimization: SGD with Momentum, RMSprop & Adam">🎬YT</a><a href="https://en.wikipedia.org/wiki/Loss" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ml-pytorch-fundamentals" data-name="pytorch core: tensors, autograd, nn.module & custom training loops">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=BfKanl1aSG0" data-vtitle="Generalized Linear Models &amp; Logistic Regression: Logit Link, MLE, Softmax &amp; Calibration" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Generalized Linear Models &amp; Logistic Regression: Logit Link, MLE, Softmax &amp; Calibration">🎬YT</a><a href="https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.2.3" data-name="support vector machines svms maximum margin hyperplanes hinge loss kernel trick rbf">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">PyTorch Core: Tensors, Autograd, nn.Module & Custom Training Loops</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Dynamic computational graphs, tensor GPU memory allocation, automatic differentiation with .backward(), and optimizer step iteration.</div>
+<div class="cname">Support Vector Machines (SVMs): Maximum Margin Hyperplanes, Hinge Loss &amp; Kernel Trick (RBF)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Primal and dual Lagrangian formulation, soft-margin slack parameter C, support vector sparsity, and implicit infinite-dimensional feature mapping using Polynomial and Gaussian RBF kernels.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="PyTorch Core: Tensors, Autograd, nn.Module & Custom Training Loops" href="https://www.youtube.com/watch?v=V_xro1bcAuA" rel="noopener" target="_blank" title="Watch walkthrough: PyTorch Core: Tensors, Autograd, nn.Module & Custom Training Loops">🎬YT</a><a href="https://en.wikipedia.org/wiki/PyTorch" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ml-cnn-rnn-foundations" data-name="vision & sequence models: convolutional neural networks (cnns) & lstms">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Qc5IyLW_hns" data-vtitle="Support Vector Machines (SVMs): Maximum Margin Hyperplanes, Hinge Loss &amp; Kernel Trick (RBF)" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Support Vector Machines (SVMs): Maximum Margin Hyperplanes, Hinge Loss &amp; Kernel Trick (RBF)">🎬YT</a><a href="https://scikit-learn.org/stable/modules/svm.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.2.4" data-name="non parametric generative classifiers k nearest neighbors k nn kd trees naive bayes">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Vision & Sequence Models: Convolutional Neural Networks (CNNs) & LSTMs</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Convolution kernels, pooling layers, feature maps, recurrent hidden state transitions, gating mechanisms (Forget, Input, Output gates) in LSTMs.</div>
+<div class="cname">Non-Parametric &amp; Generative Classifiers: k-Nearest Neighbors (k-NN), KD-Trees &amp; Naive Bayes</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Curse of dimensionality in distance metrics (Euclidean, Cosine, Mahalanobis), spatial indexing with KD-Trees/Ball-Trees, and generative Naive Bayes conditional independence with Laplace smoothing.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="3Blue1Brown" data-vdur="20:00" data-vtitle="Vision & Sequence Models: Convolutional Neural Networks (CNNs) & LSTMs" href="https://www.youtube.com/watch?v=KuXjwB4LzSA" rel="noopener" target="_blank" title="Watch walkthrough: Vision & Sequence Models: Convolutional Neural Networks (CNNs) & LSTMs">🎬YT</a><a href="https://en.wikipedia.org/wiki/Vision" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=HVXime0nQeI" data-vtitle="Non-Parametric &amp; Generative Classifiers: k-Nearest Neighbors (k-NN), KD-Trees &amp; Naive Bayes" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Non-Parametric &amp; Generative Classifiers: k-Nearest Neighbors (k-NN), KD-Trees &amp; Naive Bayes">🎬YT</a><a href="https://scikit-learn.org/stable/modules/neighbors.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.2.5" data-name="bias variance decomposition irreducible error double descent capacity learning curves">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Bias-Variance Decomposition: Irreducible Error, Double Descent &amp; Capacity Learning Curves</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Decomposing expected generalization error into squared bias, variance, and Bayes irreducible noise; diagnosing underfitting vs overfitting via learning curves and modern overparameterized double descent.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=EuBBz3bI-aA" data-vtitle="Bias-Variance Decomposition: Irreducible Error, Double Descent &amp; Capacity Learning Curves" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Bias-Variance Decomposition: Irreducible Error, Double Descent &amp; Capacity Learning Curves">🎬YT</a><a href="https://scikit-learn.org/stable/modules/learning_curve.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
-</div><div class="subsection">
-<h3>1.3 Feature Engineering, Preprocessing & Validation</h3>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">2.3</span>
+<h3>Tree-Based Models, Ensemble Methods &amp; Tabular Mastery</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Decision tree splitting criteria &amp; pruning, Random Forest bagging &amp; OOB error, GBDT functional gradient boosting, XGBoost/LightGBM algorithmic internals, and CatBoost/tabular neural architectures.</div>
 <ol class="concepts">
-<li data-cid="ml-feature-encoding-scaling" data-name="feature preprocessing: one-hot, ordinal encoding & standard scaling">
+<li data-cid="2.3.1" data-name="decision trees cart gini impurity information gain variance reduction cost complexity pruning">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Feature Preprocessing: One-Hot, Ordinal Encoding & Standard Scaling</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Handling categorical cardinalities, z-score normalization, min-max scaling, target encoding, and frequency encoding.</div>
+<div class="cname">Decision Trees (CART): Gini Impurity, Information Gain, Variance Reduction &amp; Cost-Complexity Pruning</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Greedy recursive binary partitioning, Gini vs Shannon entropy impurities, MSE reduction for regression trees, axis-aligned decision boundaries, and minimal cost-complexity pruning (ccp_alpha).</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Feature Preprocessing: One-Hot, Ordinal Encoding & Standard Scaling" href="https://www.youtube.com/watch?v=irHhDMb3Vz0" rel="noopener" target="_blank" title="Watch walkthrough: Feature Preprocessing: One-Hot, Ordinal Encoding & Standard Scaling">🎬YT</a><a href="https://en.wikipedia.org/wiki/Feature" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ml-missing-imputation" data-name="missing value imputation, outlier detection & robust scaling">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=_L39rN6gz7Y" data-vtitle="Decision Trees (CART): Gini Impurity, Information Gain, Variance Reduction &amp; Cost-Complexity Pruning" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Decision Trees (CART): Gini Impurity, Information Gain, Variance Reduction &amp; Cost-Complexity Pruning">🎬YT</a><a href="https://scikit-learn.org/stable/modules/tree.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.3.2" data-name="bagging random forests bootstrap aggregating out of bag oob error feature subsampling">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Missing Value Imputation, Outlier Detection & Robust Scaling</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">MCAR vs MAR vs MNAR missingness, KNN/iterative imputation, interquartile range (IQR) fencing, and robust median-based scalers.</div>
+<div class="cname">Bagging &amp; Random Forests: Bootstrap Aggregating, Out-of-Bag (OOB) Error &amp; Feature Subsampling</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Variance reduction via bootstrap sampling, decorrelating trees by sampling m=sqrt(p) features per split, free Out-of-Bag generalization estimates, and Extremely Randomized Trees (ExtraTrees).</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Missing Value Imputation, Outlier Detection & Robust Scaling" href="https://www.youtube.com/watch?v=m_hmflGZoxU" rel="noopener" target="_blank" title="Watch walkthrough: Missing Value Imputation, Outlier Detection & Robust Scaling">🎬YT</a><a href="https://en.wikipedia.org/wiki/Missing" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ml-cross-validation" data-name="k-fold cross-validation, stratified sampling & train/val/test splits">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=J4Wdy0Wc_xQ" data-vtitle="Bagging &amp; Random Forests: Bootstrap Aggregating, Out-of-Bag (OOB) Error &amp; Feature Subsampling" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Bagging &amp; Random Forests: Bootstrap Aggregating, Out-of-Bag (OOB) Error &amp; Feature Subsampling">🎬YT</a><a href="https://scikit-learn.org/stable/modules/ensemble.html#forest" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.3.3" data-name="gradient boosted decision trees gbdt functional gradient descent residuals shrinkage">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">K-Fold Cross-Validation, Stratified Sampling & Train/Val/Test Splits</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Mitigating sample bias, class-balanced stratification, time-series split walk-forward validation, and hyperparameter grid search.</div>
+<div class="cname">Gradient Boosted Decision Trees (GBDT): Functional Gradient Descent, Residuals &amp; Shrinkage</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Sequential additive modeling in function space, fitting weak decision tree learners to negative loss gradients (pseudo-residuals), learning-rate shrinkage, and subsampling (Stochastic GBDT).</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="K-Fold Cross-Validation, Stratified Sampling & Train/Val/Test Splits" href="https://www.youtube.com/watch?v=fSytzGwwBVw" rel="noopener" target="_blank" title="Watch walkthrough: K-Fold Cross-Validation, Stratified Sampling & Train/Val/Test Splits">🎬YT</a><a href="https://en.wikipedia.org/wiki/K-Fold" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ml-data-leakage" data-name="data leakage prevention: preprocessing inside cross-validation pipelines">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=3CC4N4z3GJc" data-vtitle="Gradient Boosted Decision Trees (GBDT): Functional Gradient Descent, Residuals &amp; Shrinkage" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Gradient Boosted Decision Trees (GBDT): Functional Gradient Descent, Residuals &amp; Shrinkage">🎬YT</a><a href="https://scikit-learn.org/stable/modules/ensemble.html#gradient-boosted-trees" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.3.4" data-name="xgboost lightgbm internals second order taylor splits histogram binning goss efb">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Data Leakage Prevention: Preprocessing Inside Cross-Validation Pipelines</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Feature leakage, target leakage, fit/transform pipeline boundaries, and building scikit-learn Pipeline and ColumnTransformer objects.</div>
+<div class="cname">XGBoost &amp; LightGBM Internals: Second-Order Taylor Splits, Histogram Binning, GOSS &amp; EFB</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">XGBoost regularized Newton-Raphson second-order gain formula and sparsity-aware default directions vs LightGBM leaf-wise growth, histogram binning, Gradient-Based One-Side Sampling (GOSS), and Exclusive Feature Bundling.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Data Leakage Prevention: Preprocessing Inside Cross-Validation Pipelines" href="https://www.youtube.com/watch?v=URdnFlZnqnk" rel="noopener" target="_blank" title="Watch walkthrough: Data Leakage Prevention: Preprocessing Inside Cross-Validation Pipelines">🎬YT</a><a href="https://en.wikipedia.org/wiki/Data" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=L1BkQNs5d0s" data-vtitle="XGBoost &amp; LightGBM Internals: Second-Order Taylor Splits, Histogram Binning, GOSS &amp; EFB" data-vchannel="AI in 60 Seconds" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: XGBoost &amp; LightGBM Internals: Second-Order Taylor Splits, Histogram Binning, GOSS &amp; EFB">🎬YT</a><a href="https://xgboost.readthedocs.io/en/stable/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.3.5" data-name="catboost tabular deep learning ordered target statistics oblivious trees tabnet ft transformer">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">CatBoost &amp; Tabular Deep Learning: Ordered Target Statistics, Oblivious Trees &amp; TabNet/FT-Transformer</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Preventing prediction shift with CatBoost ordered boosting and online target encoding, symmetric oblivious decision trees for ultra-fast CPU/GPU inference, and neural tabular baselines (FT-Transformer, TabNet).</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=KXOTSkPL2X4" data-vtitle="CatBoost &amp; Tabular Deep Learning: Ordered Target Statistics, Oblivious Trees &amp; TabNet/FT-Transformer" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: CatBoost &amp; Tabular Deep Learning: Ordered Target Statistics, Oblivious Trees &amp; TabNet/FT-Transformer">🎬YT</a><a href="https://catboost.ai/en/docs/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
-</div><div class="subsection">
-<h3>1.4 Model Evaluation & Diagnostics</h3>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">2.4</span>
+<h3>Unsupervised Learning, Clustering &amp; Dimensionality Reduction</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Centroid and density-based clustering (K-Means++, DBSCAN, HDBSCAN), probabilistic GMM/EM &amp; hierarchical linkage, linear PCA/SVD, non-linear t-SNE/UMAP manifolds, and Isolation Forest/LOF anomaly detection.</div>
 <ol class="concepts">
-<li data-cid="ml-classification-metrics" data-name="classification metrics: precision, recall, f1-score, roc-auc & pr-auc">
+<li data-cid="2.4.1" data-name="centroid density clustering k means lloyd s algorithm dbscan hdbscan">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Classification Metrics: Precision, Recall, F1-Score, ROC-AUC & PR-AUC</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Confusion matrix, false positives vs false negatives trade-off, precision-recall curve for imbalanced data, and probability thresholds.</div>
+<div class="cname">Centroid &amp; Density Clustering: K-Means++, Lloyd&#x27;s Algorithm, DBSCAN &amp; HDBSCAN</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Smart K-Means++ initialization, inertia elbow &amp; Silhouette validation, discovering arbitrary non-convex shapes and noise with DBSCAN (eps, min_samples), and varying-density hierarchical HDBSCAN.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Classification Metrics: Precision, Recall, F1-Score, ROC-AUC & PR-AUC" href="https://www.youtube.com/watch?v=4jRBRDbJemM" rel="noopener" target="_blank" title="Watch walkthrough: Classification Metrics: Precision, Recall, F1-Score, ROC-AUC & PR-AUC">🎬YT</a><a href="https://en.wikipedia.org/wiki/Classification" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ml-regression-metrics" data-name="regression metrics: mean squared error (mse), rmse, mae & r-squared">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=RDZUdRSDOok" data-vtitle="Centroid &amp; Density Clustering: K-Means++, Lloyd&#x27;s Algorithm, DBSCAN &amp; HDBSCAN" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Centroid &amp; Density Clustering: K-Means++, Lloyd&#x27;s Algorithm, DBSCAN &amp; HDBSCAN">🎬YT</a><a href="https://scikit-learn.org/stable/modules/clustering.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.4.2" data-name="probabilistic hierarchical clustering gaussian mixture models gmm em algorithm agglomerative trees">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Regression Metrics: Mean Squared Error (MSE), RMSE, MAE & R-Squared</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Penalizing large errors with MSE, interpretability of MAE, residual plots, and explained variance in target distributions.</div>
+<div class="cname">Probabilistic &amp; Hierarchical Clustering: Gaussian Mixture Models (GMM), EM Algorithm &amp; Agglomerative Trees</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Soft cluster assignment via multivariate Gaussians, Expectation-Maximization (E-step responsibilities, M-step covariance updates), BIC/AIC component selection, and Ward/complete/average dendrogram linkage.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Regression Metrics: Mean Squared Error (MSE), RMSE, MAE & R-Squared" href="https://www.youtube.com/watch?v=2AQKmw14mHM" rel="noopener" target="_blank" title="Watch walkthrough: Regression Metrics: Mean Squared Error (MSE), RMSE, MAE & R-Squared">🎬YT</a><a href="https://en.wikipedia.org/wiki/Regression" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ml-bias-variance" data-name="the bias-variance tradeoff: underfitting vs overfitting diagnostics">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=7xHsRkOdVwo" data-vtitle="Probabilistic &amp; Hierarchical Clustering: Gaussian Mixture Models (GMM), EM Algorithm &amp; Agglomerative Trees" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Probabilistic &amp; Hierarchical Clustering: Gaussian Mixture Models (GMM), EM Algorithm &amp; Agglomerative Trees">🎬YT</a><a href="https://scikit-learn.org/stable/modules/mixture.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.4.3" data-name="linear dimensionality reduction principal component analysis pca svd whitening">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">The Bias-Variance Tradeoff: Underfitting vs Overfitting Diagnostics</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Decomposing expected prediction error, learning curves, model capacity, validation loss divergence, and regularization remedies.</div>
+<div class="cname">Linear Dimensionality Reduction: Principal Component Analysis (PCA), SVD &amp; Whitening</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Maximizing projected variance via covariance eigenvectors, SVD numerical stability, explained variance ratio scree plots, incremental/randomized PCA for large matrices, and ZCA/PCA whitening.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="The Bias-Variance Tradeoff: Underfitting vs Overfitting Diagnostics" href="https://www.youtube.com/watch?v=EuBBz3bI-aA" rel="noopener" target="_blank" title="Watch walkthrough: The Bias-Variance Tradeoff: Underfitting vs Overfitting Diagnostics">🎬YT</a><a href="https://en.wikipedia.org/wiki/The" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ml-regularization" data-name="regularization techniques: l1 (lasso), l2 (ridge), dropout & early stopping">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=FgakZw6K1QQ" data-vtitle="Linear Dimensionality Reduction: Principal Component Analysis (PCA), SVD &amp; Whitening" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Linear Dimensionality Reduction: Principal Component Analysis (PCA), SVD &amp; Whitening">🎬YT</a><a href="https://scikit-learn.org/stable/modules/decomposition.html#pca" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.4.4" data-name="non linear manifold learning t sne umap topological graphs autoencoder bottlenecks">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Regularization Techniques: L1 (Lasso), L2 (Ridge), Dropout & Early Stopping</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">L1 parameter sparsity, L2 weight decay penalty, randomly dropping neurons during training, and stopping criteria on validation plateaus.</div>
+<div class="cname">Non-Linear Manifold Learning: t-SNE, UMAP Topological Graphs &amp; Autoencoder Bottlenecks</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Preserving local neighborhoods via Student-t KL divergence in t-SNE (perplexity traps), Riemannian fuzzy simplicial sets in UMAP preserving global topology faster, and learned latent embeddings via autoencoders.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Regularization Techniques: L1 (Lasso), L2 (Ridge), Dropout & Early Stopping" href="https://www.youtube.com/watch?v=Q81RR3yKn30" rel="noopener" target="_blank" title="Watch walkthrough: Regularization Techniques: L1 (Lasso), L2 (Ridge), Dropout & Early Stopping">🎬YT</a><a href="https://en.wikipedia.org/wiki/Regularization" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=eN0wFzBA4Sc" data-vtitle="Non-Linear Manifold Learning: t-SNE, UMAP Topological Graphs &amp; Autoencoder Bottlenecks" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Non-Linear Manifold Learning: t-SNE, UMAP Topological Graphs &amp; Autoencoder Bottlenecks">🎬YT</a><a href="https://scikit-learn.org/stable/modules/manifold.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.4.5" data-name="anomaly outlier detection isolation forests local outlier factor lof one class svm">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Anomaly &amp; Outlier Detection: Isolation Forests, Local Outlier Factor (LOF) &amp; One-Class SVM</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Isolating anomalies with shorter average random tree path lengths in Isolation Forests, density-ratio Local Outlier Factor (LOF) for local clusters, and One-Class SVM boundary estimation.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Y1x51i1936M" data-vtitle="Anomaly &amp; Outlier Detection: Isolation Forests, Local Outlier Factor (LOF) &amp; One-Class SVM" data-vchannel="Elder Research, a MANTECH company" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Anomaly &amp; Outlier Detection: Isolation Forests, Local Outlier Factor (LOF) &amp; One-Class SVM">🎬YT</a><a href="https://scikit-learn.org/stable/modules/outlier_detection.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
-</div><div class="subsection">
-<h3>1.5 MLOps: Tracking, Pipelines & Feature Stores</h3>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">2.5</span>
+<h3>Feature Engineering, Preprocessing, Imbalance &amp; Validation</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Numerical scaling &amp; high-cardinality categorical encoding, missing-data imputation strategies, class imbalance resampling &amp; thresholding, leakage-proof cross-validation topologies, and scikit-learn Pipeline engineering.</div>
 <ol class="concepts">
-<li data-cid="ml-experiment-tracking" data-name="experiment tracking & model registry with mlflow / weights & biases">
+<li data-cid="2.5.1" data-name="encoding scaling pipelines target woe encoding splines quantile robust scalers">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Experiment Tracking & Model Registry with MLflow / Weights & Biases</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Logging hyperparameters, loss curves, artifacts, model versioning, transition stages (Staging, Production), and lineage audits.</div>
+<div class="cname">Encoding &amp; Scaling Pipelines: Target/WOE Encoding, Splines, Quantile &amp; Robust Scalers</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Handling high-cardinality categoricals with smoothed Out-of-Fold Target Encoding and Weight of Evidence (WOE), non-linear B-spline/cyclical sin-cos transforms, and outlier-resistant Quantile/Robust scalers.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Experiment Tracking & Model Registry with MLflow / Weights & Biases" href="https://www.youtube.com/watch?v=6rVf8tL4lH4" rel="noopener" target="_blank" title="Watch walkthrough: Experiment Tracking & Model Registry with MLflow / Weights & Biases">🎬YT</a><a href="https://en.wikipedia.org/wiki/Experiment" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ml-pipeline-orchestration" data-name="automated ml pipelines: kubeflow, metaflow & ci/cd for ml">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=589nCGeWG1w" data-vtitle="Encoding &amp; Scaling Pipelines: Target/WOE Encoding, Splines, Quantile &amp; Robust Scalers" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Encoding &amp; Scaling Pipelines: Target/WOE Encoding, Splines, Quantile &amp; Robust Scalers">🎬YT</a><a href="https://scikit-learn.org/stable/modules/preprocessing.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.5.2" data-name="missingness mechanisms mcar mar mnar iterative imputation mice scikit learn columntransformer">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Automated ML Pipelines: Kubeflow, Metaflow & CI/CD for ML</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Reproducible DAG workflows, containerized training steps, artifact caching, and continuous training (CT) triggers upon data updates.</div>
+<div class="cname">Missingness Mechanisms (MCAR/MAR/MNAR), Iterative Imputation (MICE) &amp; Scikit-Learn ColumnTransformer</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Diagnosing MCAR vs MAR vs MNAR missingness, missingness indicator flags, Multivariate Imputation by Chained Equations (IterativeImputer), KNNImputer, and heterogeneous ColumnTransformer DAGs.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Automated ML Pipelines: Kubeflow, Metaflow & CI/CD for ML" href="https://www.youtube.com/watch?v=qTfZzYcR7pM" rel="noopener" target="_blank" title="Watch walkthrough: Automated ML Pipelines: Kubeflow, Metaflow & CI/CD for ML">🎬YT</a><a href="https://en.wikipedia.org/wiki/Automated" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ml-feature-stores" data-name="centralized feature stores: feast & feature pipelines">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=hmwjK0rlA7E" data-vtitle="Missingness Mechanisms (MCAR/MAR/MNAR), Iterative Imputation (MICE) &amp; Scikit-Learn ColumnTransformer" data-vchannel="CodeNode Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Missingness Mechanisms (MCAR/MAR/MNAR), Iterative Imputation (MICE) &amp; Scikit-Learn ColumnTransformer">🎬YT</a><a href="https://scikit-learn.org/stable/modules/impute.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.5.3" data-name="class imbalance engineering stratified splits class weights smote adasyn threshold moving">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Centralized Feature Stores: Feast & Feature Pipelines</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Decoupling feature engineering from model consumption, point-in-time correct joins to prevent data leakage, and low-latency online serving.</div>
+<div class="cname">Class Imbalance Engineering: Stratified Splits, Class Weights, SMOTE/ADASYN &amp; Threshold Moving</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why accuracy misleads on 1% positive classes, cost-sensitive sample_weight / scale_pos_weight, synthetic minority oversampling (SMOTE) inside CV folds only, and post-training decision threshold optimization.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Centralized Feature Stores: Feast & Feature Pipelines" href="https://www.youtube.com/watch?v=zGgZp9c2VzA" rel="noopener" target="_blank" title="Watch walkthrough: Centralized Feature Stores: Feast & Feature Pipelines">🎬YT</a><a href="https://en.wikipedia.org/wiki/Centralized" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ml-model-versioning" data-name="model versioning, artifact lineage & reproducibility">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=yPI5kKtI5_Q" data-vtitle="Class Imbalance Engineering: Stratified Splits, Class Weights, SMOTE/ADASYN &amp; Threshold Moving" data-vchannel="Engineering Insider" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Class Imbalance Engineering: Stratified Splits, Class Weights, SMOTE/ADASYN &amp; Threshold Moving">🎬YT</a><a href="https://imbalanced-learn.org/stable/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.5.4" data-name="cross validation topologies stratified k fold groupkfold nested cv timeseriessplit">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Model Versioning, Artifact Lineage & Reproducibility</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Semantic versioning for model weights, data-code-model linkage via DVC, hardware environment freezing, and deterministic seeds.</div>
+<div class="cname">Cross-Validation Topologies: Stratified K-Fold, GroupKFold, Nested CV &amp; TimeSeriesSplit</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Preventing user/entity overlap with GroupKFold, eliminating HPO selection optimism via Nested Cross-Validation, and preserving temporal causality with expanding/sliding TimeSeriesSplit walk-forward folds.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Model Versioning, Artifact Lineage & Reproducibility" href="https://www.youtube.com/watch?v=kYJv8P2zHk8" rel="noopener" target="_blank" title="Watch walkthrough: Model Versioning, Artifact Lineage & Reproducibility">🎬YT</a><a href="https://en.wikipedia.org/wiki/Model" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=fSytzGwwBVw" data-vtitle="Cross-Validation Topologies: Stratified K-Fold, GroupKFold, Nested CV &amp; TimeSeriesSplit" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cross-Validation Topologies: Stratified K-Fold, GroupKFold, Nested CV &amp; TimeSeriesSplit">🎬YT</a><a href="https://scikit-learn.org/stable/modules/cross_validation.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.5.5" data-name="data leakage prevention target leakage temporal leakage fit transform pipeline boundaries">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Data Leakage Prevention: Target Leakage, Temporal Leakage &amp; Fit/Transform Pipeline Boundaries</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Identifying post-outcome proxy features and future-looking aggregations, strict fit_transform(train) vs transform(val/test) encapsulation inside sklearn.pipeline.Pipeline, and training-serving skew elimination.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Lg49whvL3S8" data-vtitle="Data Leakage Prevention: Target Leakage, Temporal Leakage &amp; Fit/Transform Pipeline Boundaries" data-vchannel="Victor Geislinger" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Data Leakage Prevention: Target Leakage, Temporal Leakage &amp; Fit/Transform Pipeline Boundaries">🎬YT</a><a href="https://scikit-learn.org/stable/common_pitfalls.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
-</div><div class="subsection">
-<h3>1.6 Production Serving & Low-Latency Inference</h3>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">2.6</span>
+<h3>Deep Learning Core, PyTorch Internals &amp; Training Dynamics</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">PyTorch strided tensor storage &amp; Autograd graphs, activation/normalization layers (GELU/SwiGLU/LayerNorm/RMSNorm), initialization &amp; residual stability, AMP/torch.compile acceleration, and self-supervised transfer learning.</div>
 <ol class="concepts">
-<li data-cid="ml-serving-architectures" data-name="model serving architectures: fastapi, triton inference server & torchserve">
+<li data-cid="2.6.1" data-name="pytorch architecture strided tensors autograd computation graphs nn module custom hooks">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Model Serving Architectures: FastAPI, Triton Inference Server & TorchServe</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Synchronous REST endpoints vs asynchronous gRPC streaming, dynamic request batching, concurrent model execution, and GPU saturation.</div>
+<div class="cname">PyTorch Architecture: Strided Tensors, Autograd Computation Graphs, nn.Module &amp; Custom Hooks</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Contiguous memory storage vs strided zero-copy views, dynamic define-by-run Autograd DAGs, gradient accumulation pitfalls (zero_grad), custom torch.autograd.Function, and forward/backward hooks.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Model Serving Architectures: FastAPI, Triton Inference Server & TorchServe" href="https://www.youtube.com/watch?v=0LzvhbA-F5s" rel="noopener" target="_blank" title="Watch walkthrough: Model Serving Architectures: FastAPI, Triton Inference Server & TorchServe">🎬YT</a><a href="https://en.wikipedia.org/wiki/Model" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ml-optimized-runtimes" data-name="inference optimization: onnx runtime, tensorrt & vllm engines">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=6FTiIRy64oc" data-vtitle="PyTorch Architecture: Strided Tensors, Autograd Computation Graphs, nn.Module &amp; Custom Hooks" data-vchannel="AI Hints" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: PyTorch Architecture: Strided Tensors, Autograd Computation Graphs, nn.Module &amp; Custom Hooks">🎬YT</a><a href="https://pytorch.org/tutorials/beginner/basics/buildmodel_tutorial.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.6.2" data-name="activation normalization layers relu gelu swiglu batchnorm vs layernorm rmsnorm">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Inference Optimization: ONNX Runtime, TensorRT & vLLM Engines</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Graph optimization, operator fusion, FP16/INT8 post-training quantization, PagedAttention continuous batching, and CUDA execution engines.</div>
+<div class="cname">Activation &amp; Normalization Layers: ReLU, GELU, SwiGLU, BatchNorm vs LayerNorm &amp; RMSNorm</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Dying ReLU vs smooth GELU and gated SwiGLU units; batch-dependent running stats in BatchNorm vs batch-independent LayerNorm and zero-mean-free RMSNorm favored in modern Transformers.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="NVIDIA" data-vdur="20:00" data-vtitle="Inference Optimization: ONNX Runtime, TensorRT & vLLM Engines" href="https://www.youtube.com/watch?v=7uK3ddA9KFA" rel="noopener" target="_blank" title="Watch walkthrough: Inference Optimization: ONNX Runtime, TensorRT & vLLM Engines">🎬YT</a><a href="https://en.wikipedia.org/wiki/Inference" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ml-monitoring-drift" data-name="production monitoring: data drift (ks-test), concept drift & evidentially">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=dXB-KQYkzNU" data-vtitle="Activation &amp; Normalization Layers: ReLU, GELU, SwiGLU, BatchNorm vs LayerNorm &amp; RMSNorm" data-vchannel="deeplizard" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Activation &amp; Normalization Layers: ReLU, GELU, SwiGLU, BatchNorm vs LayerNorm &amp; RMSNorm">🎬YT</a><a href="https://pytorch.org/docs/stable/nn.html#normalization-layers" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.6.3" data-name="stability initialization xavier kaiming init residual skip connections dropout gradient clipping">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Production Monitoring: Data Drift (KS-Test), Concept Drift & Evidentially</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Statistical drift detection, Kolmogorov-Smirnov test, Population Stability Index (PSI), ground truth latency, and model degradation alerts.</div>
+<div class="cname">Stability &amp; Initialization: Xavier/Kaiming Init, Residual Skip Connections, Dropout &amp; Gradient Clipping</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Variance-preserving Xavier/Glorot and Kaiming He initializations, Pre-LN vs Post-LN residual highways, inverted Dropout, and global norm gradient clipping to prevent exploding gradients.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Production Monitoring: Data Drift (KS-Test), Concept Drift & Evidentially" href="https://www.youtube.com/watch?v=kYJv8P2zHk8" rel="noopener" target="_blank" title="Watch walkthrough: Production Monitoring: Data Drift (KS-Test), Concept Drift & Evidentially">🎬YT</a><a href="https://en.wikipedia.org/wiki/Production" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ml-deployment-strategies" data-name="deployment strategies: shadow deployments, canary releases & a/b testing">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=cbvJHUneXPg" data-vtitle="Stability &amp; Initialization: Xavier/Kaiming Init, Residual Skip Connections, Dropout &amp; Gradient Clipping" data-vchannel="Data Unfolded" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Stability &amp; Initialization: Xavier/Kaiming Init, Residual Skip Connections, Dropout &amp; Gradient Clipping">🎬YT</a><a href="https://pytorch.org/docs/stable/nn.init.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.6.4" data-name="data loading acceleration dataloader workers pin memory mixed precision amp fp16 bf16 torch compile">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Deployment Strategies: Shadow Deployments, Canary Releases & A/B Testing</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Routing production traffic copies to shadow models, incremental canary traffic shifting, statistical hypothesis validation, and auto-rollback.</div>
+<div class="cname">Data Loading &amp; Acceleration: DataLoader Workers, Pin Memory, Mixed Precision (AMP FP16/BF16) &amp; torch.compile</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating CPU I/O starvation with num_workers and pin_memory, automatic mixed precision (BF16 dynamic range vs FP16 GradScaler), and TorchDynamo + Triton kernel fusion via torch.compile.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Deployment Strategies: Shadow Deployments, Canary Releases & A/B Testing" href="https://www.youtube.com/watch?v=5rT8X2k-4kU" rel="noopener" target="_blank" title="Watch walkthrough: Deployment Strategies: Shadow Deployments, Canary Releases & A/B Testing">🎬YT</a><a href="https://en.wikipedia.org/wiki/Deployment" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=QUZ4KEDxhCM" data-vtitle="Data Loading &amp; Acceleration: DataLoader Workers, Pin Memory, Mixed Precision (AMP FP16/BF16) &amp; torch.compile" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Data Loading &amp; Acceleration: DataLoader Workers, Pin Memory, Mixed Precision (AMP FP16/BF16) &amp; torch.compile">🎬YT</a><a href="https://pytorch.org/docs/stable/amp.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.6.5" data-name="transfer learning self supervised pretraining linear probing contrastive learning simclr clip mae">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Transfer Learning &amp; Self-Supervised Pretraining: Linear Probing, Contrastive Learning (SimCLR/CLIP) &amp; MAE</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Differential learning rates for backbone fine-tuning vs frozen linear probing, InfoNCE contrastive alignment (SimCLR, OpenAI CLIP), and Masked Autoencoders (MAE) reconstructing masked patches.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=UqJauYELn6c" data-vtitle="Transfer Learning &amp; Self-Supervised Pretraining: Linear Probing, Contrastive Learning (SimCLR/CLIP) &amp; MAE" data-vchannel="Deepia" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Transfer Learning &amp; Self-Supervised Pretraining: Linear Probing, Contrastive Learning (SimCLR/CLIP) &amp; MAE">🎬YT</a><a href="https://pytorch.org/tutorials/beginner/transfer_learning_tutorial.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">2.7</span>
+<h3>Modern Neural Architectures: Vision, Sequences, Transformers &amp; GNNs</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Spatial CNNs (ResNet/ConvNeXt), sequence gating (LSTM/GRU), Transformer Multi-Head Attention &amp; RoPE, Vision Transformers (ViT) &amp; Diffusion models, and Graph Neural Networks &amp; recommender architectures.</div>
+<ol class="concepts">
+<li data-cid="2.7.1" data-name="convolutional neural networks cnns receptive fields depthwise separable convs resnet convnext">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Convolutional Neural Networks (CNNs): Receptive Fields, Depthwise Separable Convs, ResNet &amp; ConvNeXt</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Translation equivariance, receptive field growth, parameter efficiency of MobileNet depthwise separable convolutions, ResNet bottleneck residual blocks, and modernized ConvNeXt macro designs.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=TlbO5iHLe5c" data-vtitle="Convolutional Neural Networks (CNNs): Receptive Fields, Depthwise Separable Convs, ResNet &amp; ConvNeXt" data-vchannel="Gaurav Goyal" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Convolutional Neural Networks (CNNs): Receptive Fields, Depthwise Separable Convs, ResNet &amp; ConvNeXt">🎬YT</a><a href="https://pytorch.org/vision/stable/models.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.7.2" data-name="sequence modeling rnn vanishing gradients lstm gru gating bidirectional sequence encoders">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Sequence Modeling: RNN Vanishing Gradients, LSTM/GRU Gating &amp; Bidirectional Sequence Encoders</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Backpropagation through time (BPTT) vanishing/exploding dynamics, constant error carousel cell states in LSTMs (forget/input/output gates), streamlined GRU reset/update gates, and BiLSTMs.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=AsNTP8Kwu80" data-vtitle="Sequence Modeling: RNN Vanishing Gradients, LSTM/GRU Gating &amp; Bidirectional Sequence Encoders" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Sequence Modeling: RNN Vanishing Gradients, LSTM/GRU Gating &amp; Bidirectional Sequence Encoders">🎬YT</a><a href="https://pytorch.org/docs/stable/generated/torch.nn.LSTM.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.7.3" data-name="transformer architecture scaled dot product attention multi head attention rope kv caching">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Transformer Architecture: Scaled Dot-Product Attention, Multi-Head Attention, RoPE &amp; KV Caching</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">O(N^2) query-key-value attention scaling, multi-head subspace projections, Grouped-Query Attention (GQA), Rotary Position Embeddings (RoPE), and autoregressive KV caching during decoding.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=-g2NVWh9Bso" data-vtitle="Transformer Architecture: Scaled Dot-Product Attention, Multi-Head Attention, RoPE &amp; KV Caching" data-vchannel="Vizuara" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Transformer Architecture: Scaled Dot-Product Attention, Multi-Head Attention, RoPE &amp; KV Caching">🎬YT</a><a href="https://pytorch.org/docs/stable/generated/torch.nn.MultiheadAttention.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.7.4" data-name="vision transformers vit diffusion models patch embeddings u net denoising latent diffusion">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Vision Transformers (ViT) &amp; Diffusion Models: Patch Embeddings, U-Net Denoising &amp; Latent Diffusion</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Splitting images into linear patch tokens for ViT/SigLIP, forward Markov noising and reverse score-matching denoising (DDPM/DDIM), and Latent Diffusion conditioned via cross-attention.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=vAmKB7iPkWw" data-vtitle="Vision Transformers (ViT) &amp; Diffusion Models: Patch Embeddings, U-Net Denoising &amp; Latent Diffusion" data-vchannel="Umar Jamil" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Vision Transformers (ViT) &amp; Diffusion Models: Patch Embeddings, U-Net Denoising &amp; Latent Diffusion">🎬YT</a><a href="https://huggingface.co/docs/diffusers/index" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.7.5" data-name="graph neural networks gnns recommenders message passing gcn gat two tower matrix factorization">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Graph Neural Networks (GNNs) &amp; Recommenders: Message Passing (GCN/GAT), Two-Tower &amp; Matrix Factorization</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Neighborhood aggregation in Graph Convolutional Networks (GCN) and Graph Attention Networks (GAT), over-smoothing traps, Two-Tower retrieval embeddings, and Deep &amp; Cross Networks (DCNv2) for ranking.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=JAB_plj2rbA" data-vtitle="Graph Neural Networks (GNNs) &amp; Recommenders: Message Passing (GCN/GAT), Two-Tower &amp; Matrix Factorization" data-vchannel="Stanford Online" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Graph Neural Networks (GNNs) &amp; Recommenders: Message Passing (GCN/GAT), Two-Tower &amp; Matrix Factorization">🎬YT</a><a href="https://pytorch-geometric.readthedocs.io/en/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">2.8</span>
+<h3>Model Evaluation, Calibration, Explainability &amp; Experimentation</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Imbalanced classification &amp; IR ranking metrics (PR-AUC, MCC, NDCG), probabilistic &amp; quantile losses, probability calibration (Platt/Isotonic/Temperature), SHAP/LIME explainability, and Bayesian/Hyperband HPO.</div>
+<ol class="concepts">
+<li data-cid="2.8.1" data-name="classification ranking metrics roc auc vs pr auc matthews correlation mcc ndcg mrr">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Classification &amp; Ranking Metrics: ROC-AUC vs PR-AUC, Matthews Correlation (MCC), NDCG &amp; MRR</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why ROC-AUC looks misleadingly high under severe class imbalance vs Precision-Recall AUC, balanced Matthews Correlation Coefficient (MCC), and ranked list metrics (NDCG@k, MAP, MRR).</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=EvilCkHf2rA" data-vtitle="Classification &amp; Ranking Metrics: ROC-AUC vs PR-AUC, Matthews Correlation (MCC), NDCG &amp; MRR" data-vchannel="MYTECHEDU - THE FUTURE OF AI" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Classification &amp; Ranking Metrics: ROC-AUC vs PR-AUC, Matthews Correlation (MCC), NDCG &amp; MRR">🎬YT</a><a href="https://scikit-learn.org/stable/modules/model_evaluation.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.8.2" data-name="regression probabilistic metrics rmse mae mape quantile pinball loss brier score">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Regression &amp; Probabilistic Metrics: RMSE, MAE, MAPE, Quantile Pinball Loss &amp; Brier Score</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Sensitivity of RMSE to outliers vs MAE robustness, MAPE zero-division traps (use sMAPE/WAPE), asymmetric Quantile Pinball Loss for prediction intervals, and Brier Score proper scoring rules.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=w1RySTwe6Dk" data-vtitle="Regression &amp; Probabilistic Metrics: RMSE, MAE, MAPE, Quantile Pinball Loss &amp; Brier Score" data-vchannel="AI_INFO" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Regression &amp; Probabilistic Metrics: RMSE, MAE, MAPE, Quantile Pinball Loss &amp; Brier Score">🎬YT</a><a href="https://scikit-learn.org/stable/modules/model_evaluation.html#regression-metrics" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.8.3" data-name="probability calibration reliability diagrams platt scaling isotonic regression temperature scaling">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Probability Calibration: Reliability Diagrams, Platt Scaling, Isotonic Regression &amp; Temperature Scaling</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Diagnosing overconfident neural/tree logits via Expected Calibration Error (ECE) and reliability curves; post-hoc sigmoid Platt scaling, non-parametric Isotonic regression, and single-parameter Temperature Scaling.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=AunotauS5yI" data-vtitle="Probability Calibration: Reliability Diagrams, Platt Scaling, Isotonic Regression &amp; Temperature Scaling" data-vchannel="ritvikmath" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Probability Calibration: Reliability Diagrams, Platt Scaling, Isotonic Regression &amp; Temperature Scaling">🎬YT</a><a href="https://scikit-learn.org/stable/modules/calibration.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.8.4" data-name="model explainability xai shapley values shap lime permutation importance partial dependence">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Model Explainability (XAI): Shapley Values (SHAP), LIME, Permutation Importance &amp; Partial Dependence</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Game-theoretic local/global attributions via TreeSHAP and KernelSHAP, local surrogate LIME explanations, permutation importance pitfalls under correlated features, and ICE/Partial Dependence Plots.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=5kqWt7BaVko" data-vtitle="Model Explainability (XAI): Shapley Values (SHAP), LIME, Permutation Importance &amp; Partial Dependence" data-vchannel="Data Science Foundry" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Model Explainability (XAI): Shapley Values (SHAP), LIME, Permutation Importance &amp; Partial Dependence">🎬YT</a><a href="https://shap.readthedocs.io/en/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.8.5" data-name="hyperparameter optimization bayesian search optuna tpe hyperband successive halving population based training">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Hyperparameter Optimization: Bayesian Search (Optuna TPE), Hyperband, Successive Halving &amp; Population-Based Training</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why grid search fails in high dimensions: Tree-structured Parzen Estimators (TPE) in Optuna, multi-fidelity early trial pruning with ASHA/Hyperband, and dynamic Population-Based Training (PBT).</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=l2HTAR2HqDk" data-vtitle="Hyperparameter Optimization: Bayesian Search (Optuna TPE), Hyperband, Successive Halving &amp; Population-Based Training" data-vchannel="AI Star Pick" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Hyperparameter Optimization: Bayesian Search (Optuna TPE), Hyperband, Successive Halving &amp; Population-Based Training">🎬YT</a><a href="https://optuna.readthedocs.io/en/stable/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">2.9</span>
+<h3>Distributed Training, GPU Systems &amp; Hardware Scaling</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">GPU Tensor Cores &amp; IO-aware FlashAttention, multi-GPU Ring-AllReduce DDP, sharded FSDP &amp; DeepSpeed ZeRO memory optimization, Ray Train/Tune orchestration, and PyTorch Profiler / Nsight diagnostics.</div>
+<ol class="concepts">
+<li data-cid="2.9.1" data-name="gpu architecture for ml tensor cores hbm memory bandwidth arithmetic intensity flashattention">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">GPU Architecture for ML: Tensor Cores, HBM Memory Bandwidth, Arithmetic Intensity &amp; FlashAttention</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Compute-bound vs memory-bandwidth-bound ops (Roofline model), SRAM vs HBM transfers, operator fusion, and IO-aware tiled FlashAttention avoiding O(N^2) HBM materialization.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Q1Y-vkXqCKM" data-vtitle="GPU Architecture for ML: Tensor Cores, HBM Memory Bandwidth, Arithmetic Intensity &amp; FlashAttention" data-vchannel="Parallel Routines" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: GPU Architecture for ML: Tensor Cores, HBM Memory Bandwidth, Arithmetic Intensity &amp; FlashAttention">🎬YT</a><a href="https://pytorch.org/docs/stable/generated/torch.nn.functional.scaled_dot_product_attention.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.9.2" data-name="data parallelism pytorch distributeddataparallel ddp ring allreduce gradient accumulation">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Data Parallelism: PyTorch DistributedDataParallel (DDP), Ring-AllReduce &amp; Gradient Accumulation</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Bandwidth-optimal Ring-AllReduce gradient synchronization overlapped with backward pass buckets, DistributedSampler epoch shuffling, SyncBatchNorm, and micro-batch gradient accumulation.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=-LAtx9Q6DA8" data-vtitle="Data Parallelism: PyTorch DistributedDataParallel (DDP), Ring-AllReduce &amp; Gradient Accumulation" data-vchannel="PyTorch Foundation" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Data Parallelism: PyTorch DistributedDataParallel (DDP), Ring-AllReduce &amp; Gradient Accumulation">🎬YT</a><a href="https://pytorch.org/tutorials/intermediate/ddp_tutorial.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.9.3" data-name="sharded model parallelism pytorch fsdp deepspeed zero stages 1 3 tensor pipeline parallelism">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Sharded &amp; Model Parallelism: PyTorch FSDP, DeepSpeed ZeRO (Stages 1-3), Tensor &amp; Pipeline Parallelism</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating redundant optimizer/gradient/parameter copies via ZeRO-1/2/3 and PyTorch FSDP AllGather/ReduceScatter, intra-node NVLink Tensor Parallelism (Megatron), and 1F1B Pipeline Parallelism.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=4pIpM0QvEtg" data-vtitle="Sharded &amp; Model Parallelism: PyTorch FSDP, DeepSpeed ZeRO (Stages 1-3), Tensor &amp; Pipeline Parallelism" data-vchannel="SH AI Academy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Sharded &amp; Model Parallelism: PyTorch FSDP, DeepSpeed ZeRO (Stages 1-3), Tensor &amp; Pipeline Parallelism">🎬YT</a><a href="https://pytorch.org/docs/stable/fsdp.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.9.4" data-name="distributed computing frameworks ray train tune horovod elastic fault tolerant checkpointing">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Distributed Computing Frameworks: Ray Train/Tune, Horovod &amp; Elastic Fault-Tolerant Checkpointing</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Scaling heterogeneous CPU preprocessing + multi-node GPU workers with Ray Train/Data, torchrun elastic node restarts on spot preemptions, and asynchronous distributed checkpointing.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=FhXfEXUUQp0" data-vtitle="Distributed Computing Frameworks: Ray Train/Tune, Horovod &amp; Elastic Fault-Tolerant Checkpointing" data-vchannel="The Data and AI Guy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Distributed Computing Frameworks: Ray Train/Tune, Horovod &amp; Elastic Fault-Tolerant Checkpointing">🎬YT</a><a href="https://docs.ray.io/en/latest/train/train.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.9.5" data-name="profiling bottleneck diagnostics pytorch profiler nvidia nsight systems memory snapshot analysis">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Profiling &amp; Bottleneck Diagnostics: PyTorch Profiler, NVIDIA Nsight Systems &amp; Memory Snapshot Analysis</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Capturing CPU/CUDA kernel traces with torch.profiler and TensorBoard/Perfetto, spotting GPU idle gaps, host-to-device sync stalls, and diagnosing OOM fragmentation via PyTorch CUDA memory snapshots.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=rCC7H1KXkYU" data-vtitle="Profiling &amp; Bottleneck Diagnostics: PyTorch Profiler, NVIDIA Nsight Systems &amp; Memory Snapshot Analysis" data-vchannel="Glass Box Computing" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Profiling &amp; Bottleneck Diagnostics: PyTorch Profiler, NVIDIA Nsight Systems &amp; Memory Snapshot Analysis">🎬YT</a><a href="https://pytorch.org/tutorials/recipes/recipes/profiler_recipe.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">2.10</span>
+<h3>MLOps: Experiment Tracking, Feature Stores &amp; Orchestration</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Experiment tracking &amp; Model Registries (MLflow/W&amp;B), data/artifact versioning (DVC/LakeFS), online/offline Feature Stores (Feast), Kubeflow/Metaflow DAGs, and CI/CD/CT automated validation gates.</div>
+<ol class="concepts">
+<li data-cid="2.10.1" data-name="experiment tracking model registry mlflow weights biases model lineage stage promotion">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Experiment Tracking &amp; Model Registry: MLflow, Weights &amp; Biases, Model Lineage &amp; Stage Promotion</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Logging params, metrics, conda/pip environments, and signatures; central Model Registry governance with aliases (@champion/@challenger), approval workflows, and full training-to-deploy lineage.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ZfzcehNxWhg" data-vtitle="Experiment Tracking &amp; Model Registry: MLflow, Weights &amp; Biases, Model Lineage &amp; Stage Promotion" data-vchannel="AI Runtime" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Experiment Tracking &amp; Model Registry: MLflow, Weights &amp; Biases, Model Lineage &amp; Stage Promotion">🎬YT</a><a href="https://mlflow.org/docs/latest/index.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.10.2" data-name="data artifact versioning dvc lakefs content addressable storage deterministic reproducibility">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Data &amp; Artifact Versioning: DVC, LakeFS Content-Addressable Storage &amp; Deterministic Reproducibility</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Git-coupled pointer files for large datasets/weights in DVC over S3/GCS, zero-copy Git-like data branching with LakeFS, and deterministic seed/CUDA cuDNN reproducibility.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=yJz2-LqO9qo" data-vtitle="Data &amp; Artifact Versioning: DVC, LakeFS Content-Addressable Storage &amp; Deterministic Reproducibility" data-vchannel="PyData" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Data &amp; Artifact Versioning: DVC, LakeFS Content-Addressable Storage &amp; Deterministic Reproducibility">🎬YT</a><a href="https://dvc.org/doc" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.10.3" data-name="feature stores architecture feast tecton online vs offline parity point in time correct joins">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Feature Stores Architecture: Feast, Tecton, Online vs Offline Parity &amp; Point-in-Time Correct Joins</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Dual-store architecture synchronizing Parquet/Snowflake/BigQuery offline training stores with Redis/DynamoDB online inference stores, eliminating training-serving skew via point-in-time ASOF joins.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=56JLIRXqFNk" data-vtitle="Feature Stores Architecture: Feast, Tecton, Online vs Offline Parity &amp; Point-in-Time Correct Joins" data-vchannel="olivenodes" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Feature Stores Architecture: Feast, Tecton, Online vs Offline Parity &amp; Point-in-Time Correct Joins">🎬YT</a><a href="https://docs.feast.dev/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.10.4" data-name="ml pipeline orchestration kubeflow pipelines zenml metaflow continuous training ct triggers">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">ML Pipeline Orchestration: Kubeflow Pipelines, ZenML, Metaflow &amp; Continuous Training (CT) Triggers</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Containerized reproducible DAG steps, artifact caching, conditional retrain triggers on data volume or drift thresholds, and Kubernetes-native GPU resource scheduling.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=5iOQcGfcZe4" data-vtitle="ML Pipeline Orchestration: Kubeflow Pipelines, ZenML, Metaflow &amp; Continuous Training (CT) Triggers" data-vchannel="Abhishek.Veeramalla" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: ML Pipeline Orchestration: Kubeflow Pipelines, ZenML, Metaflow &amp; Continuous Training (CT) Triggers">🎬YT</a><a href="https://www.kubeflow.org/docs/components/pipelines/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.10.5" data-name="ci cd ct for ml automated data validation great expectations shadow eval gates model cards">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">CI/CD/CT for ML: Automated Data Validation (Great Expectations), Shadow Eval Gates &amp; Model Cards</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Testing code, data schemas (Great Expectations/Pandera), and model quality in CI/CD; slicing evaluation across critical cohorts, automated champion/challenger promotion gates, and Model Cards.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=L_FCkW6jhHc" data-vtitle="CI/CD/CT for ML: Automated Data Validation (Great Expectations), Shadow Eval Gates &amp; Model Cards" data-vchannel="SVAN" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: CI/CD/CT for ML: Automated Data Validation (Great Expectations), Shadow Eval Gates &amp; Model Cards">🎬YT</a><a href="https://docs.greatexpectations.io/docs/home/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">2.11</span>
+<h3>Production Inference, Optimization, Monitoring &amp; Responsible AI</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">High-concurrency serving (Triton/FastAPI/Ray Serve), quantization &amp; distillation (INT8/FP8/AWQ), ONNX Runtime/TensorRT/vLLM engines, statistical drift observability, and shadow/bandit rollouts &amp; fairness.</div>
+<ol class="concepts">
+<li data-cid="2.11.1" data-name="serving topologies fastapi async batching triton inference server torchserve ray serve">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Serving Topologies: FastAPI Async Batching, Triton Inference Server, TorchServe &amp; Ray Serve</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Choosing batch offline scoring vs real-time streaming vs synchronous microservices; NVIDIA Triton dynamic micro-batching, multi-model GPU sharing, and Ray Serve Pythonic composition pipelines.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=NQDtfSi5QF4" data-vtitle="Serving Topologies: FastAPI Async Batching, Triton Inference Server, TorchServe &amp; Ray Serve" data-vchannel="NVIDIA Developer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Serving Topologies: FastAPI Async Batching, Triton Inference Server, TorchServe &amp; Ray Serve">🎬YT</a><a href="https://docs.nvidia.com/deeplearning/triton-inference-server/user-guide/docs/index.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.11.2" data-name="model compression quantization post training quantization int8 fp8 awq qat pruning distillation">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Model Compression &amp; Quantization: Post-Training Quantization (INT8/FP8/AWQ), QAT, Pruning &amp; Distillation</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Static/dynamic INT8 &amp; FP8 calibration, activation-aware weight quantization (AWQ/GPTQ), Quantization-Aware Training (QAT) straight-through estimators, structured pruning, and student-teacher knowledge distillation.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=eHasQ1yzXEw" data-vtitle="Model Compression &amp; Quantization: Post-Training Quantization (INT8/FP8/AWQ), QAT, Pruning &amp; Distillation" data-vchannel="Mindframe Labs" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Model Compression &amp; Quantization: Post-Training Quantization (INT8/FP8/AWQ), QAT, Pruning &amp; Distillation">🎬YT</a><a href="https://pytorch.org/docs/stable/quantization.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.11.3" data-name="high throughput runtimes onnx runtime tensorrt graph fusion vllm pagedattention speculative decoding">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">High-Throughput Runtimes: ONNX Runtime, TensorRT Graph Fusion, vLLM PagedAttention &amp; Speculative Decoding</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Exporting framework-agnostic ONNX graphs, NVIDIA TensorRT layer/tensor fusion &amp; kernel auto-tuning, vLLM PagedAttention eliminating KV-cache fragmentation, and draft-model speculative decoding.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=McLdlg5Gc9s" data-vtitle="High-Throughput Runtimes: ONNX Runtime, TensorRT Graph Fusion, vLLM PagedAttention &amp; Speculative Decoding" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: High-Throughput Runtimes: ONNX Runtime, TensorRT Graph Fusion, vLLM PagedAttention &amp; Speculative Decoding">🎬YT</a><a href="https://onnxruntime.ai/docs/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.11.4" data-name="production ml monitoring data drift ks psi mmd concept drift delayed labels prediction logging">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Production ML Monitoring: Data Drift (KS/PSI/MMD), Concept Drift, Delayed Labels &amp; Prediction Logging</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Detecting covariate shift (Kolmogorov-Smirnov, PSI, Wasserstein, embedding MMD), concept drift P(y|X) degradation, proxy metrics when ground-truth labels lag by weeks, and Evidently AI dashboards.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=cgc3dSEAel0" data-vtitle="Production ML Monitoring: Data Drift (KS/PSI/MMD), Concept Drift, Delayed Labels &amp; Prediction Logging" data-vchannel="Krish Naik" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Production ML Monitoring: Data Drift (KS/PSI/MMD), Concept Drift, Delayed Labels &amp; Prediction Logging">🎬YT</a><a href="https://docs.evidentlyai.com/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="2.11.5" data-name="safe rollouts responsible ai shadow deployments multi armed bandits fairness metrics adversarial robustness">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Safe Rollouts &amp; Responsible AI: Shadow Deployments, Multi-Armed Bandits, Fairness Metrics &amp; Adversarial Robustness</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Dark-launching shadow traffic before cutover, Thompson Sampling contextual bandits, Demographic Parity vs Equalized Odds fairness audits, and adversarial evasion/poisoning defenses.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=arBmQisb2u4" data-vtitle="Safe Rollouts &amp; Responsible AI: Shadow Deployments, Multi-Armed Bandits, Fairness Metrics &amp; Adversarial Robustness" data-vchannel="USENIX" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Safe Rollouts &amp; Responsible AI: Shadow Deployments, Multi-Armed Bandits, Fairness Metrics &amp; Adversarial Robustness">🎬YT</a><a href="https://fairlearn.org/main/user_guide/index.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
 </div>
@@ -967,6 +1378,17 @@ window.SITE_SLUG = "ai_data";
     if (bar) bar.style.width = pct + '%';
     const txt = document.getElementById('overall-pct');
     if (txt) txt.textContent = done + ' / ' + total + ' (' + pct + '%)';
+    document.querySelectorAll('.section.domain-section').forEach(sec => {
+      const items = sec.querySelectorAll('li[data-cid]');
+      if (!items.length) return;
+      let sDone = 0;
+      items.forEach(li => { if (doneSet.has(li.getAttribute('data-cid'))) sDone++; });
+      const sPct = Math.round((sDone / items.length) * 100);
+      const pTxt = sec.querySelector('[data-pp-text]');
+      if (pTxt) pTxt.textContent = sDone + ' / ' + items.length;
+      const pFill = sec.querySelector('[data-pp-fill]');
+      if (pFill) pFill.style.width = sPct + '%';
+    });
   }
 
   document.querySelectorAll('li[data-cid]').forEach(li => {
@@ -1047,6 +1469,12 @@ window.SITE_SLUG = "ai_data";
       setTimeout(() => { pick.style.outline = ''; }, 2000);
     });
   }
+
+  const themeBtn = document.getElementById('theme-toggle');
+  if (themeBtn) themeBtn.addEventListener('click', () => {
+    const navBtn = document.querySelector('[data-hub-theme]');
+    if (navBtn) { navBtn.click(); return; }
+  });
 
   updateProgress();
 })();
