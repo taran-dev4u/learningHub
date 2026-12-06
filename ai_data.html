@@ -629,23 +629,23 @@ body {
 <body data-site="ai_data">
 <div class="wrap">
   <div class="hero">
-    <div class="edition">v4 · AI &amp; Data Hub · 4 Strategic Tracks · 29 Subsections · 127 Concepts</div>
+    <div class="edition">v4 · AI &amp; Data Hub · 4 Strategic Tracks · 35 Subsections · 162 Concepts</div>
     <h1>AI &amp; Data Hub (AI · ML · Data Science · Data Engineering)</h1>
     <p class="subtitle">Complete end-to-end curriculum spanning Generative AI &amp; LLM Engineering, Classical &amp; Deep Machine Learning, Applied Data Science &amp; Statistics, and Enterprise Data Engineering &amp; Lakehouse Architectures.</p>
   </div>
 
   <div class="stats">
     <div class="stat"><div class="n">4</div><div class="l">Tracks</div></div>
-    <div class="stat"><div class="n">29</div><div class="l">Subsections</div></div>
-    <div class="stat"><div class="n">127</div><div class="l">Concepts</div></div>
+    <div class="stat"><div class="n">35</div><div class="l">Subsections</div></div>
+    <div class="stat"><div class="n">162</div><div class="l">Concepts</div></div>
     <div class="stat"><div class="n">4</div><div class="l">Masterclasses</div></div>
-    <div class="stat"><div class="n">120+</div><div class="l">Resources</div></div>
+    <div class="stat"><div class="n">150+</div><div class="l">Resources</div></div>
   </div>
 
   <div class="overall-progress">
     <span class="lbl">Your Progress</span>
     <div class="bar-track"><div class="bar-fill" id="overall-bar"></div></div>
-    <span class="pct" id="overall-pct">0 / 127</span>
+    <span class="pct" id="overall-pct">0 / 162</span>
   </div>
 
   <div class="controls">
@@ -655,7 +655,7 @@ body {
       <button class="filter-btn" data-filter="status" data-val="undone">Not Done</button>
       <button class="filter-btn status-bookmarked" data-filter="status" data-val="bookmarked">★ Bookmarked</button>
       <span class="sep"></span>
-      <div class="search"><input id="search-input" placeholder="Search 127 AI, ML, Data Science &amp; Data Engineering concepts…" type="search"/></div>
+      <div class="search"><input id="search-input" placeholder="Search 162 AI, ML, Data Science &amp; Data Engineering concepts…" type="search"/></div>
       <button class="icon-btn" id="random-btn" title="Random concept">🎲</button>
       <button class="icon-btn" id="theme-toggle" title="Toggle theme">🌓</button>
       <button class="icon-btn" onclick="window.print()" title="Print">🖨️</button>
@@ -712,9 +712,11 @@ body {
 <h3 class="domain-card-title">Data Science & Applied Analytics</h3>
 </div>
 </div>
-<p class="domain-card-desc">Exploratory data analysis, statistical modeling, hypothesis testing, causal inference, A/B experiments & time series analysis.</p>
+<p class="domain-card-desc">EDA &amp; missingness, probability &amp; sampling, hypothesis testing &amp; FDR, OLS/GLM/panel models, Bayesian PyMC, A/B CUPED &amp; sequential testing, causal DAGs/DiD/IV, time series &amp; survival, CLV/OR &amp; Polars/SQL.</p>
 <div class="domain-card-chips">
-<span class="domain-card-chip highlight">Statistics, EDA, Hypothesis Testing, A/B & Time Series</span>
+<span class="domain-card-chip">11 Subsections</span>
+<span class="domain-card-chip">55 Concepts</span>
+<span class="domain-card-chip highlight">Bayesian, CUPED, Causal &amp; Time Series</span>
 </div>
 <div class="domain-card-actions">
 <button class="domain-btn-view" onclick="event.stopPropagation(); switchDomain('data-science')" type="button">Focus Track</button>
@@ -1675,7 +1677,7 @@ body {
 </section><section class="section domain-section" id="section-3" data-domain="data-science" style="--section-color:hsl(20, 80%, 50%)">
 <div class="domain-focus-bar">
 <div class="domain-focus-badge">📊 Track 3 of 4</div>
-<div class="domain-focus-title">Data Science & Applied Analytics</div>
+<div class="domain-focus-title">Data Science &amp; Applied Analytics</div>
 <div class="domain-focus-nav">
 <button class="domain-focus-btn" onclick="navigateDomain(-1)" title="Previous Track">← Prev Track</button>
 <button class="domain-focus-btn" onclick="switchDomain('all')" title="View All Tracks">View All (4)</button>
@@ -1683,194 +1685,642 @@ body {
 <a class="domain-focus-link" href="tech_data_science.html">Open Full Masterclass ↗</a>
 </div>
 </div>
-<h2>Data Science & Applied Analytics</h2>
-<div class="sec-desc">
-<p><strong>Core Focus:</strong> Exploratory data analysis, statistical modeling, hypothesis testing, causal inference, A/B experiments & time series analysis.</p>
-<p><strong>Track Key:</strong> Statistics, EDA, Hypothesis Testing, A/B & Time Series</p>
+<div id="data-science"></div>
+<div class="section-banner" style="background:linear-gradient(135deg, hsl(20, 82%, 44%), hsl(345, 74%, 38%))">
+<div class="num">3</div>
+<div class="info">
+<div class="label">Track 3 of 4</div>
+<h2>3. Data Science &amp; Applied Analytics</h2>
+<div class="meta">11 subsections · 55 concepts</div>
+</div>
+<div class="ppg">
+<div class="pct-text" data-pp-text="3">0 / 55</div>
+<div class="pp-track"><div class="pp-fill" data-pp-fill="3"></div></div>
+</div>
+</div>
+<div class="section-desc">
+<div class="tagline">End-to-end applied data science &amp; statistical rigor: exploratory distribution &amp; missingness diagnostics, probability &amp; Markov processes, sampling &amp; bootstrap estimation, parametric/non-parametric testing &amp; FDR control, OLS/GLM/panel econometrics, Bayesian MCMC/PyMC modeling, online A/B experimentation with CUPED &amp; sequential testing, causal inference (DAGs/DiD/RDD/IV), time series &amp; survival analysis, product CLV/OR optimization, and Polars/DuckDB/SQL visualization &amp; executive storytelling.</div>
+<div class="row"><b>Core Focus:</b> Welch vs Student t-test &amp; Benjamini-Hochberg FDR, Gauss-Markov robust SEs &amp; Zero-Inflated/Panel GLMs, PyMC NUTS diagnostics (R-hat/ESS), SRM/CUPED/mSPRT online experiments, Pearl DAG colliders &amp; DiD/Synthetic Control/IV, and STL/SARIMAX/Cox survival models.</div>
+<div class="row"><b>Decision Trade-offs:</b> Fixed-horizon vs always-valid sequential A/B tests, Multi-Armed Bandits regret vs causal inference precision, Frequentist confidence intervals vs Bayesian HDI credible intervals, and observational IPW/AIPW vs quasi-experimental RDD/DiD assumptions.</div>
+</div>
+<div class="resources-section">
+<div class="head" onclick="this.parentElement.classList.toggle('open')">
+<h4>📚 Learn this domain</h4>
+<div><span class="count">6 curated resources</span><span class="chevron">▶</span></div>
+</div>
+<div class="resources-body">
+<div class="res-grid">
+<a class="res-link" href="https://docs.scipy.org/doc/scipy/tutorial/stats.html" rel="noopener" target="_blank"><span class="res-icon">📐</span><span class="res-title">SciPy Statistical Functions Tutorial</span><span class="res-source">SciPy</span></a>
+<a class="res-link" href="https://www.statsmodels.org/stable/user-guide.html" rel="noopener" target="_blank"><span class="res-icon">📊</span><span class="res-title">Statsmodels Econometrics &amp; GLM Guide</span><span class="res-source">Statsmodels</span></a>
+<a class="res-link" href="https://www.pymc.io/projects/docs/en/stable/" rel="noopener" target="_blank"><span class="res-icon">🎲</span><span class="res-title">PyMC Probabilistic Programming Docs</span><span class="res-source">PyMC</span></a>
+<a class="res-link" href="https://docs.statsig.com/stats-engine/" rel="noopener" target="_blank"><span class="res-icon">🧪</span><span class="res-title">Statsig Experimentation Stats Engine</span><span class="res-source">Statsig</span></a>
+<a class="res-link" href="https://www.pywhy.org/dowhy/v0.11.1/" rel="noopener" target="_blank"><span class="res-icon">🔗</span><span class="res-title">DoWhy Causal Inference Documentation</span><span class="res-source">PyWhy</span></a>
+<a class="res-link" href="https://www.youtube.com/watch?v=ua-CiDNNj30" rel="noopener" target="_blank"><span class="res-icon">🎥</span><span class="res-title">Learn Data Science – Full Course</span><span class="res-source">freeCodeCamp.org</span></a>
+</div>
+</div>
 </div>
 <div class="subsection">
-<h3>3.1 Exploratory Data Analysis & Feature Insights</h3>
+<div class="subsection-head">
+<span class="subsection-tag">3.1</span>
+<h3>Exploratory Data Analysis (EDA), Feature Insights &amp; Data Quality</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Univariate distribution diagnostics (skewness, kurtosis, Q-Q plots, Box-Cox/Yeo-Johnson), parametric &amp; rank correlation metrics, missingness mechanisms (MCAR/MAR/MNAR), robust outlier detection, and high-dimensional PCA/t-SNE/UMAP projections.</div>
 <ol class="concepts">
-<li data-cid="ds-eda-distributions" data-name="distribution analysis: skewness, kurtosis & q-q normality plots">
+<li data-cid="3.1.1" data-name="univariate distributions skewness kurtosis heavy tails box cox yeo johnson q q plots">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Distribution Analysis: Skewness, Kurtosis & Q-Q Normality Plots</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Assessing univariate distributions, log and power transforms (Box-Cox), identifying heavy tails, and visual normality validation via Q-Q plots.</div>
+<div class="cname">Univariate Distributions: Skewness, Kurtosis, Heavy Tails, Box-Cox/Yeo-Johnson &amp; Q-Q Plots</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Quantifying distribution asymmetry and tail weight, variance-stabilizing power transforms (log, Box-Cox, Yeo-Johnson), ECDF curves, and visual normality checks via Quantile-Quantile plots.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Distribution Analysis: Skewness, Kurtosis & Q-Q Normality Plots" href="https://www.youtube.com/watch?v=smJBsZ4YQZg" rel="noopener" target="_blank" title="Watch walkthrough: Distribution Analysis: Skewness, Kurtosis & Q-Q Normality Plots">🎬YT</a><a href="https://en.wikipedia.org/wiki/Distribution" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ds-bivariate-correlation" data-name="correlation mechanics: pearson, spearman rank & kendall tau">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=okjYjClSjOg" data-vtitle="Univariate Distributions: Skewness, Kurtosis, Heavy Tails, Box-Cox/Yeo-Johnson &amp; Q-Q Plots" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Univariate Distributions: Skewness, Kurtosis, Heavy Tails, Box-Cox/Yeo-Johnson &amp; Q-Q Plots">🎬YT</a><a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.probplot.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.1.2" data-name="bivariate multivariate correlation pearson spearman rank kendall tau distance correlation">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Correlation Mechanics: Pearson, Spearman Rank & Kendall Tau</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Linear vs monotonic relationships, sensitivity to outliers, rank transformation, covariance matrices, and multicollinearity diagnostics (VIF).</div>
+<div class="cname">Bivariate &amp; Multivariate Correlation: Pearson, Spearman Rank, Kendall Tau &amp; Distance Correlation</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Linear covariance vs monotonic rank correlation, Kendall concordance for small/tied samples, detecting non-linear dependence via Distance Correlation &amp; Mutual Information, and spurious correlation traps.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Correlation Mechanics: Pearson, Spearman Rank & Kendall Tau" href="https://www.youtube.com/watch?v=xZ_z8KWkhXE" rel="noopener" target="_blank" title="Watch walkthrough: Correlation Mechanics: Pearson, Spearman Rank & Kendall Tau">🎬YT</a><a href="https://en.wikipedia.org/wiki/Correlation" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ds-multivariate-reduction" data-name="multivariate analysis: dimensionality reduction via pca & t-sne">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=xZ_z8KWkhXE" data-vtitle="Bivariate &amp; Multivariate Correlation: Pearson, Spearman Rank, Kendall Tau &amp; Distance Correlation" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Bivariate &amp; Multivariate Correlation: Pearson, Spearman Rank, Kendall Tau &amp; Distance Correlation">🎬YT</a><a href="https://docs.scipy.org/doc/scipy/reference/stats.html#association-correlation-tests" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.1.3" data-name="data cleaning deduplication missingness diagnostics mcar mar mnar automated profiling">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Multivariate Analysis: Dimensionality Reduction via PCA & t-SNE</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">High-dimensional geometric projection, eigenvalue decomposition of covariance matrices, perplexity tuning in t-SNE, and UMAP clustering.</div>
+<div class="cname">Data Cleaning, Deduplication &amp; Missingness Diagnostics: MCAR/MAR/MNAR &amp; Automated Profiling</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Distinguishing Missing Completely at Random (MCAR), Missing at Random (MAR), and Missing Not at Random (MNAR); Little&#x27;s MCAR test, MICE multiple imputation, record linkage, and ydata-profiling.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Multivariate Analysis: Dimensionality Reduction via PCA & t-SNE" href="https://www.youtube.com/watch?v=FgakZw6K1QQ" rel="noopener" target="_blank" title="Watch walkthrough: Multivariate Analysis: Dimensionality Reduction via PCA & t-SNE">🎬YT</a><a href="https://en.wikipedia.org/wiki/Multivariate" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ds-data-cleaning-automation" data-name="robust data cleaning & anomaly detection with isolation forests">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=XnnA9z7lv4Q" data-vtitle="Data Cleaning, Deduplication &amp; Missingness Diagnostics: MCAR/MAR/MNAR &amp; Automated Profiling" data-vchannel="ritvikmath" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Data Cleaning, Deduplication &amp; Missingness Diagnostics: MCAR/MAR/MNAR &amp; Automated Profiling">🎬YT</a><a href="https://docs.ydata.ai/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.1.4" data-name="outlier anomaly detection for analytics iqr mad robust z scores isolation forests lof">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Robust Data Cleaning & Anomaly Detection with Isolation Forests</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Tree-based anomaly partitioning, outlier contamination factor tuning, automated missingness imputation strategies, and pandas profiling.</div>
+<div class="cname">Outlier &amp; Anomaly Detection for Analytics: IQR/MAD Robust Z-Scores, Isolation Forests &amp; LOF</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why mean/std z-scores fail under extreme outliers vs Median Absolute Deviation (MAD) and Tukey IQR fences; multivariate anomaly isolation via Isolation Forests and Local Outlier Factor (LOF).</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Robust Data Cleaning & Anomaly Detection with Isolation Forests" href="https://www.youtube.com/watch?v=5p8wTXPG4Dk" rel="noopener" target="_blank" title="Watch walkthrough: Robust Data Cleaning & Anomaly Detection with Isolation Forests">🎬YT</a><a href="https://en.wikipedia.org/wiki/Robust" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=f-Vdi8D6NNA" data-vtitle="Outlier &amp; Anomaly Detection for Analytics: IQR/MAD Robust Z-Scores, Isolation Forests &amp; LOF" data-vchannel="Rajistics" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Outlier &amp; Anomaly Detection for Analytics: IQR/MAD Robust Z-Scores, Isolation Forests &amp; LOF">🎬YT</a><a href="https://scikit-learn.org/stable/modules/outlier_detection.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.1.5" data-name="high dimensional eda structure discovery pca biplots factor analysis t sne umap projections">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">High-Dimensional EDA &amp; Structure Discovery: PCA Biplots, Factor Analysis, t-SNE &amp; UMAP Projections</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Projecting high-dimensional survey and behavioral tables with PCA variance biplots, latent Exploratory Factor Analysis (EFA), and preserving local/global cluster topology with t-SNE and UMAP.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=o_cAOa5fMhE" data-vtitle="High-Dimensional EDA &amp; Structure Discovery: PCA Biplots, Factor Analysis, t-SNE &amp; UMAP Projections" data-vchannel="Deepia" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: High-Dimensional EDA &amp; Structure Discovery: PCA Biplots, Factor Analysis, t-SNE &amp; UMAP Projections">🎬YT</a><a href="https://umap-learn.readthedocs.io/en/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
-</div><div class="subsection">
-<h3>3.2 Probability & Mathematical Statistics</h3>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">3.2</span>
+<h3>Probability Theory, Distributions &amp; Stochastic Processes</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Kolmogorov probability axioms &amp; Simpson&#x27;s paradox, discrete count processes (Binomial/Poisson/Negative Binomial), continuous lifetime &amp; tail models (Gamma/Beta/Weibull/Pareto), multivariate copulas, and Markov chain steady states.</div>
 <ol class="concepts">
-<li data-cid="ds-probability-distributions" data-name="core probability distributions: normal, binomial, poisson & exponential">
+<li data-cid="3.2.1" data-name="probability axioms conditional independence law of total probability simpson s paradox">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Core Probability Distributions: Normal, Binomial, Poisson & Exponential</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Probability density functions (PDF), cumulative distribution functions (CDF), Poisson arrival processes, and memoryless exponential modeling.</div>
+<div class="cname">Probability Axioms, Conditional Independence, Law of Total Probability &amp; Simpson&#x27;s Paradox</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Sample spaces, inclusion-exclusion, conditioning chains, conditional vs marginal independence, base-rate fallacy traps, and why aggregated cohort trends reverse inside subgroups (Simpson&#x27;s Paradox).</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Core Probability Distributions: Normal, Binomial, Poisson & Exponential" href="https://www.youtube.com/watch?v=oI3hZASlRsE" rel="noopener" target="_blank" title="Watch walkthrough: Core Probability Distributions: Normal, Binomial, Poisson & Exponential">🎬YT</a><a href="https://en.wikipedia.org/wiki/Core" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ds-bayes-theorem" data-name="bayesian probability: prior, likelihood, posterior & conjugate priors">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ikpstE4UwLc" data-vtitle="Probability Axioms, Conditional Independence, Law of Total Probability &amp; Simpson&#x27;s Paradox" data-vchannel="The Probability Lab" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Probability Axioms, Conditional Independence, Law of Total Probability &amp; Simpson&#x27;s Paradox">🎬YT</a><a href="https://numpy.org/doc/stable/reference/random/index.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.2.2" data-name="discrete distributions bernoulli binomial geometric negative binomial poisson arrival processes">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Bayesian Probability: Prior, Likelihood, Posterior & Conjugate Priors</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Conditional probability updating, Bayes Theorem formula derivation, Beta-Binomial conjugate analysis, and MAP vs MLE estimation.</div>
+<div class="cname">Discrete Distributions: Bernoulli, Binomial, Geometric, Negative Binomial &amp; Poisson Arrival Processes</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Modeling binary trials, count arrivals per unit interval (Poisson), overdispersed count heterogeneity (Negative Binomial / Gamma-Poisson mixture), and waiting-time trials until first success.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="3Blue1Brown" data-vdur="20:00" data-vtitle="Bayesian Probability: Prior, Likelihood, Posterior & Conjugate Priors" href="https://www.youtube.com/watch?v=HZGCoVF3YvM" rel="noopener" target="_blank" title="Watch walkthrough: Bayesian Probability: Prior, Likelihood, Posterior & Conjugate Priors">🎬YT</a><a href="https://en.wikipedia.org/wiki/Bayesian" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ds-clt-sampling" data-name="the central limit theorem (clt) & sampling distributions">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=J8jNoF-K8E8" data-vtitle="Discrete Distributions: Bernoulli, Binomial, Geometric, Negative Binomial &amp; Poisson Arrival Processes" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Discrete Distributions: Bernoulli, Binomial, Geometric, Negative Binomial &amp; Poisson Arrival Processes">🎬YT</a><a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.poisson.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.2.3" data-name="continuous distributions normal exponential gamma beta weibull power law pareto tails">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">The Central Limit Theorem (CLT) & Sampling Distributions</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Sample mean convergence to normality, standard error formula, finite population correction factor, and sample size power requirements.</div>
+<div class="cname">Continuous Distributions: Normal, Exponential, Gamma, Beta, Weibull &amp; Power-Law / Pareto Tails</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Memoryless Exponential inter-arrival times, Gamma wait times for k events, Beta bounded [0,1] proportions, Weibull hazard rates in reliability engineering, and heavy-tailed Pareto 80/20 phenomena.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="The Central Limit Theorem (CLT) & Sampling Distributions" href="https://www.youtube.com/watch?v=YAlJCEDH2uY" rel="noopener" target="_blank" title="Watch walkthrough: The Central Limit Theorem (CLT) & Sampling Distributions">🎬YT</a><a href="https://en.wikipedia.org/wiki/The" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ds-maximum-likelihood" data-name="maximum likelihood estimation (mle) & expectation maximization">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=BQXnKpP2lrI" data-vtitle="Continuous Distributions: Normal, Exponential, Gamma, Beta, Weibull &amp; Power-Law / Pareto Tails" data-vchannel="CQE Academy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Continuous Distributions: Normal, Exponential, Gamma, Beta, Weibull &amp; Power-Law / Pareto Tails">🎬YT</a><a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.weibull_min.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.2.4" data-name="multivariate distributions covariance matrices joint marginal conditional densities copulas">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Maximum Likelihood Estimation (MLE) & Expectation Maximization</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Constructing likelihood functions, log-likelihood optimization, parameter score equations, and latent variable estimation via EM algorithms.</div>
+<div class="cname">Multivariate Distributions, Covariance Matrices, Joint/Marginal/Conditional Densities &amp; Copulas</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Multivariate Gaussian geometry, positive-definite covariance matrices, Mahalanobis distance, conditioning &amp; marginalization properties, and Sklar&#x27;s theorem separating marginals from tail dependence via Copulas.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Maximum Likelihood Estimation (MLE) & Expectation Maximization" href="https://www.youtube.com/watch?v=XepXtl9YKSE" rel="noopener" target="_blank" title="Watch walkthrough: Maximum Likelihood Estimation (MLE) & Expectation Maximization">🎬YT</a><a href="https://en.wikipedia.org/wiki/Maximum" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=UVvuwv-ne1I" data-vtitle="Multivariate Distributions, Covariance Matrices, Joint/Marginal/Conditional Densities &amp; Copulas" data-vchannel="DataMListic" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multivariate Distributions, Covariance Matrices, Joint/Marginal/Conditional Densities &amp; Copulas">🎬YT</a><a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.multivariate_normal.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.2.5" data-name="stochastic processes markov chains stationary distributions poisson processes renewal theory">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Stochastic Processes: Markov Chains, Stationary Distributions, Poisson Processes &amp; Renewal Theory</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Discrete/continuous-time Markov transition matrices, irreducibility &amp; ergodicity, solving pi*P = pi steady-state distributions, absorbing states for customer funnels, and non-homogeneous Poisson processes.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=i3AkTO9HLXo" data-vtitle="Stochastic Processes: Markov Chains, Stationary Distributions, Poisson Processes &amp; Renewal Theory" data-vchannel="Normalized Nerd" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Stochastic Processes: Markov Chains, Stationary Distributions, Poisson Processes &amp; Renewal Theory">🎬YT</a><a href="https://quantecon.org/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
-</div><div class="subsection">
-<h3>3.3 Inferential Statistics & Hypothesis Testing</h3>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">3.3</span>
+<h3>Sampling Theory, Estimation &amp; Asymptotic Statistics</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Probability &amp; survey sampling designs, Central Limit Theorem &amp; asymptotic convergence, Fisher information &amp; Cramér-Rao efficiency bounds, Maximum Likelihood / EM estimation, and bootstrap/permutation resampling.</div>
 <ol class="concepts">
-<li data-cid="ds-hypothesis-framing" data-name="hypothesis formulation: null vs alternative, type i & type ii errors">
+<li data-cid="3.3.1" data-name="sampling designs simple random stratified cluster systematic post stratification weighting">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Hypothesis Formulation: Null vs Alternative, Type I & Type II Errors</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Formulating testable claims, significance level alpha, statistical power (1 - beta), p-value interpretation, and decision matrices.</div>
+<div class="cname">Sampling Designs: Simple Random, Stratified, Cluster, Systematic &amp; Post-Stratification Weighting</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Variance reduction via proportional/Neyman stratified sampling, cost-efficient cluster designs with design effects (DEFF), selection/survivorship bias, and inverse propensity raking weights.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Hypothesis Formulation: Null vs Alternative, Type I & Type II Errors" href="https://www.youtube.com/watch?v=0oc49DyA3hU" rel="noopener" target="_blank" title="Watch walkthrough: Hypothesis Formulation: Null vs Alternative, Type I & Type II Errors">🎬YT</a><a href="https://en.wikipedia.org/wiki/Hypothesis" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ds-parametric-tests" data-name="parametric tests: one-sample, two-sample student's t-test & paired t-test">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=9PaR1TsvnJs" data-vtitle="Sampling Designs: Simple Random, Stratified, Cluster, Systematic &amp; Post-Stratification Weighting" data-vchannel="Whats Up Dude" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Sampling Designs: Simple Random, Stratified, Cluster, Systematic &amp; Post-Stratification Weighting">🎬YT</a><a href="https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedShuffleSplit.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.3.2" data-name="sampling distributions central limit theorem clt law of large numbers standard errors">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Parametric Tests: One-Sample, Two-Sample Student's t-Test & Paired t-Test</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Degrees of freedom calculation, pooled vs unpooled variance (Welch's t-test), Cohen's d effect size, and paired sample mean differences.</div>
+<div class="cname">Sampling Distributions, Central Limit Theorem (CLT), Law of Large Numbers &amp; Standard Errors</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Weak vs Strong Law of Large Numbers, Lindeberg-Lévy CLT convergence of sample means, standard error vs sample standard deviation, finite population correction, and heavy-tail CLT failure modes.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Parametric Tests: One-Sample, Two-Sample Student's t-Test & Paired t-Test" href="https://www.youtube.com/watch?v=pTmLQvMM-1M" rel="noopener" target="_blank" title="Watch walkthrough: Parametric Tests: One-Sample, Two-Sample Student's t-Test & Paired t-Test">🎬YT</a><a href="https://en.wikipedia.org/wiki/Parametric" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ds-anova-f-test" data-name="analysis of variance (anova) & f-distribution">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=YAlJCEDH2uY" data-vtitle="Sampling Distributions, Central Limit Theorem (CLT), Law of Large Numbers &amp; Standard Errors" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Sampling Distributions, Central Limit Theorem (CLT), Law of Large Numbers &amp; Standard Errors">🎬YT</a><a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.sem.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.3.3" data-name="point estimation properties unbiasedness consistency efficiency cram r rao bound fisher information">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Analysis of Variance (ANOVA) & F-Distribution</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">One-way vs two-way ANOVA, partitioning sum of squares (between vs within groups), F-statistic calculation, and Tukey's HSD post-hoc tests.</div>
+<div class="cname">Point Estimation Properties: Unbiasedness, Consistency, Efficiency, Cramér-Rao Bound &amp; Fisher Information</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Bias-variance of estimators, asymptotic consistency, sufficient statistics (Neyman-Fisher factorization), Fisher Information curvature, and the Cramér-Rao Lower Bound (CRLB) for minimum-variance unbiased estimators.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Analysis of Variance (ANOVA) & F-Distribution" href="https://www.youtube.com/watch?v=ITf4vHhyGpc" rel="noopener" target="_blank" title="Watch walkthrough: Analysis of Variance (ANOVA) & F-Distribution">🎬YT</a><a href="https://en.wikipedia.org/wiki/Analysis" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ds-non-parametric" data-name="non-parametric tests: chi-square independence, mann-whitney u & kruskal-wallis">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=VnJy6i10k8Y" data-vtitle="Point Estimation Properties: Unbiasedness, Consistency, Efficiency, Cramér-Rao Bound &amp; Fisher Information" data-vchannel="DataMListic" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Point Estimation Properties: Unbiasedness, Consistency, Efficiency, Cramér-Rao Bound &amp; Fisher Information">🎬YT</a><a href="https://docs.scipy.org/doc/scipy/tutorial/stats.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.3.4" data-name="maximum likelihood estimation mle method of moments mom score equations em algorithm">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Non-Parametric Tests: Chi-Square Independence, Mann-Whitney U & Kruskal-Wallis</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Observed vs expected contingency tables, rank-sum statistics for non-normal continuous data, and distribution-free multi-group comparisons.</div>
+<div class="cname">Maximum Likelihood Estimation (MLE) &amp; Method of Moments (MoM): Score Equations &amp; EM Algorithm</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Deriving log-likelihood score functions, Observed vs Expected Fisher Information standard errors, Method of Moments estimators, and Expectation-Maximization (EM) for incomplete/latent data likelihoods.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Non-Parametric Tests: Chi-Square Independence, Mann-Whitney U & Kruskal-Wallis" href="https://www.youtube.com/watch?v=7_cs1YlZoug" rel="noopener" target="_blank" title="Watch walkthrough: Non-Parametric Tests: Chi-Square Independence, Mann-Whitney U & Kruskal-Wallis">🎬YT</a><a href="https://en.wikipedia.org/wiki/Non-Parametric" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=XepXtl9YKwc" data-vtitle="Maximum Likelihood Estimation (MLE) &amp; Method of Moments (MoM): Score Equations &amp; EM Algorithm" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Maximum Likelihood Estimation (MLE) &amp; Method of Moments (MoM): Score Equations &amp; EM Algorithm">🎬YT</a><a href="https://www.statsmodels.org/stable/examples/notebooks/generated/generic_mle.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.3.5" data-name="resampling methods non parametric bootstrap jackknife permutation tests confidence intervals">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Resampling Methods: Non-Parametric Bootstrap, Jackknife, Permutation Tests &amp; Confidence Intervals</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Empirical bootstrap standard errors &amp; BCa confidence intervals for complex statistics (medians, ratios, quantiles), cluster/block bootstrap for dependent data, and exact/Monte Carlo permutation tests.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Xz0x-8-cgaQ" data-vtitle="Resampling Methods: Non-Parametric Bootstrap, Jackknife, Permutation Tests &amp; Confidence Intervals" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Resampling Methods: Non-Parametric Bootstrap, Jackknife, Permutation Tests &amp; Confidence Intervals">🎬YT</a><a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.bootstrap.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
-</div><div class="subsection">
-<h3>3.4 A/B Testing & Causal Inference</h3>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">3.4</span>
+<h3>Inferential Statistics &amp; Parametric/Non-Parametric Hypothesis Testing</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Frequentist null hypothesis significance testing (NHST), parametric t-tests &amp; Cohen&#x27;s d, multi-group ANOVA &amp; post-hoc corrections, rank/contingency non-parametric tests, and Family-Wise vs False Discovery Rate control.</div>
 <ol class="concepts">
-<li data-cid="ds-ab-design-power" data-name="a/b test design: sample size calculation, power analysis & minimum detectable effect">
+<li data-cid="3.4.1" data-name="hypothesis testing framework null alternative p values type i ii errors power confidence intervals">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">A/B Test Design: Sample Size Calculation, Power Analysis & Minimum Detectable Effect</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Statistical power calculation formula, baseline conversion rate, minimum detectable effect (MDE), and sample size determination.</div>
+<div class="cname">Hypothesis Testing Framework: Null/Alternative, p-Values, Type I/II Errors, Power &amp; Confidence Intervals</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Exact p-value definition under H0 (and common misinterpretations), alpha/beta trade-offs, statistical vs practical significance, one-sided vs two-sided tests, and frequentist coverage of confidence intervals.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="A/B Test Design: Sample Size Calculation, Power Analysis & Minimum Detectable Effect" href="https://www.youtube.com/watch?v=bv-tgptpnU8" rel="noopener" target="_blank" title="Watch walkthrough: A/B Test Design: Sample Size Calculation, Power Analysis & Minimum Detectable Effect">🎬YT</a><a href="https://en.wikipedia.org/wiki/A/B" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ds-randomization-srm" data-name="randomization mechanics, hashing & sample ratio mismatch (srm)">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=vemZtEM63GY" data-vtitle="Hypothesis Testing Framework: Null/Alternative, p-Values, Type I/II Errors, Power &amp; Confidence Intervals" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Hypothesis Testing Framework: Null/Alternative, p-Values, Type I/II Errors, Power &amp; Confidence Intervals">🎬YT</a><a href="https://www.statsmodels.org/stable/stats.html#power-and-sample-size-calculations" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.4.2" data-name="parametric mean tests one sample two sample student s vs welch s t test paired t test cohen s d">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Randomization Mechanics, Hashing & Sample Ratio Mismatch (SRM)</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Consistent hashing for user bucketing, identifying Sample Ratio Mismatch (SRM) using Chi-square tests, and preventing experimental contamination.</div>
+<div class="cname">Parametric Mean Tests: One-Sample, Two-Sample Student&#x27;s vs Welch&#x27;s t-Test, Paired t-Test &amp; Cohen&#x27;s d</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Choosing Welch&#x27;s unequal-variance t-test by default over Student&#x27;s t-test, Satterthwaite degrees of freedom, paired within-subject difference testing, and standardized effect size reporting (Cohen&#x27;s d / Hedges&#x27; g).</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Randomization Mechanics, Hashing & Sample Ratio Mismatch (SRM)" href="https://www.youtube.com/watch?v=2AQKmw14mHM" rel="noopener" target="_blank" title="Watch walkthrough: Randomization Mechanics, Hashing & Sample Ratio Mismatch (SRM)">🎬YT</a><a href="https://en.wikipedia.org/wiki/Randomization" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ds-sequential-testing" data-name="multi-armed bandits vs fixed-horizon a/b testing & sequential analysis">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=nnBJeb_I-q8" data-vtitle="Parametric Mean Tests: One-Sample, Two-Sample Student&#x27;s vs Welch&#x27;s t-Test, Paired t-Test &amp; Cohen&#x27;s d" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Parametric Mean Tests: One-Sample, Two-Sample Student&#x27;s vs Welch&#x27;s t-Test, Paired t-Test &amp; Cohen&#x27;s d">🎬YT</a><a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.ttest_ind.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.4.3" data-name="variance multi group testing one way two way anova f test tukey s hsd levene s test">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Multi-Armed Bandits vs Fixed-Horizon A/B Testing & Sequential Analysis</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Addressing the peeking problem, alpha spending functions, Thompson Sampling, Upper Confidence Bound (UCB), and dynamic exploration-exploitation.</div>
+<div class="cname">Variance &amp; Multi-Group Testing: One-Way/Two-Way ANOVA, F-Test, Tukey&#x27;s HSD &amp; Levene&#x27;s Test</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Partitioning SSB/SSW sum of squares, F-distribution variance ratios, interaction effects in two-way factorial ANOVA, Levene&#x27;s homoscedasticity check, and Tukey&#x27;s HSD pairwise post-hoc comparisons.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Multi-Armed Bandits vs Fixed-Horizon A/B Testing & Sequential Analysis" href="https://www.youtube.com/watch?v=e3L4VocZnnQ" rel="noopener" target="_blank" title="Watch walkthrough: Multi-Armed Bandits vs Fixed-Horizon A/B Testing & Sequential Analysis">🎬YT</a><a href="https://en.wikipedia.org/wiki/Multi-Armed" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ds-causal-inference" data-name="causal inference: difference-in-differences (did) & propensity score matching">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=R7xd624pR1A" data-vtitle="Variance &amp; Multi-Group Testing: One-Way/Two-Way ANOVA, F-Test, Tukey&#x27;s HSD &amp; Levene&#x27;s Test" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Variance &amp; Multi-Group Testing: One-Way/Two-Way ANOVA, F-Test, Tukey&#x27;s HSD &amp; Levene&#x27;s Test">🎬YT</a><a href="https://www.statsmodels.org/stable/anova.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.4.4" data-name="non parametric tests chi square goodness independence fisher s exact mann whitney u wilcoxon kruskal wallis">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Causal Inference: Difference-in-Differences (DiD) & Propensity Score Matching</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Counterfactual reasoning, selection bias mitigation, quasi-experiments, parallel trends assumption in DiD, and synthetic control methods.</div>
+<div class="cname">Non-Parametric Tests: Chi-Square Goodness/Independence, Fisher&#x27;s Exact, Mann-Whitney U, Wilcoxon &amp; Kruskal-Wallis</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Categorical contingency testing (Pearson Chi-Square vs Fisher&#x27;s Exact for sparse cells), stochastic dominance in Mann-Whitney U, Wilcoxon signed-rank paired test, and Kruskal-Wallis multi-group rank ANOVA.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Causal Inference: Difference-in-Differences (DiD) & Propensity Score Matching" href="https://www.youtube.com/watch?v=6rVf8tL4lH4" rel="noopener" target="_blank" title="Watch walkthrough: Causal Inference: Difference-in-Differences (DiD) & Propensity Score Matching">🎬YT</a><a href="https://en.wikipedia.org/wiki/Causal" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=LcxB56PzylA" data-vtitle="Non-Parametric Tests: Chi-Square Goodness/Independence, Fisher&#x27;s Exact, Mann-Whitney U, Wilcoxon &amp; Kruskal-Wallis" data-vchannel="numiqo" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Non-Parametric Tests: Chi-Square Goodness/Independence, Fisher&#x27;s Exact, Mann-Whitney U, Wilcoxon &amp; Kruskal-Wallis">🎬YT</a><a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.mannwhitneyu.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.4.5" data-name="multiple hypothesis testing fdr control family wise error rate bonferroni holm vs benjamini hochberg">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Multiple Hypothesis Testing &amp; FDR Control: Family-Wise Error Rate (Bonferroni/Holm) vs Benjamini-Hochberg</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why running 20 tests at alpha=0.05 produces false positives by chance; controlling FWER via Bonferroni &amp; Holm-Bonferroni vs scaling discovery power via Benjamini-Hochberg False Discovery Rate (FDR) q-values.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=K8LQSvtjcEo" data-vtitle="Multiple Hypothesis Testing &amp; FDR Control: Family-Wise Error Rate (Bonferroni/Holm) vs Benjamini-Hochberg" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multiple Hypothesis Testing &amp; FDR Control: Family-Wise Error Rate (Bonferroni/Holm) vs Benjamini-Hochberg">🎬YT</a><a href="https://www.statsmodels.org/stable/generated/statsmodels.stats.multitest.multipletests.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
-</div><div class="subsection">
-<h3>3.5 Time Series Forecasting & Anomaly Detection</h3>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">3.5</span>
+<h3>Regression Modeling, Econometrics &amp; Generalized Linear Models</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Gauss-Markov OLS guarantees &amp; heteroscedasticity-robust standard errors, VIF multicollinearity &amp; AIC/BIC selection, exponential-family GLMs, zero-inflated/hurdle count models, and panel Fixed/Random Effects.</div>
 <ol class="concepts">
-<li data-cid="ds-timeseries-components" data-name="time series anatomy: trend, seasonality, residuals & stationarity">
+<li data-cid="3.5.1" data-name="ordinary least squares ols assumptions gauss markov theorem residual diagnostics heteroscedasticity robust ses">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Time Series Anatomy: Trend, Seasonality, Residuals & Stationarity</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Additive vs multiplicative decomposition, moving averages, autocorrelation function (ACF), partial ACF (PACF), and Augmented Dickey-Fuller tests.</div>
+<div class="cname">Ordinary Least Squares (OLS) Assumptions: Gauss-Markov Theorem, Residual Diagnostics, Heteroscedasticity &amp; Robust SEs</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">BLUE optimality under linearity/exogeneity/homoscedasticity, Breusch-Pagan &amp; White heteroscedasticity tests, Cook&#x27;s distance leverage points, and Huber-White HC0-HC3 sandwich robust standard errors.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Time Series Anatomy: Trend, Seasonality, Residuals & Stationarity" href="https://www.youtube.com/watch?v=e8Yw4alG16Q" rel="noopener" target="_blank" title="Watch walkthrough: Time Series Anatomy: Trend, Seasonality, Residuals & Stationarity">🎬YT</a><a href="https://en.wikipedia.org/wiki/Time" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ds-arima-sarimax" data-name="arima, sarima & exogenous regressors (sarimax)">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=19qesernTC4" data-vtitle="Ordinary Least Squares (OLS) Assumptions: Gauss-Markov Theorem, Residual Diagnostics, Heteroscedasticity &amp; Robust SEs" data-vchannel="Dr. Bob Wen" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Ordinary Least Squares (OLS) Assumptions: Gauss-Markov Theorem, Residual Diagnostics, Heteroscedasticity &amp; Robust SEs">🎬YT</a><a href="https://www.statsmodels.org/stable/regression.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.5.2" data-name="multicollinearity model selection vif adjusted r aic bic mallows cp stepwise pitfalls">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">ARIMA, SARIMA & Exogenous Regressors (SARIMAX)</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Autoregressive (p), Integrated differencing (d), Moving Average (q) orders, seasonal order tuning (P, D, Q, s), and AIC/BIC model selection.</div>
+<div class="cname">Multicollinearity &amp; Model Selection: VIF, Adjusted R², AIC/BIC, Mallows&#x27; Cp &amp; Stepwise Pitfalls</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Diagnosing unstable regression coefficients via Variance Inflation Factor (VIF), penalizing complexity with AIC vs BIC, why naive stepwise selection invalidates p-values, and quantile regression for conditional medians.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="ARIMA, SARIMA & Exogenous Regressors (SARIMAX)" href="https://www.youtube.com/watch?v=3UmyHed0iYE" rel="noopener" target="_blank" title="Watch walkthrough: ARIMA, SARIMA & Exogenous Regressors (SARIMAX)">🎬YT</a><a href="https://en.wikipedia.org/wiki/ARIMA," rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ds-prophet-forecasting" data-name="additive time series with meta prophet & holiday effects">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=0SBIXgPVex8" data-vtitle="Multicollinearity &amp; Model Selection: VIF, Adjusted R², AIC/BIC, Mallows&#x27; Cp &amp; Stepwise Pitfalls" data-vchannel="Ben Lambert" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multicollinearity &amp; Model Selection: VIF, Adjusted R², AIC/BIC, Mallows&#x27; Cp &amp; Stepwise Pitfalls">🎬YT</a><a href="https://www.statsmodels.org/stable/generated/statsmodels.stats.outliers_influence.variance_inflation_factor.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.5.3" data-name="generalized linear models glms exponential family link functions logistic poisson negative binomial regression">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Additive Time Series with Meta Prophet & Holiday Effects</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Piecewise linear/logistic trend curves, Fourier series seasonal components, holiday indicators, and robust handling of missing dates/outliers.</div>
+<div class="cname">Generalized Linear Models (GLMs): Exponential Family, Link Functions, Logistic, Poisson &amp; Negative Binomial Regression</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Unifying regression across non-Gaussian targets via canonical link functions (logit, log, inverse), Iteratively Reweighted Least Squares (IRLS), deviance goodness-of-fit, exposure offsets, and overdispersion handling.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Additive Time Series with Meta Prophet & Holiday Effects" href="https://www.youtube.com/watch?v=j0e23nk2TCo" rel="noopener" target="_blank" title="Watch walkthrough: Additive Time Series with Meta Prophet & Holiday Effects">🎬YT</a><a href="https://en.wikipedia.org/wiki/Additive" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ds-ts-anomaly-detection" data-name="time series anomaly detection: stl decomposition & dynamic thresholds">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=SqN-qlQOM5A" data-vtitle="Generalized Linear Models (GLMs): Exponential Family, Link Functions, Logistic, Poisson &amp; Negative Binomial Regression" data-vchannel="Simplistics (QuantPsych)" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Generalized Linear Models (GLMs): Exponential Family, Link Functions, Logistic, Poisson &amp; Negative Binomial Regression">🎬YT</a><a href="https://www.statsmodels.org/stable/glm.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.5.4" data-name="count zero inflated ordinal models hurdle models zero inflated poisson zip proportional odds">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Time Series Anomaly Detection: STL Decomposition & Dynamic Thresholds</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Residual z-score thresholding, Exponential Moving Average (EMA) bounds, seasonal-trend decomposition anomaly flags, and alert smoothing.</div>
+<div class="cname">Count, Zero-Inflated &amp; Ordinal Models: Hurdle Models, Zero-Inflated Poisson (ZIP) &amp; Proportional Odds</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Separating structural zeros from count generation with Zero-Inflated Poisson/NB and two-stage Hurdle models (e.g., spend conditional on purchase), plus ordered logit/probit models for Likert ratings.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Time Series Anomaly Detection: STL Decomposition & Dynamic Thresholds" href="https://www.youtube.com/watch?v=1uTfG6eA0oE" rel="noopener" target="_blank" title="Watch walkthrough: Time Series Anomaly Detection: STL Decomposition & Dynamic Thresholds">🎬YT</a><a href="https://en.wikipedia.org/wiki/Time" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ztNQvAabgtU" data-vtitle="Count, Zero-Inflated &amp; Ordinal Models: Hurdle Models, Zero-Inflated Poisson (ZIP) &amp; Proportional Odds" data-vchannel="TileStats" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Count, Zero-Inflated &amp; Ordinal Models: Hurdle Models, Zero-Inflated Poisson (ZIP) &amp; Proportional Odds">🎬YT</a><a href="https://www.statsmodels.org/stable/discretemod.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.5.5" data-name="panel data mixed effects models fixed effects random effects hausman test clustered standard errors">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Panel Data &amp; Mixed-Effects Models: Fixed Effects, Random Effects, Hausman Test &amp; Clustered Standard Errors</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Controlling unobserved time-invariant entity heterogeneity with Two-Way Fixed Effects (TWFE), Random Effects vs Fixed Effects via Hausman test, hierarchical linear mixed models (LMM), and entity-clustered SEs.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=weylnmScboA" data-vtitle="Panel Data &amp; Mixed-Effects Models: Fixed Effects, Random Effects, Hausman Test &amp; Clustered Standard Errors" data-vchannel="Ben Lambert" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Panel Data &amp; Mixed-Effects Models: Fixed Effects, Random Effects, Hausman Test &amp; Clustered Standard Errors">🎬YT</a><a href="https://bashtage.github.io/linearmodels/panel/index.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">3.6</span>
+<h3>Bayesian Statistics, Probabilistic Programming &amp; Decision Theory</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Bayesian updating &amp; credible intervals, analytical conjugate priors, MCMC/HMC/NUTS sampling mechanics, PyMC/Stan convergence diagnostics (R-hat/ESS/LOO), and hierarchical partial pooling &amp; decision loss minimization.</div>
+<ol class="concepts">
+<li data-cid="3.6.1" data-name="bayesian foundations prior likelihood posterior credible intervals vs frequentist confidence intervals">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Bayesian Foundations: Prior, Likelihood, Posterior, Credible Intervals vs Frequentist Confidence Intervals</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Interpreting probability as epistemic degree of belief, Highest Density Intervals (HDI) vs frequentist long-run intervals, Bayes Factors for hypothesis comparison, and prior sensitivity checks.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=HZGCoVF3YvM" data-vtitle="Bayesian Foundations: Prior, Likelihood, Posterior, Credible Intervals vs Frequentist Confidence Intervals" data-vchannel="3Blue1Brown" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Bayesian Foundations: Prior, Likelihood, Posterior, Credible Intervals vs Frequentist Confidence Intervals">🎬YT</a><a href="https://www.pymc.io/projects/docs/en/stable/learn/core_notebooks/pymc_overview.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.6.2" data-name="conjugate priors analytical posteriors beta binomial gamma poisson normal normal updating">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Conjugate Priors &amp; Analytical Posteriors: Beta-Binomial, Gamma-Poisson &amp; Normal-Normal Updating</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Closed-form sequential Bayesian updating when prior and posterior share the same parametric family, effective prior sample size intuition, and Jeffreys/weakly-informative priors.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=QZQvCk-B_7c" data-vtitle="Conjugate Priors &amp; Analytical Posteriors: Beta-Binomial, Gamma-Poisson &amp; Normal-Normal Updating" data-vchannel="DataMListic" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Conjugate Priors &amp; Analytical Posteriors: Beta-Binomial, Gamma-Poisson &amp; Normal-Normal Updating">🎬YT</a><a href="https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.beta.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.6.3" data-name="markov chain monte carlo mcmc metropolis hastings gibbs sampling hmc no u turn sampler nuts">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Markov Chain Monte Carlo (MCMC): Metropolis-Hastings, Gibbs Sampling, HMC &amp; No-U-Turn Sampler (NUTS)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why high-dimensional posterior integrals require sampling: random-walk Metropolis-Hastings rejection, conditional Gibbs updates, and gradient-guided Hamiltonian Monte Carlo (HMC/NUTS) avoiding random-walk behavior.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=yApmR-c_hKU" data-vtitle="Markov Chain Monte Carlo (MCMC): Metropolis-Hastings, Gibbs Sampling, HMC &amp; No-U-Turn Sampler (NUTS)" data-vchannel="ritvikmath" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Markov Chain Monte Carlo (MCMC): Metropolis-Hastings, Gibbs Sampling, HMC &amp; No-U-Turn Sampler (NUTS)">🎬YT</a><a href="https://mc-stan.org/docs/reference-manual/mcmc.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.6.4" data-name="probabilistic programming diagnostics pymc stan r hat convergence ess posterior predictive checks waic loo">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Probabilistic Programming &amp; Diagnostics: PyMC/Stan, R-hat Convergence, ESS, Posterior Predictive Checks &amp; WAIC/LOO</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Building generative models in PyMC/Stan, auditing chain mixing with Gelman-Rubin R-hat (&lt;1.01), Bulk/Tail Effective Sample Size (ESS), divergent transitions, Posterior Predictive Checks (PPC), and PSIS-LOO model comparison.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=1mx4BEYzVHU" data-vtitle="Probabilistic Programming &amp; Diagnostics: PyMC/Stan, R-hat Convergence, ESS, Posterior Predictive Checks &amp; WAIC/LOO" data-vchannel="Super Data Science" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Probabilistic Programming &amp; Diagnostics: PyMC/Stan, R-hat Convergence, ESS, Posterior Predictive Checks &amp; WAIC/LOO">🎬YT</a><a href="https://python.arviz.org/en/stable/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.6.5" data-name="hierarchical bayesian models empirical bayes partial pooling shrinkage bayesian decision theory">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Hierarchical Bayesian Models &amp; Empirical Bayes: Partial Pooling, Shrinkage &amp; Bayesian Decision Theory</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Borrowing statistical strength across sparse groups (e.g., low-traffic segments or stores) via multilevel partial pooling, James-Stein shrinkage, non-centered parameterization, and minimizing expected posterior business loss.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=GUx5sOIAlCg" data-vtitle="Hierarchical Bayesian Models &amp; Empirical Bayes: Partial Pooling, Shrinkage &amp; Bayesian Decision Theory" data-vchannel="Very Normal" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Hierarchical Bayesian Models &amp; Empirical Bayes: Partial Pooling, Shrinkage &amp; Bayesian Decision Theory">🎬YT</a><a href="https://www.pymc.io/projects/examples/en/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">3.7</span>
+<h3>Online Experimentation, A/B Testing &amp; Variance Reduction</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Power &amp; MDE sizing, randomization hashing &amp; Sample Ratio Mismatch (SRM) forensics, CUPED/CUPAC variance reduction, always-valid sequential testing, and Multi-Armed Bandits / network switchback designs.</div>
+<ol class="concepts">
+<li data-cid="3.7.1" data-name="a b test design sizing minimum detectable effect mde statistical power triggering novelty effects">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">A/B Test Design &amp; Sizing: Minimum Detectable Effect (MDE), Statistical Power, Triggering &amp; Novelty Effects</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Calculating runtime &amp; sample size from baseline variance and MDE, counterfactual triggering to isolate exposed users, ratio-metric Delta-method variance, and guarding against novelty/primacy bias.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=FKPec6RoJOg" data-vtitle="A/B Test Design &amp; Sizing: Minimum Detectable Effect (MDE), Statistical Power, Triggering &amp; Novelty Effects" data-vchannel="Emma Ding" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: A/B Test Design &amp; Sizing: Minimum Detectable Effect (MDE), Statistical Power, Triggering &amp; Novelty Effects">🎬YT</a><a href="https://docs.statsig.com/stats-engine/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.7.2" data-name="randomization units consistent hashing carryover sample ratio mismatch srm diagnostics">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Randomization Units, Consistent Hashing, Carryover &amp; Sample Ratio Mismatch (SRM) Diagnostics</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Deterministic salted MurmurHash/SHA bucketing, choosing user vs session vs geo randomization units, detecting telemetry loss or bot skew with Chi-Square SRM checks (p &lt; 0.001), and A/A validation tests.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=CJ9KinpJplg" data-vtitle="Randomization Units, Consistent Hashing, Carryover &amp; Sample Ratio Mismatch (SRM) Diagnostics" data-vchannel="TLC - Test &amp; Learn Community" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Randomization Units, Consistent Hashing, Carryover &amp; Sample Ratio Mismatch (SRM) Diagnostics">🎬YT</a><a href="https://docs.statsig.com/stats-engine/methodologies/srm-checks" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.7.3" data-name="variance reduction techniques cuped pre experiment covariates stratification cupac">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Variance Reduction Techniques: CUPED (Pre-Experiment Covariates), Stratification &amp; CUPAC</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Using pre-experiment user history (Y_pre) to regress out baseline noise (Y_cuped = Y - theta*(Y_pre - E[Y_pre])), achieving 30-50% sample size savings, and ML-predicted control variates (DoorDash CUPAC).</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=KlPYmPwVpyU" data-vtitle="Variance Reduction Techniques: CUPED (Pre-Experiment Covariates), Stratification &amp; CUPAC" data-vchannel="Eppo by Datadog" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Variance Reduction Techniques: CUPED (Pre-Experiment Covariates), Stratification &amp; CUPAC">🎬YT</a><a href="https://docs.statsig.com/stats-engine/methodologies/cuped" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.7.4" data-name="sequential testing always valid inference peeking problem alpha spending msprt group sequential designs">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Sequential Testing &amp; Always-Valid Inference: Peeking Problem, Alpha Spending, mSPRT &amp; Group Sequential Designs</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why continuous daily peeking inflates false positives past 30%; fixing error rates with Pocock/O&#x27;Brien-Fleming alpha-spending boundaries and mixture Sequential Probability Ratio Tests (mSPRT) with always-valid p-values.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=4rWOx5fOJbg" data-vtitle="Sequential Testing &amp; Always-Valid Inference: Peeking Problem, Alpha Spending, mSPRT &amp; Group Sequential Designs" data-vchannel="Uber Engineering" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Sequential Testing &amp; Always-Valid Inference: Peeking Problem, Alpha Spending, mSPRT &amp; Group Sequential Designs">🎬YT</a><a href="https://docs.statsig.com/experiments-plus/sequential-testing" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.7.5" data-name="multi armed bandits network interference thompson sampling ucb cluster randomization switchback tests">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Multi-Armed Bandits &amp; Network Interference: Thompson Sampling, UCB, Cluster Randomization &amp; Switchback Tests</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Minimizing regret during live campaigns with Thompson Sampling &amp; contextual bandits, plus solving marketplace network spillovers (rideshare/ads) via ego-cluster randomization and time-split Switchback designs.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Zgwfw3bzSmQ" data-vtitle="Multi-Armed Bandits &amp; Network Interference: Thompson Sampling, UCB, Cluster Randomization &amp; Switchback Tests" data-vchannel="ritvikmath" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multi-Armed Bandits &amp; Network Interference: Thompson Sampling, UCB, Cluster Randomization &amp; Switchback Tests">🎬YT</a><a href="https://vowpalwabbit.org/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">3.8</span>
+<h3>Causal Inference, Quasi-Experiments &amp; Uplift Modeling</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Rubin potential outcomes &amp; identifiability assumptions, Pearl DAGs &amp; collider bias, propensity score matching &amp; Doubly Robust AIPW, Difference-in-Differences / Synthetic Control / RDD, and Instrumental Variables / Causal Forests.</div>
+<ol class="concepts">
+<li data-cid="3.8.1" data-name="potential outcomes framework rubin causal model ate att sutva ignorability positivity">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Potential Outcomes Framework (Rubin Causal Model): ATE, ATT, SUTVA, Ignorability &amp; Positivity</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Fundamental problem of causal inference (missing counterfactuals), Average Treatment Effect (ATE) vs Treated (ATT), Stable Unit Treatment Value Assumption (SUTVA), conditional ignorability, and overlap positivity.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=q8x9aetyok0" data-vtitle="Potential Outcomes Framework (Rubin Causal Model): ATE, ATT, SUTVA, Ignorability &amp; Positivity" data-vchannel="Brady Neal - Causal Inference" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Potential Outcomes Framework (Rubin Causal Model): ATE, ATT, SUTVA, Ignorability &amp; Positivity">🎬YT</a><a href="https://www.pywhy.org/dowhy/v0.11.1/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.8.2" data-name="structural causal models dags confounders mediators colliders backdoor frontdoor criteria pearl">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Structural Causal Models (DAGs): Confounders, Mediators, Colliders &amp; Backdoor/Frontdoor Criteria (Pearl)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Mapping causal graphs with d-separation, blocking backdoor confounding paths, avoiding overcontrol bias on mediators, and why conditioning on a collider induces spurious Berkson&#x27;s bias.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=w8tZrzn7N9w" data-vtitle="Structural Causal Models (DAGs): Confounders, Mediators, Colliders &amp; Backdoor/Frontdoor Criteria (Pearl)" data-vchannel="statsandscience" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Structural Causal Models (DAGs): Confounders, Mediators, Colliders &amp; Backdoor/Frontdoor Criteria (Pearl)">🎬YT</a><a href="https://dagitty.net/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.8.3" data-name="observational adjustment propensity score matching inverse probability weighting ipw doubly robust aipw">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Observational Adjustment: Propensity Score Matching, Inverse Probability Weighting (IPW) &amp; Doubly Robust (AIPW)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Estimating treatment propensity P(T=1|X), caliper matching &amp; standardized mean difference (SMD) balance checks, stabilized IPW weights, and Doubly Robust (AIPW) estimators combining outcome + propensity models.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=YQDMlNIQSA8" data-vtitle="Observational Adjustment: Propensity Score Matching, Inverse Probability Weighting (IPW) &amp; Doubly Robust (AIPW)" data-vchannel="Brady Neal - Causal Inference" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Observational Adjustment: Propensity Score Matching, Inverse Probability Weighting (IPW) &amp; Doubly Robust (AIPW)">🎬YT</a><a href="https://www.pywhy.org/dowhy/v0.11.1/user_guide/causal_tasks/estimating_causal_effects/effect_estimation_with_backdoor/propensity_based_methods.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.8.4" data-name="quasi experimental designs difference in differences did parallel trends synthetic control regression discontinuity rdd">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Quasi-Experimental Designs: Difference-in-Differences (DiD), Parallel Trends, Synthetic Control &amp; Regression Discontinuity (RDD)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Leveraging natural policy cutoffs: DiD pre-trend validation &amp; staggered adoption (Callaway-Sant&#x27;Anna), convex-weighted Synthetic Control donor pools, and Sharp/Fuzzy Regression Discontinuity local linear bandwidths.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=KgfPTLqjUEE" data-vtitle="Quasi-Experimental Designs: Difference-in-Differences (DiD), Parallel Trends, Synthetic Control &amp; Regression Discontinuity (RDD)" data-vchannel="Emma Ding" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Quasi-Experimental Designs: Difference-in-Differences (DiD), Parallel Trends, Synthetic Control &amp; Regression Discontinuity (RDD)">🎬YT</a><a href="https://causalpy.readthedocs.io/en/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.8.5" data-name="instrumental variables iv 2sls heterogeneous treatment effects cate causal forests uplift modeling">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Instrumental Variables (IV / 2SLS) &amp; Heterogeneous Treatment Effects: CATE, Causal Forests &amp; Uplift Modeling</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Isolating Local Average Treatment Effects (LATE) with valid instruments (relevance + exclusion restriction) via Two-Stage Least Squares, Double Machine Learning (DML), and targeting persuadable cohorts via Causal Forests.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=4xF_DMbL14w" data-vtitle="Instrumental Variables (IV / 2SLS) &amp; Heterogeneous Treatment Effects: CATE, Causal Forests &amp; Uplift Modeling" data-vchannel="ModU" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Instrumental Variables (IV / 2SLS) &amp; Heterogeneous Treatment Effects: CATE, Causal Forests &amp; Uplift Modeling">🎬YT</a><a href="https://econml.azurewebsites.net/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">3.9</span>
+<h3>Time Series Analysis, Forecasting &amp; Survival Analytics</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">STL decomposition &amp; stationarity testing, state-space ETS &amp; ARIMA/SARIMAX modeling, Prophet/TBATS &amp; hierarchical reconciliation, changepoint/EWMA anomaly detection, and Kaplan-Meier/Cox survival modeling.</div>
+<ol class="concepts">
+<li data-cid="3.9.1" data-name="time series decomposition stationarity trend seasonality stl decomposition acf pacf adf kpss tests">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Time Series Decomposition &amp; Stationarity: Trend, Seasonality, STL Decomposition, ACF/PACF &amp; ADF/KPSS Tests</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">LOESS-based STL decomposition for multi-seasonal series, weak vs strict stationarity, reading ACF/PACF lag signatures, Augmented Dickey-Fuller unit-root tests vs KPSS, and Box-Cox stabilization.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=oY-j2Wof51c" data-vtitle="Time Series Decomposition &amp; Stationarity: Trend, Seasonality, STL Decomposition, ACF/PACF &amp; ADF/KPSS Tests" data-vchannel="ritvikmath" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Time Series Decomposition &amp; Stationarity: Trend, Seasonality, STL Decomposition, ACF/PACF &amp; ADF/KPSS Tests">🎬YT</a><a href="https://www.statsmodels.org/stable/tsa.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.9.2" data-name="classical forecasting models exponential smoothing holt winters ets arima sarima sarimax">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Classical Forecasting Models: Exponential Smoothing (Holt-Winters ETS), ARIMA, SARIMA &amp; SARIMAX</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Error-Trend-Seasonality (ETS) state-space models vs Box-Jenkins AR(p), I(d), MA(q) differencing, seasonal SARIMA(p,d,q)(P,D,Q,s), exogenous regressors (SARIMAX), and Ljung-Box residual white-noise checks.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=WjeGUs6mzXg" data-vtitle="Classical Forecasting Models: Exponential Smoothing (Holt-Winters ETS), ARIMA, SARIMA &amp; SARIMAX" data-vchannel="ritvikmath" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Classical Forecasting Models: Exponential Smoothing (Holt-Winters ETS), ARIMA, SARIMA &amp; SARIMAX">🎬YT</a><a href="https://www.statsmodels.org/stable/statespace.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.9.3" data-name="modern hierarchical forecasting meta prophet tbats temporal cross validation hierarchical reconciliation">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Modern &amp; Hierarchical Forecasting: Meta Prophet, TBATS, Temporal Cross-Validation &amp; Hierarchical Reconciliation</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Piecewise growth + Fourier seasonal modeling in Prophet, expanding/sliding-window rolling-origin CV without future leakage, MASE/RMSSE/pinball quantile scoring, and MinT bottom-up/optimal reconciliation.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=j0eioK5edqg" data-vtitle="Modern &amp; Hierarchical Forecasting: Meta Prophet, TBATS, Temporal Cross-Validation &amp; Hierarchical Reconciliation" data-vchannel="Rob Mulla" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Modern &amp; Hierarchical Forecasting: Meta Prophet, TBATS, Temporal Cross-Validation &amp; Hierarchical Reconciliation">🎬YT</a><a href="https://facebook.github.io/prophet/docs/quick_start.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.9.4" data-name="time series anomaly detection changepoints pelt changepoints cusum ewma control charts residual z scores">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Time Series Anomaly Detection &amp; Changepoints: PELT Changepoints, CUSUM, EWMA Control Charts &amp; Residual Z-Scores</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Detecting structural mean/variance regime shifts offline via Pruned Exact Linear Time (PELT) in ruptures and monitoring streaming KPI shifts online via CUSUM and Exponentially Weighted Moving Average (EWMA).</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=F9DvpHK3Kec" data-vtitle="Time Series Anomaly Detection &amp; Changepoints: PELT Changepoints, CUSUM, EWMA Control Charts &amp; Residual Z-Scores" data-vchannel="NSF Unidata" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Time Series Anomaly Detection &amp; Changepoints: PELT Changepoints, CUSUM, EWMA Control Charts &amp; Residual Z-Scores">🎬YT</a><a href="https://centre-borelli.github.io/ruptures-docs/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.9.5" data-name="survival reliability analysis censoring kaplan meier curves log rank test cox proportional hazards">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Survival &amp; Reliability Analysis: Censoring, Kaplan-Meier Curves, Log-Rank Test &amp; Cox Proportional Hazards</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Handling right-censored &amp; truncated event times without survivorship bias, non-parametric Kaplan-Meier survival curves, Log-Rank group comparisons, and semi-parametric Cox Proportional Hazards covariate modeling.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=2qMWQ0NWEbc" data-vtitle="Survival &amp; Reliability Analysis: Censoring, Kaplan-Meier Curves, Log-Rank Test &amp; Cox Proportional Hazards" data-vchannel="Sticky Med" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Survival &amp; Reliability Analysis: Censoring, Kaplan-Meier Curves, Log-Rank Test &amp; Cox Proportional Hazards">🎬YT</a><a href="https://lifelines.readthedocs.io/en/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">3.10</span>
+<h3>Product Analytics, Customer Metrics &amp; Operations Research</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">North Star &amp; guardrail metric trees, probabilistic BG/NBD + Gamma-Gamma CLV, RFM &amp; market basket association rules, price elasticity &amp; conjoint analysis, and Linear Programming / Monte Carlo / queuing optimization.</div>
+<ol class="concepts">
+<li data-cid="3.10.1" data-name="product metric frameworks north star metrics guardrail metrics funnel conversion retention cohorts">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Product Metric Frameworks: North Star Metrics, Guardrail Metrics, Funnel Conversion &amp; Retention Cohorts</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Decomposing North Star KPIs into driver metric trees, pairing growth metrics with latency/churn guardrails, drop-off funnel attribution, and N-day vs unbounded retention cohort heatmaps.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Pq1ZH9nMX8Y" data-vtitle="Product Metric Frameworks: North Star Metrics, Guardrail Metrics, Funnel Conversion &amp; Retention Cohorts" data-vchannel="U2xAI.Academy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Product Metric Frameworks: North Star Metrics, Guardrail Metrics, Funnel Conversion &amp; Retention Cohorts">🎬YT</a><a href="https://amplitude.com/docs/analytics/charts/funnel-analysis" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.10.2" data-name="customer lifetime value clv churn modeling bg nbd gamma gamma monetary models hazard rates">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Customer Lifetime Value (CLV) &amp; Churn Modeling: BG/NBD, Gamma-Gamma Monetary Models &amp; Hazard Rates</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Non-contractual buy-till-you-die probability models (Pareto/NBD &amp; BG/NBD) estimating alive probability P(alive) and expected repeat purchases alongside Gamma-Gamma spend estimation and LTV/CAC payback.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=486x8ccQThE" data-vtitle="Customer Lifetime Value (CLV) &amp; Churn Modeling: BG/NBD, Gamma-Gamma Monetary Models &amp; Hazard Rates" data-vchannel="Rabbitmetrics" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Customer Lifetime Value (CLV) &amp; Churn Modeling: BG/NBD, Gamma-Gamma Monetary Models &amp; Hazard Rates">🎬YT</a><a href="https://lifetimes.readthedocs.io/en/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.10.3" data-name="rfm segmentation market basket analysis apriori fp growth recommendation attribution">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">RFM Segmentation, Market Basket Analysis (Apriori/FP-Growth) &amp; Recommendation Attribution</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Recency-Frequency-Monetary quantile segmentation, frequent itemset mining (Support, Confidence, Lift, Conviction) via Apriori vs FP-Growth, and multi-touch Markov/Shapley marketing attribution.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=WIlLZnYUzcw" data-vtitle="RFM Segmentation, Market Basket Analysis (Apriori/FP-Growth) &amp; Recommendation Attribution" data-vchannel="Median Pulse" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: RFM Segmentation, Market Basket Analysis (Apriori/FP-Growth) &amp; Recommendation Attribution">🎬YT</a><a href="https://rasbt.github.io/mlxtend/user_guide/frequent_patterns/apriori/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.10.4" data-name="pricing elasticity demand modeling price optimization log log elasticity conjoint analysis">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Pricing Elasticity, Demand Modeling &amp; Price Optimization: Log-Log Elasticity &amp; Conjoint Analysis</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Estimating own-price and cross-price demand elasticity via log-log regressions (handling price endogeneity), choice-based conjoint part-worth utilities, and willingness-to-pay margin maximization.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=dAucTNXEzhU" data-vtitle="Pricing Elasticity, Demand Modeling &amp; Price Optimization: Log-Log Elasticity &amp; Conjoint Analysis" data-vchannel="Choice Based Market Insights" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Pricing Elasticity, Demand Modeling &amp; Price Optimization: Log-Log Elasticity &amp; Conjoint Analysis">🎬YT</a><a href="https://www.statsmodels.org/stable/example_formulas.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.10.5" data-name="operations research optimization linear programming simplex milp monte carlo simulation queuing theory">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Operations Research &amp; Optimization: Linear Programming (Simplex), MILP, Monte Carlo Simulation &amp; Queuing Theory</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Formulating objective functions &amp; linear/integer constraints (Simplex, MILP routing/staffing in CVXPY/OR-Tools), risk modeling with correlated Monte Carlo simulations, and M/M/c Little&#x27;s Law queuing bottlenecks.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=h5o1n1QMcmM" data-vtitle="Operations Research &amp; Optimization: Linear Programming (Simplex), MILP, Monte Carlo Simulation &amp; Queuing Theory" data-vchannel="StatQuest with Josh Starmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Operations Research &amp; Optimization: Linear Programming (Simplex), MILP, Monte Carlo Simulation &amp; Queuing Theory">🎬YT</a><a href="https://www.cvxpy.org/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">3.11</span>
+<h3>Python/SQL Analytics Stack, Visualization &amp; Decision Storytelling</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Vectorized &amp; lazy tabular engines (Pandas 2.x/Polars/DuckDB), analytical window &amp; sessionization SQL, SciPy/Statsmodels/Pingouin workflows, Grammar of Graphics visualization, and executive decision communication.</div>
+<ol class="concepts">
+<li data-cid="3.11.1" data-name="vectorized data manipulation at scale pandas 2 x pyarrow polars lazyframes duckdb in process analytics">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Vectorized Data Manipulation at Scale: Pandas 2.x (PyArrow), Polars LazyFrames &amp; DuckDB In-Process Analytics</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating row-wise Python loops via SIMD vectorization, Copy-on-Write &amp; Arrow-backed Pandas 2.x, Polars query-optimized LazyFrames &amp; expressions, and zero-copy Parquet/Arrow analytics with DuckDB.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=QlgFV_av9AE" data-vtitle="Vectorized Data Manipulation at Scale: Pandas 2.x (PyArrow), Polars LazyFrames &amp; DuckDB In-Process Analytics" data-vchannel="Analytics Vidhya" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Vectorized Data Manipulation at Scale: Pandas 2.x (PyArrow), Polars LazyFrames &amp; DuckDB In-Process Analytics">🎬YT</a><a href="https://docs.pola.rs/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.11.2" data-name="analytical sql mastery window functions lag lead rank ctes rollups funnel queries sessionization">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Analytical SQL Mastery: Window Functions (LAG/LEAD/RANK), CTEs, Rollups, Funnel Queries &amp; Sessionization</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Partitioned window frames (ROWS vs RANGE BETWEEN), gap-and-island sessionization, rolling retention cohorts, GROUPING SETS / CUBE / ROLLUP aggregations, and funnel conversion queries in modern SQL.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Ww71knvhQ-s" data-vtitle="Analytical SQL Mastery: Window Functions (LAG/LEAD/RANK), CTEs, Rollups, Funnel Queries &amp; Sessionization" data-vchannel="techTFQ" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Analytical SQL Mastery: Window Functions (LAG/LEAD/RANK), CTEs, Rollups, Funnel Queries &amp; Sessionization">🎬YT</a><a href="https://duckdb.org/docs/stable/sql/functions/window_functions" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.11.3" data-name="statistical computing libraries scipy stats statsmodels formula api pingouin scikit learn transformers">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Statistical Computing Libraries: SciPy.stats, Statsmodels Formula API, Pingouin &amp; Scikit-Learn Transformers</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Choosing the right Python stats tool: scipy.stats exact tests &amp; distributions, statsmodels R-style Patsy formulas (y ~ C(group)*x), Pingouin tidy ANOVA/effect-size tables, and sklearn PowerTransformer.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Jb9sxlnhZMo" data-vtitle="Statistical Computing Libraries: SciPy.stats, Statsmodels Formula API, Pingouin &amp; Scikit-Learn Transformers" data-vchannel="Ryan &amp; Matt Data Science" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Statistical Computing Libraries: SciPy.stats, Statsmodels Formula API, Pingouin &amp; Scikit-Learn Transformers">🎬YT</a><a href="https://pingouin-stats.org/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.11.4" data-name="effective data visualization grammar of graphics matplotlib seaborn plotly altair vega lite">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Effective Data Visualization &amp; Grammar of Graphics: Matplotlib, Seaborn, Plotly &amp; Altair/Vega-Lite</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Matching visual encodings (position, length, colorblind-safe palettes) to data types, statistical uncertainty ribbons &amp; violin/ridge plots in Seaborn, interactive Plotly dashboards, and declarative Vega-Lite in Altair.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=UZDP9IPMqcs" data-vtitle="Effective Data Visualization &amp; Grammar of Graphics: Matplotlib, Seaborn, Plotly &amp; Altair/Vega-Lite" data-vchannel="Pivotalstats" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Effective Data Visualization &amp; Grammar of Graphics: Matplotlib, Seaborn, Plotly &amp; Altair/Vega-Lite">🎬YT</a><a href="https://seaborn.pydata.org/tutorial.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="3.11.5" data-name="executive communication data storytelling avoiding misleading charts uncertainty framing decision memos">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Executive Communication &amp; Data Storytelling: Avoiding Misleading Charts, Uncertainty Framing &amp; Decision Memos</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating chartjunk, truncated-axis distortions &amp; dual-axis traps; framing confidence intervals and business sensitivity scenarios for non-technical stakeholders, and writing crisp BLUF decision memos.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8EMW7io4rSI" data-vtitle="Executive Communication &amp; Data Storytelling: Avoiding Misleading Charts, Uncertainty Framing &amp; Decision Memos" data-vchannel="Talks at Google" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Executive Communication &amp; Data Storytelling: Avoiding Misleading Charts, Uncertainty Framing &amp; Decision Memos">🎬YT</a><a href="https://altair-viz.github.io/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
 </div>

@@ -28,7 +28,7 @@
 | `DSA_Ultimate_Index.html` | 47 patterns, 219 subpatterns, 940 problems, default-collapsed pattern sidebar & full-width layout | ✅ Upgraded & Verified | Playwright + Audit |
 | `cloud_aws_azure.html` | **Cloud Platforms Hub**: AWS (55 concepts), Microsoft Azure (55 concepts), GCP (55 concepts) — 33 subsections, 165 concepts, Multi-Cloud Command Deck, sticky domain switcher, focused view isolation | ✅ Expanded & Active | Playwright + Audit |
 | `all_tech.html` | **All-in-One Tech & Software Engineering Portal**: 13 disciplines (Linux, Git, Docker, K8s, Terraform, CI/CD, Kafka, Spark, PostgreSQL, Redis, Java, FastAPI, APIs) — 80 subsections, 324 concepts | ✅ Redesigned & Active | Playwright + Audit |
-| `ai_data.html` | **AI & Data Hub**: 4 tracks (AI Engineering, Machine Learning Engineering, Data Science, Data Engineering) — 29 subsections, 127 concepts, Command Deck, sticky pill bar, Domain Isolation Engine | ✅ Expanded & Active | Playwright + Audit |
+| `ai_data.html` | **AI & Data Hub**: 4 tracks (AI Engineering, Machine Learning Engineering, Data Science, Data Engineering) — 35 subsections, 162 concepts, Command Deck, sticky pill bar, Domain Isolation Engine | ✅ Expanded & Active | Playwright + Audit |
 | `ai_engineering.html` | **AI Engineering from Scratch Masterclass**: 20 phases, 542 lessons, full MIT curriculum snapshot, direct link integration | ✅ Active with Hub Breadcrumb | Playwright + Audit |
 | `tech_aws.html` | Standalone AWS Cloud Architecture Masterclass (11 subsections, 55 concepts, Complete Enterprise Services Inventory) | ✅ Deployed & Verified | Playwright + Audit |
 | `tech_azure.html` | Standalone Microsoft Azure Cloud Architecture Masterclass (11 subsections, 55 concepts, Entra ID, VNet/Private Link, VMSS/Functions, ADLS Gen2, SQL Hyperscale/Cosmos DB, AKS/ACA, Service Bus/Event Hubs/APIM, Fabric/OpenAI, Defender/Sentinel, Monitor KQL, Bicep/Terraform/Arc/FinOps) | ✅ Expanded & Verified | Playwright + Audit |
@@ -48,7 +48,7 @@
 | `tech_fastapi.html` | Standalone Python & FastAPI Backend Engineering Masterclass (6 subsections, 24 concepts, GIL/PEP 703, asyncio/uvloop, ASGI/Uvicorn, Depends() DI, Pydantic v2 Rust, Async SQLAlchemy 2.0, Alembic, OAuth2/JWT, Celery/ARQ, WebSockets/SSE, Pytest/Testcontainers, OpenTelemetry & Docker uv) | ✅ Expanded & Verified | Playwright + Audit |
 | `tech_apis.html` | Standalone Production API Design & Architecture Masterclass (6 subsections, 24 concepts, All Protocols & Architecture Types) | ✅ Deployed & Verified | Playwright + Audit |
 | `tech_ml.html` | Standalone Machine Learning Engineering Masterclass (11 subsections, 55 concepts, Math/Optimizers, Linear/SVM/GBDTs, Clustering/PCA/UMAP, Leak-Free Pipelines, PyTorch/Transformers/ViT/GNNs, SHAP/Optuna, DDP/FSDP/ZeRO, MLflow/Feast/Kubeflow, Triton/ONNX/TensorRT/vLLM & Drift) | ✅ Expanded & Verified | Playwright + Audit |
-| `tech_data_science.html` | Standalone Data Science & Applied Analytics Masterclass (5 subsections, 20 concepts) | ✅ Deployed | Playwright + Audit |
+| `tech_data_science.html` | Standalone Data Science & Applied Analytics Masterclass (11 subsections, 55 concepts, EDA/Missingness, Probability/Markov, Sampling/Bootstrap, Hypothesis Testing/FDR, OLS/GLM/Panel, Bayesian/PyMC, A/B CUPED/Sequential, Causal DAGs/DiD/IV, Time Series/Survival, CLV/OR & Polars/SQL) | ✅ Expanded & Verified | Playwright + Audit |
 | `tech_data_eng.html` | Standalone Data Engineering & Lakehouse Architecture Masterclass (6 subsections, 24 concepts) | ✅ Deployed | Playwright + Audit |
 | `system_design.html` | 15 topics, 62 subtopics, 322 concepts + video panels & direct timestamps | ✅ Active | Audit + Verify |
 | `System_Design_Tutorial/` | 62 deep roadmap lessons with Algomaster theme (100% video coverage) | ✅ Active | `build_sd_resources.py` |
@@ -1284,3 +1284,87 @@ The autonomous agent is scheduled via recurring cron notification (`0 */3 * * *`
     - Verified 55 concepts, 11 subsections, 0 Wikipedia stubs, progress toggle (`hub_done_ai_data`) syncing both `#overall-pct` and `[data-pp-text="2"]`, and study-rail mount (3 buttons) in `tech_ml.html`.
     - Verified 127 total concepts, 29 subsections, synced progress, and `switchDomain('ml-eng')` isolation in `ai_data.html`.
     - Verified 55 Machine Learning Engineering entries in `search-index.json`, zero page/console errors, and zero horizontal overflow (`scrollWidth === clientWidth === 1440px`) across Light and Black themes.
+
+### [2026-12-06 14:25 EST] Daily Expansion: Data Science & Applied Analytics Masterclass Deep Expansion (11 Subsections, 55 Concepts)
+- **Domain Sequence Identification**:
+  - Identified Data Science & Applied Analytics (`tech_data_science.html` & `ai_data.html` Track 3) as the next domain in sequence following completion of Machine Learning Engineering (`tech_ml.html`, 11 subsections, 55 concepts) in `ai_data.html`.
+  - Synchronized across standalone masterclass `tech_data_science.html` and central portal `ai_data.html` (Section 3).
+- **Data Science & Applied Analytics Curriculum Architecture (11 Subsections, 55 Concepts: 3.1.1 to 3.11.5)**:
+  - `3.1 Exploratory Data Analysis (EDA), Feature Insights & Data Quality`:
+    - `3.1.1` Univariate Distributions: Skewness, Kurtosis, Heavy Tails, Box-Cox/Yeo-Johnson & Q-Q Plots
+    - `3.1.2` Bivariate & Multivariate Correlation: Pearson, Spearman Rank, Kendall Tau & Distance Correlation
+    - `3.1.3` Data Cleaning, Deduplication & Missingness Diagnostics: MCAR/MAR/MNAR & Automated Profiling
+    - `3.1.4` Outlier & Anomaly Detection for Analytics: IQR/MAD Robust Z-Scores, Isolation Forests & LOF
+    - `3.1.5` High-Dimensional EDA & Structure Discovery: PCA Biplots, Factor Analysis, t-SNE & UMAP Projections
+  - `3.2 Probability Theory, Distributions & Stochastic Processes`:
+    - `3.2.1` Probability Axioms, Conditional Independence, Law of Total Probability & Simpson's Paradox
+    - `3.2.2` Discrete Distributions: Bernoulli, Binomial, Geometric, Negative Binomial & Poisson Arrival Processes
+    - `3.2.3` Continuous Distributions: Normal, Exponential, Gamma, Beta, Weibull & Power-Law / Pareto Tails
+    - `3.2.4` Multivariate Distributions, Covariance Matrices, Joint/Marginal/Conditional Densities & Copulas
+    - `3.2.5` Stochastic Processes: Markov Chains, Stationary Distributions, Poisson Processes & Renewal Theory
+  - `3.3 Sampling Theory, Estimation & Asymptotic Statistics`:
+    - `3.3.1` Sampling Designs: Simple Random, Stratified, Cluster, Systematic & Post-Stratification Weighting
+    - `3.3.2` Sampling Distributions, Central Limit Theorem (CLT), Law of Large Numbers & Standard Errors
+    - `3.3.3` Point Estimation Properties: Unbiasedness, Consistency, Efficiency, Cramér-Rao Bound & Fisher Information
+    - `3.3.4` Maximum Likelihood Estimation (MLE) & Method of Moments (MoM): Score Equations & EM Algorithm
+    - `3.3.5` Resampling Methods: Non-Parametric Bootstrap, Jackknife, Permutation Tests & Confidence Intervals
+  - `3.4 Inferential Statistics & Parametric/Non-Parametric Hypothesis Testing`:
+    - `3.4.1` Hypothesis Testing Framework: Null/Alternative, p-Values, Type I/II Errors, Power & Confidence Intervals
+    - `3.4.2` Parametric Mean Tests: One-Sample, Two-Sample Student's vs Welch's t-Test, Paired t-Test & Cohen's d
+    - `3.4.3` Variance & Multi-Group Testing: One-Way/Two-Way ANOVA, F-Test, Tukey's HSD & Levene's Test
+    - `3.4.4` Non-Parametric Tests: Chi-Square Goodness/Independence, Fisher's Exact, Mann-Whitney U, Wilcoxon & Kruskal-Wallis
+    - `3.4.5` Multiple Hypothesis Testing & FDR Control: Family-Wise Error Rate (Bonferroni/Holm) vs Benjamini-Hochberg
+  - `3.5 Regression Modeling, Econometrics & Generalized Linear Models`:
+    - `3.5.1` Ordinary Least Squares (OLS) Assumptions: Gauss-Markov Theorem, Residual Diagnostics, Heteroscedasticity & Robust SEs
+    - `3.5.2` Multicollinearity & Model Selection: VIF, Adjusted R², AIC/BIC, Mallows' Cp & Stepwise Pitfalls
+    - `3.5.3` Generalized Linear Models (GLMs): Exponential Family, Link Functions, Logistic, Poisson & Negative Binomial Regression
+    - `3.5.4` Count, Zero-Inflated & Ordinal Models: Hurdle Models, Zero-Inflated Poisson (ZIP) & Proportional Odds
+    - `3.5.5` Panel Data & Mixed-Effects Models: Fixed Effects, Random Effects, Hausman Test & Clustered Standard Errors
+  - `3.6 Bayesian Statistics, Probabilistic Programming & Decision Theory`:
+    - `3.6.1` Bayesian Foundations: Prior, Likelihood, Posterior, Credible Intervals vs Frequentist Confidence Intervals
+    - `3.6.2` Conjugate Priors & Analytical Posteriors: Beta-Binomial, Gamma-Poisson & Normal-Normal Updating
+    - `3.6.3` Markov Chain Monte Carlo (MCMC): Metropolis-Hastings, Gibbs Sampling, HMC & No-U-Turn Sampler (NUTS)
+    - `3.6.4` Probabilistic Programming & Diagnostics: PyMC/Stan, R-hat Convergence, ESS, Posterior Predictive Checks & WAIC/LOO
+    - `3.6.5` Hierarchical Bayesian Models & Empirical Bayes: Partial Pooling, Shrinkage & Bayesian Decision Theory
+  - `3.7 Online Experimentation, A/B Testing & Variance Reduction`:
+    - `3.7.1` A/B Test Design & Sizing: Minimum Detectable Effect (MDE), Statistical Power, Triggering & Novelty Effects
+    - `3.7.2` Randomization Units, Consistent Hashing, Carryover & Sample Ratio Mismatch (SRM) Diagnostics
+    - `3.7.3` Variance Reduction Techniques: CUPED (Pre-Experiment Covariates), Stratification & CUPAC
+    - `3.7.4` Sequential Testing & Always-Valid Inference: Peeking Problem, Alpha Spending, mSPRT & Group Sequential Designs
+    - `3.7.5` Multi-Armed Bandits & Network Interference: Thompson Sampling, UCB, Cluster Randomization & Switchback Tests
+  - `3.8 Causal Inference, Quasi-Experiments & Uplift Modeling`:
+    - `3.8.1` Potential Outcomes Framework (Rubin Causal Model): ATE, ATT, SUTVA, Ignorability & Positivity
+    - `3.8.2` Structural Causal Models (DAGs): Confounders, Mediators, Colliders & Backdoor/Frontdoor Criteria (Pearl)
+    - `3.8.3` Observational Adjustment: Propensity Score Matching, Inverse Probability Weighting (IPW) & Doubly Robust (AIPW)
+    - `3.8.4` Quasi-Experimental Designs: Difference-in-Differences (DiD), Parallel Trends, Synthetic Control & Regression Discontinuity (RDD)
+    - `3.8.5` Instrumental Variables (IV / 2SLS) & Heterogeneous Treatment Effects: CATE, Causal Forests & Uplift Modeling
+  - `3.9 Time Series Analysis, Forecasting & Survival Analytics`:
+    - `3.9.1` Time Series Decomposition & Stationarity: Trend, Seasonality, STL Decomposition, ACF/PACF & ADF/KPSS Tests
+    - `3.9.2` Classical Forecasting Models: Exponential Smoothing (Holt-Winters ETS), ARIMA, SARIMA & SARIMAX
+    - `3.9.3` Modern & Hierarchical Forecasting: Meta Prophet, TBATS, Temporal Cross-Validation & Hierarchical Reconciliation
+    - `3.9.4` Time Series Anomaly Detection & Changepoints: PELT Changepoints, CUSUM, EWMA Control Charts & Residual Z-Scores
+    - `3.9.5` Survival & Reliability Analysis: Censoring, Kaplan-Meier Curves, Log-Rank Test & Cox Proportional Hazards
+  - `3.10 Product Analytics, Customer Metrics & Operations Research`:
+    - `3.10.1` Product Metric Frameworks: North Star Metrics, Guardrail Metrics, Funnel Conversion & Retention Cohorts
+    - `3.10.2` Customer Lifetime Value (CLV) & Churn Modeling: BG/NBD, Gamma-Gamma Monetary Models & Hazard Rates
+    - `3.10.3` RFM Segmentation, Market Basket Analysis (Apriori/FP-Growth) & Recommendation Attribution
+    - `3.10.4` Pricing Elasticity, Demand Modeling & Price Optimization: Log-Log Elasticity & Conjoint Analysis
+    - `3.10.5` Operations Research & Optimization: Linear Programming (Simplex), MILP, Monte Carlo Simulation & Queuing Theory
+  - `3.11 Python/SQL Analytics Stack, Visualization & Decision Storytelling`:
+    - `3.11.1` Vectorized Data Manipulation at Scale: Pandas 2.x (PyArrow), Polars LazyFrames & DuckDB In-Process Analytics
+    - `3.11.2` Analytical SQL Mastery: Window Functions (LAG/LEAD/RANK), CTEs, Rollups, Funnel Queries & Sessionization
+    - `3.11.3` Statistical Computing Libraries: SciPy.stats, Statsmodels Formula API, Pingouin & Scikit-Learn Transformers
+    - `3.11.4` Effective Data Visualization & Grammar of Graphics: Matplotlib, Seaborn, Plotly & Altair/Vega-Lite
+    - `3.11.5` Executive Communication & Data Storytelling: Avoiding Misleading Charts, Uncertainty Framing & Decision Memos
+- **Portal, Masterclass & Search Synchronization**:
+  - `tech_data_science.html`: Expanded from 5 subsections (20 concepts) to **11 subsections (55 concepts)** with 55 unique oEmbed-verified YouTube walkthroughs and 55 HTTP-200 verified official documentation URLs (replacing Wikipedia stubs and dead video IDs); added `.section-banner`, `.section-desc`, `.resources-section`, `.subsection-head`, banner progress bar sync, and `#theme-toggle` handler.
+  - `ai_data.html`: Expanded Section 3 (Data Science & Applied Analytics) to 55 concepts, updated `card-data-science` and portal totals to **4 Strategic Tracks · 35 Subsections · 162 Concepts**, and synced banner progress and `#theme-toggle`.
+  - `tools/build-learning-hub.mjs` & `search-index.json`: Added all 55 Data Science & Applied Analytics concepts (`ds-3.1.1` to `ds-3.11.5`) to the global search catalog.
+  - `tools/expand_data_science_masterclass.py`: Atomic, idempotent builder script created.
+- **Verification Suite**:
+  - `python tools/audit_site.py`: **0 findings** across all 792 scanned pages.
+  - `node tools/verify-learning-hub.mjs`: All 16 hub pages passed with all checks green.
+  - Headless Playwright test suite (`test_ds_expansion_playwright.py`):
+    - Verified 55 concepts, 11 subsections, 0 Wikipedia stubs, progress toggle (`hub_done_ai_data`) syncing both `#overall-pct` and `[data-pp-text="3"]`, and study-rail mount (3 buttons) in `tech_data_science.html`.
+    - Verified 162 total concepts, 35 subsections, synced progress, and `switchDomain('data-science')` isolation in `ai_data.html`.
+    - Verified 55 Data Science & Applied Analytics entries in `search-index.json`, zero page/console errors, and zero horizontal overflow (`scrollWidth === clientWidth === 1440px`) across Light and Black themes.
