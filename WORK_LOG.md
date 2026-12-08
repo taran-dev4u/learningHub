@@ -28,7 +28,7 @@
 | `DSA_Ultimate_Index.html` | 47 patterns, 219 subpatterns, 940 problems, default-collapsed pattern sidebar & full-width layout | ✅ Upgraded & Verified | Playwright + Audit |
 | `cloud_aws_azure.html` | **Cloud Platforms Hub**: AWS (55 concepts), Microsoft Azure (55 concepts), GCP (55 concepts) — 33 subsections, 165 concepts, Multi-Cloud Command Deck, sticky domain switcher, focused view isolation | ✅ Expanded & Active | Playwright + Audit |
 | `all_tech.html` | **All-in-One Tech & Software Engineering Portal**: 13 disciplines (Linux, Git, Docker, K8s, Terraform, CI/CD, Kafka, Spark, PostgreSQL, Redis, Java, FastAPI, APIs) — 80 subsections, 324 concepts | ✅ Redesigned & Active | Playwright + Audit |
-| `ai_data.html` | **AI & Data Hub**: 4 tracks (AI Engineering, Machine Learning Engineering, Data Science, Data Engineering) — 35 subsections, 162 concepts, Command Deck, sticky pill bar, Domain Isolation Engine | ✅ Expanded & Active | Playwright + Audit |
+| `ai_data.html` | **AI & Data Hub**: 4 tracks (AI Engineering, Machine Learning Engineering, Data Science, Data Engineering) — 40 subsections, 193 concepts, Command Deck, sticky pill bar, Domain Isolation Engine | ✅ Expanded & Active | Playwright + Audit |
 | `ai_engineering.html` | **AI Engineering from Scratch Masterclass**: 20 phases, 542 lessons, full MIT curriculum snapshot, direct link integration | ✅ Active with Hub Breadcrumb | Playwright + Audit |
 | `tech_aws.html` | Standalone AWS Cloud Architecture Masterclass (11 subsections, 55 concepts, Complete Enterprise Services Inventory) | ✅ Deployed & Verified | Playwright + Audit |
 | `tech_azure.html` | Standalone Microsoft Azure Cloud Architecture Masterclass (11 subsections, 55 concepts, Entra ID, VNet/Private Link, VMSS/Functions, ADLS Gen2, SQL Hyperscale/Cosmos DB, AKS/ACA, Service Bus/Event Hubs/APIM, Fabric/OpenAI, Defender/Sentinel, Monitor KQL, Bicep/Terraform/Arc/FinOps) | ✅ Expanded & Verified | Playwright + Audit |
@@ -49,7 +49,7 @@
 | `tech_apis.html` | Standalone Production API Design & Architecture Masterclass (6 subsections, 24 concepts, All Protocols & Architecture Types) | ✅ Deployed & Verified | Playwright + Audit |
 | `tech_ml.html` | Standalone Machine Learning Engineering Masterclass (11 subsections, 55 concepts, Math/Optimizers, Linear/SVM/GBDTs, Clustering/PCA/UMAP, Leak-Free Pipelines, PyTorch/Transformers/ViT/GNNs, SHAP/Optuna, DDP/FSDP/ZeRO, MLflow/Feast/Kubeflow, Triton/ONNX/TensorRT/vLLM & Drift) | ✅ Expanded & Verified | Playwright + Audit |
 | `tech_data_science.html` | Standalone Data Science & Applied Analytics Masterclass (11 subsections, 55 concepts, EDA/Missingness, Probability/Markov, Sampling/Bootstrap, Hypothesis Testing/FDR, OLS/GLM/Panel, Bayesian/PyMC, A/B CUPED/Sequential, Causal DAGs/DiD/IV, Time Series/Survival, CLV/OR & Polars/SQL) | ✅ Expanded & Verified | Playwright + Audit |
-| `tech_data_eng.html` | Standalone Data Engineering & Lakehouse Architecture Masterclass (6 subsections, 24 concepts) | ✅ Deployed | Playwright + Audit |
+| `tech_data_eng.html` | Standalone Data Engineering & Lakehouse Architecture Masterclass (11 subsections, 55 concepts, Parquet/Arrow, Snowflake/BigQuery/ClickHouse/DuckDB, Iceberg/Delta/Hudi, Spark AQE/Tungsten, Debezium CDC, Kimball/dbt Mesh, Airflow/Dagster/Temporal, Kafka/Flink, OpenLineage, FinOps/PrivateLink, Feature Stores/RAG) | ✅ Expanded & Verified | Playwright + Audit |
 | `system_design.html` | 15 topics, 62 subtopics, 322 concepts + video panels & direct timestamps | ✅ Active | Audit + Verify |
 | `System_Design_Tutorial/` | 62 deep roadmap lessons with Algomaster theme (100% video coverage) | ✅ Active | `build_sd_resources.py` |
 | `AI_Engineering_Tutorial/` | 11 domains, 37 subsections, 177 concepts | ✅ Active | Audit + Verify |
@@ -1368,3 +1368,87 @@ The autonomous agent is scheduled via recurring cron notification (`0 */3 * * *`
     - Verified 55 concepts, 11 subsections, 0 Wikipedia stubs, progress toggle (`hub_done_ai_data`) syncing both `#overall-pct` and `[data-pp-text="3"]`, and study-rail mount (3 buttons) in `tech_data_science.html`.
     - Verified 162 total concepts, 35 subsections, synced progress, and `switchDomain('data-science')` isolation in `ai_data.html`.
     - Verified 55 Data Science & Applied Analytics entries in `search-index.json`, zero page/console errors, and zero horizontal overflow (`scrollWidth === clientWidth === 1440px`) across Light and Black themes.
+
+### [2026-12-08 16:03 EST] Daily Expansion: Data Engineering & Lakehouse Architecture Masterclass Deep Expansion (11 Subsections, 55 Concepts)
+- **Domain Sequence Identification**:
+  - Identified Data Engineering & Lakehouse Architecture (`tech_data_eng.html` & `ai_data.html` Track 4) as the next domain in sequence following completion of Machine Learning Engineering (`tech_ml.html`, 11 subsections, 55 concepts) and Data Science & Applied Analytics (`tech_data_science.html`, 11 subsections, 55 concepts) in `ai_data.html`.
+  - Synchronized across standalone masterclass `tech_data_eng.html` and central portal `ai_data.html` (Section 4).
+- **Data Engineering & Lakehouse Curriculum Architecture (11 Subsections, 55 Concepts: 4.1.1 to 4.11.5)**:
+  - `4.1 Data Engineering Foundations, Storage Engines & File Formats`:
+    - `4.1.1` OLTP vs OLAP vs HTAP: Row-Oriented B-Trees, Columnar Storage & Vectorized Execution
+    - `4.1.2` Columnar File Formats Internals: Apache Parquet, ORC, Row Groups, Pages & Statistics Pruning
+    - `4.1.3` Data Serialization & Exchange Formats: Apache Avro, Protobuf, Apache Arrow & Arrow Flight
+    - `4.1.4` Cloud Object Storage Engineering: S3/GCS/ADLS Consistency, Partition Layouts & Small-File Mitigation
+    - `4.1.5` Modern Data Architectures: Medallion (Bronze/Silver/Gold), Data Mesh, Data Fabric & Lambda vs Kappa
+  - `4.2 Cloud Data Warehouses & Analytical Query Engines`:
+    - `4.2.1` Snowflake Architecture: Shared-Nothing Compute, Micro-Partitions, Clustering & Time Travel
+    - `4.2.2` Google BigQuery Internals: Dremel Execution Tree, Colossus, Capacitor & Slot Reservations
+    - `4.2.3` Amazon Redshift & Serverless Warehousing: MPP Slice Distribution, Sort Keys & AQUA Caching
+    - `4.2.4` Real-Time OLAP Engines: ClickHouse MergeTree, Apache Druid & Apache Pinot
+    - `4.2.5` In-Process & Federated Query Engines: DuckDB, Trino (Presto) & StarRocks
+  - `4.3 Open Lakehouse Architecture & Table Formats`:
+    - `4.3.1` Lakehouse Paradigm: Decoupled Storage + ACID Metadata Logs & Optimistic Concurrency Control
+    - `4.3.2` Apache Iceberg Internals: Metadata Files, Manifest Lists, Hidden Partitioning & Puffin Indexes
+    - `4.3.3` Delta Lake Internals: _delta_log Checkpoints, Liquid Clustering, UniForm & Deletion Vectors
+    - `4.3.4` Apache Hudi Internals: Timeline, Copy-on-Write vs Merge-on-Read & Record-Level Indexing
+    - `4.3.5` Open Lakehouse Catalogs & Table Maintenance: Unity Catalog, Polaris, Nessie & Compaction Strategies
+  - `4.4 Distributed Batch Processing with Apache Spark & PySpark`:
+    - `4.4.1` Spark Cluster Architecture & Spark Connect: Driver, Executors, YARN/K8s & Decoupled gRPC
+    - `4.4.2` Spark Execution Model: Narrow vs Wide Dependencies, Sort Shuffle & Adaptive Query Execution (AQE)
+    - `4.4.3` Catalyst Optimizer & Tungsten Engine: Logical/Physical Plans, Codegen & Unified Memory
+    - `4.4.4` High-Performance PySpark: Arrow Vectorized UDFs, Join Strategies (BHJ/SMJ) & Skew Salting
+    - `4.4.5` Batch Pipeline Tuning: Dynamic Partition Pruning, Bucketing, Caching & Spark UI Forensics
+  - `4.5 Data Ingestion, Change Data Capture (CDC) & Integration`:
+    - `4.5.1` Ingestion Patterns: Batch Extract, Incremental Watermarks, Push vs Pull & Backfill Design
+    - `4.5.2` Log-Based Change Data Capture (CDC): Debezium, PostgreSQL WAL (pgoutput) & MySQL Binlog
+    - `4.5.3` Managed ELT & Open Ingestion Connectors: Airbyte, Fivetran, Meltano & dlt (data load tool)
+    - `4.5.4` File & Event Auto-Ingestion: Snowpipe, Databricks Auto Loader (cloudFiles) & S3 Event Notifications
+    - `4.5.5` Zero-ETL, Reverse ETL & Unstructured Data Pipelines
+  - `4.6 Data Modeling, SQL Engineering & Transformation with dbt`:
+    - `4.6.1` Dimensional Modeling: Kimball Star Schema, Snowflake Schema, Fact Grain & Bus Matrix
+    - `4.6.2` Slowly Changing Dimensions (SCD Types 0-6), Bridge Tables & Data Vault 2.0
+    - `4.6.3` dbt Core & Mesh Architecture: Staging/Intermediate/Mart Layers, ref(), source() & Jinja Macros
+    - `4.6.4` dbt Data Quality, Unit Testing, Snapshots & Semantic Layer (MetricFlow)
+    - `4.6.5` Advanced Analytical SQL Engineering: Window Functions, QUALIFY, Recursive CTEs & Query Plans
+  - `4.7 Workflow Orchestration & DataOps Automation`:
+    - `4.7.1` Apache Airflow Architecture: Scheduler, DAGs, Operators, Sensors (Deferrable) & TaskFlow API
+    - `4.7.2` Airflow Scheduling Semantics: Data Intervals, Logical Dates, Dynamic Task Mapping & Backfills
+    - `4.7.3` Software-Defined Assets & Declarative Orchestration: Dagster, Partitions & IO Managers
+    - `4.7.4` Modern Workflow Engines: Prefect, Temporal & Cloud Orchestrators (Step Functions / Cloud Workflows)
+    - `4.7.5` DataOps CI/CD: Slim CI, SQLFluff Linting, Ephemeral Staging Environments & Write-Audit-Publish
+  - `4.8 Real-Time Streaming, Event Processing & CDC Pipelines`:
+    - `4.8.1` Apache Kafka Deep Dive for Data Engineers: Partitions, KRaft, Log Compaction & Tiered Storage
+    - `4.8.2` Stream Semantics: Event Time vs Processing Time, Watermarks, Late Data & Windowing
+    - `4.8.3` Stateful Stream Processing with Apache Flink: Chandy-Lamport Checkpoints, RocksDB & CEP
+    - `4.8.4` Spark Structured Streaming, Kafka Streams & Streaming Databases (RisingWave / Materialize)
+    - `4.8.5` Schema Registry, Exactly-Once End-to-End & Streaming-to-Lakehouse Sinks
+  - `4.9 Data Quality, Governance, Catalogs & Lineage`:
+    - `4.9.1` Data Contracts, Schema Evolution & Breaking-Change Prevention
+    - `4.9.2` Data Quality Testing Frameworks: Great Expectations, Soda, Pandera & Anomaly Monitors
+    - `4.9.3` Data Observability & Incident Management: Freshness, Volume, Schema Drift & Circuit Breakers
+    - `4.9.4` Metadata Catalogs & OpenLineage: DataHub, OpenMetadata, Amundsen & Column-Level Lineage
+    - `4.9.5` Data Privacy, PII Governance, Masking & Compliance (GDPR/CCPA/HIPAA)
+  - `4.10 Cloud Data Platforms, Security & FinOps Cost Engineering`:
+    - `4.10.1` Managed Cloud Lakehouse Platforms: Databricks Lakehouse, Microsoft Fabric & AWS Glue/EMR
+    - `4.10.2` Data Infrastructure as Code: Terraform for Warehouses, Unity Catalog, Kafka & Airflow
+    - `4.10.3` Data Platform Security: Network Isolation, Private Link, IAM RBAC/ABAC & Encryption (CMEK/HSM)
+    - `4.10.4` Warehouse & Lakehouse FinOps: Compute Attribution, Auto-Suspend, Clustering ROI & Tiered Storage
+    - `4.10.5` Disaster Recovery, Multi-Region Replication & Data Sovereignty
+  - `4.11 Modern Production Data Systems, AI Data Pipelines & Architecture Patterns`:
+    - `4.11.1` Feature Engineering Pipelines & Feature Stores: Feast, Tecton & Point-in-Time Correct Joins
+    - `4.11.2` Unstructured & Multimodal AI Data Pipelines: Document Chunking, Vector Ingestion & Ray Data
+    - `4.11.3` Idempotency, Reproducibility & Backfill Engineering at Petabyte Scale
+    - `4.11.4` End-to-End Architecture Blueprints: E-Commerce, FinTech Ledger, IoT Telemetry & AdTech Attribution
+    - `4.11.5` Data Engineering Performance Benchmarking, Cost-Latency Trade-offs & System Design Interviews
+- **Portal, Masterclass & Search Synchronization**:
+  - `tech_data_eng.html`: Expanded from 6 subsections (24 concepts) to **11 subsections (55 concepts)** with 55 unique oEmbed-verified YouTube walkthroughs and 55 HTTP-200 verified official documentation URLs (replacing Wikipedia stubs and dead video IDs); added `.section-banner`, `.section-desc`, `.resources-section`, `.subsection-head`, banner progress bar sync, and `#theme-toggle` handler.
+  - `ai_data.html`: Expanded Section 4 (Data Engineering & Lakehouse Architecture) to 55 concepts, updated `card-data-eng` and portal totals to **4 Strategic Tracks · 40 Subsections · 193 Concepts**, and synced banner progress and `#theme-toggle`.
+  - `tools/build-learning-hub.mjs` & `search-index.json`: Added all 55 Data Engineering concepts (`de-4.1.1` to `de-4.11.5`) to the global search catalog.
+  - `tools/expand_data_eng_masterclass.py`: Atomic, idempotent builder script created.
+- **Verification Suite**:
+  - `python tools/audit_site.py`: **0 findings** across all 792 scanned pages.
+  - `node tools/verify-learning-hub.mjs`: All 16 hub pages passed with all checks green.
+  - Headless Playwright test suite (`test_de_expansion_playwright.py`):
+    - Verified 55 concepts, 11 subsections, 0 Wikipedia stubs, progress toggle (`hub_done_ai_data`) syncing both `#overall-pct` and `[data-pp-text="4"]`, and study-rail mount (3 buttons) in `tech_data_eng.html`.
+    - Verified 193 total concepts, 40 subsections, synced progress, and `switchDomain('data-eng')` isolation in `ai_data.html`.
+    - Verified 55 Data Engineering entries in `search-index.json`, zero page/console errors, and zero horizontal overflow (`scrollWidth === clientWidth === 1440px`) across Light and Black themes.

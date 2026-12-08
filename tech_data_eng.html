@@ -635,22 +635,22 @@ body {
   </div>
 
   <div class="hero">
-    <div class="edition">Warehouses, Spark, Lakehouse, dbt, Airflow & Kafka · 6 Subsections · 24 Concepts</div>
+    <div class="edition">Warehouses, Lakehouse, Spark, dbt, Airflow &amp; Streaming &middot; 11 Subsections &middot; 55 Concepts</div>
     <h1>Data Engineering & Lakehouse Architecture Masterclass</h1>
-    <p class="subtitle">Enterprise data engineering: cloud analytical data warehouses, distributed PySpark processing, open lakehouse table formats (Iceberg, Delta Lake), dbt modeling, Airflow DAG orchestration, and real-time Kafka/Flink streaming.</p>
+    <p class="subtitle">Enterprise data engineering &amp; lakehouse systems: columnar Parquet/Arrow internals, cloud warehouses (Snowflake, BigQuery, Redshift, ClickHouse, DuckDB), open table formats (Iceberg, Delta Lake, Hudi), Spark AQE/Tungsten tuning, Debezium CDC &amp; ingestion, Kimball/dbt Mesh modeling, Airflow/Dagster/Temporal orchestration, Kafka/Flink streaming, data contracts &amp; OpenLineage governance, FinOps/PrivateLink security, and AI feature/RAG pipelines.</p>
   </div>
 
   <div class="stats">
-    <div class="stat"><div class="n">6</div><div class="l">Subsections</div></div>
-    <div class="stat"><div class="n">24</div><div class="l">Concepts</div></div>
+    <div class="stat"><div class="n">11</div><div class="l">Subsections</div></div>
+    <div class="stat"><div class="n">55</div><div class="l">Concepts</div></div>
     <div class="stat"><div class="n">100%</div><div class="l">Curated</div></div>
-    <div class="stat"><div class="n">15+</div><div class="l">Verified Docs &amp; Labs</div></div>
+    <div class="stat"><div class="n">60+</div><div class="l">Verified Docs &amp; Labs</div></div>
   </div>
 
   <div class="overall-progress">
     <span class="lbl">Masterclass Progress</span>
     <div class="bar-track"><div class="bar-fill" id="overall-bar"></div></div>
-    <span class="pct" id="overall-pct">0 / 24</span>
+    <span class="pct" id="overall-pct">0 / 55</span>
   </div>
 
   <div class="controls">
@@ -660,7 +660,7 @@ body {
       <button class="filter-btn" data-filter="status" data-val="undone">Not Done</button>
       <button class="filter-btn status-bookmarked" data-filter="status" data-val="bookmarked">★ Bookmarked</button>
       <span class="sep"></span>
-      <div class="search"><input id="search-input" placeholder="Search 24 concepts…" type="search"/></div>
+      <div class="search"><input id="search-input" placeholder="Search 55 concepts…" type="search"/></div>
       <button class="icon-btn" id="random-btn" title="Random concept">🎲</button>
       <button class="icon-btn" id="theme-toggle" title="Toggle theme">🌓</button>
       <button class="icon-btn" onclick="window.print()" title="Print">🖨️</button>
@@ -669,231 +669,642 @@ body {
   </div>
 
   <section class="section domain-section" id="section-4" data-domain="data-eng" style="--section-color:hsl(280, 80%, 50%)">
-<h2>Data Engineering & Modern Data Stack</h2>
-<div class="sec-desc">
-<p><strong>Core Focus:</strong> Modern data warehousing, Apache Spark, Lakehouses (Iceberg/Delta), dbt transformation, Airflow orchestration & Kafka/Flink streaming.</p>
-<p><strong>Track Key:</strong> Warehouses, Spark, Lakehouse, dbt, Airflow & Kafka</p>
+<div id="data-eng"></div>
+<div class="section-banner" style="background:linear-gradient(135deg, hsl(192, 82%, 34%), hsl(222, 78%, 40%))">
+<div class="num">4</div>
+<div class="info">
+<div class="label">Track 4 of 4</div>
+<h2>4. Data Engineering &amp; Lakehouse Architecture</h2>
+<div class="meta">11 subsections · 55 concepts</div>
+</div>
+<div class="ppg">
+<div class="pct-text" data-pp-text="4">0 / 55</div>
+<div class="pp-track"><div class="pp-fill" data-pp-fill="4"></div></div>
+</div>
+</div>
+<div class="section-desc">
+<div class="tagline">End-to-end production data engineering &amp; lakehouse systems: columnar storage internals (Parquet/ORC/Arrow), cloud data warehouses (Snowflake/BigQuery/Redshift/ClickHouse/DuckDB), open table formats (Iceberg/Delta/Hudi/Polaris), Apache Spark &amp; PySpark AQE/Tungsten tuning, log-based CDC &amp; auto-ingestion, Kimball/Data Vault &amp; dbt Core/Mesh, Airflow/Dagster/Temporal orchestration, Kafka/Flink/RisingWave streaming, data contracts &amp; OpenLineage governance, FinOps &amp; PrivateLink security, and feature stores, RAG pipelines &amp; petabyte backfills.</div>
+<div class="row"><b>Core Focus:</b> Parquet/Arrow internals &amp; S3 small-file compaction, Iceberg manifest trees vs Delta Liquid Clustering vs Hudi MoR, Spark AQE/Arrow UDFs &amp; skew salting, Debezium WAL CDC, Kimball SCD2 &amp; dbt Slim CI/MetricFlow, Dagster SDAs vs Airflow Deferrable Operators, Flink Chandy-Lamport checkpoints, and OpenLineage/PII masking.</div>
+<div class="row"><b>Decision Trade-offs:</b> Copy-on-Write vs Merge-on-Read lakehouse updates, Snowflake micro-partitions vs BigQuery slots vs DuckDB/Trino, Flink continuous state vs Spark micro-batching, Task-centric Airflow vs Asset-centric Dagster, and Zero-ETL vs Log-based Debezium CDC.</div>
+</div>
+<div class="resources-section">
+<div class="head" onclick="this.parentElement.classList.toggle('open')">
+<h4>📚 Learn this domain</h4>
+<div><span class="count">6 curated resources</span><span class="chevron">▶</span></div>
+</div>
+<div class="resources-body">
+<div class="res-grid">
+<a class="res-link" href="https://iceberg.apache.org/docs/latest/" rel="noopener" target="_blank"><span class="res-icon">🧊</span><span class="res-title">Apache Iceberg Official Documentation</span><span class="res-source">Apache Iceberg</span></a>
+<a class="res-link" href="https://docs.delta.io/latest/index.html" rel="noopener" target="_blank"><span class="res-icon">🔺</span><span class="res-title">Delta Lake Architecture &amp; Guides</span><span class="res-source">Delta Lake</span></a>
+<a class="res-link" href="https://spark.apache.org/docs/latest/" rel="noopener" target="_blank"><span class="res-icon">⚡</span><span class="res-title">Apache Spark Latest Documentation</span><span class="res-source">Apache Spark</span></a>
+<a class="res-link" href="https://docs.getdbt.com/docs/introduction" rel="noopener" target="_blank"><span class="res-icon">🧱</span><span class="res-title">dbt Core &amp; Mesh Documentation</span><span class="res-source">dbt Labs</span></a>
+<a class="res-link" href="https://airflow.apache.org/docs/apache-airflow/stable/index.html" rel="noopener" target="_blank"><span class="res-icon">🌀</span><span class="res-title">Apache Airflow Stable Documentation</span><span class="res-source">Apache Airflow</span></a>
+<a class="res-link" href="https://docs.snowflake.com/en/" rel="noopener" target="_blank"><span class="res-icon">❄️</span><span class="res-title">Snowflake Cloud Data Platform Docs</span><span class="res-source">Snowflake</span></a>
+</div>
+</div>
 </div>
 <div class="subsection">
-<h3>1.1 Modern Data Warehousing & Analytical Engines</h3>
+<div class="subsection-head">
+<span class="subsection-tag">4.1</span>
+<h3>Data Engineering Foundations, Storage Engines &amp; File Formats</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Row-oriented OLTP vs columnar OLAP/HTAP storage internals, Parquet and ORC physical anatomy, Avro/Protobuf/Arrow Flight exchange formats, cloud object storage partitioning &amp; small-file mitigation, and Medallion / Data Mesh / Kappa architectures.</div>
 <ol class="concepts">
-<li data-cid="de-oltp-vs-olap" data-name="oltp vs olap architecture: row-store vs columnar execution">
+<li data-cid="4.1.1" data-name="oltp vs olap vs htap row oriented b trees columnar storage vectorized execution">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">OLTP vs OLAP Architecture: Row-Store vs Columnar Execution</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">B-tree transactional indexes vs columnar projection, dictionary encoding, run-length compression, vectorized query execution, and SIMD instructions.</div>
+<div class="cname">OLTP vs OLAP vs HTAP: Row-Oriented B-Trees, Columnar Storage &amp; Vectorized Execution</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Row-store transactional point lookups &amp; write amplification vs columnar projection pushdown, dictionary/RLE/bit-packing compression, SIMD vectorized execution, and hybrid HTAP architectures.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="ByteByteGo" data-vdur="20:00" data-vtitle="OLTP vs OLAP Architecture: Row-Store vs Columnar Execution" href="https://www.youtube.com/watch?v=bzcRHN4Z5iE" rel="noopener" target="_blank" title="Watch walkthrough: OLTP vs OLAP Architecture: Row-Store vs Columnar Execution">🎬YT</a><a href="https://en.wikipedia.org/wiki/OLTP" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="de-cloud-warehouses" data-name="cloud data warehouses: snowflake virtual warehouses & bigquery slot architecture">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=wdJejI0bZRQ" data-vtitle="OLTP vs OLAP vs HTAP: Row-Oriented B-Trees, Columnar Storage &amp; Vectorized Execution" data-vchannel="Ben Dicken" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: OLTP vs OLAP vs HTAP: Row-Oriented B-Trees, Columnar Storage &amp; Vectorized Execution">🎬YT</a><a href="https://clickhouse.com/docs/en/concepts/why-clickhouse-is-so-fast" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.1.2" data-name="columnar file formats internals apache parquet orc row groups pages statistics pruning">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Cloud Data Warehouses: Snowflake Virtual Warehouses & BigQuery Slot Architecture</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Decoupled storage and compute, micro-partitions in Snowflake, capacitor storage in Google BigQuery, and reservation pricing models.</div>
+<div class="cname">Columnar File Formats Internals: Apache Parquet, ORC, Row Groups, Pages &amp; Statistics Pruning</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Parquet footer schema &amp; metadata, 128MB row groups, column chunks, dictionary/data pages, min-max zone maps, bloom filters, ZSTD/Snappy codecs, and ORC stripe index pruning.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Cloud Data Warehouses: Snowflake Virtual Warehouses & BigQuery Slot Architecture" href="https://www.youtube.com/watch?v=yE9v9fZkY4A" rel="noopener" target="_blank" title="Watch walkthrough: Cloud Data Warehouses: Snowflake Virtual Warehouses & BigQuery Slot Architecture">🎬YT</a><a href="https://en.wikipedia.org/wiki/Cloud" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="de-clickhouse-duckdb" data-name="modern analytical query engines: clickhouse & embedded duckdb">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=O6-7nE4MvJo" data-vtitle="Columnar File Formats Internals: Apache Parquet, ORC, Row Groups, Pages &amp; Statistics Pruning" data-vchannel="Sriw World of Coding" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Columnar File Formats Internals: Apache Parquet, ORC, Row Groups, Pages &amp; Statistics Pruning">🎬YT</a><a href="https://parquet.apache.org/docs/file-format/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.1.3" data-name="data serialization exchange formats apache avro protobuf apache arrow arrow flight">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Modern Analytical Query Engines: ClickHouse & Embedded DuckDB</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">LSM-tree merge tree engines in ClickHouse, vectorized column processing, and zero-dependency in-process analytics using DuckDB.</div>
+<div class="cname">Data Serialization &amp; Exchange Formats: Apache Avro, Protobuf, Apache Arrow &amp; Arrow Flight</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Schema-embedded row-oriented Avro vs compact Protobuf for Kafka streams, Apache Arrow zero-copy columnar in-memory IPC, and Arrow Flight / ADBC parallel high-throughput SQL transport.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="SeattleDataGuy" data-vdur="20:00" data-vtitle="Modern Analytical Query Engines: ClickHouse & Embedded DuckDB" href="https://www.youtube.com/watch?v=nO_3y12sZ7k" rel="noopener" target="_blank" title="Watch walkthrough: Modern Analytical Query Engines: ClickHouse & Embedded DuckDB">🎬YT</a><a href="https://en.wikipedia.org/wiki/Modern" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="de-partitioning-clustering" data-name="query optimization: partitioning pruning, clustering keys & data skipping">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=TjSLAVFeh_Y" data-vtitle="Data Serialization &amp; Exchange Formats: Apache Avro, Protobuf, Apache Arrow &amp; Arrow Flight" data-vchannel="StreamNative" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Data Serialization &amp; Exchange Formats: Apache Avro, Protobuf, Apache Arrow &amp; Arrow Flight">🎬YT</a><a href="https://arrow.apache.org/docs/format/Flight.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.1.4" data-name="cloud object storage engineering s3 gcs adls consistency partition layouts small file mitigation">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Query Optimization: Partitioning Pruning, Clustering Keys & Data Skipping</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Min-max metadata pruning, bloom filters, sorting clustering keys, preventing full table scans, and optimizing partition cardinality.</div>
+<div class="cname">Cloud Object Storage Engineering: S3/GCS/ADLS Consistency, Partition Layouts &amp; Small-File Mitigation</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Strong read-after-write consistency on S3, prefix request scaling, Hive-style vs UUID-prefixed object layouts, multipart upload thresholds, and compaction strategies for the small-files problem.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="SeattleDataGuy" data-vdur="20:00" data-vtitle="Query Optimization: Partitioning Pruning, Clustering Keys & Data Skipping" href="https://www.youtube.com/watch?v=3mJkWkH9P6Q" rel="noopener" target="_blank" title="Watch walkthrough: Query Optimization: Partitioning Pruning, Clustering Keys & Data Skipping">🎬YT</a><a href="https://en.wikipedia.org/wiki/Query" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=F5NonL9ClJY" data-vtitle="Cloud Object Storage Engineering: S3/GCS/ADLS Consistency, Partition Layouts &amp; Small-File Mitigation" data-vchannel="software-engineer-blog" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud Object Storage Engineering: S3/GCS/ADLS Consistency, Partition Layouts &amp; Small-File Mitigation">🎬YT</a><a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/optimizing-performance.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.1.5" data-name="modern data architectures medallion bronze silver gold data mesh data fabric lambda vs kappa">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Modern Data Architectures: Medallion (Bronze/Silver/Gold), Data Mesh, Data Fabric &amp; Lambda vs Kappa</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Raw/conformed/curated Medallion quality tiers, decentralized domain-owned Data Mesh with federated governance, active-metadata Data Fabric, and unifying batch/stream in Kappa architecture.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=QRqiYRgrtBQ" data-vtitle="Modern Data Architectures: Medallion (Bronze/Silver/Gold), Data Mesh, Data Fabric &amp; Lambda vs Kappa" data-vchannel="Lazy Eval" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Modern Data Architectures: Medallion (Bronze/Silver/Gold), Data Mesh, Data Fabric &amp; Lambda vs Kappa">🎬YT</a><a href="https://www.databricks.com/glossary/medallion-architecture" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
-</div><div class="subsection">
-<h3>1.2 Distributed Processing with Apache Spark & PySpark</h3>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">4.2</span>
+<h3>Cloud Data Warehouses &amp; Analytical Query Engines</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Decoupled cloud data warehouses (Snowflake micro-partitions, BigQuery Dremel/Capacitor slots, Redshift MPP sort/dist keys), real-time OLAP engines (ClickHouse MergeTree, Druid, Pinot), and embedded/federated DuckDB &amp; Trino.</div>
 <ol class="concepts">
-<li data-cid="de-spark-architecture" data-name="apache spark cluster architecture: driver, executors & memory management">
+<li data-cid="4.2.1" data-name="snowflake architecture shared nothing compute micro partitions clustering time travel">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Apache Spark Cluster Architecture: Driver, Executors & Memory Management</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Cluster manager (YARN/K8s), worker nodes, executor memory fractions (Storage vs Execution memory), tasks, and partitions.</div>
+<div class="cname">Snowflake Architecture: Shared-Nothing Compute, Micro-Partitions, Clustering &amp; Time Travel</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Separated Cloud Services, multi-cluster Virtual Warehouses, immutable 16MB micro-partitions, automatic clustering keys, zero-copy cloning, and Time Travel / Fail-safe retention.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Apache Spark Cluster Architecture: Driver, Executors & Memory Management" href="https://www.youtube.com/watch?v=3mJkWkH9P6Q" rel="noopener" target="_blank" title="Watch walkthrough: Apache Spark Cluster Architecture: Driver, Executors & Memory Management">🎬YT</a><a href="https://en.wikipedia.org/wiki/Apache" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="de-spark-transformations" data-name="spark transformations: narrow vs wide dependencies & the shuffle stage">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=UNBysn1M9Vg" data-vtitle="Snowflake Architecture: Shared-Nothing Compute, Micro-Partitions, Clustering &amp; Time Travel" data-vchannel="Data Engineering Simplified" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Snowflake Architecture: Shared-Nothing Compute, Micro-Partitions, Clustering &amp; Time Travel">🎬YT</a><a href="https://docs.snowflake.com/en/user-guide/tables-clustering-micropartitions" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.2.2" data-name="google bigquery internals dremel execution tree colossus capacitor slot reservations">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Spark Transformations: Narrow vs Wide Dependencies & The Shuffle Stage</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Map/filter (narrow) without network transfers vs GroupBy/join (wide) requiring cluster-wide data shuffle, stage boundaries, and skew.</div>
+<div class="cname">Google BigQuery Internals: Dremel Execution Tree, Colossus, Capacitor &amp; Slot Reservations</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Tree-based distributed shuffle over Jupiter petabit network, Capacitor columnar storage on Colossus, dynamic slot autoscaling vs reservations, time-unit partitioning, and BI Engine.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Spark Transformations: Narrow vs Wide Dependencies & The Shuffle Stage" href="https://www.youtube.com/watch?v=3mJkWkH9P6Q" rel="noopener" target="_blank" title="Watch walkthrough: Spark Transformations: Narrow vs Wide Dependencies & The Shuffle Stage">🎬YT</a><a href="https://en.wikipedia.org/wiki/Spark" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="de-pyspark-dataframes" data-name="pyspark dataframes, spark sql & distributed aggregations">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=t2onLLQMWvc" data-vtitle="Google BigQuery Internals: Dremel Execution Tree, Colossus, Capacitor &amp; Slot Reservations" data-vchannel="Tech Excercise" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Google BigQuery Internals: Dremel Execution Tree, Colossus, Capacitor &amp; Slot Reservations">🎬YT</a><a href="https://cloud.google.com/bigquery/docs/storage_overview" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.2.3" data-name="amazon redshift serverless warehousing mpp slice distribution sort keys aqua caching">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">PySpark DataFrames, Spark SQL & Distributed Aggregations</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">DataFrame API syntax, structured streaming, window functions, user-defined functions (UDFs vs pandas UDFs with Arrow), and broadcast joins.</div>
+<div class="cname">Amazon Redshift &amp; Serverless Warehousing: MPP Slice Distribution, Sort Keys &amp; AQUA Caching</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Leader/compute slice topology, KEY/EVEN/ALL/AUTO distribution styles avoiding broadcast storms, compound vs interleaved sort keys, Redshift Spectrum external tables, and Concurrency Scaling.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="PySpark DataFrames, Spark SQL & Distributed Aggregations" href="https://www.youtube.com/watch?v=XrpSRCwISdk" rel="noopener" target="_blank" title="Watch walkthrough: PySpark DataFrames, Spark SQL & Distributed Aggregations">🎬YT</a><a href="https://en.wikipedia.org/wiki/PySpark" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="de-catalyst-optimizer" data-name="the catalyst query optimizer & tungsten memory management">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=UZyrI0IY5hU" data-vtitle="Amazon Redshift &amp; Serverless Warehousing: MPP Slice Distribution, Sort Keys &amp; AQUA Caching" data-vchannel="StackLessons" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Amazon Redshift &amp; Serverless Warehousing: MPP Slice Distribution, Sort Keys &amp; AQUA Caching">🎬YT</a><a href="https://docs.aws.amazon.com/redshift/latest/dg/c_high_level_system_architecture.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.2.4" data-name="real time olap engines clickhouse mergetree apache druid apache pinot">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">The Catalyst Query Optimizer & Tungsten Memory Management</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Logical plan generation, rule-based optimization, cost-based optimization, physical plan selection, and off-heap binary format processing.</div>
+<div class="cname">Real-Time OLAP Engines: ClickHouse MergeTree, Apache Druid &amp; Apache Pinot</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">LSM-style MergeTree background part merges, sparse 8192-row primary index granules, Replacing/AggregatingMergeTree rollups, and sub-second user-facing Kafka ingestion in Druid and Pinot.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="The Catalyst Query Optimizer & Tungsten Memory Management" href="https://www.youtube.com/watch?v=r0X6X_6r7uM" rel="noopener" target="_blank" title="Watch walkthrough: The Catalyst Query Optimizer & Tungsten Memory Management">🎬YT</a><a href="https://en.wikipedia.org/wiki/The" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=rJvDQSjmZCg" data-vtitle="Real-Time OLAP Engines: ClickHouse MergeTree, Apache Druid &amp; Apache Pinot" data-vchannel="StarTree" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Real-Time OLAP Engines: ClickHouse MergeTree, Apache Druid &amp; Apache Pinot">🎬YT</a><a href="https://clickhouse.com/docs/en/engines/table-engines/mergetree-family/mergetree" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.2.5" data-name="in process federated query engines duckdb trino presto starrocks">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">In-Process &amp; Federated Query Engines: DuckDB, Trino (Presto) &amp; StarRocks</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Vectorized single-node DuckDB analytics directly over S3 Parquet/Iceberg, MPP federated Trino coordinator/worker pipelines, dynamic join filtering, and StarRocks high-concurrency lakehouse queries.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=cu6AdmUkGOs" data-vtitle="In-Process &amp; Federated Query Engines: DuckDB, Trino (Presto) &amp; StarRocks" data-vchannel="Starburst" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: In-Process &amp; Federated Query Engines: DuckDB, Trino (Presto) &amp; StarRocks">🎬YT</a><a href="https://duckdb.org/docs/stable/guides/performance/overview" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
-</div><div class="subsection">
-<h3>1.3 Data Lakehouse Architecture & Open Table Formats</h3>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">4.3</span>
+<h3>Open Lakehouse Architecture &amp; Table Formats</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Decoupled ACID metadata logs on object storage, Apache Iceberg snapshot/manifest trees &amp; hidden partitioning, Delta Lake transaction logs &amp; Liquid Clustering, Apache Hudi CoW/MoR indexing, and Polaris/Unity/Nessie catalogs &amp; compaction.</div>
 <ol class="concepts">
-<li data-cid="de-lakehouse-evolution" data-name="lakehouse evolution: object storage, acid transactions & metadata">
+<li data-cid="4.3.1" data-name="lakehouse paradigm decoupled storage acid metadata logs optimistic concurrency control">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Lakehouse Evolution: Object Storage, ACID Transactions & Metadata</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Combining data lake cost-efficiency with data warehouse ACID guarantees, schema enforcement, concurrency, and metadata management.</div>
+<div class="cname">Lakehouse Paradigm: Decoupled Storage + ACID Metadata Logs &amp; Optimistic Concurrency Control</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Combining low-cost cloud object storage with warehouse ACID guarantees, snapshot isolation, optimistic concurrency conflict resolution, and eliminating Hive Metastore directory-listing bottlenecks.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="Databricks" data-vdur="20:00" data-vtitle="Lakehouse Evolution: Object Storage, ACID Transactions & Metadata" href="https://www.youtube.com/watch?v=vA8Z2k_o8bE" rel="noopener" target="_blank" title="Watch walkthrough: Lakehouse Evolution: Object Storage, ACID Transactions & Metadata">🎬YT</a><a href="https://en.wikipedia.org/wiki/Lakehouse" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="de-apache-iceberg" data-name="apache iceberg: snapshot architecture, manifest files & partitioning">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=de0s2yEjhys" data-vtitle="Lakehouse Paradigm: Decoupled Storage + ACID Metadata Logs &amp; Optimistic Concurrency Control" data-vchannel="Bits to Bytes" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Lakehouse Paradigm: Decoupled Storage + ACID Metadata Logs &amp; Optimistic Concurrency Control">🎬YT</a><a href="https://docs.databricks.com/en/lakehouse/index.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.3.2" data-name="apache iceberg internals metadata files manifest lists hidden partitioning puffin indexes">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Apache Iceberg: Snapshot Architecture, Manifest Files & Partitioning</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Hierarchical metadata tree: Iceberg catalog, metadata file, manifest lists, manifest files, data files, hidden partitioning, and time travel.</div>
+<div class="cname">Apache Iceberg Internals: Metadata Files, Manifest Lists, Hidden Partitioning &amp; Puffin Indexes</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Three-tier metadata tree (metadata.json, manifest list, manifest files), non-breaking partition &amp; schema evolution, copy-on-write vs merge-on-read delete files, and Puffin deletion vectors.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="SeattleDataGuy" data-vdur="20:00" data-vtitle="Apache Iceberg: Snapshot Architecture, Manifest Files & Partitioning" href="https://www.youtube.com/watch?v=4u1Q2f_x5aQ" rel="noopener" target="_blank" title="Watch walkthrough: Apache Iceberg: Snapshot Architecture, Manifest Files & Partitioning">🎬YT</a><a href="https://en.wikipedia.org/wiki/Apache" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="de-delta-lake" data-name="delta lake: transaction log (delta log), acid guarantees & time travel">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=xfAYLAFCLvM" data-vtitle="Apache Iceberg Internals: Metadata Files, Manifest Lists, Hidden Partitioning &amp; Puffin Indexes" data-vchannel="Starburst" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Apache Iceberg Internals: Metadata Files, Manifest Lists, Hidden Partitioning &amp; Puffin Indexes">🎬YT</a><a href="https://iceberg.apache.org/spec/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.3.3" data-name="delta lake internals delta log checkpoints liquid clustering uniform deletion vectors">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Delta Lake: Transaction Log (Delta Log), ACID Guarantees & Time Travel</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">JSON/Parquet commit log, atomic commit protocols, optimistic concurrency control, vacuuming old snapshots, and MERGE upsert commands.</div>
+<div class="cname">Delta Lake Internals: _delta_log Checkpoints, Liquid Clustering, UniForm &amp; Deletion Vectors</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Ordered JSON commit log with 10-commit Parquet checkpoints, multi-dimensional Liquid Clustering replacing static partitions and Z-Order, Deletion Vectors for fast MERGE, and UniForm cross-format compatibility.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="Databricks" data-vdur="20:00" data-vtitle="Delta Lake: Transaction Log (Delta Log), ACID Guarantees & Time Travel" href="https://www.youtube.com/watch?v=6rVf8tL4lH4" rel="noopener" target="_blank" title="Watch walkthrough: Delta Lake: Transaction Log (Delta Log), ACID Guarantees & Time Travel">🎬YT</a><a href="https://en.wikipedia.org/wiki/Delta" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="de-parquet-internals" data-name="columnar file formats: apache parquet anatomy & compression">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=6aJgeQwNxOM" data-vtitle="Delta Lake Internals: _delta_log Checkpoints, Liquid Clustering, UniForm &amp; Deletion Vectors" data-vchannel="Code by Krishna" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Delta Lake Internals: _delta_log Checkpoints, Liquid Clustering, UniForm &amp; Deletion Vectors">🎬YT</a><a href="https://docs.delta.io/latest/delta-intro.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.3.4" data-name="apache hudi internals timeline copy on write vs merge on read record level indexing">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Columnar File Formats: Apache Parquet Anatomy & Compression</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Parquet file structure: File Header, Row Groups, Column Chunks, Data Pages, Dictionary Pages, Snappy/ZSTD compression, and stats pruning.</div>
+<div class="cname">Apache Hudi Internals: Timeline, Copy-on-Write vs Merge-on-Read &amp; Record-Level Indexing</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Event-ordered Hudi timeline states, Copy-on-Write vs Merge-on-Read base+log file layout, Bloom &amp; Record-Level Indexes for high-velocity CDC upserts, and async clustering/compaction services.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="SeattleDataGuy" data-vdur="20:00" data-vtitle="Columnar File Formats: Apache Parquet Anatomy & Compression" href="https://www.youtube.com/watch?v=1uTfG6eA0oE" rel="noopener" target="_blank" title="Watch walkthrough: Columnar File Formats: Apache Parquet Anatomy & Compression">🎬YT</a><a href="https://en.wikipedia.org/wiki/Columnar" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=BgphsU7jyxg" data-vtitle="Apache Hudi Internals: Timeline, Copy-on-Write vs Merge-on-Read &amp; Record-Level Indexing" data-vchannel="Modern Data, Drawn" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Apache Hudi Internals: Timeline, Copy-on-Write vs Merge-on-Read &amp; Record-Level Indexing">🎬YT</a><a href="https://hudi.apache.org/docs/overview" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.3.5" data-name="open lakehouse catalogs table maintenance unity catalog polaris nessie compaction strategies">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Open Lakehouse Catalogs &amp; Table Maintenance: Unity Catalog, Polaris, Nessie &amp; Compaction Strategies</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Cross-engine governance via Apache Polaris REST catalog &amp; Unity Catalog, Git-branching data with Nessie, bin-packing small files, Z-order/Hilbert sorting, and orphan snapshot expiration.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=dXy09gmo5O0" data-vtitle="Open Lakehouse Catalogs &amp; Table Maintenance: Unity Catalog, Polaris, Nessie &amp; Compaction Strategies" data-vchannel="OLake" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Open Lakehouse Catalogs &amp; Table Maintenance: Unity Catalog, Polaris, Nessie &amp; Compaction Strategies">🎬YT</a><a href="https://polaris.apache.org/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
-</div><div class="subsection">
-<h3>1.4 Data Transformation & Dimensional Modeling with dbt</h3>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">4.4</span>
+<h3>Distributed Batch Processing with Apache Spark &amp; PySpark</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Spark cluster topology &amp; decoupled Spark Connect gRPC, narrow vs wide shuffle stages &amp; AQE, Catalyst optimizer &amp; Tungsten off-heap memory, PySpark Arrow UDFs &amp; skew salting, and DPP/bucketing/Spark UI diagnostics.</div>
 <ol class="concepts">
-<li data-cid="de-dbt-fundamentals" data-name="data build tool (dbt): models, ref macros & modular sql dags">
+<li data-cid="4.4.1" data-name="spark cluster architecture spark connect driver executors yarn k8s decoupled grpc">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Data Build Tool (dbt): Models, Ref Macros & Modular SQL DAGs</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">ELT paradigm, declarative SQL transformations, the {{ ref() }} function building lineage graphs, staging vs intermediate vs mart layers.</div>
+<div class="cname">Spark Cluster Architecture &amp; Spark Connect: Driver, Executors, YARN/K8s &amp; Decoupled gRPC</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Driver DAGScheduler/TaskScheduler coordination, Executor core slots &amp; JVM memory regions, Spark Connect decoupled client-server gRPC protocol, and Kubernetes dynamic executor allocation.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Data Build Tool (dbt): Models, Ref Macros & Modular SQL DAGs" href="https://www.youtube.com/watch?v=5rT8X2k-4kU" rel="noopener" target="_blank" title="Watch walkthrough: Data Build Tool (dbt): Models, Ref Macros & Modular SQL DAGs">🎬YT</a><a href="https://en.wikipedia.org/wiki/Data" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="de-dbt-testing-docs" data-name="dbt data quality: schema tests, singular tests & auto-docs">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Ym__VaFML9g" data-vtitle="Spark Cluster Architecture &amp; Spark Connect: Driver, Executors, YARN/K8s &amp; Decoupled gRPC" data-vchannel="Florian Roscheck" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Spark Cluster Architecture &amp; Spark Connect: Driver, Executors, YARN/K8s &amp; Decoupled gRPC">🎬YT</a><a href="https://spark.apache.org/docs/latest/cluster-overview.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.4.2" data-name="spark execution model narrow vs wide dependencies sort shuffle adaptive query execution aqe">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">dbt Data Quality: Schema Tests, Singular Tests & Auto-Docs</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Asserting unique, not_null, accepted_values, relationships foreign keys; compiling data catalogs, interactive DAG visualizers, and CI runs.</div>
+<div class="cname">Spark Execution Model: Narrow vs Wide Dependencies, Sort Shuffle &amp; Adaptive Query Execution (AQE)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Pipelined narrow transformations vs stage-splitting wide shuffles, Sort-Based Shuffle vs BypassMergeSort, and AQE runtime partition coalescing, dynamic broadcast switching, and skew splitting.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="SeattleDataGuy" data-vdur="20:00" data-vtitle="dbt Data Quality: Schema Tests, Singular Tests & Auto-Docs" href="https://www.youtube.com/watch?v=6rVf8tL4lH4" rel="noopener" target="_blank" title="Watch walkthrough: dbt Data Quality: Schema Tests, Singular Tests & Auto-Docs">🎬YT</a><a href="https://en.wikipedia.org/wiki/dbt" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="de-dimensional-modeling" data-name="dimensional modeling: kimball star schema vs snowflake schema">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=eoOEqQ6xm3U" data-vtitle="Spark Execution Model: Narrow vs Wide Dependencies, Sort Shuffle &amp; Adaptive Query Execution (AQE)" data-vchannel="DE_With_Karim" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Spark Execution Model: Narrow vs Wide Dependencies, Sort Shuffle &amp; Adaptive Query Execution (AQE)">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-performance-tuning.html#adaptive-query-execution" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.4.3" data-name="catalyst optimizer tungsten engine logical physical plans codegen unified memory">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Dimensional Modeling: Kimball Star Schema vs Snowflake Schema</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Business processes, grains, Fact tables (additive, semi-additive, non-additive measures), Dimension tables, surrogate keys, and normalization.</div>
+<div class="cname">Catalyst Optimizer &amp; Tungsten Engine: Logical/Physical Plans, Codegen &amp; Unified Memory</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Unresolved to analyzed/optimized logical plans, Cost-Based Optimization (CBO), Tungsten off-heap UnsafeRow encoding, whole-stage Java codegen, and Execution vs Storage unified memory spills.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="SeattleDataGuy" data-vdur="20:00" data-vtitle="Dimensional Modeling: Kimball Star Schema vs Snowflake Schema" href="https://www.youtube.com/watch?v=3g8K1P_q0qQ" rel="noopener" target="_blank" title="Watch walkthrough: Dimensional Modeling: Kimball Star Schema vs Snowflake Schema">🎬YT</a><a href="https://en.wikipedia.org/wiki/Dimensional" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="de-scd-patterns" data-name="slowly changing dimensions (scd type 1, type 2 & type 3)">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=nKOxDjVpcvg" data-vtitle="Catalyst Optimizer &amp; Tungsten Engine: Logical/Physical Plans, Codegen &amp; Unified Memory" data-vchannel="Sumit Mittal" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Catalyst Optimizer &amp; Tungsten Engine: Logical/Physical Plans, Codegen &amp; Unified Memory">🎬YT</a><a href="https://spark.apache.org/docs/latest/tuning.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.4.4" data-name="high performance pyspark arrow vectorized udfs join strategies bhj smj skew salting">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Slowly Changing Dimensions (SCD Type 1, Type 2 & Type 3)</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Overwriting values (Type 1), tracking historical changes with valid_from/valid_to dates and is_current flags (Type 2), and dbt snapshots.</div>
+<div class="cname">High-Performance PySpark: Arrow Vectorized UDFs, Join Strategies (BHJ/SMJ) &amp; Skew Salting</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating row-at-a-time Py4J serialization with Apache Arrow Pandas UDFs, Broadcast Hash Join vs Sort-Merge Join vs Shuffle Hash Join, and deterministic key salting for skewed joins.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="SeattleDataGuy" data-vdur="20:00" data-vtitle="Slowly Changing Dimensions (SCD Type 1, Type 2 & Type 3)" href="https://www.youtube.com/watch?v=2AQKmw14mHM" rel="noopener" target="_blank" title="Watch walkthrough: Slowly Changing Dimensions (SCD Type 1, Type 2 & Type 3)">🎬YT</a><a href="https://en.wikipedia.org/wiki/Slowly" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=jnIFrmdesvs" data-vtitle="High-Performance PySpark: Arrow Vectorized UDFs, Join Strategies (BHJ/SMJ) &amp; Skew Salting" data-vchannel="Sriw World of Coding" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: High-Performance PySpark: Arrow Vectorized UDFs, Join Strategies (BHJ/SMJ) &amp; Skew Salting">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-pyspark-pandas-with-arrow.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.4.5" data-name="batch pipeline tuning dynamic partition pruning bucketing caching spark ui forensics">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Batch Pipeline Tuning: Dynamic Partition Pruning, Bucketing, Caching &amp; Spark UI Forensics</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Runtime Dynamic Partition Pruning (DPP) on star-schema joins, pre-shuffled join bucketing, MEMORY_AND_DISK spill troubleshooting, and diagnosing GC stalls &amp; straggler tasks in Spark UI.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=s8Z8Gex7VFw" data-vtitle="Batch Pipeline Tuning: Dynamic Partition Pruning, Bucketing, Caching &amp; Spark UI Forensics" data-vchannel="Afaque Ahmad" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Batch Pipeline Tuning: Dynamic Partition Pruning, Bucketing, Caching &amp; Spark UI Forensics">🎬YT</a><a href="https://spark.apache.org/docs/latest/web-ui.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
-</div><div class="subsection">
-<h3>1.5 Workflow Orchestration & Modern Data Pipelines</h3>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">4.5</span>
+<h3>Data Ingestion, Change Data Capture (CDC) &amp; Integration</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Incremental watermark &amp; late-data ingestion, log-based CDC (Debezium/PostgreSQL WAL/MySQL Binlog), Airbyte/Fivetran/dlt ELT frameworks, Snowpipe &amp; Databricks Auto Loader event ingestion, and Zero-ETL / Reverse ETL / unstructured pipelines.</div>
 <ol class="concepts">
-<li data-cid="de-airflow-dags" data-name="apache airflow core: dags, operators, tasks, sensors & dependencies">
+<li data-cid="4.5.1" data-name="ingestion patterns batch extract incremental watermarks push vs pull backfill design">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Apache Airflow Core: DAGs, Operators, Tasks, Sensors & Dependencies</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Python-defined pipeline topologies, BashOperator, PythonOperator, external trigger sensors, XCom task communication, and pool concurrency.</div>
+<div class="cname">Ingestion Patterns: Batch Extract, Incremental Watermarks, Push vs Pull &amp; Backfill Design</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Full snapshot vs high-watermark incremental loads, overlapping lookback windows for late-arriving records, API pagination &amp; rate-limit backoff, and idempotent partition backfills.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="Marc Lamberti" data-vdur="20:00" data-vtitle="Apache Airflow Core: DAGs, Operators, Tasks, Sensors & Dependencies" href="https://www.youtube.com/watch?v=K9AnJ9_ZAXE" rel="noopener" target="_blank" title="Watch walkthrough: Apache Airflow Core: DAGs, Operators, Tasks, Sensors & Dependencies">🎬YT</a><a href="https://en.wikipedia.org/wiki/Apache" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="de-airflow-scheduling" data-name="airflow execution: celery/kubernetes executors & idempotent tasks">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ggLoL5gYpn8" data-vtitle="Ingestion Patterns: Batch Extract, Incremental Watermarks, Push vs Pull &amp; Backfill Design" data-vchannel="Tech in Layers" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Ingestion Patterns: Batch Extract, Incremental Watermarks, Push vs Pull &amp; Backfill Design">🎬YT</a><a href="https://dlthub.com/docs/general-usage/incremental-loading" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.5.2" data-name="log based change data capture cdc debezium postgresql wal pgoutput mysql binlog">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Airflow Execution: Celery/Kubernetes Executors & Idempotent Tasks</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Distributed task execution, stateless worker pods, data interval concepts (logical date vs execution date), backfilling historical partitions.</div>
+<div class="cname">Log-Based Change Data Capture (CDC): Debezium, PostgreSQL WAL (pgoutput) &amp; MySQL Binlog</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why timestamp polling misses hard deletes and burdens OLTP; streaming database WAL/Binlog via Debezium, lock-free initial consistent snapshots, tombstone events, and Transactional Outbox.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="Marc Lamberti" data-vdur="20:00" data-vtitle="Airflow Execution: Celery/Kubernetes Executors & Idempotent Tasks" href="https://www.youtube.com/watch?v=IHZwWFHWa-w" rel="noopener" target="_blank" title="Watch walkthrough: Airflow Execution: Celery/Kubernetes Executors & Idempotent Tasks">🎬YT</a><a href="https://en.wikipedia.org/wiki/Airflow" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="de-dagster-assets" data-name="modern asset-based orchestration with dagster & prefect">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=nC2sOrcky90" data-vtitle="Log-Based Change Data Capture (CDC): Debezium, PostgreSQL WAL (pgoutput) &amp; MySQL Binlog" data-vchannel="InsydeTech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Log-Based Change Data Capture (CDC): Debezium, PostgreSQL WAL (pgoutput) &amp; MySQL Binlog">🎬YT</a><a href="https://debezium.io/documentation/reference/stable/architecture.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.5.3" data-name="managed elt open ingestion connectors airbyte fivetran meltano dlt data load tool">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Modern Asset-Based Orchestration with Dagster & Prefect</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Software-defined assets (SDAs), declarative data dependencies, dynamic parameter pipelines, and immediate local testability.</div>
+<div class="cname">Managed ELT &amp; Open Ingestion Connectors: Airbyte, Fivetran, Meltano &amp; dlt (data load tool)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Connector protocol standardization, automatic schema drift evolution, state checkpoint cursors, cost-vs-control trade-offs of Fivetran vs Airbyte, and declarative Python pipelines with dlt.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="SeattleDataGuy" data-vdur="20:00" data-vtitle="Modern Asset-Based Orchestration with Dagster & Prefect" href="https://www.youtube.com/watch?v=7uK3ddA9KFA" rel="noopener" target="_blank" title="Watch walkthrough: Modern Asset-Based Orchestration with Dagster & Prefect">🎬YT</a><a href="https://en.wikipedia.org/wiki/Modern" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="de-pipeline-observability" data-name="data pipeline observability: sla alerts, data lineage & circuit breakers">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=niml1EsMy9o" data-vtitle="Managed ELT &amp; Open Ingestion Connectors: Airbyte, Fivetran, Meltano &amp; dlt (data load tool)" data-vchannel="BI Insights Inc" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Managed ELT &amp; Open Ingestion Connectors: Airbyte, Fivetran, Meltano &amp; dlt (data load tool)">🎬YT</a><a href="https://docs.airbyte.com/understanding-airbyte/high-level-view" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.5.4" data-name="file event auto ingestion snowpipe databricks auto loader cloudfiles s3 event notifications">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Data Pipeline Observability: SLA Alerts, Data Lineage & Circuit Breakers</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Monitoring pipeline execution latency, data freshness SLAs, Monte Carlo data observability, OpenLineage standards, and circuit breakers.</div>
+<div class="cname">File &amp; Event Auto-Ingestion: Snowpipe, Databricks Auto Loader (cloudFiles) &amp; S3 Event Notifications</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Scalable incremental file discovery via SQS/EventBridge/PubSub without expensive LIST scans, RocksDB state tracking in Databricks Auto Loader, schema inference, and dead-letter rescue columns.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Data Pipeline Observability: SLA Alerts, Data Lineage & Circuit Breakers" href="https://www.youtube.com/watch?v=kYJv8P2zHk8" rel="noopener" target="_blank" title="Watch walkthrough: Data Pipeline Observability: SLA Alerts, Data Lineage & Circuit Breakers">🎬YT</a><a href="https://en.wikipedia.org/wiki/Data" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ECnAhtDJsHs" data-vtitle="File &amp; Event Auto-Ingestion: Snowpipe, Databricks Auto Loader (cloudFiles) &amp; S3 Event Notifications" data-vchannel="Data Mastery" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: File &amp; Event Auto-Ingestion: Snowpipe, Databricks Auto Loader (cloudFiles) &amp; S3 Event Notifications">🎬YT</a><a href="https://docs.databricks.com/en/ingestion/cloud-object-storage/auto-loader/index.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.5.5" data-name="zero etl reverse etl unstructured data pipelines">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Zero-ETL, Reverse ETL &amp; Unstructured Data Pipelines</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Managed operational-to-warehouse replication (Aurora/DynamoDB Zero-ETL), Reverse ETL warehouse-to-CRM activation, and automated document parsing &amp; embedding ingestion for enterprise AI.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zSA7ylHP6AY" data-vtitle="Zero-ETL, Reverse ETL &amp; Unstructured Data Pipelines" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Zero-ETL, Reverse ETL &amp; Unstructured Data Pipelines">🎬YT</a><a href="https://docs.aws.amazon.com/redshift/latest/dg/zero-etl-using.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
-</div><div class="subsection">
-<h3>1.6 Real-Time Data Streaming & Event Processing</h3>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">4.6</span>
+<h3>Data Modeling, SQL Engineering &amp; Transformation with dbt</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Kimball dimensional modeling &amp; bus matrices, Slowly Changing Dimensions (SCD 0-6) &amp; Data Vault 2.0, dbt Core/Mesh incremental &amp; Jinja patterns, dbt unit tests &amp; MetricFlow semantic layer, and advanced analytical SQL query tuning.</div>
 <ol class="concepts">
-<li data-cid="de-streaming-fundamentals" data-name="stream processing fundamentals: event time, processing time & watermarks">
+<li data-cid="4.6.1" data-name="dimensional modeling kimball star schema snowflake schema fact grain bus matrix">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Stream Processing Fundamentals: Event Time, Processing Time & Watermarks</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Unbounded data streams, out-of-order event arrivals, late data handling, watermarks, tumbling windows, hopping windows, and session windows.</div>
+<div class="cname">Dimensional Modeling: Kimball Star Schema, Snowflake Schema, Fact Grain &amp; Bus Matrix</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Defining atomic fact table grain, transaction vs periodic-snapshot vs accumulating-snapshot facts, conformed dimensions, additive vs semi/non-additive measures, and the enterprise Bus Matrix.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="ByteByteGo" data-vdur="20:00" data-vtitle="Stream Processing Fundamentals: Event Time, Processing Time & Watermarks" href="https://www.youtube.com/watch?v=Vb7C_7a3d3M" rel="noopener" target="_blank" title="Watch walkthrough: Stream Processing Fundamentals: Event Time, Processing Time & Watermarks">🎬YT</a><a href="https://en.wikipedia.org/wiki/Stream" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="de-kafka-pipelines" data-name="apache kafka architecture: topics, partitions, consumer groups & offsets">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=92T0Jxwyymo" data-vtitle="Dimensional Modeling: Kimball Star Schema, Snowflake Schema, Fact Grain &amp; Bus Matrix" data-vchannel="Keerti Purswani" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Dimensional Modeling: Kimball Star Schema, Snowflake Schema, Fact Grain &amp; Bus Matrix">🎬YT</a><a href="https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.6.2" data-name="slowly changing dimensions scd types 0 6 bridge tables data vault 2 0">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Apache Kafka Architecture: Topics, Partitions, Consumer Groups & Offsets</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Distributed write-ahead log, partition hashing, leader-follower replication, consumer offset commits (__consumer_offsets), and log compaction.</div>
+<div class="cname">Slowly Changing Dimensions (SCD Types 0-6), Bridge Tables &amp; Data Vault 2.0</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Overwrite (Type 1), valid_from/valid_to historical tracking (Type 2), hybrid Type 6, many-to-many bridge tables, and Data Vault 2.0 Hubs, Links &amp; Satellites for regulated auditability.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Apache Kafka Architecture: Topics, Partitions, Consumer Groups & Offsets" href="https://www.youtube.com/watch?v=Ch5VhJzaoaI" rel="noopener" target="_blank" title="Watch walkthrough: Apache Kafka Architecture: Topics, Partitions, Consumer Groups & Offsets">🎬YT</a><a href="https://en.wikipedia.org/wiki/Apache" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="de-kafka-connect" data-name="kafka connect (source & sink connectors) & schema registry">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=1FZ7et0pN4c" data-vtitle="Slowly Changing Dimensions (SCD Types 0-6), Bridge Tables &amp; Data Vault 2.0" data-vchannel="Seattle Data Guy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Slowly Changing Dimensions (SCD Types 0-6), Bridge Tables &amp; Data Vault 2.0">🎬YT</a><a href="https://docs.getdbt.com/docs/build/snapshots" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.6.3" data-name="dbt core mesh architecture staging intermediate mart layers ref source jinja macros">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Kafka Connect (Source & Sink Connectors) & Schema Registry</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Streaming change data capture (Debezium CDC), Kafka to Data Lakehouse ingestion, schema evolution enforcement with Apache Avro and Protobuf.</div>
+<div class="cname">dbt Core &amp; Mesh Architecture: Staging/Intermediate/Mart Layers, ref(), source() &amp; Jinja Macros</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Modular DAG layering, incremental strategies (merge, delete+insert, insert_overwrite, microbatch), reusable Jinja macros/packages, and multi-project dbt Mesh public model contracts.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="Confluent" data-vdur="20:00" data-vtitle="Kafka Connect (Source & Sink Connectors) & Schema Registry" href="https://www.youtube.com/watch?v=kCc8FmEb1nY" rel="noopener" target="_blank" title="Watch walkthrough: Kafka Connect (Source & Sink Connectors) & Schema Registry">🎬YT</a><a href="https://en.wikipedia.org/wiki/Kafka" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="de-flink-streaming" data-name="stateful stream processing with apache flink & window operations">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=-9RzZRkHay4" data-vtitle="dbt Core &amp; Mesh Architecture: Staging/Intermediate/Mart Layers, ref(), source() &amp; Jinja Macros" data-vchannel="Kahan Data Solutions" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: dbt Core &amp; Mesh Architecture: Staging/Intermediate/Mart Layers, ref(), source() &amp; Jinja Macros">🎬YT</a><a href="https://docs.getdbt.com/docs/build/incremental-models" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.6.4" data-name="dbt data quality unit testing snapshots semantic layer metricflow">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Stateful Stream Processing with Apache Flink & Window Operations</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Distributed snapshots (Chandy-Lamport algorithm), RocksDB state backend, exactly-once processing end-to-end, and low-latency complex event CEP.</div>
+<div class="cname">dbt Data Quality, Unit Testing, Snapshots &amp; Semantic Layer (MetricFlow)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Schema &amp; singular tests, isolated SQL unit tests with mocked inputs, Type-2 dbt snapshots, enforced model contracts preventing breaking downstream schemas, and centralized MetricFlow metrics.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="Apache Flink" data-vdur="20:00" data-vtitle="Stateful Stream Processing with Apache Flink & Window Operations" href="https://www.youtube.com/watch?v=Vb7C_7a3d3M" rel="noopener" target="_blank" title="Watch walkthrough: Stateful Stream Processing with Apache Flink & Window Operations">🎬YT</a><a href="https://en.wikipedia.org/wiki/Stateful" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=5byGFDDj9pg" data-vtitle="dbt Data Quality, Unit Testing, Snapshots &amp; Semantic Layer (MetricFlow)" data-vchannel="dbt Labs" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: dbt Data Quality, Unit Testing, Snapshots &amp; Semantic Layer (MetricFlow)">🎬YT</a><a href="https://docs.getdbt.com/docs/build/unit-tests" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.6.5" data-name="advanced analytical sql engineering window functions qualify recursive ctes query plans">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Advanced Analytical SQL Engineering: Window Functions, QUALIFY, Recursive CTEs &amp; Query Plans</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">ROWS vs RANGE window framing, gap-and-island sessionization, hierarchical WITH RECURSIVE traversals, idempotent MERGE upserts, and diagnosing join/spill bottlenecks via EXPLAIN ANALYZE.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=rIcB4zMYMas" data-vtitle="Advanced Analytical SQL Engineering: Window Functions, QUALIFY, Recursive CTEs &amp; Query Plans" data-vchannel="Maven Analytics" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Advanced Analytical SQL Engineering: Window Functions, QUALIFY, Recursive CTEs &amp; Query Plans">🎬YT</a><a href="https://www.postgresql.org/docs/current/tutorial-window.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">4.7</span>
+<h3>Workflow Orchestration &amp; DataOps Automation</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Apache Airflow internals &amp; deferrable operators, data-interval scheduling &amp; dynamic task mapping, Dagster Software-Defined Assets &amp; IO managers, Prefect/Temporal/Step Functions, and DataOps Slim CI &amp; Write-Audit-Publish patterns.</div>
+<ol class="concepts">
+<li data-cid="4.7.1" data-name="apache airflow architecture scheduler dags operators sensors deferrable taskflow api">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Apache Airflow Architecture: Scheduler, DAGs, Operators, Sensors (Deferrable) &amp; TaskFlow API</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Scheduler DAG parsing &amp; metadata DB locking, Celery vs Kubernetes Executors, async triggerer-based Deferrable Operators preventing worker starvation, and clean Pythonic TaskFlow @task APIs.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=-6LY0EAtNT0" data-vtitle="Apache Airflow Architecture: Scheduler, DAGs, Operators, Sensors (Deferrable) &amp; TaskFlow API" data-vchannel="DataMuscle" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Apache Airflow Architecture: Scheduler, DAGs, Operators, Sensors (Deferrable) &amp; TaskFlow API">🎬YT</a><a href="https://airflow.apache.org/docs/apache-airflow/stable/core-concepts/dags.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.7.2" data-name="airflow scheduling semantics data intervals logical dates dynamic task mapping backfills">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Airflow Scheduling Semantics: Data Intervals, Logical Dates, Dynamic Task Mapping &amp; Backfills</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">data_interval_start/end semantics vs wall-clock execution, catchup &amp; depends_on_past safety, runtime .expand() dynamic task mapping, dataset-aware scheduling, and partitioned backfills.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=n34DdIWQx6M" data-vtitle="Airflow Scheduling Semantics: Data Intervals, Logical Dates, Dynamic Task Mapping &amp; Backfills" data-vchannel="Shubham Shrimant" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Airflow Scheduling Semantics: Data Intervals, Logical Dates, Dynamic Task Mapping &amp; Backfills">🎬YT</a><a href="https://airflow.apache.org/docs/apache-airflow/stable/authoring-and-scheduling/dynamic-task-mapping.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.7.3" data-name="software defined assets declarative orchestration dagster partitions io managers">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Software-Defined Assets &amp; Declarative Orchestration: Dagster, Partitions &amp; IO Managers</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Asset-centric vs task-centric orchestration, Dagster Software-Defined Assets (SDAs), multi-dimensional time/key partition backfills, freshness policies, IO Managers, and local unit testability.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=L5kTxCM-tOk" data-vtitle="Software-Defined Assets &amp; Declarative Orchestration: Dagster, Partitions &amp; IO Managers" data-vchannel="Dagster" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Software-Defined Assets &amp; Declarative Orchestration: Dagster, Partitions &amp; IO Managers">🎬YT</a><a href="https://docs.dagster.io/concepts/assets/software-defined-assets" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.7.4" data-name="modern workflow engines prefect temporal cloud orchestrators step functions cloud workflows">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Modern Workflow Engines: Prefect, Temporal &amp; Cloud Orchestrators (Step Functions / Cloud Workflows)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Dynamic Python-native Prefect flows &amp; result caching, deterministic durable execution in Temporal for multi-day pipelines, and serverless AWS Step Functions Distributed Map orchestration.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=xeUd9YDBkxg" data-vtitle="Modern Workflow Engines: Prefect, Temporal &amp; Cloud Orchestrators (Step Functions / Cloud Workflows)" data-vchannel="Serverless Land" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Modern Workflow Engines: Prefect, Temporal &amp; Cloud Orchestrators (Step Functions / Cloud Workflows)">🎬YT</a><a href="https://docs.temporal.io/workflows" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.7.5" data-name="dataops ci cd slim ci sqlfluff linting ephemeral staging environments write audit publish">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">DataOps CI/CD: Slim CI, SQLFluff Linting, Ephemeral Staging Environments &amp; Write-Audit-Publish</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Running state:modified+ dbt Slim CI against deferred prod manifests, SQLFluff automated linting, zero-copy branch clones (Snowflake/Nessie/lakeFS) for PRs, and Write-Audit-Publish (WAP) gates.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=uotDffI33jg" data-vtitle="DataOps CI/CD: Slim CI, SQLFluff Linting, Ephemeral Staging Environments &amp; Write-Audit-Publish" data-vchannel="Wisemuffin" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: DataOps CI/CD: Slim CI, SQLFluff Linting, Ephemeral Staging Environments &amp; Write-Audit-Publish">🎬YT</a><a href="https://docs.getdbt.com/docs/deploy/continuous-integration" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">4.8</span>
+<h3>Real-Time Streaming, Event Processing &amp; CDC Pipelines</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Apache Kafka commit logs, KRaft &amp; tiered storage, event-time watermarks &amp; windowing, Apache Flink Chandy-Lamport checkpoints &amp; RocksDB state, Spark Structured Streaming &amp; RisingWave, and Schema Registry with end-to-end EOS.</div>
+<ol class="concepts">
+<li data-cid="4.8.1" data-name="apache kafka deep dive for data engineers partitions kraft log compaction tiered storage">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Apache Kafka Deep Dive for Data Engineers: Partitions, KRaft, Log Compaction &amp; Tiered Storage</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Segmented append-only commit logs, key-hash ordering guarantees, KRaft controller quorum replacing ZooKeeper, compacted changelog topics, and KIP-405 S3 tiered storage.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Xg2XAg-71m0" data-vtitle="Apache Kafka Deep Dive for Data Engineers: Partitions, KRaft, Log Compaction &amp; Tiered Storage" data-vchannel="Data platform with behrooz" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Apache Kafka Deep Dive for Data Engineers: Partitions, KRaft, Log Compaction &amp; Tiered Storage">🎬YT</a><a href="https://kafka.apache.org/documentation/#design" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.8.2" data-name="stream semantics event time vs processing time watermarks late data windowing">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Stream Semantics: Event Time vs Processing Time, Watermarks, Late Data &amp; Windowing</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Handling out-of-order network arrivals with bounded-out-of-orderness watermarks, allowed lateness &amp; side outputs, and Tumbling, Hopping/Sliding, Session, and Global windows.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=0qO_nDD7X6I" data-vtitle="Stream Semantics: Event Time vs Processing Time, Watermarks, Late Data &amp; Windowing" data-vchannel="Vasily At Scale" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Stream Semantics: Event Time vs Processing Time, Watermarks, Late Data &amp; Windowing">🎬YT</a><a href="https://nightlies.apache.org/flink/flink-docs-stable/docs/concepts/time/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.8.3" data-name="stateful stream processing with apache flink chandy lamport checkpoints rocksdb cep">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Stateful Stream Processing with Apache Flink: Chandy-Lamport Checkpoints, RocksDB &amp; CEP</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Asynchronous barrier snapshotting (ABS) for low-latency exactly-once state, out-of-core RocksDB incremental checkpoints, Flink SQL temporal joins, and Complex Event Processing (CEP).</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zkWa2ZDjwb4" data-vtitle="Stateful Stream Processing with Apache Flink: Chandy-Lamport Checkpoints, RocksDB &amp; CEP" data-vchannel="Confluent, an IBM Company" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Stateful Stream Processing with Apache Flink: Chandy-Lamport Checkpoints, RocksDB &amp; CEP">🎬YT</a><a href="https://nightlies.apache.org/flink/flink-docs-stable/docs/learn-flink/fault_tolerance/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.8.4" data-name="spark structured streaming kafka streams streaming databases risingwave materialize">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Spark Structured Streaming, Kafka Streams &amp; Streaming Databases (RisingWave / Materialize)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Micro-batch vs Continuous mode, Spark RocksDB state store, lightweight embedded Kafka Streams topologies, and incrementally maintained SQL materialized views in RisingWave.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=BTCXmsKNqpM" data-vtitle="Spark Structured Streaming, Kafka Streams &amp; Streaming Databases (RisingWave / Materialize)" data-vchannel="Aleksi Partanen - Master Microsoft Fabric" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Spark Structured Streaming, Kafka Streams &amp; Streaming Databases (RisingWave / Materialize)">🎬YT</a><a href="https://spark.apache.org/docs/latest/structured-streaming-programming-guide.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.8.5" data-name="schema registry exactly once end to end streaming to lakehouse sinks">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Schema Registry, Exactly-Once End-to-End &amp; Streaming-to-Lakehouse Sinks</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Avro/Protobuf backward/forward/full compatibility enforcement in Schema Registry, Kafka transactional EOS + two-phase commit Iceberg/Delta sinks, and streaming sink compaction.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=qO-XHkpa0v4" data-vtitle="Schema Registry, Exactly-Once End-to-End &amp; Streaming-to-Lakehouse Sinks" data-vchannel="Data Pipeline Diaries" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Schema Registry, Exactly-Once End-to-End &amp; Streaming-to-Lakehouse Sinks">🎬YT</a><a href="https://docs.confluent.io/platform/current/schema-registry/index.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">4.9</span>
+<h3>Data Quality, Governance, Catalogs &amp; Lineage</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Producer-consumer data contracts, automated validation frameworks (Great Expectations/Soda/Pandera), 5-pillar data observability &amp; circuit breakers, OpenLineage &amp; DataHub/OpenMetadata catalogs, and PII masking &amp; GDPR compliance.</div>
+<ol class="concepts">
+<li data-cid="4.9.1" data-name="data contracts schema evolution breaking change prevention">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Data Contracts, Schema Evolution &amp; Breaking-Change Prevention</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Formalizing producer-consumer SLAs with ODCS/YAML contracts, CI schema compatibility gates, dead-letter quarantine tables, and treating analytical schemas as versioned APIs.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=JJZ8GL25V0E" data-vtitle="Data Contracts, Schema Evolution &amp; Breaking-Change Prevention" data-vchannel="First Principles Data Engineering" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Data Contracts, Schema Evolution &amp; Breaking-Change Prevention">🎬YT</a><a href="https://bitol-io.github.io/open-data-contract-standard/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.9.2" data-name="data quality testing frameworks great expectations soda pandera anomaly monitors">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Data Quality Testing Frameworks: Great Expectations, Soda, Pandera &amp; Anomaly Monitors</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Declarative Expectation suites, SodaCL threshold checks, lightweight Python DataFrame schema contracts with Pandera, and automated distribution shift assertions.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=F3yvXqzkDhU" data-vtitle="Data Quality Testing Frameworks: Great Expectations, Soda, Pandera &amp; Anomaly Monitors" data-vchannel="JoanMedia" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Data Quality Testing Frameworks: Great Expectations, Soda, Pandera &amp; Anomaly Monitors">🎬YT</a><a href="https://docs.greatexpectations.io/docs/home/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.9.3" data-name="data observability incident management freshness volume schema drift circuit breakers">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Data Observability &amp; Incident Management: Freshness, Volume, Schema Drift &amp; Circuit Breakers</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Monitoring the five observability pillars (freshness, volume, distribution, schema, lineage), SLA alerting, and pipeline circuit breakers halting downstream gold-table corruption.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=DrtwlCrOMwU" data-vtitle="Data Observability &amp; Incident Management: Freshness, Volume, Schema Drift &amp; Circuit Breakers" data-vchannel="Learn Everyday" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Data Observability &amp; Incident Management: Freshness, Volume, Schema Drift &amp; Circuit Breakers">🎬YT</a><a href="https://openlineage.io/docs/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.9.4" data-name="metadata catalogs openlineage datahub openmetadata amundsen column level lineage">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Metadata Catalogs &amp; OpenLineage: DataHub, OpenMetadata, Amundsen &amp; Column-Level Lineage</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">OpenLineage/Marquez run-event collection across Spark, Airflow, and dbt; indexing active metadata graphs in DataHub and OpenMetadata for column-level blast-radius analysis.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Y3SiE8c_1jg" data-vtitle="Metadata Catalogs &amp; OpenLineage: DataHub, OpenMetadata, Amundsen &amp; Column-Level Lineage" data-vchannel="DataHub" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Metadata Catalogs &amp; OpenLineage: DataHub, OpenMetadata, Amundsen &amp; Column-Level Lineage">🎬YT</a><a href="https://datahubproject.io/docs/features/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.9.5" data-name="data privacy pii governance masking compliance gdpr ccpa hipaa">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Data Privacy, PII Governance, Masking &amp; Compliance (GDPR/CCPA/HIPAA)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Automated PII classification tags, dynamic column-masking &amp; row-level security (Unity Catalog/Snowflake), format-preserving tokenization, and Iceberg/Delta right-to-be-forgotten deletes.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=SU1Heb_MCgw" data-vtitle="Data Privacy, PII Governance, Masking &amp; Compliance (GDPR/CCPA/HIPAA)" data-vchannel="DataBeli" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Data Privacy, PII Governance, Masking &amp; Compliance (GDPR/CCPA/HIPAA)">🎬YT</a><a href="https://docs.snowflake.com/en/user-guide/security-column-intro" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">4.10</span>
+<h3>Cloud Data Platforms, Security &amp; FinOps Cost Engineering</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Managed cloud platforms (Databricks, Microsoft Fabric OneLake, AWS Glue/EMR), Terraform IaC for data platforms, PrivateLink/RBAC/ABAC/CMEK zero-trust security, warehouse &amp; lakehouse FinOps, and multi-region disaster recovery.</div>
+<ol class="concepts">
+<li data-cid="4.10.1" data-name="managed cloud lakehouse platforms databricks lakehouse microsoft fabric aws glue emr">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Managed Cloud Lakehouse Platforms: Databricks Lakehouse, Microsoft Fabric &amp; AWS Glue/EMR</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Databricks Photon + Unity Catalog + Delta Live Tables, Microsoft Fabric OneLake + Direct Lake zero-copy mode, and AWS Glue / EMR Serverless job autoscaling.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=MYjvj9mruaw" data-vtitle="Managed Cloud Lakehouse Platforms: Databricks Lakehouse, Microsoft Fabric &amp; AWS Glue/EMR" data-vchannel="The Data Girl" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Managed Cloud Lakehouse Platforms: Databricks Lakehouse, Microsoft Fabric &amp; AWS Glue/EMR">🎬YT</a><a href="https://learn.microsoft.com/en-us/fabric/onelake/onelake-overview" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.10.2" data-name="data infrastructure as code terraform for warehouses unity catalog kafka airflow">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Data Infrastructure as Code: Terraform for Warehouses, Unity Catalog, Kafka &amp; Airflow</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Declaratively provisioning Snowflake roles/warehouses, BigQuery datasets, Databricks Unity Catalog grants, and Kafka topics via modular Terraform state and GitOps CI/CD.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=pokRzIV1s6c" data-vtitle="Data Infrastructure as Code: Terraform for Warehouses, Unity Catalog, Kafka &amp; Airflow" data-vchannel="Surfalytics | Fast Track to Data Career" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Data Infrastructure as Code: Terraform for Warehouses, Unity Catalog, Kafka &amp; Airflow">🎬YT</a><a href="https://registry.terraform.io/providers/Snowflake-Labs/snowflake/latest/docs" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.10.3" data-name="data platform security network isolation private link iam rbac abac encryption cmek hsm">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Data Platform Security: Network Isolation, Private Link, IAM RBAC/ABAC &amp; Encryption (CMEK/HSM)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating public internet egress with AWS PrivateLink &amp; GCP PSC, short-lived OIDC workload identity, tag-based ABAC governance, and envelope Customer-Managed Encryption Keys (CMEK).</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=oaR-0wc5VsU" data-vtitle="Data Platform Security: Network Isolation, Private Link, IAM RBAC/ABAC &amp; Encryption (CMEK/HSM)" data-vchannel="Tracesleuth" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Data Platform Security: Network Isolation, Private Link, IAM RBAC/ABAC &amp; Encryption (CMEK/HSM)">🎬YT</a><a href="https://docs.aws.amazon.com/vpc/latest/privatelink/what-is-privatelink.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.10.4" data-name="warehouse lakehouse finops compute attribution auto suspend clustering roi tiered storage">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Warehouse &amp; Lakehouse FinOps: Compute Attribution, Auto-Suspend, Clustering ROI &amp; Tiered Storage</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Chargeback query-tag attribution, Snowflake warehouse auto-suspend &amp; resource monitors, BigQuery bytes-scanned &amp; slot governance, clustering cost ROI, and S3 Intelligent-Tiering / VACUUM.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=NvgdUI3w2iI" data-vtitle="Warehouse &amp; Lakehouse FinOps: Compute Attribution, Auto-Suspend, Clustering ROI &amp; Tiered Storage" data-vchannel="SystemDR - Scalable System Design " data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Warehouse &amp; Lakehouse FinOps: Compute Attribution, Auto-Suspend, Clustering ROI &amp; Tiered Storage">🎬YT</a><a href="https://docs.snowflake.com/en/user-guide/cost-understanding-overall" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.10.5" data-name="disaster recovery multi region replication data sovereignty">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Disaster Recovery, Multi-Region Replication &amp; Data Sovereignty</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Designing RPO/RTO tiers for analytical estates, cross-region S3/Iceberg metadata &amp; object replication, Snowflake failover groups, and EU/regional data residency controls.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=UJYKc8VlPRg" data-vtitle="Disaster Recovery, Multi-Region Replication &amp; Data Sovereignty" data-vchannel="Ops and Odds" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Disaster Recovery, Multi-Region Replication &amp; Data Sovereignty">🎬YT</a><a href="https://docs.snowflake.com/en/user-guide/replication-intro" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">4.11</span>
+<h3>Modern Production Data Systems, AI Data Pipelines &amp; Architecture Patterns</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Feature stores &amp; point-in-time correct ASOF joins, unstructured multimodal RAG/vector ingestion with Ray Data, idempotent petabyte backfills, real-world FinTech/IoT/Clickstream architectures, and TPC-H/DE system design benchmarks.</div>
+<ol class="concepts">
+<li data-cid="4.11.1" data-name="feature engineering pipelines feature stores feast tecton point in time correct joins">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Feature Engineering Pipelines &amp; Feature Stores: Feast, Tecton &amp; Point-in-Time Correct Joins</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Dual online (Redis/DynamoDB) and offline (Iceberg/Snowflake) feature synchronization, streaming feature aggregations, and ASOF point-in-time joins eliminating training-serving leakage.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=0InBN_a4cQQ" data-vtitle="Feature Engineering Pipelines &amp; Feature Stores: Feast, Tecton &amp; Point-in-Time Correct Joins" data-vchannel="Alexander Sergeenko" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Feature Engineering Pipelines &amp; Feature Stores: Feast, Tecton &amp; Point-in-Time Correct Joins">🎬YT</a><a href="https://docs.feast.dev/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.11.2" data-name="unstructured multimodal ai data pipelines document chunking vector ingestion ray data">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Unstructured &amp; Multimodal AI Data Pipelines: Document Chunking, Vector Ingestion &amp; Ray Data</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Distributed PDF/HTML extraction, semantic &amp; structural chunking, GPU-accelerated batch embedding generation via Ray Data / Spark, and incremental vector index upserts with metadata filtering.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=CzTHn-q9LVg" data-vtitle="Unstructured &amp; Multimodal AI Data Pipelines: Document Chunking, Vector Ingestion &amp; Ray Data" data-vchannel="Beyond the Token" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Unstructured &amp; Multimodal AI Data Pipelines: Document Chunking, Vector Ingestion &amp; Ray Data">🎬YT</a><a href="https://docs.ray.io/en/latest/data/data.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.11.3" data-name="idempotency reproducibility backfill engineering at petabyte scale">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Idempotency, Reproducibility &amp; Backfill Engineering at Petabyte Scale</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Deterministic partition overwrite (REPLACE WHERE / DELETE+INSERT), eliminating duplicate INSERT INTO retries, immutable raw bronze replayability, and rate-limited parallel backfills.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=cSc_JIX77pY" data-vtitle="Idempotency, Reproducibility &amp; Backfill Engineering at Petabyte Scale" data-vchannel="software-engineer-blog" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Idempotency, Reproducibility &amp; Backfill Engineering at Petabyte Scale">🎬YT</a><a href="https://docs.getdbt.com/best-practices/how-we-structure/1-guide-overview" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.11.4" data-name="end to end architecture blueprints e commerce fintech ledger iot telemetry adtech attribution">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">End-to-End Architecture Blueprints: E-Commerce, FinTech Ledger, IoT Telemetry &amp; AdTech Attribution</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Designing production systems: double-entry immutable FinTech ledgers, high-cardinality IoT time-series compaction, clickstream sessionization, and late-arriving AdTech conversion joins.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=53tcAZ6Qda8" data-vtitle="End-to-End Architecture Blueprints: E-Commerce, FinTech Ledger, IoT Telemetry &amp; AdTech Attribution" data-vchannel="Aced (formerly Exponent)" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: End-to-End Architecture Blueprints: E-Commerce, FinTech Ledger, IoT Telemetry &amp; AdTech Attribution">🎬YT</a><a href="https://iceberg.apache.org/docs/latest/spark-writes/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="4.11.5" data-name="data engineering performance benchmarking cost latency trade offs system design interviews">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Data Engineering Performance Benchmarking, Cost-Latency Trade-offs &amp; System Design Interviews</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Interpreting TPC-H / TPC-DS benchmarks (Spark vs DuckDB vs Trino vs Polars), sizing compute from ingestion throughput, and navigating staff-level cost vs p99 latency trade-offs.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=wKH0-zs2g_U" data-vtitle="Data Engineering Performance Benchmarking, Cost-Latency Trade-offs &amp; System Design Interviews" data-vchannel="Coiled" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Data Engineering Performance Benchmarking, Cost-Latency Trade-offs &amp; System Design Interviews">🎬YT</a><a href="https://trino.io/docs/current/optimizer/cost-based-optimizations.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
 </div>
@@ -967,6 +1378,17 @@ window.SITE_SLUG = "ai_data";
     if (bar) bar.style.width = pct + '%';
     const txt = document.getElementById('overall-pct');
     if (txt) txt.textContent = done + ' / ' + total + ' (' + pct + '%)';
+    document.querySelectorAll('.section.domain-section').forEach(sec => {
+      const items = sec.querySelectorAll('li[data-cid]');
+      if (!items.length) return;
+      let sDone = 0;
+      items.forEach(li => { if (doneSet.has(li.getAttribute('data-cid'))) sDone++; });
+      const sPct = Math.round((sDone / items.length) * 100);
+      const pTxt = sec.querySelector('[data-pp-text]');
+      if (pTxt) pTxt.textContent = sDone + ' / ' + items.length;
+      const pFill = sec.querySelector('[data-pp-fill]');
+      if (pFill) pFill.style.width = sPct + '%';
+    });
   }
 
   document.querySelectorAll('li[data-cid]').forEach(li => {
@@ -1047,6 +1469,12 @@ window.SITE_SLUG = "ai_data";
       setTimeout(() => { pick.style.outline = ''; }, 2000);
     });
   }
+
+  const themeBtn = document.getElementById('theme-toggle');
+  if (themeBtn) themeBtn.addEventListener('click', () => {
+    const navBtn = document.querySelector('[data-hub-theme]');
+    if (navBtn) { navBtn.click(); return; }
+  });
 
   updateProgress();
 })();
