@@ -629,23 +629,23 @@ body {
 <body data-site="ai_data">
 <div class="wrap">
   <div class="hero">
-    <div class="edition">v4 · AI &amp; Data Hub · 4 Strategic Tracks · 40 Subsections · 193 Concepts</div>
+    <div class="edition">v4 · AI &amp; Data Hub · 4 Strategic Tracks · 44 Subsections · 220 Concepts</div>
     <h1>AI &amp; Data Hub (AI · ML · Data Science · Data Engineering)</h1>
     <p class="subtitle">Complete end-to-end curriculum spanning Generative AI &amp; LLM Engineering, Classical &amp; Deep Machine Learning, Applied Data Science &amp; Statistics, and Enterprise Data Engineering &amp; Lakehouse Architectures.</p>
   </div>
 
   <div class="stats">
     <div class="stat"><div class="n">4</div><div class="l">Tracks</div></div>
-    <div class="stat"><div class="n">40</div><div class="l">Subsections</div></div>
-    <div class="stat"><div class="n">193</div><div class="l">Concepts</div></div>
-    <div class="stat"><div class="n">4</div><div class="l">Masterclasses</div></div>
-    <div class="stat"><div class="n">200+</div><div class="l">Resources</div></div>
+    <div class="stat"><div class="n">44</div><div class="l">Subsections</div></div>
+    <div class="stat"><div class="n">220</div><div class="l">Concepts</div></div>
+    <div class="stat"><div class="n">5</div><div class="l">Masterclasses</div></div>
+    <div class="stat"><div class="n">250+</div><div class="l">Resources</div></div>
   </div>
 
   <div class="overall-progress">
     <span class="lbl">Your Progress</span>
     <div class="bar-track"><div class="bar-fill" id="overall-bar"></div></div>
-    <span class="pct" id="overall-pct">0 / 193</span>
+    <span class="pct" id="overall-pct">0 / 220</span>
   </div>
 
   <div class="controls">
@@ -655,7 +655,7 @@ body {
       <button class="filter-btn" data-filter="status" data-val="undone">Not Done</button>
       <button class="filter-btn status-bookmarked" data-filter="status" data-val="bookmarked">★ Bookmarked</button>
       <span class="sep"></span>
-      <div class="search"><input id="search-input" placeholder="Search 193 AI, ML, Data Science &amp; Data Engineering concepts…" type="search"/></div>
+      <div class="search"><input id="search-input" placeholder="Search 220 AI, ML, Data Science &amp; Data Engineering concepts…" type="search"/></div>
       <button class="icon-btn" id="random-btn" title="Random concept">🎲</button>
       <button class="icon-btn" id="theme-toggle" title="Toggle theme">🌓</button>
       <button class="icon-btn" onclick="window.print()" title="Print">🖨️</button>
@@ -675,16 +675,18 @@ body {
 <div class="domain-card-icon">🤖</div>
 <div class="domain-card-meta">
 <span class="domain-card-idx">Track 01 / 04</span>
-<h3 class="domain-card-title">AI Engineering (Generative AI, LLMs & Agents)</h3>
+<h3 class="domain-card-title">AI Engineering (Generative AI, LLMs &amp; Agents)</h3>
 </div>
 </div>
-<p class="domain-card-desc">Foundation models, Transformers, Prompt Engineering, RAG architectures, Vector DBs, Autonomous Agents, LoRA fine-tuning & evaluation.</p>
+<p class="domain-card-desc">Transformers (GQA/MLA/RoPE/MoE/Mamba), vLLM PagedAttention &amp; quantization, context engineering &amp; structured outputs, HNSW/ColPali, Hybrid &amp; GraphRAG, MCP/A2A/sandboxes, LangGraph/Mem0 agents, LoRA/DPO/GRPO, Ragas/Promptfoo evals, OWASP security &amp; OpenTelemetry gateways.</p>
 <div class="domain-card-chips">
-<span class="domain-card-chip highlight">LLMs, RAG, Agents, Fine-Tuning & Vector DBs</span>
+<span class="domain-card-chip">11 Subsections</span>
+<span class="domain-card-chip">55 Concepts</span>
+<span class="domain-card-chip highlight">LLMs, vLLM, RAG, MCP, Agents &amp; Evals</span>
 </div>
 <div class="domain-card-actions">
 <button class="domain-btn-view" onclick="event.stopPropagation(); switchDomain('ai-eng')" type="button">Focus Track</button>
-<a class="domain-btn-masterclass" href="ai_engineering.html">Dedicated Masterclass ↗</a>
+<a class="domain-btn-masterclass" href="tech_ai.html">Dedicated Masterclass ↗</a>
 </div>
 </div><div class="domain-card" data-domain="ml-eng" id="card-ml-eng" onclick="switchDomain('ml-eng')">
 <div class="domain-card-head">
@@ -746,283 +748,658 @@ body {
 
   <div class="domain-nav-bar" id="domain-nav-bar">
     <div class="domain-nav-scroll">
-      <button class="d-nav-pill active" data-target="all" onclick="switchDomain('all')">All Tracks (4)</button><button class="d-nav-pill" data-target="ai-eng" onclick="switchDomain('ai-eng')">🤖 AI</button><button class="d-nav-pill" data-target="ml-eng" onclick="switchDomain('ml-eng')">🧠 Machine</button><button class="d-nav-pill" data-target="data-science" onclick="switchDomain('data-science')">📊 Data</button><button class="d-nav-pill" data-target="data-eng" onclick="switchDomain('data-eng')">⚡ Data</button><a href="ai_engineering.html" class="d-nav-pill link-pill">🚀 Open Full AI Curriculum ↗</a>
+      <button class="d-nav-pill active" data-target="all" onclick="switchDomain('all')">All Tracks (4)</button><button class="d-nav-pill" data-target="ai-eng" onclick="switchDomain('ai-eng')">🤖 AI Engineering</button><button class="d-nav-pill" data-target="ml-eng" onclick="switchDomain('ml-eng')">🧠 Machine</button><button class="d-nav-pill" data-target="data-science" onclick="switchDomain('data-science')">📊 Data</button><button class="d-nav-pill" data-target="data-eng" onclick="switchDomain('data-eng')">⚡ Data</button><a href="ai_engineering.html" class="d-nav-pill link-pill">🚀 Open Full AI Curriculum ↗</a>
     </div>
   </div>
 
   <section class="section domain-section" id="section-1" data-domain="ai-eng" style="--section-color:hsl(260, 80%, 50%)">
 <div class="domain-focus-bar">
 <div class="domain-focus-badge">🤖 Track 1 of 4</div>
-<div class="domain-focus-title">AI Engineering (Generative AI, LLMs & Agents)</div>
+<div class="domain-focus-title">AI Engineering (Generative AI, LLMs &amp; Agents)</div>
 <div class="domain-focus-nav">
 <button class="domain-focus-btn" onclick="navigateDomain(-1)" title="Previous Track">← Prev Track</button>
 <button class="domain-focus-btn" onclick="switchDomain('all')" title="View All Tracks">View All (4)</button>
 <button class="domain-focus-btn" onclick="navigateDomain(1)" title="Next Track">Next Track →</button>
-<a class="domain-focus-link" href="ai_engineering.html">Open Full Masterclass ↗</a>
+<a class="domain-focus-link" href="tech_ai.html">Open Masterclass ↗</a>
+<a class="domain-focus-link" href="ai_engineering.html">542-Lesson Curriculum ↗</a>
 </div>
 </div>
-<h2>AI Engineering (Generative AI, LLMs & Agents)</h2>
-<div class="sec-desc">
-<p><strong>Core Focus:</strong> Foundation models, Transformers, Prompt Engineering, RAG architectures, Vector DBs, Autonomous Agents, LoRA fine-tuning & evaluation.</p>
-<p><strong>Track Key:</strong> LLMs, RAG, Agents, Fine-Tuning & Vector DBs</p>
+<div id="ai-eng"></div>
+<div class="section-banner" style="background:linear-gradient(135deg, hsl(258, 76%, 46%), hsl(226, 78%, 42%))">
+<div class="num">1</div>
+<div class="info">
+<div class="label">Track 1 of 4</div>
+<h2>1. AI Engineering (Generative AI, LLMs &amp; Agents)</h2>
+<div class="meta">11 subsections · 55 concepts</div>
+</div>
+<div class="ppg">
+<div class="pct-text" data-pp-text="1">0 / 55</div>
+<div class="pp-track"><div class="pp-fill" data-pp-fill="1"></div></div>
+</div>
+</div>
+<div class="section-desc">
+<div class="tagline">End-to-end production AI engineering: Transformer internals (GQA, MLA, RoPE, MoE &amp; Mamba), LLM inference physics (KV cache, vLLM PagedAttention, SGLang RadixAttention, speculative decoding &amp; FP8/AWQ quantization), context engineering &amp; FSM structured outputs, vector databases (HNSW, DiskANN, ColBERT &amp; ColPali), hybrid &amp; GraphRAG pipelines, Model Context Protocol (MCP) &amp; Firecracker sandboxes, LangGraph/Mem0 agent systems, LoRA/DPO/GRPO post-training, Ragas/Promptfoo EDD evaluation, OWASP/Presidio/PyRIT security, and OpenTelemetry tracing, semantic caching &amp; AI gateways.</div>
+<div class="row"><b>Core Focus:</b> Prefill vs decode bottlenecks &amp; PagedAttention, constrained CFG/JSON decoding &amp; Anthropic prompt caching, BM25 + dense RRF + Contextual Retrieval + ColPali, MCP/A2A tool protocols &amp; microVM sandboxes, composable workflows vs autonomous LangGraph loops, LoRA/GRPO alignment, LLM-as-a-Judge calibration, and LiteLLM/Langfuse production telemetry.</div>
+<div class="row"><b>Decision Trade-offs:</b> Prompting vs Context/RAG vs Fine-Tuning, 1M+ long-context windows vs Hybrid/GraphRAG, workflows vs autonomous agent loops, dense bi-encoders vs ColBERT/SPLADE/ColPali, and frontier models vs routed/distilled open-weight inference.</div>
+</div>
+<div class="resources-section">
+<div class="head" onclick="this.parentElement.classList.toggle('open')">
+<h4>📚 Learn this domain</h4>
+<div><span class="count">6 curated resources</span><span class="chevron">▶</span></div>
+</div>
+<div class="resources-body">
+<div class="res-grid">
+<a class="res-link" href="ai_engineering.html"><span class="res-icon">📘</span><span class="res-title">AI Engineering from Scratch (542-Lesson Full Curriculum)</span><span class="res-source">Learning Hub</span></a>
+<a class="res-link" href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview" rel="noopener" target="_blank"><span class="res-icon">🧠</span><span class="res-title">Anthropic Prompt &amp; Agent Engineering Guides</span><span class="res-source">Anthropic</span></a>
+<a class="res-link" href="https://platform.openai.com/docs/guides/function-calling" rel="noopener" target="_blank"><span class="res-icon">⚡</span><span class="res-title">OpenAI API, Reasoning &amp; Agents Guides</span><span class="res-source">OpenAI</span></a>
+<a class="res-link" href="https://modelcontextprotocol.io/docs/learn/architecture" rel="noopener" target="_blank"><span class="res-icon">🔌</span><span class="res-title">Model Context Protocol (MCP) Specification</span><span class="res-source">MCP</span></a>
+<a class="res-link" href="https://docs.vllm.ai/en/latest/design/arch_overview.html" rel="noopener" target="_blank"><span class="res-icon">🚀</span><span class="res-title">vLLM PagedAttention &amp; Serving Docs</span><span class="res-source">vLLM</span></a>
+<a class="res-link" href="https://genai.owasp.org/llm-top-10/" rel="noopener" target="_blank"><span class="res-icon">🛡️</span><span class="res-title">OWASP Top 10 for LLM Applications</span><span class="res-source">OWASP</span></a>
+</div>
+</div>
 </div>
 <div class="subsection">
-<h3>1.1 Foundation Models, Transformers & LLM Architecture</h3>
+<div class="subsection-head">
+<span class="subsection-tag">1.1</span>
+<h3>Transformer Internals, Tokenization &amp; Foundation Model Architecture</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Autoregressive pre-training &amp; Chinchilla scaling laws, BPE/Tiktoken subword tokenization, Multi-Head/GQA/MLA attention &amp; RoPE positional embeddings, modern RMSNorm/SwiGLU/MoE/Mamba blocks, and multimodal VLMs &amp; test-time reasoning models.</div>
 <ol class="concepts">
-<li data-cid="ai-foundation-models" data-name="foundation models, pre-training & next-token prediction">
+<li data-cid="1.1.1" data-name="autoregressive pre training next token prediction chinchilla scaling laws">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Foundation Models, Pre-training & Next-Token Prediction</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Autoregressive language modeling, causal masking, pre-training loss, self-supervised objectives, and parameter scaling from billions to trillions of parameters.</div>
+<div class="cname">Autoregressive Pre-Training, Next-Token Prediction &amp; Chinchilla Scaling Laws</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Causal language modeling with next-token cross-entropy loss, compute-optimal Chinchilla token-to-parameter ratios (20x tokens), emergent capabilities, and pre-training vs post-training compute budgets.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="3Blue1Brown" data-vdur="20:00" data-vtitle="Foundation Models, Pre-training & Next-Token Prediction" href="https://www.youtube.com/watch?v=zjkBMFhNj_g" rel="noopener" target="_blank" title="Watch walkthrough: Foundation Models, Pre-training & Next-Token Prediction">🎬YT</a><a href="https://en.wikipedia.org/wiki/Foundation" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-transformer-attention" data-name="transformer architecture & multi-head self-attention">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=L-czurV9i2E" data-vtitle="Autoregressive Pre-Training, Next-Token Prediction &amp; Chinchilla Scaling Laws" data-vchannel="Code &amp; Tech with Yash" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Autoregressive Pre-Training, Next-Token Prediction &amp; Chinchilla Scaling Laws">🎬YT</a><a href="https://docs.anthropic.com/en/docs/about-claude/models/overview" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.1.2" data-name="tokenization internals byte pair encoding bpe tiktoken sentencepiece multilingual fertility">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Transformer Architecture & Multi-Head Self-Attention</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Scaled dot-product attention, query-key-value projections, positional encodings (RoPE), residual connections, and layer normalization mechanics.</div>
+<div class="cname">Tokenization Internals: Byte-Pair Encoding (BPE), Tiktoken, SentencePiece &amp; Multilingual Fertility</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Subword vocabulary merging, UTF-8 byte-level fallback avoiding OOV tokens, special control tokens, token fragmentation bugs, and multilingual fertility impact on API latency and cost.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="3Blue1Brown" data-vdur="20:00" data-vtitle="Transformer Architecture & Multi-Head Self-Attention" href="https://www.youtube.com/watch?v=wjZofJX0v4U" rel="noopener" target="_blank" title="Watch walkthrough: Transformer Architecture & Multi-Head Self-Attention">🎬YT</a><a href="https://en.wikipedia.org/wiki/Transformer" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-tokenization-sampling" data-name="tokenization (bpe/wordpiece), context windows & temperature sampling">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zduSFxRajkE" data-vtitle="Tokenization Internals: Byte-Pair Encoding (BPE), Tiktoken, SentencePiece &amp; Multilingual Fertility" data-vchannel="Andrej Karpathy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Tokenization Internals: Byte-Pair Encoding (BPE), Tiktoken, SentencePiece &amp; Multilingual Fertility">🎬YT</a><a href="https://github.com/openai/tiktoken" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.1.3" data-name="multi head self attention gqa mla rotary positional embeddings rope">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Tokenization (BPE/WordPiece), Context Windows & Temperature Sampling</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Byte-pair encoding (BPE), vocabulary sizes, token fragmentation, context length constraints, greedy search vs top-p (nucleus) and top-k sampling.</div>
+<div class="cname">Multi-Head Self-Attention, GQA, MLA &amp; Rotary Positional Embeddings (RoPE)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Scaled dot-product Q/K/V attention, Grouped-Query Attention (GQA) &amp; DeepSeek Multi-Head Latent Attention (MLA) shrinking KV memory, and RoPE / YaRN relative rotational context extension.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="Andrej Karpathy" data-vdur="20:00" data-vtitle="Tokenization (BPE/WordPiece), Context Windows & Temperature Sampling" href="https://www.youtube.com/watch?v=zduSFxRajkE" rel="noopener" target="_blank" title="Watch walkthrough: Tokenization (BPE/WordPiece), Context Windows & Temperature Sampling">🎬YT</a><a href="https://en.wikipedia.org/wiki/Tokenization" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-scaling-inference" data-name="scaling laws, compute optimal models & efficient inference">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Mn_9W1nCFLo" data-vtitle="Multi-Head Self-Attention, GQA, MLA &amp; Rotary Positional Embeddings (RoPE)" data-vchannel="Umar Jamil" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multi-Head Self-Attention, GQA, MLA &amp; Rotary Positional Embeddings (RoPE)">🎬YT</a><a href="https://huggingface.co/docs/transformers/model_doc/llama2" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.1.4" data-name="modern llm blocks pre norm rmsnorm swiglu mixture of experts moe state space models mamba">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Scaling Laws, Compute Optimal Models & Efficient Inference</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Chinchilla scaling laws, compute vs data tradeoffs, Key-Value (KV) cache memory footprint, FlashAttention memory bandwidth optimization, and PagedAttention.</div>
+<div class="cname">Modern LLM Blocks: Pre-Norm RMSNorm, SwiGLU, Mixture of Experts (MoE) &amp; State-Space Models (Mamba)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Pre-LN RMSNorm gradient stability, gated SwiGLU feed-forward blocks, sparse MoE top-k router load-balancing vs active parameter speedups, and linear-time Mamba SSM / hybrid architectures.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="Andrej Karpathy" data-vdur="20:00" data-vtitle="Scaling Laws, Compute Optimal Models & Efficient Inference" href="https://www.youtube.com/watch?v=kCc8FmEb1nY" rel="noopener" target="_blank" title="Watch walkthrough: Scaling Laws, Compute Optimal Models & Efficient Inference">🎬YT</a><a href="https://en.wikipedia.org/wiki/Scaling" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8Q_tqwpTpVU" data-vtitle="Modern LLM Blocks: Pre-Norm RMSNorm, SwiGLU, Mixture of Experts (MoE) &amp; State-Space Models (Mamba)" data-vchannel="Umar Jamil" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Modern LLM Blocks: Pre-Norm RMSNorm, SwiGLU, Mixture of Experts (MoE) &amp; State-Space Models (Mamba)">🎬YT</a><a href="https://huggingface.co/blog/moe" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.1.5" data-name="multimodal reasoning models vision language models vlms native audio video test time compute">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Multimodal &amp; Reasoning Models: Vision-Language Models (VLMs), Native Audio/Video &amp; Test-Time Compute</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Patch-based ViT vision encoders &amp; early-fusion native multimodality, RL-trained reasoning traces (o1/o3/R1/Claude Thinking), and scaling test-time compute over hidden Chain-of-Thought tokens.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=RveLjcNl0ds" data-vtitle="Multimodal &amp; Reasoning Models: Vision-Language Models (VLMs), Native Audio/Video &amp; Test-Time Compute" data-vchannel="Shaw Talebi" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multimodal &amp; Reasoning Models: Vision-Language Models (VLMs), Native Audio/Video &amp; Test-Time Compute">🎬YT</a><a href="https://platform.openai.com/docs/guides/reasoning" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
-</div><div class="subsection">
-<h3>1.2 Prompt Engineering & In-Context Learning</h3>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.2</span>
+<h3>LLM Inference Physics, Decoding &amp; High-Throughput Serving</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Logit sampling &amp; decoding mechanics, KV cache memory math &amp; TTFT/TPOT latency SLOs, vLLM PagedAttention &amp; SGLang RadixAttention serving engines, speculative decoding &amp; FlashAttention, and FP8/AWQ/GGUF quantization.</div>
 <ol class="concepts">
-<li data-cid="ai-prompt-principles" data-name="core prompting principles, system prompts & instruction formatting">
+<li data-cid="1.2.1" data-name="decoding sampling mechanics temperature top k top p nucleus min p beam search">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Core Prompting Principles, System Prompts & Instruction Formatting</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Instruction clarity, role priming, persona adoption, input/output delimiters, context window management, and zero-shot task elicitation.</div>
+<div class="cname">Decoding &amp; Sampling Mechanics: Temperature, Top-k, Top-p (Nucleus), Min-p &amp; Beam Search</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Logit temperature scaling, softmax probability truncation via Top-k/Top-p/Min-p, repetition &amp; frequency penalties, seed determinism nuances, and inspecting token logprobs.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="DeepLearning.AI" data-vdur="20:00" data-vtitle="Core Prompting Principles, System Prompts & Instruction Formatting" href="https://www.youtube.com/watch?v=jC4v5AS4RIM" rel="noopener" target="_blank" title="Watch walkthrough: Core Prompting Principles, System Prompts & Instruction Formatting">🎬YT</a><a href="https://en.wikipedia.org/wiki/Core" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-few-shot-cot" data-name="few-shot in-context learning & chain-of-thought (cot) reasoning">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=VlmDWthjEzc" data-vtitle="Decoding &amp; Sampling Mechanics: Temperature, Top-k, Top-p (Nucleus), Min-p &amp; Beam Search" data-vchannel="AI Foundry Hub" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Decoding &amp; Sampling Mechanics: Temperature, Top-k, Top-p (Nucleus), Min-p &amp; Beam Search">🎬YT</a><a href="https://platform.openai.com/docs/api-reference/chat/create" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.2.2" data-name="kv cache physics prefill vs decode phases ttft tpot latency budgets">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Few-Shot In-Context Learning & Chain-of-Thought (CoT) Reasoning</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Exemplar selection, demonstration ordering, step-by-step rationales, zero-shot CoT ('Let\'s think step by step'), and self-consistency decoding.</div>
+<div class="cname">KV Cache Physics, Prefill vs Decode Phases, TTFT &amp; TPOT Latency Budgets</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Compute-bound parallel prefill vs memory-bandwidth-bound sequential decode, exact KV cache VRAM sizing formula, Time-To-First-Token (TTFT), and Time-Per-Output-Token (TPOT) SLOs.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="DeepLearning.AI" data-vdur="20:00" data-vtitle="Few-Shot In-Context Learning & Chain-of-Thought (CoT) Reasoning" href="https://www.youtube.com/watch?v=dQ57zYedMdQ" rel="noopener" target="_blank" title="Watch walkthrough: Few-Shot In-Context Learning & Chain-of-Thought (CoT) Reasoning">🎬YT</a><a href="https://en.wikipedia.org/wiki/Few-Shot" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-structured-outputs" data-name="structured outputs, json mode & schema enforcement">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=o0gkdZBtwEg" data-vtitle="KV Cache Physics, Prefill vs Decode Phases, TTFT &amp; TPOT Latency Budgets" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: KV Cache Physics, Prefill vs Decode Phases, TTFT &amp; TPOT Latency Budgets">🎬YT</a><a href="https://docs.vllm.ai/en/latest/design/arch_overview.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.2.3" data-name="production llm serving engines vllm pagedattention continuous batching sglang radixattention">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Structured Outputs, JSON Mode & Schema Enforcement</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Constrained decoding, grammar-based sampling, JSON schema validation, Pydantic model extraction, and reliable API payload generation.</div>
+<div class="cname">Production LLM Serving Engines: vLLM PagedAttention, Continuous Batching &amp; SGLang RadixAttention</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">OS-style virtual memory paging eliminating KV cache fragmentation, iteration-level continuous batching, SGLang RadixAttention prefix-tree KV sharing, and TensorRT-LLM.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Structured Outputs, JSON Mode & Schema Enforcement" href="https://www.youtube.com/watch?v=0hbbZ_1e_h0" rel="noopener" target="_blank" title="Watch walkthrough: Structured Outputs, JSON Mode & Schema Enforcement">🎬YT</a><a href="https://en.wikipedia.org/wiki/Structured" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-prompt-security" data-name="prompt injection attacks, jailbreaking & defense strategies">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=McLdlg5Gc9s" data-vtitle="Production LLM Serving Engines: vLLM PagedAttention, Continuous Batching &amp; SGLang RadixAttention" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Production LLM Serving Engines: vLLM PagedAttention, Continuous Batching &amp; SGLang RadixAttention">🎬YT</a><a href="https://docs.vllm.ai/en/latest/features/automatic_prefix_caching.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.2.4" data-name="speculative decoding flashattention io awareness disaggregated prefill decode">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Prompt Injection Attacks, Jailbreaking & Defense Strategies</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Direct and indirect prompt injections, data exfiltration through tool execution, adversarial jailbreaks, sandwich defense, and input validation filters.</div>
+<div class="cname">Speculative Decoding, FlashAttention IO-Awareness &amp; Disaggregated Prefill-Decode</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Lossless draft-model token speculation verified in one target forward pass (Medusa/EAGLE), FlashAttention SRAM tiling avoiding HBM round-trips, and separating prefill/decode GPU pools.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Prompt Injection Attacks, Jailbreaking & Defense Strategies" href="https://www.youtube.com/watch?v=v2gD8BHOa14" rel="noopener" target="_blank" title="Watch walkthrough: Prompt Injection Attacks, Jailbreaking & Defense Strategies">🎬YT</a><a href="https://en.wikipedia.org/wiki/Prompt" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=VkWlLSTdHs8" data-vtitle="Speculative Decoding, FlashAttention IO-Awareness &amp; Disaggregated Prefill-Decode" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Speculative Decoding, FlashAttention IO-Awareness &amp; Disaggregated Prefill-Decode">🎬YT</a><a href="https://docs.vllm.ai/en/latest/features/spec_decode.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.2.5" data-name="llm quantization local runtimes fp8 int4 awq gptq gguf ollama llama cpp">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">LLM Quantization &amp; Local Runtimes: FP8, INT4 (AWQ, GPTQ, GGUF) &amp; Ollama / llama.cpp</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Post-training weight &amp; KV cache quantization, activation-aware outlier scaling (AWQ) vs Hessian GPTQ, GGUF K-quant formats for CPU/Apple Silicon, and local inference with Ollama &amp; llama.cpp.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=WmvZwR4rKJg" data-vtitle="LLM Quantization &amp; Local Runtimes: FP8, INT4 (AWQ, GPTQ, GGUF) &amp; Ollama / llama.cpp" data-vchannel="Tales Of Tensors" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: LLM Quantization &amp; Local Runtimes: FP8, INT4 (AWQ, GPTQ, GGUF) &amp; Ollama / llama.cpp">🎬YT</a><a href="https://docs.vllm.ai/en/latest/features/quantization/index.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
-</div><div class="subsection">
-<h3>1.3 Retrieval-Augmented Generation (RAG) Architecture</h3>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.3</span>
+<h3>Prompt Engineering, Context Engineering &amp; Structured Outputs</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Instruction hierarchy &amp; delimiter architecture, reasoning elicitation (CoT, Self-Consistency, ToT), FSM constrained decoding &amp; Pydantic structured outputs, context window engineering &amp; prompt caching, and programmatic optimization with DSPy.</div>
 <ol class="concepts">
-<li data-cid="ai-rag-fundamentals" data-name="rag workflow architecture: ingestion, chunking, indexing & generation">
+<li data-cid="1.3.1" data-name="system prompts instruction hierarchy xml markdown delimiters few shot exemplars">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">RAG Workflow Architecture: Ingestion, Chunking, Indexing & Generation</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">End-to-end RAG pipelines, external knowledge injection, grounding model responses, hallucination reduction, and context length expansion.</div>
+<div class="cname">System Prompts, Instruction Hierarchy, XML/Markdown Delimiters &amp; Few-Shot Exemplars</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enforcing trust boundaries across system/developer/user roles, separating untrusted inputs with XML delimiters, dynamic few-shot exemplar selection, and negative constraint pitfalls.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="IBM Technology" data-vdur="20:00" data-vtitle="RAG Workflow Architecture: Ingestion, Chunking, Indexing & Generation" href="https://www.youtube.com/watch?v=T-D1OfcDW1M" rel="noopener" target="_blank" title="Watch walkthrough: RAG Workflow Architecture: Ingestion, Chunking, Indexing & Generation">🎬YT</a><a href="https://en.wikipedia.org/wiki/RAG" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-chunking-embeddings" data-name="semantic chunking strategies & dense embedding models">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=sW5xoicq5TY" data-vtitle="System Prompts, Instruction Hierarchy, XML/Markdown Delimiters &amp; Few-Shot Exemplars" data-vchannel="Analytics Vidhya" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: System Prompts, Instruction Hierarchy, XML/Markdown Delimiters &amp; Few-Shot Exemplars">🎬YT</a><a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.3.2" data-name="reasoning elicitation chain of thought cot self consistency tree of thoughts react">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Semantic Chunking Strategies & Dense Embedding Models</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Fixed-size, sentence-based, recursive character, and semantic chunking; dense vector embeddings, representation spaces, and cross-lingual models.</div>
+<div class="cname">Reasoning Elicitation: Chain-of-Thought (CoT), Self-Consistency, Tree of Thoughts &amp; ReAct</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Step-by-step intermediate scratchpads, majority-vote self-consistency across sampled paths, branching Tree-of-Thoughts backtracking, and interleaving reasoning with external actions.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Semantic Chunking Strategies & Dense Embedding Models" href="https://www.youtube.com/watch?v=gQddt9AgDsE" rel="noopener" target="_blank" title="Watch walkthrough: Semantic Chunking Strategies & Dense Embedding Models">🎬YT</a><a href="https://en.wikipedia.org/wiki/Semantic" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-hybrid-search-rrf" data-name="hybrid search: dense vector retrieval + bm25 lexical search & rrf">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=2kvCNlpDFK0" data-vtitle="Reasoning Elicitation: Chain-of-Thought (CoT), Self-Consistency, Tree of Thoughts &amp; ReAct" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Reasoning Elicitation: Chain-of-Thought (CoT), Self-Consistency, Tree of Thoughts &amp; ReAct">🎬YT</a><a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/chain-of-thought" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.3.3" data-name="constrained decoding structured outputs json schema cfg grammars pydantic instructor">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Hybrid Search: Dense Vector Retrieval + BM25 Lexical Search & RRF</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Sparse keyword matching with BM25, dense semantic retrieval, score normalization, and Reciprocal Rank Fusion (RRF) for optimal recall.</div>
+<div class="cname">Constrained Decoding &amp; Structured Outputs: JSON Schema, CFG Grammars, Pydantic &amp; Instructor</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Deterministic finite-state machine (FSM) logit masking (XGrammar, Outlines) guaranteeing 100% valid JSON Schema/CFG adherence, Pydantic model extraction, and Instructor validation retries.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Hybrid Search: Dense Vector Retrieval + BM25 Lexical Search & RRF" href="https://www.youtube.com/watch?v=2TGp1O8qVf8" rel="noopener" target="_blank" title="Watch walkthrough: Hybrid Search: Dense Vector Retrieval + BM25 Lexical Search & RRF">🎬YT</a><a href="https://en.wikipedia.org/wiki/Hybrid" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-reranking-advanced" data-name="re-ranking with cross-encoders & multi-query expansion">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=qcnSdRnMF38" data-vtitle="Constrained Decoding &amp; Structured Outputs: JSON Schema, CFG Grammars, Pydantic &amp; Instructor" data-vchannel="Call Stack" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Constrained Decoding &amp; Structured Outputs: JSON Schema, CFG Grammars, Pydantic &amp; Instructor">🎬YT</a><a href="https://platform.openai.com/docs/guides/structured-outputs" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.3.4" data-name="context engineering lost in the middle mitigation context compression prompt caching">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Re-ranking with Cross-Encoders & Multi-Query Expansion</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Two-stage retrieval pipelines, bi-encoders for fast candidate retrieval, cross-encoders for deep semantic re-ranking, and query decomposition.</div>
+<div class="cname">Context Engineering: Lost-in-the-Middle Mitigation, Context Compression &amp; Prompt Caching</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">U-shaped positional attention bias (Lost in the Middle), salience-first context ordering, LLMLingua token pruning, and prefix-invariant Anthropic/OpenAI Prompt Caching cutting TTFT &amp; cost up to 90%.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="DeepLearning.AI" data-vdur="20:00" data-vtitle="Re-ranking with Cross-Encoders & Multi-Query Expansion" href="https://www.youtube.com/watch?v=yws4kZoxLrk" rel="noopener" target="_blank" title="Watch walkthrough: Re-ranking with Cross-Encoders & Multi-Query Expansion">🎬YT</a><a href="https://en.wikipedia.org/wiki/Re-ranking" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=u57EnkQaUTY" data-vtitle="Context Engineering: Lost-in-the-Middle Mitigation, Context Compression &amp; Prompt Caching" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Context Engineering: Lost-in-the-Middle Mitigation, Context Compression &amp; Prompt Caching">🎬YT</a><a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.3.5" data-name="programmatic prompt optimization prompt lifecycle management dspy registries versioning">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Programmatic Prompt Optimization &amp; Prompt Lifecycle Management: DSPy, Registries &amp; Versioning</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Replacing brittle prompt strings with declarative DSPy Signatures and automated MIPROv2/BootstrapFewShot compilers, immutable prompt registries, and decoupled code/prompt deployments.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=_ROckQHGHsU" data-vtitle="Programmatic Prompt Optimization &amp; Prompt Lifecycle Management: DSPy, Registries &amp; Versioning" data-vchannel="Neural Breakdown with AVB" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Programmatic Prompt Optimization &amp; Prompt Lifecycle Management: DSPy, Registries &amp; Versioning">🎬YT</a><a href="https://dspy.ai/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
-</div><div class="subsection">
-<h3>1.4 Vector Databases & Semantic Storage</h3>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.4</span>
+<h3>Embeddings, Vector Databases &amp; Approximate Nearest Neighbor (ANN) Search</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Dense, sparse (SPLADE), late-interaction (ColBERT) &amp; Matryoshka embeddings, similarity metrics &amp; SQ/PQ/BQ vector quantization, HNSW/IVF-PQ/DiskANN algorithms, production vector stores (Qdrant/Milvus/Weaviate/Pinecone/pgvector), and ColPali visual retrieval.</div>
 <ol class="concepts">
-<li data-cid="ai-vector-db-mechanics" data-name="vector database mechanics: approximate nearest neighbor (ann) & hnsw indexing">
+<li data-cid="1.4.1" data-name="dense sparse late interaction embeddings bi encoders splade colbert matryoshka mrl">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Vector Database Mechanics: Approximate Nearest Neighbor (ANN) & HNSW Indexing</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Exact k-NN vs Approximate Nearest Neighbor, Hierarchical Navigable Small World (HNSW) graphs, Inverted File Index (IVF), and product quantization.</div>
+<div class="cname">Dense, Sparse &amp; Late-Interaction Embeddings: Bi-Encoders, SPLADE, ColBERT &amp; Matryoshka (MRL)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Fixed-dimension semantic bi-encoders vs SPLADE learned sparse lexical expansion, ColBERT token-level MaxSim late interaction, and Matryoshka Representation Learning (MRL) dimension truncation.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="Computerphile" data-vdur="20:00" data-vtitle="Vector Database Mechanics: Approximate Nearest Neighbor (ANN) & HNSW Indexing" href="https://www.youtube.com/watch?v=klTvEwg3oJ8" rel="noopener" target="_blank" title="Watch walkthrough: Vector Database Mechanics: Approximate Nearest Neighbor (ANN) & HNSW Indexing">🎬YT</a><a href="https://en.wikipedia.org/wiki/Vector" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-pinecone-chroma" data-name="managed vector stores: pinecone, chromadb & weaviate">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=BT_4eQ64aYE" data-vtitle="Dense, Sparse &amp; Late-Interaction Embeddings: Bi-Encoders, SPLADE, ColBERT &amp; Matryoshka (MRL)" data-vchannel="AI Foundry Hub" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Dense, Sparse &amp; Late-Interaction Embeddings: Bi-Encoders, SPLADE, ColBERT &amp; Matryoshka (MRL)">🎬YT</a><a href="https://huggingface.co/blog/matryoshka" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.4.2" data-name="vector similarity metrics indexing geometry cosine dot product l2 quantization sq pq bq">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Managed Vector Stores: Pinecone, ChromaDB & Weaviate</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Fully-managed cloud vector indexes, serverless pricing, embedded vector databases for prototyping, and hybrid keyword-vector storage.</div>
+<div class="cname">Vector Similarity Metrics &amp; Indexing Geometry: Cosine, Dot Product, L2 &amp; Quantization (SQ/PQ/BQ)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Unit-normalized cosine vs inner-product equivalence, Scalar Quantization (int8, 4x shrink), Product Quantization codebooks, and Binary Quantization Hamming speedups with oversampling rescore.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Managed Vector Stores: Pinecone, ChromaDB & Weaviate" href="https://www.youtube.com/watch?v=QdDoFfkVkcw" rel="noopener" target="_blank" title="Watch walkthrough: Managed Vector Stores: Pinecone, ChromaDB & Weaviate">🎬YT</a><a href="https://en.wikipedia.org/wiki/Managed" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-milvus-qdrant" data-name="open-source vector engines: qdrant, milvus & pgvector for postgresql">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=6xQL4w4KtPg" data-vtitle="Vector Similarity Metrics &amp; Indexing Geometry: Cosine, Dot Product, L2 &amp; Quantization (SQ/PQ/BQ)" data-vchannel="How AI Is Built" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Vector Similarity Metrics &amp; Indexing Geometry: Cosine, Dot Product, L2 &amp; Quantization (SQ/PQ/BQ)">🎬YT</a><a href="https://qdrant.tech/documentation/guides/quantization/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.4.3" data-name="ann index algorithms hnsw graphs ivf pq diskann vamana filtered search">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Open-Source Vector Engines: Qdrant, Milvus & pgvector for PostgreSQL</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Rust-based vector search engines, distributed Milvus clusters, and running native vector similarity search inside relational PostgreSQL via pgvector.</div>
+<div class="cname">ANN Index Algorithms: HNSW Graphs, IVF-PQ, DiskANN (Vamana) &amp; Filtered Search</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Hierarchical Navigable Small World (HNSW) multi-layer skip graphs (M, efConstruction, efSearch), IVF-PQ inverted clustering, SSD-backed DiskANN, and inline ACORN metadata filtering.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="Fireship" data-vdur="20:00" data-vtitle="Open-Source Vector Engines: Qdrant, Milvus & pgvector for PostgreSQL" href="https://www.youtube.com/watch?v=7uK3ddA9KFA" rel="noopener" target="_blank" title="Watch walkthrough: Open-Source Vector Engines: Qdrant, Milvus & pgvector for PostgreSQL">🎬YT</a><a href="https://en.wikipedia.org/wiki/Open-Source" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-distance-metrics" data-name="vector distance metrics: cosine similarity, dot product & euclidean distance">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8BNvDszlmNE" data-vtitle="ANN Index Algorithms: HNSW Graphs, IVF-PQ, DiskANN (Vamana) &amp; Filtered Search" data-vchannel="Mixpeek" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: ANN Index Algorithms: HNSW Graphs, IVF-PQ, DiskANN (Vamana) &amp; Filtered Search">🎬YT</a><a href="https://www.pinecone.io/learn/series/faiss/hnsw/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.4.4" data-name="production vector engines qdrant milvus weaviate pinecone postgresql pgvector">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Vector Distance Metrics: Cosine Similarity, Dot Product & Euclidean Distance</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Mathematical foundations of vector similarity: geometric angle (cosine), magnitude-sensitive inner products, and Euclidean L2 metric spaces.</div>
+<div class="cname">Production Vector Engines: Qdrant, Milvus, Weaviate, Pinecone &amp; PostgreSQL pgvector</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Rust-based Qdrant WAL + payload indexes, distributed Milvus shared-storage segments, serverless Pinecone namespaces, and ACID-transactional hybrid SQL + HNSW retrieval inside PostgreSQL pgvector.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="StatQuest" data-vdur="20:00" data-vtitle="Vector Distance Metrics: Cosine Similarity, Dot Product & Euclidean Distance" href="https://www.youtube.com/watch?v=e9U0QAFbfLI" rel="noopener" target="_blank" title="Watch walkthrough: Vector Distance Metrics: Cosine Similarity, Dot Product & Euclidean Distance">🎬YT</a><a href="https://en.wikipedia.org/wiki/Vector" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=gl1r1XV0SLw" data-vtitle="Production Vector Engines: Qdrant, Milvus, Weaviate, Pinecone &amp; PostgreSQL pgvector" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Production Vector Engines: Qdrant, Milvus, Weaviate, Pinecone &amp; PostgreSQL pgvector">🎬YT</a><a href="https://github.com/pgvector/pgvector" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.4.5" data-name="multimodal document visual embeddings clip siglip colpali vision first pdf retrieval">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Multimodal &amp; Document-Visual Embeddings: CLIP, SigLIP &amp; ColPali Vision-First PDF Retrieval</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Joint vision-language contrastive latent spaces (CLIP/SigLIP) and bypassing fragile OCR/layout parsing with ColPali VLM page-image multi-vector retrieval over charts, tables, and diagrams.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=wgjqDsdX9CE" data-vtitle="Multimodal &amp; Document-Visual Embeddings: CLIP, SigLIP &amp; ColPali Vision-First PDF Retrieval" data-vchannel="Professor Py: AI Engineering" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multimodal &amp; Document-Visual Embeddings: CLIP, SigLIP &amp; ColPali Vision-First PDF Retrieval">🎬YT</a><a href="https://huggingface.co/blog/manu/colpali" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
-</div><div class="subsection">
-<h3>1.5 Autonomous AI Agents & Multi-Agent Frameworks</h3>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.5</span>
+<h3>Retrieval-Augmented Generation (RAG): Core &amp; Advanced Architectures</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">High-fidelity document parsing (Docling/Unstructured), chunking topologies including parent-child &amp; late chunking, hybrid BM25 + dense RRF &amp; cross-encoder reranking, HyDE &amp; Anthropic Contextual Retrieval, and GraphRAG &amp; Agentic RAG.</div>
 <ol class="concepts">
-<li data-cid="ai-agent-loop-react" data-name="the react (reason + act) pattern & autonomous decision loops">
+<li data-cid="1.5.1" data-name="document ingestion parsing pipelines unstructured docling ocr table layout extraction">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">The ReAct (Reason + Act) Pattern & Autonomous Decision Loops</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Observation-Thought-Action execution cycles, self-correction, task decomposition, stop conditions, and handling non-deterministic tool outputs.</div>
+<div class="cname">Document Ingestion &amp; Parsing Pipelines: Unstructured, Docling, OCR &amp; Table/Layout Extraction</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Reading-order layout segmentation, preserving nested Markdown/HTML tables, VLM-assisted PDF extraction via Docling, content-hash incremental re-indexing, and RBAC ACL metadata propagation.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="DeepLearning.AI" data-vdur="20:00" data-vtitle="The ReAct (Reason + Act) Pattern & Autonomous Decision Loops" href="https://www.youtube.com/watch?v=bzcRHN4Z5iE" rel="noopener" target="_blank" title="Watch walkthrough: The ReAct (Reason + Act) Pattern & Autonomous Decision Loops">🎬YT</a><a href="https://en.wikipedia.org/wiki/The" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-tool-calling-exec" data-name="dynamic tool calling, api execution & environment sandboxing">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zSA7ylHP6AY" data-vtitle="Document Ingestion &amp; Parsing Pipelines: Unstructured, Docling, OCR &amp; Table/Layout Extraction" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Document Ingestion &amp; Parsing Pipelines: Unstructured, Docling, OCR &amp; Table/Layout Extraction">🎬YT</a><a href="https://docling-project.github.io/docling/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.5.2" data-name="chunking topologies fixed recursive semantic parent child late chunking">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Dynamic Tool Calling, API Execution & Environment Sandboxing</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Model-invoked external functions, parameter extraction, secure sandboxed code execution, web search integration, and error handling.</div>
+<div class="cname">Chunking Topologies: Fixed/Recursive, Semantic, Parent-Child &amp; Late Chunking</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Recursive structural splitting with overlap, embedding-similarity breakpoint chunking, small-to-big parent-document expansion, and Jina Late Chunking preserving cross-chunk pronoun context.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Dynamic Tool Calling, API Execution & Environment Sandboxing" href="https://www.youtube.com/watch?v=0LzvhbA-F5s" rel="noopener" target="_blank" title="Watch walkthrough: Dynamic Tool Calling, API Execution & Environment Sandboxing">🎬YT</a><a href="https://en.wikipedia.org/wiki/Dynamic" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-agent-memory" data-name="agent memory architectures: short-term buffer, sliding windows & vector memory">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8OJC21T2SL4" data-vtitle="Chunking Topologies: Fixed/Recursive, Semantic, Parent-Child &amp; Late Chunking" data-vchannel="Greg Kamradt" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Chunking Topologies: Fixed/Recursive, Semantic, Parent-Child &amp; Late Chunking">🎬YT</a><a href="https://jina.ai/news/late-chunking-in-long-context-embedding-models/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.5.3" data-name="hybrid retrieval fusion dense vectors bm25 lexical search reciprocal rank fusion rrf cross encoders">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Agent Memory Architectures: Short-Term Buffer, Sliding Windows & Vector Memory</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Conversation state management, token-constrained sliding buffers, recursive conversational summarization, and semantic memory recall.</div>
+<div class="cname">Hybrid Retrieval &amp; Fusion: Dense Vectors + BM25 Lexical Search, Reciprocal Rank Fusion (RRF) &amp; Cross-Encoders</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Fixing exact-SKU, error-code, and acronym misses by pairing BM25 sparse search with dense embeddings, merging ranked lists via RRF, and two-stage Cross-Encoder reranking.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="LangChain" data-vdur="20:00" data-vtitle="Agent Memory Architectures: Short-Term Buffer, Sliding Windows & Vector Memory" href="https://www.youtube.com/watch?v=1oEQqJ_XQx4" rel="noopener" target="_blank" title="Watch walkthrough: Agent Memory Architectures: Short-Term Buffer, Sliding Windows & Vector Memory">🎬YT</a><a href="https://en.wikipedia.org/wiki/Agent" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-langgraph-crewai" data-name="multi-agent orchestration: langgraph stateful graphs & crewai role playing">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=r0Dciuq0knU" data-vtitle="Hybrid Retrieval &amp; Fusion: Dense Vectors + BM25 Lexical Search, Reciprocal Rank Fusion (RRF) &amp; Cross-Encoders" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Hybrid Retrieval &amp; Fusion: Dense Vectors + BM25 Lexical Search, Reciprocal Rank Fusion (RRF) &amp; Cross-Encoders">🎬YT</a><a href="https://qdrant.tech/documentation/search-tuning/hybrid-search/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.5.4" data-name="query transformation contextual retrieval hyde query decomposition step back anthropic contextual rag">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Multi-Agent Orchestration: LangGraph Stateful Graphs & CrewAI Role Playing</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Cyclic graph workflows, human-in-the-loop approval nodes, state persistence, role-based delegation, and collaborative agent consensus.</div>
+<div class="cname">Query Transformation &amp; Contextual Retrieval: HyDE, Query Decomposition, Step-Back &amp; Anthropic Contextual RAG</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Hypothetical Document Embeddings (HyDE), multi-query sub-decomposition, step-back abstraction, and Anthropic Contextual Retrieval prepending situational context to every chunk before embedding + BM25.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="Multi-Agent Orchestration: LangGraph Stateful Graphs & CrewAI Role Playing" href="https://www.youtube.com/watch?v=hvAPnpSfSGo" rel="noopener" target="_blank" title="Watch walkthrough: Multi-Agent Orchestration: LangGraph Stateful Graphs & CrewAI Role Playing">🎬YT</a><a href="https://en.wikipedia.org/wiki/Multi-Agent" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=tmiBae2goJM" data-vtitle="Query Transformation &amp; Contextual Retrieval: HyDE, Query Decomposition, Step-Back &amp; Anthropic Contextual RAG" data-vchannel="Prompt Engineering" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Query Transformation &amp; Contextual Retrieval: HyDE, Query Decomposition, Step-Back &amp; Anthropic Contextual RAG">🎬YT</a><a href="https://www.anthropic.com/news/contextual-retrieval" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.5.5" data-name="agentic rag graphrag long context vs rag architecture trade offs">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Agentic RAG, GraphRAG &amp; Long-Context vs RAG Architecture Trade-offs</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Corrective RAG (CRAG) self-grading &amp; query reformulation, Microsoft GraphRAG Leiden entity-community summaries for global corpus sensemaking, and latency/cost break-even vs 1M+ token windows.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zZswoghDF3k" data-vtitle="Agentic RAG, GraphRAG &amp; Long-Context vs RAG Architecture Trade-offs" data-vchannel="10 Minutes of AI" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Agentic RAG, GraphRAG &amp; Long-Context vs RAG Architecture Trade-offs">🎬YT</a><a href="https://microsoft.github.io/graphrag/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
-</div><div class="subsection">
-<h3>1.6 Fine-Tuning, Parameter-Efficient Adaptation & Alignment</h3>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.6</span>
+<h3>Tool Use, Function Calling &amp; Model Context Protocol (MCP)</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">JSON tool schemas &amp; parallel function calling, Model Context Protocol (MCP) hosts/clients/servers, Agent2Agent (A2A) interoperability &amp; semantic tool discovery, Firecracker/gVisor/E2B execution sandboxes, and idempotent tool error recovery.</div>
 <ol class="concepts">
-<li data-cid="ai-finetuning-transfer" data-name="full fine-tuning vs transfer learning & task adaptation">
+<li data-cid="1.6.1" data-name="function calling mechanics json tool schemas parallel tool execution strict mode">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Full Fine-Tuning vs Transfer Learning & Task Adaptation</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Weight updating across all layers, catastrophic forgetting, compute and memory requirements, domain adaptation, and instruction fine-tuning.</div>
+<div class="cname">Function Calling Mechanics: JSON Tool Schemas, Parallel Tool Execution &amp; Strict Mode</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Schema-driven tool declarations, parallel multi-tool invocation loops keyed by call_id, strict schema enforcement, context-token bloat from large toolsets, and crisp parameter descriptions.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="Andrej Karpathy" data-vdur="20:00" data-vtitle="Full Fine-Tuning vs Transfer Learning & Task Adaptation" href="https://www.youtube.com/watch?v=e-gwvmhyU7A" rel="noopener" target="_blank" title="Watch walkthrough: Full Fine-Tuning vs Transfer Learning & Task Adaptation">🎬YT</a><a href="https://en.wikipedia.org/wiki/Full" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-peft-lora" data-name="parameter-efficient fine-tuning (peft) & low-rank adaptation (lora)">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=FtWHUC3fyUc" data-vtitle="Function Calling Mechanics: JSON Tool Schemas, Parallel Tool Execution &amp; Strict Mode" data-vchannel="DPO" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Function Calling Mechanics: JSON Tool Schemas, Parallel Tool Execution &amp; Strict Mode">🎬YT</a><a href="https://platform.openai.com/docs/guides/function-calling" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.6.2" data-name="model context protocol mcp hosts clients servers resources tools prompts">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Parameter-Efficient Fine-Tuning (PEFT) & Low-Rank Adaptation (LoRA)</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Freezing base model weights, injecting trainable low-rank rank-decomposition matrices (A and B), and reducing trainable parameter counts by 99%.</div>
+<div class="cname">Model Context Protocol (MCP): Hosts, Clients, Servers, Resources, Tools &amp; Prompts</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Standardized open protocol for model-to-tool integration: JSON-RPC 2.0 over stdio and Streamable HTTP transports, capability negotiation, Tools vs Resources vs Prompts, and client sampling.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="Weights & Biases" data-vdur="20:00" data-vtitle="Parameter-Efficient Fine-Tuning (PEFT) & Low-Rank Adaptation (LoRA)" href="https://www.youtube.com/watch?v=dA-NhCtrrVE" rel="noopener" target="_blank" title="Watch walkthrough: Parameter-Efficient Fine-Tuning (PEFT) & Low-Rank Adaptation (LoRA)">🎬YT</a><a href="https://en.wikipedia.org/wiki/Parameter-Efficient" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-qlora-quantization" data-name="4-bit quantization (qlora) & gpu memory optimization">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=CQywdSdi5iA" data-vtitle="Model Context Protocol (MCP): Hosts, Clients, Servers, Resources, Tools &amp; Prompts" data-vchannel="Anthropic" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Model Context Protocol (MCP): Hosts, Clients, Servers, Resources, Tools &amp; Prompts">🎬YT</a><a href="https://modelcontextprotocol.io/docs/learn/architecture" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.6.3" data-name="agent2agent a2a protocol remote tool discovery dynamic tool indexing">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">4-bit Quantization (QLoRA) & GPU Memory Optimization</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">NormalFloat4 (NF4) data type, double quantization, paged optimizers, and fine-tuning 70B parameter models on consumer hardware.</div>
+<div class="cname">Agent2Agent (A2A) Protocol, Remote Tool Discovery &amp; Dynamic Tool Indexing</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Cross-vendor agent collaboration via Agent Cards, async task state machines &amp; SSE artifact streaming, and dynamic semantic tool retrieval when catalogs exceed hundreds of APIs.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="Hugging Face" data-vdur="20:00" data-vtitle="4-bit Quantization (QLoRA) & GPU Memory Optimization" href="https://www.youtube.com/watch?v=TPcXVJ1VSRI" rel="noopener" target="_blank" title="Watch walkthrough: 4-bit Quantization (QLoRA) & GPU Memory Optimization">🎬YT</a><a href="https://en.wikipedia.org/wiki/4-bit" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-rlhf-dpo" data-name="model alignment: reinforcement learning from human feedback (rlhf) & dpo">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Tud9HLTk8hg" data-vtitle="Agent2Agent (A2A) Protocol, Remote Tool Discovery &amp; Dynamic Tool Indexing" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Agent2Agent (A2A) Protocol, Remote Tool Discovery &amp; Dynamic Tool Indexing">🎬YT</a><a href="https://a2a-protocol.org/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.6.4" data-name="secure execution sandboxes firecracker microvms gvisor docker sandboxes e2b code interpreters">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Model Alignment: Reinforcement Learning from Human Feedback (RLHF) & DPO</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Reward model training, PPO policy optimization, Direct Preference Optimization (DPO) without reinforcement learning, and safety alignment.</div>
+<div class="cname">Secure Execution Sandboxes: Firecracker MicroVMs, gVisor, Docker Sandboxes &amp; E2B Code Interpreters</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Isolating untrusted LLM-generated Python/Bash execution with hardware-virtualized Firecracker microVMs or gVisor user-space kernels, egress firewall rules, filesystem snapshots, and execution timeouts.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="DeepLearning.AI" data-vdur="20:00" data-vtitle="Model Alignment: Reinforcement Learning from Human Feedback (RLHF) & DPO" href="https://www.youtube.com/watch?v=vE3m6U7fS4I" rel="noopener" target="_blank" title="Watch walkthrough: Model Alignment: Reinforcement Learning from Human Feedback (RLHF) & DPO">🎬YT</a><a href="https://en.wikipedia.org/wiki/Model" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8hWb6yvcBCA" data-vtitle="Secure Execution Sandboxes: Firecracker MicroVMs, gVisor, Docker Sandboxes &amp; E2B Code Interpreters" data-vchannel="base case" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Secure Execution Sandboxes: Firecracker MicroVMs, gVisor, Docker Sandboxes &amp; E2B Code Interpreters">🎬YT</a><a href="https://e2b.dev/docs" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.6.5" data-name="idempotent tool design error recovery retries confirmation gates">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Idempotent Tool Design, Error Recovery, Retries &amp; Confirmation Gates</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Designing tools with idempotency keys, returning structured self-healing error hints to the model rather than stack traces, dry-run diff previews, and human-in-the-loop approval gates.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=9iS-YYLIXiw" data-vtitle="Idempotent Tool Design, Error Recovery, Retries &amp; Confirmation Gates" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Idempotent Tool Design, Error Recovery, Retries &amp; Confirmation Gates">🎬YT</a><a href="https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/implement-tool-use" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
-</div><div class="subsection">
-<h3>1.7 AI Safety, Guardrails & LLM Evaluation</h3>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.7</span>
+<h3>Autonomous AI Agents, Memory &amp; Multi-Agent Orchestration</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Composable agentic workflows vs autonomous loops, Plan-and-Execute &amp; tree-search reasoning, episodic/semantic/procedural agent memory (Mem0/Letta), stateful multi-agent orchestration (LangGraph/CrewAI/Agents SDK), and coding &amp; computer-use agents.</div>
 <ol class="concepts">
-<li data-cid="ai-guardrails-moderation" data-name="input/output guardrails: nemo guardrails & llama guard">
+<li data-cid="1.7.1" data-name="agentic workflow patterns routing parallelization orchestrator workers evaluator optimizer">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Input/Output Guardrails: NeMo Guardrails & Llama Guard</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Programmable guardrail policies, topical rails, safety rails, hallucination mitigation, and sensitive data (PII) masking.</div>
+<div class="cname">Agentic Workflow Patterns: Routing, Parallelization, Orchestrator-Workers &amp; Evaluator-Optimizer</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Anthropic&#x27;s composable workflow taxonomy: deterministic prompt chaining, intent routing, fan-out/fan-in voting, dynamic orchestrator-workers, and knowing when workflows beat open-ended agents.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="NVIDIA" data-vdur="20:00" data-vtitle="Input/Output Guardrails: NeMo Guardrails & Llama Guard" href="https://www.youtube.com/watch?v=8V3G7aZcE3A" rel="noopener" target="_blank" title="Watch walkthrough: Input/Output Guardrails: NeMo Guardrails & Llama Guard">🎬YT</a><a href="https://en.wikipedia.org/wiki/Input/Output" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-rag-triad-eval" data-name="the rag triad: faithfulness, answer relevance & context relevance">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=D7_ipDqhtwk" data-vtitle="Agentic Workflow Patterns: Routing, Parallelization, Orchestrator-Workers &amp; Evaluator-Optimizer" data-vchannel="AI Engineer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Agentic Workflow Patterns: Routing, Parallelization, Orchestrator-Workers &amp; Evaluator-Optimizer">🎬YT</a><a href="https://www.anthropic.com/engineering/building-effective-agents" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.7.2" data-name="planning reasoning loops plan and execute reflection lats state machines">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">The RAG Triad: Faithfulness, Answer Relevance & Context Relevance</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Evaluating retrieval precision, assessing whether answers are grounded in retrieved context, and measuring question answering fidelity.</div>
+<div class="cname">Planning &amp; Reasoning Loops: Plan-and-Execute, Reflection, LATS &amp; State Machines</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Upfront task DAG decomposition vs interleaved ReAct loops, verbal Reflexion feedback buffers, Language Agent Tree Search (LATS) with value rollouts, and step-budget termination guards.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="TruLens" data-vdur="20:00" data-vtitle="The RAG Triad: Faithfulness, Answer Relevance & Context Relevance" href="https://www.youtube.com/watch?v=hG9r2mG2t4g" rel="noopener" target="_blank" title="Watch walkthrough: The RAG Triad: Faithfulness, Answer Relevance & Context Relevance">🎬YT</a><a href="https://en.wikipedia.org/wiki/The" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-eval-frameworks" data-name="automated llm evaluation: ragas, trulens & deepeval">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=K0Bl2ecW5s8" data-vtitle="Planning &amp; Reasoning Loops: Plan-and-Execute, Reflection, LATS &amp; State Machines" data-vchannel="SomethingTalk1 - AI Meets Engineering Thinking" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Planning &amp; Reasoning Loops: Plan-and-Execute, Reflection, LATS &amp; State Machines">🎬YT</a><a href="https://langchain-ai.github.io/langgraph/tutorials/plan-and-execute/plan-and-execute/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.7.3" data-name="agent memory systems short term context episodic semantic procedural memory mem0 letta memgpt">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">Automated LLM Evaluation: Ragas, TruLens & Deepeval</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Synthetic test generation, automated metric scoring, CI/CD evaluation pipelines, and tracking model drift across prompt revisions.</div>
+<div class="cname">Agent Memory Systems: Short-Term Context, Episodic, Semantic &amp; Procedural Memory (Mem0 / Letta / MemGPT)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Virtual context paging (MemGPT/Letta), extracting &amp; deduplicating user facts into graph/vector stores (Mem0/Zep), temporal contradiction resolution, and learned procedural skill memories.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="DeepLearning.AI" data-vdur="20:00" data-vtitle="Automated LLM Evaluation: Ragas, TruLens & Deepeval" href="https://www.youtube.com/watch?v=nO_3y12sZ7k" rel="noopener" target="_blank" title="Watch walkthrough: Automated LLM Evaluation: Ragas, TruLens & Deepeval">🎬YT</a><a href="https://en.wikipedia.org/wiki/Automated" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
-</li><li data-cid="ai-llm-as-judge" data-name="llm-as-a-judge methodologies, benchmark datasets & golden sets">
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=qh5tP6PBZ6U" data-vtitle="Agent Memory Systems: Short-Term Context, Episodic, Semantic &amp; Procedural Memory (Mem0 / Letta / MemGPT)" data-vchannel="Stanford Online" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Agent Memory Systems: Short-Term Context, Episodic, Semantic &amp; Procedural Memory (Mem0 / Letta / MemGPT)">🎬YT</a><a href="https://docs.letta.com/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.7.4" data-name="multi agent orchestration frameworks langgraph crewai autogen openai agents sdk">
 <div class="done-check" title="Mark as done"></div>
 <div class="bookmark-star" title="Bookmark">☆</div>
 <div>
-<div class="cname">LLM-as-a-Judge Methodologies, Benchmark Datasets & Golden Sets</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Using frontier models to grade reasoning outputs, pairwise comparisons, position bias mitigation, and standard benchmark evaluation.</div>
+<div class="cname">Multi-Agent Orchestration Frameworks: LangGraph, CrewAI, AutoGen &amp; OpenAI Agents SDK</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Cyclic stateful execution graphs with Postgres/Redis checkpoints, time-travel replay, supervisor vs decentralized swarm handoff topologies, and durable human-in-the-loop interrupts.</div>
 </div>
-<div class="res-links"><a class="video" data-start="00:00" data-vchannel="freeCodeCamp" data-vdur="20:00" data-vtitle="LLM-as-a-Judge Methodologies, Benchmark Datasets & Golden Sets" href="https://www.youtube.com/watch?v=uK7YjH_9wG4" rel="noopener" target="_blank" title="Watch walkthrough: LLM-as-a-Judge Methodologies, Benchmark Datasets & Golden Sets">🎬YT</a><a href="https://en.wikipedia.org/wiki/LLM-as-a-Judge" rel="noopener" target="_blank" title="Reference Guide">🌐Doc</a></div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=vJOGC8QJZJQ" data-vtitle="Multi-Agent Orchestration Frameworks: LangGraph, CrewAI, AutoGen &amp; OpenAI Agents SDK" data-vchannel="codebasics" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multi-Agent Orchestration Frameworks: LangGraph, CrewAI, AutoGen &amp; OpenAI Agents SDK">🎬YT</a><a href="https://langchain-ai.github.io/langgraph/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.7.5" data-name="coding agents computer use long horizon reliability engineering">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Coding Agents, Computer Use &amp; Long-Horizon Reliability Engineering</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Repository-scale AST &amp; ripgrep context retrieval, edit-test-fix verification loops (SWE-agent, Claude Code), GUI vision-action loops, context compaction, and preventing multi-step goal drift.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=kx6314HoVPI" data-vtitle="Coding Agents, Computer Use &amp; Long-Horizon Reliability Engineering" data-vchannel="Stanford Online" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Coding Agents, Computer Use &amp; Long-Horizon Reliability Engineering">🎬YT</a><a href="https://www.anthropic.com/engineering/claude-code-best-practices" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.8</span>
+<h3>Fine-Tuning, Parameter-Efficient Adaptation (PEFT) &amp; Alignment</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Prompting vs RAG vs Fine-Tuning decision framework, post-training dataset curation &amp; synthetic data pipelines, SFT/LoRA/QLoRA/DoRA weight mechanics, RLHF/DPO/KTO/ORPO/GRPO preference &amp; reasoning alignment, and model merging &amp; distillation.</div>
+<ol class="concepts">
+<li data-cid="1.8.1" data-name="decision matrix prompting vs context rag vs fine tuning vs continued pre training">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Decision Matrix: Prompting vs Context/RAG vs Fine-Tuning vs Continued Pre-Training</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Separating dynamic factual recall (RAG) from behavioral formatting, domain tone, tool syntax, and frontier-to-small model latency/cost distillation; ROI thresholds before training.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zYGDpG-pTho" data-vtitle="Decision Matrix: Prompting vs Context/RAG vs Fine-Tuning vs Continued Pre-Training" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Decision Matrix: Prompting vs Context/RAG vs Fine-Tuning vs Continued Pre-Training">🎬YT</a><a href="https://platform.openai.com/docs/guides/fine-tuning" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.8.2" data-name="dataset engineering for post training curation deduplication synthetic generation chatml formatting">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Dataset Engineering for Post-Training: Curation, Deduplication, Synthetic Generation &amp; ChatML Formatting</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">LIMA quality-over-quantity curation, MinHash LSH &amp; semantic deduplication, Evol-Instruct / Magpie synthetic data pipelines, decontamination against evals, and assistant-only loss masking.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Cb8DZraP9n0" data-vtitle="Dataset Engineering for Post-Training: Curation, Deduplication, Synthetic Generation &amp; ChatML Formatting" data-vchannel="Meta Developers" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Dataset Engineering for Post-Training: Curation, Deduplication, Synthetic Generation &amp; ChatML Formatting">🎬YT</a><a href="https://huggingface.co/docs/trl/sft_trainer" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.8.3" data-name="supervised fine tuning sft lora qlora dora internals">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Supervised Fine-Tuning (SFT), LoRA, QLoRA &amp; DoRA Internals</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Low-rank weight decomposition (W + BA), rank r / alpha / target-module selection, NF4 double quantization + paged optimizers in QLoRA, and magnitude-direction decoupled DoRA adapters.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=t1caDsMzWBk" data-vtitle="Supervised Fine-Tuning (SFT), LoRA, QLoRA &amp; DoRA Internals" data-vchannel="Mark Hennings" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Supervised Fine-Tuning (SFT), LoRA, QLoRA &amp; DoRA Internals">🎬YT</a><a href="https://huggingface.co/docs/peft/conceptual_guides/lora" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.8.4" data-name="preference alignment reasoning rl rlhf ppo dpo kto orpo grpo">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Preference Alignment &amp; Reasoning RL: RLHF (PPO), DPO, KTO, ORPO &amp; GRPO</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Reward-model training &amp; PPO instability vs closed-form Direct Preference Optimization (DPO), unpaired binary KTO, and critic-free Group Relative Policy Optimization (GRPO) for verifiable math/code RL.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=lBzw9ku86dg" data-vtitle="Preference Alignment &amp; Reasoning RL: RLHF (PPO), DPO, KTO, ORPO &amp; GRPO" data-vchannel="Snorkel AI" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Preference Alignment &amp; Reasoning RL: RLHF (PPO), DPO, KTO, ORPO &amp; GRPO">🎬YT</a><a href="https://huggingface.co/docs/trl/dpo_trainer" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.8.5" data-name="model merging knowledge distillation training infrastructure axolotl unsloth torchtune">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Model Merging, Knowledge Distillation &amp; Training Infrastructure (Axolotl, Unsloth, Torchtune)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">SLERP, TIES, and DARE weight merging (MergeKit), teacher-to-student logit &amp; reasoning trace distillation, and high-throughput fine-tuning with Unsloth Triton kernels, Axolotl, and FSDP.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=0ZFWRxeTVo0" data-vtitle="Model Merging, Knowledge Distillation &amp; Training Infrastructure (Axolotl, Unsloth, Torchtune)" data-vchannel="Parag Dhawan" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Model Merging, Knowledge Distillation &amp; Training Infrastructure (Axolotl, Unsloth, Torchtune)">🎬YT</a><a href="https://docs.unsloth.ai/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.9</span>
+<h3>LLM Evaluation, Benchmarks &amp; Continuous Regression Testing</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Deterministic, AST &amp; retrieval evaluation metrics, the RAG Triad (Ragas/DeepEval/TruLens), calibrated LLM-as-a-Judge rubrics &amp; bias mitigation, golden datasets &amp; agent trajectory grading, and Eval-Driven Development (EDD) CI gates.</div>
+<ol class="concepts">
+<li data-cid="1.9.1" data-name="reference based semantic deterministic eval metrics exact match ast check recall k mrr ndcg">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Reference-Based, Semantic &amp; Deterministic Eval Metrics: Exact Match, AST Check, Recall@k &amp; MRR/nDCG</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Decoupling retrieval evaluation (Recall@k, Precision@k, MRR, nDCG) from generation, deterministic JSON/regex/AST assertions, and pass@k execution grading for code generation.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Zg0do894s9w" data-vtitle="Reference-Based, Semantic &amp; Deterministic Eval Metrics: Exact Match, AST Check, Recall@k &amp; MRR/nDCG" data-vchannel="The AI Foundry" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Reference-Based, Semantic &amp; Deterministic Eval Metrics: Exact Match, AST Check, Recall@k &amp; MRR/nDCG">🎬YT</a><a href="https://www.evidentlyai.com/llm-guide/rag-evaluation" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.9.2" data-name="the rag triad automated eval frameworks ragas deepeval trulens braintrust">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">The RAG Triad &amp; Automated Eval Frameworks: Ragas, DeepEval, TruLens &amp; Braintrust</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Measuring Context Precision/Recall, Faithfulness (claim-level NLI groundedness vs hallucination), and Answer Relevance automatically via Ragas, DeepEval, and TruLens pipelines.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Iyb7Y89oR-A" data-vtitle="The RAG Triad &amp; Automated Eval Frameworks: Ragas, DeepEval, TruLens &amp; Braintrust" data-vchannel="The ThinkLab by Saurabh" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: The RAG Triad &amp; Automated Eval Frameworks: Ragas, DeepEval, TruLens &amp; Braintrust">🎬YT</a><a href="https://docs.ragas.io/en/stable/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.9.3" data-name="llm as a judge engineering rubrics pairwise calibration position verbosity bias judge alignment">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">LLM-as-a-Judge Engineering: Rubrics, Pairwise Calibration, Position/Verbosity Bias &amp; Judge Alignment</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Designing binary pass/fail vs anchored rubrics, mitigating position, verbosity, and self-enhancement biases via A/B swap checks, and validating judge agreement (Cohen&#x27;s kappa) against human SMEs.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=trfUBIDeI1Y" data-vtitle="LLM-as-a-Judge Engineering: Rubrics, Pairwise Calibration, Position/Verbosity Bias &amp; Judge Alignment" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: LLM-as-a-Judge Engineering: Rubrics, Pairwise Calibration, Position/Verbosity Bias &amp; Judge Alignment">🎬YT</a><a href="https://deepeval.com/docs/metrics-llm-evals" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.9.4" data-name="golden datasets synthetic eval generation trajectory agent evaluation">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Golden Datasets, Synthetic Eval Generation &amp; Trajectory/Agent Evaluation</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Bootstrapping 100+ production error-bucket examples, adversarial persona synthesis, grading multi-step agent tool-call trajectories (order, arguments, final state), and dataset drift refreshes.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=LOqM5WlD5BE" data-vtitle="Golden Datasets, Synthetic Eval Generation &amp; Trajectory/Agent Evaluation" data-vchannel="AgentCodeAcademy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Golden Datasets, Synthetic Eval Generation &amp; Trajectory/Agent Evaluation">🎬YT</a><a href="https://docs.smith.langchain.com/evaluation" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.9.5" data-name="eval driven development edd ci cd regression gates promptfoo langsmith arize phoenix">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Eval-Driven Development (EDD) &amp; CI/CD Regression Gates (Promptfoo, LangSmith, Arize Phoenix)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Running declarative Promptfoo assertion suites on every prompt/model PR, enforcing cost/latency/accuracy regression thresholds before merge, and shadow A/B production rollouts.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=eO93hVDQij0" data-vtitle="Eval-Driven Development (EDD) &amp; CI/CD Regression Gates (Promptfoo, LangSmith, Arize Phoenix)" data-vchannel="TestMu AI (Formerly LambdaTest)" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Eval-Driven Development (EDD) &amp; CI/CD Regression Gates (Promptfoo, LangSmith, Arize Phoenix)">🎬YT</a><a href="https://www.promptfoo.dev/docs/intro/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.10</span>
+<h3>AI Security, Guardrails, Red-Teaming &amp; Compliance</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">OWASP Top 10 for LLM applications &amp; indirect prompt injection, programmable &amp; classifier guardrails (NeMo/Llama Guard), agentic Confused Deputy &amp; least-privilege security, Presidio PII redaction &amp; Zero-Data-Retention, and automated red-teaming (Garak/PyRIT).</div>
+<ol class="concepts">
+<li data-cid="1.10.1" data-name="owasp top 10 for llm applications direct indirect prompt injection data poisoning">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">OWASP Top 10 for LLM Applications: Direct &amp; Indirect Prompt Injection &amp; Data Poisoning</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Defending against untrusted RAG/email/web payloads hijacking model instructions (LLM01), system prompt leakage, training/RAG corpus poisoning, and spotlighting untrusted data boundaries.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=gUNXZMcd2jU" data-vtitle="OWASP Top 10 for LLM Applications: Direct &amp; Indirect Prompt Injection &amp; Data Poisoning" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: OWASP Top 10 for LLM Applications: Direct &amp; Indirect Prompt Injection &amp; Data Poisoning">🎬YT</a><a href="https://genai.owasp.org/llm-top-10/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.10.2" data-name="input output guardrails nemo guardrails llama guard shieldgemma semantic rails">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Input/Output Guardrails: NeMo Guardrails, Llama Guard, ShieldGemma &amp; Semantic Rails</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Executing low-latency parallel safety classifiers (Llama Guard, ShieldGemma), Colang topical rails in NVIDIA NeMo Guardrails, groundedness fact-checking, and deterministic output validators.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=-7VgYNiGxYw" data-vtitle="Input/Output Guardrails: NeMo Guardrails, Llama Guard, ShieldGemma &amp; Semantic Rails" data-vchannel="Krish Naik" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Input/Output Guardrails: NeMo Guardrails, Llama Guard, ShieldGemma &amp; Semantic Rails">🎬YT</a><a href="https://docs.nvidia.com/nemo/guardrails/latest/index.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.10.3" data-name="agentic security confused deputy excessive agency ssrf least privilege tool scopes">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Agentic Security: Confused Deputy, Excessive Agency, SSRF &amp; Least-Privilege Tool Scopes</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating shared over-privileged service tokens via per-user OAuth delegation on MCP servers, scoping read/write tool permissions, blocking SSRF/markdown exfiltration, and human-in-the-loop gates.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=soFWS8NBcSU" data-vtitle="Agentic Security: Confused Deputy, Excessive Agency, SSRF &amp; Least-Privilege Tool Scopes" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Agentic Security: Confused Deputy, Excessive Agency, SSRF &amp; Least-Privilege Tool Scopes">🎬YT</a><a href="https://modelcontextprotocol.io/specification/draft/basic/security_best_practices" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.10.4" data-name="pii redaction data residency zero data retention zdr secret scanning">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">PII Redaction, Data Residency, Zero-Data-Retention (ZDR) &amp; Secret Scanning</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Masking &amp; reversible synthetic vaulting of PII/PHI/secrets via Microsoft Presidio before LLM egress, enforcing EU/US regional endpoints, PrivateLink isolation, and Zero-Data-Retention (ZDR) policies.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=DQLvz1IPESw" data-vtitle="PII Redaction, Data Residency, Zero-Data-Retention (ZDR) &amp; Secret Scanning" data-vchannel="The AI Opus" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: PII Redaction, Data Residency, Zero-Data-Retention (ZDR) &amp; Secret Scanning">🎬YT</a><a href="https://microsoft.github.io/presidio/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.10.5" data-name="automated ai red teaming adversarial jailbreak testing governance garak pyrit eu ai act">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Automated AI Red-Teaming, Adversarial Jailbreak Testing &amp; Governance (Garak, PyRIT, EU AI Act)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Probing multi-turn crescendo jailbreaks, encoding bypasses, and policy violations automatically with Microsoft PyRIT and NVIDIA Garak, plus EU AI Act / NIST AI RMF audit logging.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=DabrWAKNQZc" data-vtitle="Automated AI Red-Teaming, Adversarial Jailbreak Testing &amp; Governance (Garak, PyRIT, EU AI Act)" data-vchannel="Microsoft Developer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Automated AI Red-Teaming, Adversarial Jailbreak Testing &amp; Governance (Garak, PyRIT, EU AI Act)">🎬YT</a><a href="https://docs.garak.ai/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.11</span>
+<h3>Production AI Systems: Observability, Cost Engineering &amp; Architecture</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">OpenTelemetry GenAI tracing (Langfuse/LangSmith/Arize Phoenix), model routing, semantic caching &amp; Batch API cost engineering, LiteLLM multi-provider AI gateways &amp; circuit breakers, real-time voice/WebRTC &amp; edge AI, and staff-level AI system design.</div>
+<ol class="concepts">
+<li data-cid="1.11.1" data-name="llm observability opentelemetry genai tracing langfuse langsmith arize phoenix span trees">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">LLM Observability &amp; OpenTelemetry GenAI Tracing: Langfuse, LangSmith, Arize Phoenix &amp; Span Trees</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Capturing nested traces across retrieval, reranking, tool calls, and generations using OpenTelemetry GenAI semantic conventions, tracking TTFT/TPOT/cost, and closing implicit user-feedback loops.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=fHGSxOhWO-g" data-vtitle="LLM Observability &amp; OpenTelemetry GenAI Tracing: Langfuse, LangSmith, Arize Phoenix &amp; Span Trees" data-vchannel="Arize AI" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: LLM Observability &amp; OpenTelemetry GenAI Tracing: Langfuse, LangSmith, Arize Phoenix &amp; Span Trees">🎬YT</a><a href="https://langfuse.com/docs" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.11.2" data-name="ai cost engineering model routing cascades semantic caching batch apis">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">AI Cost Engineering: Model Routing/Cascades, Semantic Caching &amp; Batch APIs</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Cascading easy queries to fast/cheap models before escalating to frontier models (RouteLLM/FrugalGPT), Redis embedding semantic caching for recurring queries, and 50%-discount async Batch APIs.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=AtVTT_s8AGc" data-vtitle="AI Cost Engineering: Model Routing/Cascades, Semantic Caching &amp; Batch APIs" data-vchannel="Redis" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: AI Cost Engineering: Model Routing/Cascades, Semantic Caching &amp; Batch APIs">🎬YT</a><a href="https://redis.io/docs/latest/develop/interact/search-and-query/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.11.3" data-name="resilience ai gateways litellm portkey token bucket rate limits fallbacks circuit breakers">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Resilience &amp; AI Gateways: LiteLLM, Portkey, Token-Bucket Rate Limits, Fallbacks &amp; Circuit Breakers</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Unified OpenAI-compatible AI gateways (LiteLLM/Portkey) managing virtual keys, TPM/RPM token-bucket budgets, automatic multi-region/multi-provider failover, and jittered 429/503 retries.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=mwP4sdp7gW0" data-vtitle="Resilience &amp; AI Gateways: LiteLLM, Portkey, Token-Bucket Rate Limits, Fallbacks &amp; Circuit Breakers" data-vchannel="Elestio" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Resilience &amp; AI Gateways: LiteLLM, Portkey, Token-Bucket Rate Limits, Fallbacks &amp; Circuit Breakers">🎬YT</a><a href="https://docs.litellm.ai/docs/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.11.4" data-name="real time voice multimodal streaming edge ai systems webrtc realtime api webllm">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Real-Time Voice, Multimodal Streaming &amp; Edge AI Systems (WebRTC, Realtime API, WebLLM)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Sub-300ms conversational voice pipelines (VAD + STT + streaming LLM + TTS vs native speech-to-speech WebRTC Realtime APIs), barge-in interruption handling, and on-device WebGPU/CoreML/ExecuTorch.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=TcOytsfva0o" data-vtitle="Real-Time Voice, Multimodal Streaming &amp; Edge AI Systems (WebRTC, Realtime API, WebLLM)" data-vchannel="Cloudflare Developers" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Real-Time Voice, Multimodal Streaming &amp; Edge AI Systems (WebRTC, Realtime API, WebLLM)">🎬YT</a><a href="https://platform.openai.com/docs/guides/realtime" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.11.5" data-name="end to end staff ai systems design enterprise rag deep research agents coding copilots">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">End-to-End Staff AI Systems Design: Enterprise RAG, Deep Research Agents &amp; Coding Copilots</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Architecting production AI systems at scale: ACL-enforced hybrid retrieval, async background agent queues with SSE progress streaming, token/GPU capacity math, and continuous eval flywheels.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=4KiiKQ9RVvA" data-vtitle="End-to-End Staff AI Systems Design: Enterprise RAG, Deep Research Agents &amp; Coding Copilots" data-vchannel="ByteMonk" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: End-to-End Staff AI Systems Design: Enterprise RAG, Deep Research Agents &amp; Coding Copilots">🎬YT</a><a href="https://arize.com/docs/phoenix" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
 </li>
 </ol>
 </div>

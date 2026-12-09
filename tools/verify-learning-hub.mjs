@@ -15,6 +15,7 @@ const pages = [
   "ai_data.html",
   "cloud_aws_azure.html",
   "all_tech.html",
+  "tech_ai.html",
   "tech_azure.html",
   "tech_gcp.html",
   "tech_spark.html",

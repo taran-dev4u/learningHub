@@ -5,7 +5,7 @@
 > **Primary Repository:** `E:\Absolute learning\learningHub` (Branch: `main`)
 > **Live Site:** [https://taran-dev4u.github.io/learningHub/](https://taran-dev4u.github.io/learningHub/)
 > **Companion Hub:** [https://amazon.interview-prep-hub.workers.dev/](https://amazon.interview-prep-hub.workers.dev/)
-> **Audit Status:** `tools/audit_site.py` → **0 findings** across 792 scanned pages
+> **Audit Status:** `tools/audit_site.py` → **0 findings** across 793 scanned pages
 
 ---
 
@@ -28,7 +28,8 @@
 | `DSA_Ultimate_Index.html` | 47 patterns, 219 subpatterns, 940 problems, default-collapsed pattern sidebar & full-width layout | ✅ Upgraded & Verified | Playwright + Audit |
 | `cloud_aws_azure.html` | **Cloud Platforms Hub**: AWS (55 concepts), Microsoft Azure (55 concepts), GCP (55 concepts) — 33 subsections, 165 concepts, Multi-Cloud Command Deck, sticky domain switcher, focused view isolation | ✅ Expanded & Active | Playwright + Audit |
 | `all_tech.html` | **All-in-One Tech & Software Engineering Portal**: 13 disciplines (Linux, Git, Docker, K8s, Terraform, CI/CD, Kafka, Spark, PostgreSQL, Redis, Java, FastAPI, APIs) — 80 subsections, 324 concepts | ✅ Redesigned & Active | Playwright + Audit |
-| `ai_data.html` | **AI & Data Hub**: 4 tracks (AI Engineering, Machine Learning Engineering, Data Science, Data Engineering) — 40 subsections, 193 concepts, Command Deck, sticky pill bar, Domain Isolation Engine | ✅ Expanded & Active | Playwright + Audit |
+| `ai_data.html` | **AI & Data Hub**: 4 tracks (AI Engineering, Machine Learning Engineering, Data Science, Data Engineering) — 44 subsections, 220 concepts, Command Deck, sticky pill bar, Domain Isolation Engine | ✅ Expanded & Active | Playwright + Audit |
+| `tech_ai.html` | Standalone AI Engineering (Generative AI, LLMs & Agents) Masterclass (11 subsections, 55 concepts, Transformers/GQA/MLA/MoE/Mamba, vLLM/SGLang/Quantization, Context/Structured Outputs, Vector DBs/ColPali, Hybrid/GraphRAG, MCP/A2A/Sandboxes, LangGraph/Mem0, LoRA/DPO/GRPO, Ragas/Promptfoo, OWASP/Presidio/PyRIT & OpenTelemetry/LiteLLM) | ✅ Created & Verified | Playwright + Audit |
 | `ai_engineering.html` | **AI Engineering from Scratch Masterclass**: 20 phases, 542 lessons, full MIT curriculum snapshot, direct link integration | ✅ Active with Hub Breadcrumb | Playwright + Audit |
 | `tech_aws.html` | Standalone AWS Cloud Architecture Masterclass (11 subsections, 55 concepts, Complete Enterprise Services Inventory) | ✅ Deployed & Verified | Playwright + Audit |
 | `tech_azure.html` | Standalone Microsoft Azure Cloud Architecture Masterclass (11 subsections, 55 concepts, Entra ID, VNet/Private Link, VMSS/Functions, ADLS Gen2, SQL Hyperscale/Cosmos DB, AKS/ACA, Service Bus/Event Hubs/APIM, Fabric/OpenAI, Defender/Sentinel, Monitor KQL, Bicep/Terraform/Arc/FinOps) | ✅ Expanded & Verified | Playwright + Audit |
@@ -1452,3 +1453,90 @@ The autonomous agent is scheduled via recurring cron notification (`0 */3 * * *`
     - Verified 55 concepts, 11 subsections, 0 Wikipedia stubs, progress toggle (`hub_done_ai_data`) syncing both `#overall-pct` and `[data-pp-text="4"]`, and study-rail mount (3 buttons) in `tech_data_eng.html`.
     - Verified 193 total concepts, 40 subsections, synced progress, and `switchDomain('data-eng')` isolation in `ai_data.html`.
     - Verified 55 Data Engineering entries in `search-index.json`, zero page/console errors, and zero horizontal overflow (`scrollWidth === clientWidth === 1440px`) across Light and Black themes.
+
+### [2026-12-09 09:05 EST] Daily Expansion: AI Engineering (Generative AI, LLMs & Agents) Masterclass Launch & Expansion (11 Subsections, 55 Concepts)
+- **Domain Sequence Identification**:
+  - Identified AI Engineering (`ai_data.html` Track 1 / `tech_ai.html`) as the next domain in sequence following completion of Machine Learning Engineering (`tech_ml.html`, 11 subsections, 55 concepts), Data Science & Applied Analytics (`tech_data_science.html`, 11 subsections, 55 concepts), and Data Engineering & Lakehouse Architecture (`tech_data_eng.html`, 11 subsections, 55 concepts) in `ai_data.html`.
+  - Synchronized across new standalone checklist masterclass `tech_ai.html`, sibling companion grids (`tech_ml.html`, `tech_data_science.html`, `tech_data_eng.html`), and central portal `ai_data.html` (Section 1), while preserving full integration with the 542-lesson MIT curriculum reader `ai_engineering.html`.
+- **AI Engineering Curriculum Architecture (11 Subsections, 55 Concepts: 1.1.1 to 1.11.5)**:
+  - `1.1 Transformer Internals, Tokenization & Foundation Model Architecture`:
+    - `1.1.1` Autoregressive Pre-Training, Next-Token Prediction & Chinchilla Scaling Laws
+    - `1.1.2` Tokenization Internals: Byte-Pair Encoding (BPE), Tiktoken, SentencePiece & Multilingual Fertility
+    - `1.1.3` Multi-Head Self-Attention, GQA, MLA & Rotary Positional Embeddings (RoPE)
+    - `1.1.4` Modern LLM Blocks: Pre-Norm RMSNorm, SwiGLU, Mixture of Experts (MoE) & State-Space Models (Mamba)
+    - `1.1.5` Multimodal & Reasoning Models: Vision-Language Models (VLMs), Native Audio/Video & Test-Time Compute
+  - `1.2 LLM Inference Physics, Decoding & High-Throughput Serving`:
+    - `1.2.1` Decoding & Sampling Mechanics: Temperature, Top-k, Top-p (Nucleus), Min-p & Beam Search
+    - `1.2.2` KV Cache Physics, Prefill vs Decode Phases, TTFT & TPOT Latency Budgets
+    - `1.2.3` Production LLM Serving Engines: vLLM PagedAttention, Continuous Batching & SGLang RadixAttention
+    - `1.2.4` Speculative Decoding, FlashAttention IO-Awareness & Disaggregated Prefill-Decode
+    - `1.2.5` LLM Quantization & Local Runtimes: FP8, INT4 (AWQ, GPTQ, GGUF) & Ollama / llama.cpp
+  - `1.3 Prompt Engineering, Context Engineering & Structured Outputs`:
+    - `1.3.1` System Prompts, Instruction Hierarchy, XML/Markdown Delimiters & Few-Shot Exemplars
+    - `1.3.2` Reasoning Elicitation: Chain-of-Thought (CoT), Self-Consistency, Tree of Thoughts & ReAct
+    - `1.3.3` Constrained Decoding & Structured Outputs: JSON Schema, CFG Grammars, Pydantic & Instructor
+    - `1.3.4` Context Engineering: Lost-in-the-Middle Mitigation, Context Compression & Prompt Caching
+    - `1.3.5` Programmatic Prompt Optimization & Prompt Lifecycle Management: DSPy, Registries & Versioning
+  - `1.4 Embeddings, Vector Databases & Approximate Nearest Neighbor (ANN) Search`:
+    - `1.4.1` Dense, Sparse & Late-Interaction Embeddings: Bi-Encoders, SPLADE, ColBERT & Matryoshka (MRL)
+    - `1.4.2` Vector Similarity Metrics & Indexing Geometry: Cosine, Dot Product, L2 & Quantization (SQ/PQ/BQ)
+    - `1.4.3` ANN Index Algorithms: HNSW Graphs, IVF-PQ, DiskANN (Vamana) & Filtered Search
+    - `1.4.4` Production Vector Engines: Qdrant, Milvus, Weaviate, Pinecone & PostgreSQL pgvector
+    - `1.4.5` Multimodal & Document-Visual Embeddings: CLIP, SigLIP & ColPali Vision-First PDF Retrieval
+  - `1.5 Retrieval-Augmented Generation (RAG): Core & Advanced Architectures`:
+    - `1.5.1` Document Ingestion & Parsing Pipelines: Unstructured, Docling, OCR & Table/Layout Extraction
+    - `1.5.2` Chunking Topologies: Fixed/Recursive, Semantic, Parent-Child & Late Chunking
+    - `1.5.3` Hybrid Retrieval & Fusion: Dense Vectors + BM25 Lexical Search, Reciprocal Rank Fusion (RRF) & Cross-Encoders
+    - `1.5.4` Query Transformation & Contextual Retrieval: HyDE, Query Decomposition, Step-Back & Anthropic Contextual RAG
+    - `1.5.5` Agentic RAG, GraphRAG & Long-Context vs RAG Architecture Trade-offs
+  - `1.6 Tool Use, Function Calling & Model Context Protocol (MCP)`:
+    - `1.6.1` Function Calling Mechanics: JSON Tool Schemas, Parallel Tool Execution & Strict Mode
+    - `1.6.2` Model Context Protocol (MCP): Hosts, Clients, Servers, Resources, Tools & Prompts
+    - `1.6.3` Agent2Agent (A2A) Protocol, Remote Tool Discovery & Dynamic Tool Indexing
+    - `1.6.4` Secure Execution Sandboxes: Firecracker MicroVMs, gVisor, Docker Sandboxes & E2B Code Interpreters
+    - `1.6.5` Idempotent Tool Design, Error Recovery, Retries & Confirmation Gates
+  - `1.7 Autonomous AI Agents, Memory & Multi-Agent Orchestration`:
+    - `1.7.1` Agentic Workflow Patterns: Routing, Parallelization, Orchestrator-Workers & Evaluator-Optimizer
+    - `1.7.2` Planning & Reasoning Loops: Plan-and-Execute, Reflection, LATS & State Machines
+    - `1.7.3` Agent Memory Systems: Short-Term Context, Episodic, Semantic & Procedural Memory (Mem0 / Letta / MemGPT)
+    - `1.7.4` Multi-Agent Orchestration Frameworks: LangGraph, CrewAI, AutoGen & OpenAI Agents SDK
+    - `1.7.5` Coding Agents, Computer Use & Long-Horizon Reliability Engineering
+  - `1.8 Fine-Tuning, Parameter-Efficient Adaptation (PEFT) & Alignment`:
+    - `1.8.1` Decision Matrix: Prompting vs Context/RAG vs Fine-Tuning vs Continued Pre-Training
+    - `1.8.2` Dataset Engineering for Post-Training: Curation, Deduplication, Synthetic Generation & ChatML Formatting
+    - `1.8.3` Supervised Fine-Tuning (SFT), LoRA, QLoRA & DoRA Internals
+    - `1.8.4` Preference Alignment & Reasoning RL: RLHF (PPO), DPO, KTO, ORPO & GRPO
+    - `1.8.5` Model Merging, Knowledge Distillation & Training Infrastructure (Axolotl, Unsloth, Torchtune)
+  - `1.9 LLM Evaluation, Benchmarks & Continuous Regression Testing`:
+    - `1.9.1` Reference-Based, Semantic & Deterministic Eval Metrics: Exact Match, AST Check, Recall@k & MRR/nDCG
+    - `1.9.2` The RAG Triad & Automated Eval Frameworks: Ragas, DeepEval, TruLens & Braintrust
+    - `1.9.3` LLM-as-a-Judge Engineering: Rubrics, Pairwise Calibration, Position/Verbosity Bias & Judge Alignment
+    - `1.9.4` Golden Datasets, Synthetic Eval Generation & Trajectory/Agent Evaluation
+    - `1.9.5` Eval-Driven Development (EDD) & CI/CD Regression Gates (Promptfoo, LangSmith, Arize Phoenix)
+  - `1.10 AI Security, Guardrails, Red-Teaming & Compliance`:
+    - `1.10.1` OWASP Top 10 for LLM Applications: Direct & Indirect Prompt Injection & Data Poisoning
+    - `1.10.2` Input/Output Guardrails: NeMo Guardrails, Llama Guard, ShieldGemma & Semantic Rails
+    - `1.10.3` Agentic Security: Confused Deputy, Excessive Agency, SSRF & Least-Privilege Tool Scopes
+    - `1.10.4` PII Redaction, Data Residency, Zero-Data-Retention (ZDR) & Secret Scanning
+    - `1.10.5` Automated AI Red-Teaming, Adversarial Jailbreak Testing & Governance (Garak, PyRIT, EU AI Act)
+  - `1.11 Production AI Systems: Observability, Cost Engineering & Architecture`:
+    - `1.11.1` LLM Observability & OpenTelemetry GenAI Tracing: Langfuse, LangSmith, Arize Phoenix & Span Trees
+    - `1.11.2` AI Cost Engineering: Model Routing/Cascades, Semantic Caching & Batch APIs
+    - `1.11.3` Resilience & AI Gateways: LiteLLM, Portkey, Token-Bucket Rate Limits, Fallbacks & Circuit Breakers
+    - `1.11.4` Real-Time Voice, Multimodal Streaming & Edge AI Systems (WebRTC, Realtime API, WebLLM)
+    - `1.11.5` End-to-End Staff AI Systems Design: Enterprise RAG, Deep Research Agents & Coding Copilots
+- **Portal, Masterclass & Search Synchronization**:
+  - `tech_ai.html`: Created dedicated **11 subsections (55 concepts)** checklist masterclass with 55 unique oEmbed-verified YouTube walkthroughs and 55 HTTP-200 verified official documentation URLs (0 Wikipedia stubs), `.section-banner`, `.section-desc`, `.resources-section`, `.subsection-head`, `hub_done_ai_data` progress sync, and `#theme-toggle` handler.
+  - `ai_data.html`: Expanded Section 1 (AI Engineering) from 7 subsections (28 concepts) to **11 subsections (55 concepts)**, replaced all 28 Wikipedia stubs with verified official docs, updated `card-ai-eng` and portal totals to **4 Strategic Tracks · 44 Subsections · 220 Concepts**, and linked both `tech_ai.html` and `ai_engineering.html`.
+  - Updated companion grids in `tech_ml.html`, `tech_data_science.html`, and `tech_data_eng.html` to include `tech_ai.html`.
+  - `tools/build-learning-hub.mjs` & `search-index.json`: Added all 55 AI Engineering concepts (`ai-1.1.1` to `ai-1.11.5`) to the global search catalog.
+  - `tools/verify-learning-hub.mjs`: Added `tech_ai.html` to the verified pages suite.
+  - `tools/expand_ai_masterclass.py`: Atomic, idempotent builder script created.
+- **Verification Suite**:
+  - `python tools/audit_site.py`: **0 findings** across all 793 scanned pages.
+  - `node tools/verify-learning-hub.mjs`: All 17 hub pages passed with all checks green.
+  - `node --check assets/*.js`: All JS syntax checks passed.
+  - Headless Playwright test suite (`scratch/test_ai_expansion_playwright.py`):
+    - Verified 55 concepts, 11 subsections, 0 Wikipedia stubs, progress toggle (`hub_done_ai_data`) syncing both `#overall-pct` and `[data-pp-text="1"]`, and study-rail mount (3 buttons) in `tech_ai.html`.
+    - Verified 220 total concepts, 44 subsections, synced progress, and `switchDomain('ai-eng')` isolation in `ai_data.html`.
+    - Verified 55 AI Engineering entries in `search-index.json`, zero page/console errors, and zero horizontal overflow (`scrollWidth === clientWidth === 1440px`) across Light and Black themes.

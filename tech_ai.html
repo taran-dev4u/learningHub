@@ -1,0 +1,1484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AI Engineering (Generative AI, LLMs &amp; Agents) Masterclass | Learning Hub</title>
+<link href="assets/learning-hub-shared.css" rel="stylesheet"/>
+<script src="assets/learning-hub-shared.js"></script>
+<style>
+
+
+
+/* All-in-One Tech Portal Design System */
+:root {
+  --bg: #f7f8fb;
+  --surface: #ffffff;
+  --surface-2: #eef2f7;
+  --surface-3: #e4eaf2;
+  --text: #172033;
+  --muted: #5b6578;
+  --faint: #7a8599;
+  --border: #dbe2ec;
+  --navy: #172554;
+  --navy-2: #1e3a8a;
+  --blue: #2563eb;
+  --amber: #f59e0b;
+  --green: #0f9f6e;
+  --red: #dc4c64;
+  --violet: #7c3aed;
+  --shadow: 0 4px 16px rgba(23, 32, 51, 0.06);
+  --shadow-lift: 0 12px 32px rgba(23, 32, 51, 0.12);
+  --bg-elev: var(--surface-2);
+  --bg-card: var(--surface);
+  --bg-row-alt: var(--surface-2);
+  --text-dim: var(--muted);
+  --text-faint: var(--faint);
+  --border-strong: var(--border);
+  --accent: var(--blue);
+  --accent-dim: rgba(37, 99, 235, 0.1);
+  --link: var(--blue);
+  --quote-bg: rgba(37, 99, 235, 0.05);
+  --done: var(--green);
+  --done-bg: rgba(15, 159, 110, 0.12);
+  --shadow-card: var(--shadow);
+  --shadow-banner: 0 4px 14px rgba(0,0,0,0.08);
+}
+html.dark, html[data-theme="dark"] {
+  --bg: #0b1120;
+  --surface: #151f32;
+  --surface-2: #1e293b;
+  --surface-3: #27354a;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --faint: #64748b;
+  --border: #1e293b;
+  --navy: #1e293b;
+  --navy-2: #243552;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  --shadow-lift: 0 12px 32px rgba(0, 0, 0, 0.5);
+  --bg-elev: #151f32;
+  --bg-card: #151f32;
+  --bg-row-alt: #1a263d;
+  --text-dim: #94a3b8;
+  --text-faint: #64748b;
+  --border-strong: #334155;
+  --accent: #38bdf8;
+  --accent-dim: rgba(56, 189, 248, 0.15);
+  --link: #38bdf8;
+  --quote-bg: rgba(56, 189, 248, 0.08);
+  --done: #10b981;
+  --done-bg: rgba(16, 185, 129, 0.15);
+}
+html.black, html[data-theme="black"] {
+  --bg: #000000;
+  --surface: #0a0a0a;
+  --surface-2: #141414;
+  --surface-3: #1f1f1f;
+  --text: #ffffff;
+  --muted: #888888;
+  --faint: #555555;
+  --border: #222222;
+  --navy: #0e0e0e;
+  --navy-2: #181818;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.7);
+  --shadow-lift: 0 12px 32px rgba(0, 0, 0, 0.9);
+  --bg-elev: #0e0e0e;
+  --bg-card: #0a0a0a;
+  --bg-row-alt: #121212;
+  --text-dim: #888888;
+  --text-faint: #555555;
+  --border-strong: #2c2c2c;
+  --accent: #60a5fa;
+  --accent-dim: rgba(96, 165, 250, 0.18);
+  --link: #60a5fa;
+  --quote-bg: rgba(96, 165, 250, 0.08);
+  --done: #22c55e;
+  --done-bg: rgba(34, 197, 94, 0.15);
+}
+.wrap { max-width: 1440px; margin: 0 auto; padding: 20px 20px 80px; }
+.tech-breadcrumb {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 13px; font-weight: 700;
+  margin: 0 0 16px; padding: 6px 12px;
+  background: var(--surface-2); border: 1px solid var(--border);
+  border-radius: 8px; width: fit-content;
+}
+.tech-bc-home { color: var(--accent); text-decoration: none; }
+.tech-bc-home:hover { text-decoration: underline; }
+.tech-bc-sep { color: var(--faint); }
+.tech-bc-curr { color: var(--text); }
+.domain-deck-section { margin: 24px 0 28px; }
+.domain-deck-head {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 12px; margin-bottom: 14px;
+}
+.domain-deck-head h2 {
+  font-size: 20px; margin: 0; font-weight: 800; letter-spacing: -0.01em; color: var(--text);
+}
+.domain-deck-subtitle {
+  font-size: 13px; color: var(--muted); margin: 2px 0 0;
+}
+.domain-deck {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 14px;
+}
+.domain-card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; padding: 16px; display: flex; flex-direction: column;
+  box-shadow: var(--shadow); transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  position: relative; cursor: pointer;
+}
+.domain-card:hover {
+  transform: translateY(-2px); border-color: var(--accent); box-shadow: var(--shadow-lift);
+}
+.domain-card.active-deck-card {
+  border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent), var(--shadow-lift);
+}
+.domain-card-head { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+.domain-card-icon {
+  font-size: 24px; line-height: 1; flex-shrink: 0;
+  background: var(--surface-2); padding: 8px; border-radius: 10px; border: 1px solid var(--border);
+}
+.domain-card-meta { flex: 1; min-width: 0; }
+.domain-card-idx {
+  font-size: 10.5px; font-weight: 800; color: var(--accent);
+  text-transform: uppercase; letter-spacing: 0.08em;
+}
+.domain-card-title {
+  font-size: 15.5px; font-weight: 800; margin: 2px 0 0; color: var(--text); line-height: 1.3;
+}
+.domain-card-desc {
+  font-size: 12px; color: var(--muted); line-height: 1.5; margin: 0 0 12px; flex: 1;
+}
+.domain-card-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.d-chip {
+  font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+  background: var(--surface-2); border: 1px solid var(--border); color: var(--text-dim);
+}
+.d-chip.masterclass-badge {
+  background: rgba(37, 99, 235, 0.12); border-color: var(--accent); color: var(--accent);
+}
+.domain-card-actions { display: flex; gap: 8px; align-items: center; margin-top: auto; }
+.d-act-btn {
+  flex: 1; min-height: 32px; padding: 5px 10px; border-radius: 7px;
+  border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
+  font-size: 12px; font-weight: 700; cursor: pointer; display: inline-flex;
+  align-items: center; justify-content: center; gap: 4px; transition: all 0.15s ease;
+}
+.d-act-btn:hover { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+.d-act-link {
+  min-height: 32px; padding: 5px 11px; border-radius: 7px; border: 1px solid var(--accent);
+  background: var(--accent); color: #ffffff; font-size: 12px; font-weight: 800;
+  text-decoration: none; display: inline-flex; align-items: center; justify-content: center;
+  gap: 4px; transition: all 0.15s ease; white-space: nowrap;
+}
+.d-act-link:hover { opacity: 0.9; transform: translateY(-1px); }
+.domain-nav-bar {
+  position: sticky; top: 53px; z-index: 60; background: var(--surface);
+  border-bottom: 1px solid var(--border); border-top: 1px solid var(--border);
+  padding: 8px 12px; margin: 0 -20px 22px; backdrop-filter: blur(12px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.domain-nav-scroll {
+  display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
+  -webkit-overflow-scrolling: touch; max-width: 1440px; margin: 0 auto; padding: 0 8px;
+}
+.domain-nav-scroll::-webkit-scrollbar { display: none; }
+.d-nav-pill {
+  display: inline-flex; align-items: center; gap: 5px; min-height: 32px;
+  padding: 4px 12px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--surface-2); color: var(--muted); font-size: 12px;
+  font-weight: 700; cursor: pointer; white-space: nowrap; transition: all 0.15s ease;
+}
+.d-nav-pill:hover { border-color: var(--accent); color: var(--text); transform: translateY(-1px); }
+.d-nav-pill.active {
+  background: var(--accent); border-color: var(--accent); color: #ffffff;
+  box-shadow: 0 2px 10px rgba(37, 99, 235, 0.35);
+}
+.domain-focus-bar {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 12px; padding: 12px 18px; margin-bottom: 16px;
+  background: var(--surface); border: 1px solid var(--accent);
+  border-radius: 10px; box-shadow: var(--shadow);
+}
+.focus-bar-left { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.focus-bar-pill {
+  font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em;
+  padding: 3px 8px; border-radius: 6px; background: var(--accent-dim);
+  color: var(--accent); border: 1px solid var(--accent);
+}
+.focus-bar-title { font-size: 15px; font-weight: 800; color: var(--text); }
+.focus-bar-stats { font-size: 12px; color: var(--muted); font-weight: 600; }
+.focus-bar-right { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.focus-btn {
+  min-height: 30px; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border);
+  background: var(--surface-2); color: var(--text); font-size: 12px; font-weight: 700;
+  cursor: pointer; transition: all 0.15s ease;
+}
+.focus-btn:hover { background: var(--border); color: var(--text); }
+.focus-btn.view-all-btn {
+  background: var(--accent-dim); border-color: var(--accent); color: var(--accent);
+}
+.focus-btn.view-all-btn:hover { background: var(--accent); color: #ffffff; }
+.focus-btn.masterclass-btn {
+  background: var(--accent); border-color: var(--accent); color: #ffffff;
+  text-decoration: none; display: inline-flex; align-items: center; gap: 4px;
+}
+.section.hidden-domain { display: none !important; }
+.sister-guides-card {
+  margin: 40px 0 20px; padding: 20px 24px;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; box-shadow: var(--shadow);
+}
+.sister-title { font-size: 15px; font-weight: 800; color: var(--text); margin-bottom: 12px; }
+.sister-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+.sister-link {
+  display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px;
+  border-radius: 8px; background: var(--surface-2); border: 1px solid var(--border);
+  color: var(--text); text-decoration: none; font-size: 12.5px; font-weight: 700;
+  transition: all 0.15s ease;
+}
+.sister-link:hover { border-color: var(--accent); background: var(--accent-dim); transform: translateY(-1px); }
+.sister-link.active-hub { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+@media (max-width: 768px) {
+  .hero h1 { font-size: 26px; }
+  .domain-nav-bar { margin: 0 -12px 18px; }
+  .domain-focus-bar { flex-direction: column; align-items: flex-start; }
+}
+
+:root {
+  --bg: #0f1115; --bg-elev: #161922; --bg-card: #1c2030; --bg-row-alt: #1a1d2a;
+  --text: #e6e8ee; --text-dim: #9aa0b0; --text-faint: #6b7080;
+  --border: #2a2f42; --border-strong: #3a3f55;
+  --accent: #0786a3; --accent-dim: rgba(7,134,163,0.15);
+  --link: #38bdf8;
+  --quote-bg: rgba(7,134,163,0.06);
+  --done: #00b894; --done-bg: rgba(0,184,148,0.12);
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.2);
+  --shadow-banner: 0 4px 14px rgba(0,0,0,0.25);
+}
+html.light {
+  --bg: #fafbfc; --bg-elev: #ffffff; --bg-card: #ffffff; --bg-row-alt: #f8f9fb;
+  --text: #1a1d24; --text-dim: #5a6072; --text-faint: #8b91a3;
+  --border: #e4e7ee; --border-strong: #d0d4de;
+  --accent: #0284c7; --accent-dim: rgba(2,132,199,0.1);
+  --link: #0369a1;
+  --quote-bg: rgba(2,132,199,0.05);
+  --done: #00a884; --done-bg: rgba(0,168,132,0.12);
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.04);
+  --shadow-banner: 0 4px 14px rgba(0,0,0,0.08);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; line-height: 1.55;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--bg); color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.2s, color 0.2s;
+}
+.wrap { max-width: 1240px; margin: 0 auto; padding: 24px 20px 80px; }
+.hero { text-align: center; padding: 16px 0 24px; border-bottom: 1px solid var(--border); margin-bottom: 20px; }
+.hero h1 { font-size: 32px; margin: 6px 0 4px; letter-spacing: -0.02em; }
+.hero .subtitle { color: var(--text-dim); margin: 0; font-size: 14px; }
+.hero .edition {
+  display: inline-block; color: var(--accent); font-weight: 700; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 0.12em;
+  background: var(--accent-dim); padding: 4px 10px; border-radius: 4px;
+}
+.stats { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-top: 20px; }
+.stat {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 10px; padding: 8px 14px; min-width: 80px;
+  box-shadow: var(--shadow-card);
+}
+.stat .n { font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.stat .l { font-size: 10px; color: var(--text-faint); text-transform: uppercase; letter-spacing: 0.1em; margin-top: 2px; }
+
+.overall-progress {
+  background: var(--bg-elev); border: 1px solid var(--border);
+  border-radius: 10px; padding: 14px 20px; margin: 18px 0 18px;
+  display: flex; align-items: center; gap: 16px;
+}
+.overall-progress .lbl { font-size: 12px; color: var(--text-faint); text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; }
+.overall-progress .bar-track {
+  flex: 1; height: 10px; background: var(--bg-card);
+  border-radius: 5px; overflow: hidden; border: 1px solid var(--border);
+}
+.overall-progress .bar-fill {
+  height: 100%; background: linear-gradient(90deg, var(--done), var(--accent));
+  transition: width 0.3s ease; width: 0%;
+}
+.overall-progress .pct { font-weight: 700; font-variant-numeric: tabular-nums; font-size: 14px; min-width: 80px; text-align: right; }
+
+.controls {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--bg); backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 0; margin: 0 0 20px;
+}
+.controls-row {
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  background: var(--bg-elev); border: 1px solid var(--border);
+  border-radius: 10px; padding: 10px 14px;
+}
+.controls-row .label {
+  font-size: 10px; color: var(--text-faint);
+  text-transform: uppercase; letter-spacing: 0.08em;
+  font-weight: 700; margin-right: 2px;
+}
+.search { flex: 1; min-width: 180px; }
+.search input {
+  width: 100%; padding: 6px 11px; font-size: 13px;
+  background: var(--bg-card); border: 1px solid var(--border); color: var(--text);
+  border-radius: 5px;
+}
+.search input:focus { outline: none; border-color: var(--accent); }
+.icon-btn {
+  padding: 5px 9px; font-size: 14px;
+  background: var(--bg-card); border: 1px solid var(--border);
+  color: var(--text-dim); border-radius: 5px; cursor: pointer;
+  transition: all 0.12s;
+}
+.icon-btn:hover { background: var(--accent); color: white; border-color: var(--accent); }
+.filter-btn {
+  padding: 5px 10px; font-size: 11px; font-weight: 700;
+  background: var(--bg-card); border: 1px solid var(--border);
+  color: var(--text-dim); border-radius: 5px; cursor: pointer;
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  transition: all 0.12s; letter-spacing: 0.02em;
+}
+.filter-btn:hover { background: var(--bg); color: var(--text); }
+.filter-btn.active { background: var(--accent); color: white; border-color: var(--accent); }
+.filter-btn.status-bookmarked.active { background: #ffa94d; border-color: #ffa94d; }
+.filter-btn.status-done.active { background: var(--done); border-color: var(--done); }
+.sep { width: 1px; height: 20px; background: var(--border); margin: 0 2px; }
+
+.toc {
+  background: var(--bg-elev); border: 1px solid var(--border);
+  border-radius: 12px; padding: 16px 22px; margin-bottom: 28px;
+}
+.toc h2 {
+  font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em;
+  color: var(--text-faint); margin: 0 0 12px; font-weight: 700;
+}
+.toc-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 3px 12px;
+}
+.toc a {
+  display: flex; align-items: center; gap: 10px;
+  padding: 6px 8px; border-radius: 6px; color: var(--text);
+  text-decoration: none; font-size: 12.5px;
+  transition: background 0.12s;
+}
+.toc a:hover { background: var(--bg-card); }
+.toc .roman {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 10px; color: var(--text-faint); min-width: 28px;
+}
+.toc .name { flex: 1; }
+.toc .cnt {
+  font-size: 9.5px; color: var(--text-faint);
+  font-variant-numeric: tabular-nums;
+  background: var(--bg-card); padding: 1px 6px; border-radius: 3px;
+}
+
+.section { margin: 48px 0 0; }
+.section-banner {
+  border-radius: 12px; padding: 18px 24px; color: white;
+  display: flex; align-items: center; gap: 16px;
+  box-shadow: var(--shadow-banner);
+}
+.section-banner .num {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 22px; font-weight: 700; opacity: 0.95;
+  min-width: 56px; text-align: center;
+  padding: 6px 10px; background: rgba(255,255,255,0.18);
+  border-radius: 7px;
+}
+.section-banner .info { flex: 1; min-width: 0; }
+.section-banner .label {
+  font-size: 10px; text-transform: uppercase; letter-spacing: 0.14em;
+  opacity: 0.85; margin-bottom: 1px;
+}
+.section-banner h2 { margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
+.section-banner .meta { font-size: 11.5px; opacity: 0.9; margin-top: 3px; }
+.section-banner .ppg { min-width: 140px; text-align: right; }
+.section-banner .ppg .pct-text { font-size: 13px; font-weight: 700; margin-bottom: 4px; font-variant-numeric: tabular-nums; }
+.section-banner .ppg .pp-track { height: 6px; background: rgba(255,255,255,0.25); border-radius: 3px; overflow: hidden; }
+.section-banner .ppg .pp-fill { height: 100%; background: white; border-radius: 3px; width: 0%; transition: width 0.3s; }
+
+.section-desc {
+  background: var(--quote-bg);
+  border-left: 4px solid var(--section-color, var(--accent));
+  border-radius: 0 8px 8px 0;
+  padding: 12px 18px; margin: 14px 0 6px 24px; font-size: 13.5px;
+}
+.section-desc .tagline { font-size: 14.5px; font-weight: 700; color: var(--text); margin: 0 0 6px; }
+.section-desc .row { margin: 4px 0; color: var(--text-dim); }
+.section-desc .row b { color: var(--text); }
+
+.subsection {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-left: 4px solid var(--section-color, var(--accent));
+  border-radius: 10px; margin: 16px 0 0 24px; padding: 14px 18px 16px;
+  box-shadow: var(--shadow-card);
+}
+.subsection-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 6px; flex-wrap: wrap; }
+.subsection-tag {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 10px; background: var(--bg-elev); border: 1px solid var(--border);
+  color: var(--text-dim); padding: 2px 7px; border-radius: 4px;
+  font-weight: 700; letter-spacing: 0.04em;
+}
+.subsection h3 { margin: 0; font-size: 14.5px; font-weight: 700; flex: 1; min-width: 0; color: var(--text); }
+.subsection-desc {
+  font-size: 12.5px; color: var(--text-dim); margin: 4px 0 8px;
+  padding: 7px 11px; background: var(--bg-elev); border-radius: 6px; line-height: 1.5;
+}
+
+.concepts {
+  list-style: none; padding: 0; margin: 8px 0 0;
+  border-radius: 8px; overflow: hidden;
+  border: 1px solid var(--border);
+}
+.concepts li {
+  display: grid;
+  grid-template-columns: 28px 22px 1fr auto;
+  gap: 10px; align-items: center;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-elev);
+  transition: background 0.12s;
+}
+.concepts li:last-child { border-bottom: none; }
+.concepts li:nth-child(even) { background: var(--bg-row-alt); }
+.concepts li:hover { background: var(--accent-dim); }
+.concepts li.hidden { display: none; }
+.concepts li.done { background: var(--done-bg); }
+.concepts li.done .cname { color: var(--text-dim); text-decoration: line-through; }
+.done-check {
+  width: 22px; height: 22px; cursor: pointer;
+  border: 2px solid var(--border-strong); border-radius: 5px;
+  background: var(--bg-card);
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.15s; flex-shrink: 0;
+}
+.done-check:hover { border-color: var(--done); }
+.done-check.checked { background: var(--done); border-color: var(--done); color: white; }
+.done-check.checked::after { content: '✓'; font-weight: 700; font-size: 14px; }
+.bookmark-star {
+  cursor: pointer; font-size: 16px; color: var(--border-strong);
+  user-select: none; transition: color 0.15s, transform 0.15s; flex-shrink: 0;
+}
+.bookmark-star:hover { color: #ffa94d; transform: scale(1.15); }
+.bookmark-star.active { color: #ffa94d; }
+.cname { color: var(--text); font-size: 13.5px; font-weight: 600; }
+.cname b { color: var(--accent); }
+.res-links { display: flex; gap: 4px; flex-shrink: 0; flex-wrap: wrap; }
+.res-links a {
+  font-size: 10.5px; padding: 3px 7px; border-radius: 4px;
+  background: var(--bg-card); border: 1px solid var(--border);
+  color: var(--text-dim); text-decoration: none;
+  white-space: nowrap; font-weight: 600;
+  transition: all 0.12s;
+}
+.res-links a:hover { background: var(--accent); color: white; border-color: var(--accent); }
+.res-links a.video:hover { background: #ff0000; border-color: #ff0000; }
+
+.resources-section {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 10px; padding: 12px 16px; margin: 10px 0 8px 24px;
+}
+.resources-section .head {
+  display: flex; align-items: center; justify-content: space-between;
+  cursor: pointer; user-select: none;
+}
+.resources-section .head h4 {
+  margin: 0; font-size: 11.5px; color: var(--text-faint);
+  text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700;
+}
+.resources-section .head .count {
+  font-size: 10.5px; color: var(--text-faint);
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+}
+.resources-section .head .chevron {
+  color: var(--text-faint); font-size: 11px; margin-left: 8px;
+  transition: transform 0.18s; display: inline-block;
+}
+.resources-section.open .chevron { transform: rotate(90deg); }
+.resources-body { display: none; margin-top: 10px; }
+.resources-section.open .resources-body { display: block; }
+.res-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 5px 8px;
+}
+.res-link {
+  display: flex; align-items: center; gap: 8px;
+  padding: 6px 10px; border-radius: 6px;
+  background: var(--bg-elev); border: 1px solid var(--border);
+  text-decoration: none; color: var(--text);
+  font-size: 12.5px; transition: all 0.12s;
+}
+.res-link:hover { background: var(--accent); color: white; border-color: var(--accent); }
+.res-link:hover .res-source { color: rgba(255,255,255,0.8); }
+.res-icon { font-size: 13px; flex-shrink: 0; }
+.res-title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.res-source { font-size: 9.5px; color: var(--text-faint); margin-left: auto; padding-left: 6px; white-space: nowrap; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+
+.top {
+  position: fixed; bottom: 20px; right: 20px;
+  background: var(--accent); color: white;
+  padding: 10px 14px; border-radius: 8px;
+  text-decoration: none; font-size: 13px; font-weight: 600;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.2); z-index: 100;
+}
+
+@media (max-width: 900px) {
+  .wrap { padding: 16px 12px 80px; }
+  .subsection, .section-desc, .resources-section { margin-left: 0; }
+  .section-banner { flex-direction: column; align-items: flex-start; }
+  .section-banner .ppg { min-width: 100%; text-align: left; }
+  .hero h1 { font-size: 24px; }
+  .concepts li { grid-template-columns: 24px 20px 1fr; gap: 6px; padding: 6px 8px; }
+  .concepts li .res-links { display: none; }
+}
+@media print {
+  body { background: white; color: black; }
+  .controls, .top, .filter-btn, .icon-btn { display: none !important; }
+  .resources-section .resources-body { display: block !important; }
+  .section { page-break-inside: avoid; }
+  a { color: black; text-decoration: underline; }
+}
+
+
+/* Crosslink Card Styles */
+.domain-crosslink-card {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 26px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.07) 0%, rgba(124, 58, 237, 0.07) 100%);
+  border: 1px solid rgba(37, 99, 235, 0.25);
+  margin-top: 14px;
+}
+.domain-crosslink-content h3 {
+  margin: 4px 0 6px;
+  font-size: 1.18rem;
+  font-weight: 850;
+  color: var(--text);
+}
+.domain-crosslink-content p {
+  margin: 0;
+  font-size: .88rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+.domain-crosslink-tag {
+  font-size: .72rem;
+  font-weight: 850;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--blue);
+}
+.domain-crosslink-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border-radius: 10px;
+  background: var(--blue);
+  color: #fff;
+  font-size: .88rem;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all .15s ease;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25);
+}
+.domain-crosslink-btn:hover {
+  background: var(--navy-2);
+  transform: translateY(-1px);
+  color: #fff;
+}
+.d-nav-pill.link-pill {
+  border-style: dashed;
+  border-color: var(--blue);
+  color: var(--blue);
+  text-decoration: none;
+  font-weight: 750;
+}
+.d-nav-pill.link-pill:hover {
+  background: var(--blue);
+  color: #fff;
+}
+@media (max-width: 768px) {
+  .domain-crosslink-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+
+</style>
+</head>
+<body data-site="ai_data">
+<div class="wrap">
+  <div class="tech-breadcrumb">
+    <a class="tech-bc-home" href="ai_data.html">← AI &amp; Data Hub</a>
+    <span class="tech-bc-sep">/</span>
+    <span class="tech-bc-curr">AI Engineering Masterclass</span>
+  </div>
+
+  <div class="hero">
+    <div class="edition">LLMs, Inference, RAG, MCP, Agents, Post-Training &amp; Evals &middot; 11 Subsections &middot; 55 Concepts</div>
+    <h1>AI Engineering (Generative AI, LLMs &amp; Agents) Masterclass</h1>
+    <p class="subtitle">Production Generative AI &amp; LLM systems engineering: Transformer internals (GQA, MLA, RoPE, MoE, Mamba), inference physics (vLLM PagedAttention, SGLang, speculative decoding, quantization), context engineering &amp; structured outputs, vector search &amp; ColPali, Hybrid/GraphRAG, Model Context Protocol (MCP) &amp; sandboxes, LangGraph/Mem0 agents, LoRA/DPO/GRPO alignment, Ragas/Promptfoo evals, OWASP/Presidio security, and OpenTelemetry observability &amp; AI gateways.</p>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">11</div><div class="l">Subsections</div></div>
+    <div class="stat"><div class="n">55</div><div class="l">Concepts</div></div>
+    <div class="stat"><div class="n">100%</div><div class="l">Curated</div></div>
+    <div class="stat"><div class="n">60+</div><div class="l">Verified Docs &amp; Labs</div></div>
+  </div>
+
+  <div class="overall-progress">
+    <span class="lbl">Masterclass Progress</span>
+    <div class="bar-track"><div class="bar-fill" id="overall-bar"></div></div>
+    <span class="pct" id="overall-pct">0 / 55</span>
+  </div>
+
+  <div class="controls">
+    <div class="controls-row">
+      <span class="label">Filter:</span>
+      <button class="filter-btn status-done" data-filter="status" data-val="done">Done</button>
+      <button class="filter-btn" data-filter="status" data-val="undone">Not Done</button>
+      <button class="filter-btn status-bookmarked" data-filter="status" data-val="bookmarked">★ Bookmarked</button>
+      <span class="sep"></span>
+      <div class="search"><input id="search-input" placeholder="Search 55 concepts…" type="search"/></div>
+      <button class="icon-btn" id="random-btn" title="Random concept">🎲</button>
+      <button class="icon-btn" id="theme-toggle" title="Toggle theme">🌓</button>
+      <button class="icon-btn" onclick="window.print()" title="Print">🖨️</button>
+      <button class="filter-btn" id="clear-filters">Clear</button>
+    </div>
+  </div>
+
+  <section class="section domain-section" id="section-1" data-domain="ai-eng" style="--section-color:hsl(258, 76%, 46%)">
+<div id="ai-eng"></div>
+<div class="section-banner" style="background:linear-gradient(135deg, hsl(258, 76%, 46%), hsl(226, 78%, 42%))">
+<div class="num">1</div>
+<div class="info">
+<div class="label">Track 1 of 4</div>
+<h2>1. AI Engineering (Generative AI, LLMs &amp; Agents)</h2>
+<div class="meta">11 subsections · 55 concepts</div>
+</div>
+<div class="ppg">
+<div class="pct-text" data-pp-text="1">0 / 55</div>
+<div class="pp-track"><div class="pp-fill" data-pp-fill="1"></div></div>
+</div>
+</div>
+<div class="section-desc">
+<div class="tagline">End-to-end production AI engineering: Transformer internals (GQA, MLA, RoPE, MoE &amp; Mamba), LLM inference physics (KV cache, vLLM PagedAttention, SGLang RadixAttention, speculative decoding &amp; FP8/AWQ quantization), context engineering &amp; FSM structured outputs, vector databases (HNSW, DiskANN, ColBERT &amp; ColPali), hybrid &amp; GraphRAG pipelines, Model Context Protocol (MCP) &amp; Firecracker sandboxes, LangGraph/Mem0 agent systems, LoRA/DPO/GRPO post-training, Ragas/Promptfoo EDD evaluation, OWASP/Presidio/PyRIT security, and OpenTelemetry tracing, semantic caching &amp; AI gateways.</div>
+<div class="row"><b>Core Focus:</b> Prefill vs decode bottlenecks &amp; PagedAttention, constrained CFG/JSON decoding &amp; Anthropic prompt caching, BM25 + dense RRF + Contextual Retrieval + ColPali, MCP/A2A tool protocols &amp; microVM sandboxes, composable workflows vs autonomous LangGraph loops, LoRA/GRPO alignment, LLM-as-a-Judge calibration, and LiteLLM/Langfuse production telemetry.</div>
+<div class="row"><b>Decision Trade-offs:</b> Prompting vs Context/RAG vs Fine-Tuning, 1M+ long-context windows vs Hybrid/GraphRAG, workflows vs autonomous agent loops, dense bi-encoders vs ColBERT/SPLADE/ColPali, and frontier models vs routed/distilled open-weight inference.</div>
+</div>
+<div class="resources-section">
+<div class="head" onclick="this.parentElement.classList.toggle('open')">
+<h4>📚 Learn this domain</h4>
+<div><span class="count">6 curated resources</span><span class="chevron">▶</span></div>
+</div>
+<div class="resources-body">
+<div class="res-grid">
+<a class="res-link" href="ai_engineering.html"><span class="res-icon">📘</span><span class="res-title">AI Engineering from Scratch (542-Lesson Full Curriculum)</span><span class="res-source">Learning Hub</span></a>
+<a class="res-link" href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview" rel="noopener" target="_blank"><span class="res-icon">🧠</span><span class="res-title">Anthropic Prompt &amp; Agent Engineering Guides</span><span class="res-source">Anthropic</span></a>
+<a class="res-link" href="https://platform.openai.com/docs/guides/function-calling" rel="noopener" target="_blank"><span class="res-icon">⚡</span><span class="res-title">OpenAI API, Reasoning &amp; Agents Guides</span><span class="res-source">OpenAI</span></a>
+<a class="res-link" href="https://modelcontextprotocol.io/docs/learn/architecture" rel="noopener" target="_blank"><span class="res-icon">🔌</span><span class="res-title">Model Context Protocol (MCP) Specification</span><span class="res-source">MCP</span></a>
+<a class="res-link" href="https://docs.vllm.ai/en/latest/design/arch_overview.html" rel="noopener" target="_blank"><span class="res-icon">🚀</span><span class="res-title">vLLM PagedAttention &amp; Serving Docs</span><span class="res-source">vLLM</span></a>
+<a class="res-link" href="https://genai.owasp.org/llm-top-10/" rel="noopener" target="_blank"><span class="res-icon">🛡️</span><span class="res-title">OWASP Top 10 for LLM Applications</span><span class="res-source">OWASP</span></a>
+</div>
+</div>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.1</span>
+<h3>Transformer Internals, Tokenization &amp; Foundation Model Architecture</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Autoregressive pre-training &amp; Chinchilla scaling laws, BPE/Tiktoken subword tokenization, Multi-Head/GQA/MLA attention &amp; RoPE positional embeddings, modern RMSNorm/SwiGLU/MoE/Mamba blocks, and multimodal VLMs &amp; test-time reasoning models.</div>
+<ol class="concepts">
+<li data-cid="1.1.1" data-name="autoregressive pre training next token prediction chinchilla scaling laws">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Autoregressive Pre-Training, Next-Token Prediction &amp; Chinchilla Scaling Laws</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Causal language modeling with next-token cross-entropy loss, compute-optimal Chinchilla token-to-parameter ratios (20x tokens), emergent capabilities, and pre-training vs post-training compute budgets.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=L-czurV9i2E" data-vtitle="Autoregressive Pre-Training, Next-Token Prediction &amp; Chinchilla Scaling Laws" data-vchannel="Code &amp; Tech with Yash" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Autoregressive Pre-Training, Next-Token Prediction &amp; Chinchilla Scaling Laws">🎬YT</a><a href="https://docs.anthropic.com/en/docs/about-claude/models/overview" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.1.2" data-name="tokenization internals byte pair encoding bpe tiktoken sentencepiece multilingual fertility">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Tokenization Internals: Byte-Pair Encoding (BPE), Tiktoken, SentencePiece &amp; Multilingual Fertility</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Subword vocabulary merging, UTF-8 byte-level fallback avoiding OOV tokens, special control tokens, token fragmentation bugs, and multilingual fertility impact on API latency and cost.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zduSFxRajkE" data-vtitle="Tokenization Internals: Byte-Pair Encoding (BPE), Tiktoken, SentencePiece &amp; Multilingual Fertility" data-vchannel="Andrej Karpathy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Tokenization Internals: Byte-Pair Encoding (BPE), Tiktoken, SentencePiece &amp; Multilingual Fertility">🎬YT</a><a href="https://github.com/openai/tiktoken" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.1.3" data-name="multi head self attention gqa mla rotary positional embeddings rope">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Multi-Head Self-Attention, GQA, MLA &amp; Rotary Positional Embeddings (RoPE)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Scaled dot-product Q/K/V attention, Grouped-Query Attention (GQA) &amp; DeepSeek Multi-Head Latent Attention (MLA) shrinking KV memory, and RoPE / YaRN relative rotational context extension.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Mn_9W1nCFLo" data-vtitle="Multi-Head Self-Attention, GQA, MLA &amp; Rotary Positional Embeddings (RoPE)" data-vchannel="Umar Jamil" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multi-Head Self-Attention, GQA, MLA &amp; Rotary Positional Embeddings (RoPE)">🎬YT</a><a href="https://huggingface.co/docs/transformers/model_doc/llama2" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.1.4" data-name="modern llm blocks pre norm rmsnorm swiglu mixture of experts moe state space models mamba">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Modern LLM Blocks: Pre-Norm RMSNorm, SwiGLU, Mixture of Experts (MoE) &amp; State-Space Models (Mamba)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Pre-LN RMSNorm gradient stability, gated SwiGLU feed-forward blocks, sparse MoE top-k router load-balancing vs active parameter speedups, and linear-time Mamba SSM / hybrid architectures.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8Q_tqwpTpVU" data-vtitle="Modern LLM Blocks: Pre-Norm RMSNorm, SwiGLU, Mixture of Experts (MoE) &amp; State-Space Models (Mamba)" data-vchannel="Umar Jamil" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Modern LLM Blocks: Pre-Norm RMSNorm, SwiGLU, Mixture of Experts (MoE) &amp; State-Space Models (Mamba)">🎬YT</a><a href="https://huggingface.co/blog/moe" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.1.5" data-name="multimodal reasoning models vision language models vlms native audio video test time compute">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Multimodal &amp; Reasoning Models: Vision-Language Models (VLMs), Native Audio/Video &amp; Test-Time Compute</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Patch-based ViT vision encoders &amp; early-fusion native multimodality, RL-trained reasoning traces (o1/o3/R1/Claude Thinking), and scaling test-time compute over hidden Chain-of-Thought tokens.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=RveLjcNl0ds" data-vtitle="Multimodal &amp; Reasoning Models: Vision-Language Models (VLMs), Native Audio/Video &amp; Test-Time Compute" data-vchannel="Shaw Talebi" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multimodal &amp; Reasoning Models: Vision-Language Models (VLMs), Native Audio/Video &amp; Test-Time Compute">🎬YT</a><a href="https://platform.openai.com/docs/guides/reasoning" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.2</span>
+<h3>LLM Inference Physics, Decoding &amp; High-Throughput Serving</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Logit sampling &amp; decoding mechanics, KV cache memory math &amp; TTFT/TPOT latency SLOs, vLLM PagedAttention &amp; SGLang RadixAttention serving engines, speculative decoding &amp; FlashAttention, and FP8/AWQ/GGUF quantization.</div>
+<ol class="concepts">
+<li data-cid="1.2.1" data-name="decoding sampling mechanics temperature top k top p nucleus min p beam search">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Decoding &amp; Sampling Mechanics: Temperature, Top-k, Top-p (Nucleus), Min-p &amp; Beam Search</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Logit temperature scaling, softmax probability truncation via Top-k/Top-p/Min-p, repetition &amp; frequency penalties, seed determinism nuances, and inspecting token logprobs.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=VlmDWthjEzc" data-vtitle="Decoding &amp; Sampling Mechanics: Temperature, Top-k, Top-p (Nucleus), Min-p &amp; Beam Search" data-vchannel="AI Foundry Hub" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Decoding &amp; Sampling Mechanics: Temperature, Top-k, Top-p (Nucleus), Min-p &amp; Beam Search">🎬YT</a><a href="https://platform.openai.com/docs/api-reference/chat/create" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.2.2" data-name="kv cache physics prefill vs decode phases ttft tpot latency budgets">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">KV Cache Physics, Prefill vs Decode Phases, TTFT &amp; TPOT Latency Budgets</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Compute-bound parallel prefill vs memory-bandwidth-bound sequential decode, exact KV cache VRAM sizing formula, Time-To-First-Token (TTFT), and Time-Per-Output-Token (TPOT) SLOs.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=o0gkdZBtwEg" data-vtitle="KV Cache Physics, Prefill vs Decode Phases, TTFT &amp; TPOT Latency Budgets" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: KV Cache Physics, Prefill vs Decode Phases, TTFT &amp; TPOT Latency Budgets">🎬YT</a><a href="https://docs.vllm.ai/en/latest/design/arch_overview.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.2.3" data-name="production llm serving engines vllm pagedattention continuous batching sglang radixattention">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Production LLM Serving Engines: vLLM PagedAttention, Continuous Batching &amp; SGLang RadixAttention</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">OS-style virtual memory paging eliminating KV cache fragmentation, iteration-level continuous batching, SGLang RadixAttention prefix-tree KV sharing, and TensorRT-LLM.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=McLdlg5Gc9s" data-vtitle="Production LLM Serving Engines: vLLM PagedAttention, Continuous Batching &amp; SGLang RadixAttention" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Production LLM Serving Engines: vLLM PagedAttention, Continuous Batching &amp; SGLang RadixAttention">🎬YT</a><a href="https://docs.vllm.ai/en/latest/features/automatic_prefix_caching.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.2.4" data-name="speculative decoding flashattention io awareness disaggregated prefill decode">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Speculative Decoding, FlashAttention IO-Awareness &amp; Disaggregated Prefill-Decode</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Lossless draft-model token speculation verified in one target forward pass (Medusa/EAGLE), FlashAttention SRAM tiling avoiding HBM round-trips, and separating prefill/decode GPU pools.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=VkWlLSTdHs8" data-vtitle="Speculative Decoding, FlashAttention IO-Awareness &amp; Disaggregated Prefill-Decode" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Speculative Decoding, FlashAttention IO-Awareness &amp; Disaggregated Prefill-Decode">🎬YT</a><a href="https://docs.vllm.ai/en/latest/features/spec_decode.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.2.5" data-name="llm quantization local runtimes fp8 int4 awq gptq gguf ollama llama cpp">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">LLM Quantization &amp; Local Runtimes: FP8, INT4 (AWQ, GPTQ, GGUF) &amp; Ollama / llama.cpp</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Post-training weight &amp; KV cache quantization, activation-aware outlier scaling (AWQ) vs Hessian GPTQ, GGUF K-quant formats for CPU/Apple Silicon, and local inference with Ollama &amp; llama.cpp.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=WmvZwR4rKJg" data-vtitle="LLM Quantization &amp; Local Runtimes: FP8, INT4 (AWQ, GPTQ, GGUF) &amp; Ollama / llama.cpp" data-vchannel="Tales Of Tensors" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: LLM Quantization &amp; Local Runtimes: FP8, INT4 (AWQ, GPTQ, GGUF) &amp; Ollama / llama.cpp">🎬YT</a><a href="https://docs.vllm.ai/en/latest/features/quantization/index.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.3</span>
+<h3>Prompt Engineering, Context Engineering &amp; Structured Outputs</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Instruction hierarchy &amp; delimiter architecture, reasoning elicitation (CoT, Self-Consistency, ToT), FSM constrained decoding &amp; Pydantic structured outputs, context window engineering &amp; prompt caching, and programmatic optimization with DSPy.</div>
+<ol class="concepts">
+<li data-cid="1.3.1" data-name="system prompts instruction hierarchy xml markdown delimiters few shot exemplars">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">System Prompts, Instruction Hierarchy, XML/Markdown Delimiters &amp; Few-Shot Exemplars</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enforcing trust boundaries across system/developer/user roles, separating untrusted inputs with XML delimiters, dynamic few-shot exemplar selection, and negative constraint pitfalls.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=sW5xoicq5TY" data-vtitle="System Prompts, Instruction Hierarchy, XML/Markdown Delimiters &amp; Few-Shot Exemplars" data-vchannel="Analytics Vidhya" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: System Prompts, Instruction Hierarchy, XML/Markdown Delimiters &amp; Few-Shot Exemplars">🎬YT</a><a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.3.2" data-name="reasoning elicitation chain of thought cot self consistency tree of thoughts react">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Reasoning Elicitation: Chain-of-Thought (CoT), Self-Consistency, Tree of Thoughts &amp; ReAct</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Step-by-step intermediate scratchpads, majority-vote self-consistency across sampled paths, branching Tree-of-Thoughts backtracking, and interleaving reasoning with external actions.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=2kvCNlpDFK0" data-vtitle="Reasoning Elicitation: Chain-of-Thought (CoT), Self-Consistency, Tree of Thoughts &amp; ReAct" data-vchannel="Google Cloud Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Reasoning Elicitation: Chain-of-Thought (CoT), Self-Consistency, Tree of Thoughts &amp; ReAct">🎬YT</a><a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/chain-of-thought" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.3.3" data-name="constrained decoding structured outputs json schema cfg grammars pydantic instructor">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Constrained Decoding &amp; Structured Outputs: JSON Schema, CFG Grammars, Pydantic &amp; Instructor</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Deterministic finite-state machine (FSM) logit masking (XGrammar, Outlines) guaranteeing 100% valid JSON Schema/CFG adherence, Pydantic model extraction, and Instructor validation retries.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=qcnSdRnMF38" data-vtitle="Constrained Decoding &amp; Structured Outputs: JSON Schema, CFG Grammars, Pydantic &amp; Instructor" data-vchannel="Call Stack" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Constrained Decoding &amp; Structured Outputs: JSON Schema, CFG Grammars, Pydantic &amp; Instructor">🎬YT</a><a href="https://platform.openai.com/docs/guides/structured-outputs" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.3.4" data-name="context engineering lost in the middle mitigation context compression prompt caching">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Context Engineering: Lost-in-the-Middle Mitigation, Context Compression &amp; Prompt Caching</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">U-shaped positional attention bias (Lost in the Middle), salience-first context ordering, LLMLingua token pruning, and prefix-invariant Anthropic/OpenAI Prompt Caching cutting TTFT &amp; cost up to 90%.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=u57EnkQaUTY" data-vtitle="Context Engineering: Lost-in-the-Middle Mitigation, Context Compression &amp; Prompt Caching" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Context Engineering: Lost-in-the-Middle Mitigation, Context Compression &amp; Prompt Caching">🎬YT</a><a href="https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.3.5" data-name="programmatic prompt optimization prompt lifecycle management dspy registries versioning">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Programmatic Prompt Optimization &amp; Prompt Lifecycle Management: DSPy, Registries &amp; Versioning</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Replacing brittle prompt strings with declarative DSPy Signatures and automated MIPROv2/BootstrapFewShot compilers, immutable prompt registries, and decoupled code/prompt deployments.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=_ROckQHGHsU" data-vtitle="Programmatic Prompt Optimization &amp; Prompt Lifecycle Management: DSPy, Registries &amp; Versioning" data-vchannel="Neural Breakdown with AVB" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Programmatic Prompt Optimization &amp; Prompt Lifecycle Management: DSPy, Registries &amp; Versioning">🎬YT</a><a href="https://dspy.ai/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.4</span>
+<h3>Embeddings, Vector Databases &amp; Approximate Nearest Neighbor (ANN) Search</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Dense, sparse (SPLADE), late-interaction (ColBERT) &amp; Matryoshka embeddings, similarity metrics &amp; SQ/PQ/BQ vector quantization, HNSW/IVF-PQ/DiskANN algorithms, production vector stores (Qdrant/Milvus/Weaviate/Pinecone/pgvector), and ColPali visual retrieval.</div>
+<ol class="concepts">
+<li data-cid="1.4.1" data-name="dense sparse late interaction embeddings bi encoders splade colbert matryoshka mrl">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Dense, Sparse &amp; Late-Interaction Embeddings: Bi-Encoders, SPLADE, ColBERT &amp; Matryoshka (MRL)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Fixed-dimension semantic bi-encoders vs SPLADE learned sparse lexical expansion, ColBERT token-level MaxSim late interaction, and Matryoshka Representation Learning (MRL) dimension truncation.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=BT_4eQ64aYE" data-vtitle="Dense, Sparse &amp; Late-Interaction Embeddings: Bi-Encoders, SPLADE, ColBERT &amp; Matryoshka (MRL)" data-vchannel="AI Foundry Hub" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Dense, Sparse &amp; Late-Interaction Embeddings: Bi-Encoders, SPLADE, ColBERT &amp; Matryoshka (MRL)">🎬YT</a><a href="https://huggingface.co/blog/matryoshka" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.4.2" data-name="vector similarity metrics indexing geometry cosine dot product l2 quantization sq pq bq">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Vector Similarity Metrics &amp; Indexing Geometry: Cosine, Dot Product, L2 &amp; Quantization (SQ/PQ/BQ)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Unit-normalized cosine vs inner-product equivalence, Scalar Quantization (int8, 4x shrink), Product Quantization codebooks, and Binary Quantization Hamming speedups with oversampling rescore.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=6xQL4w4KtPg" data-vtitle="Vector Similarity Metrics &amp; Indexing Geometry: Cosine, Dot Product, L2 &amp; Quantization (SQ/PQ/BQ)" data-vchannel="How AI Is Built" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Vector Similarity Metrics &amp; Indexing Geometry: Cosine, Dot Product, L2 &amp; Quantization (SQ/PQ/BQ)">🎬YT</a><a href="https://qdrant.tech/documentation/guides/quantization/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.4.3" data-name="ann index algorithms hnsw graphs ivf pq diskann vamana filtered search">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">ANN Index Algorithms: HNSW Graphs, IVF-PQ, DiskANN (Vamana) &amp; Filtered Search</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Hierarchical Navigable Small World (HNSW) multi-layer skip graphs (M, efConstruction, efSearch), IVF-PQ inverted clustering, SSD-backed DiskANN, and inline ACORN metadata filtering.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8BNvDszlmNE" data-vtitle="ANN Index Algorithms: HNSW Graphs, IVF-PQ, DiskANN (Vamana) &amp; Filtered Search" data-vchannel="Mixpeek" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: ANN Index Algorithms: HNSW Graphs, IVF-PQ, DiskANN (Vamana) &amp; Filtered Search">🎬YT</a><a href="https://www.pinecone.io/learn/series/faiss/hnsw/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.4.4" data-name="production vector engines qdrant milvus weaviate pinecone postgresql pgvector">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Production Vector Engines: Qdrant, Milvus, Weaviate, Pinecone &amp; PostgreSQL pgvector</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Rust-based Qdrant WAL + payload indexes, distributed Milvus shared-storage segments, serverless Pinecone namespaces, and ACID-transactional hybrid SQL + HNSW retrieval inside PostgreSQL pgvector.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=gl1r1XV0SLw" data-vtitle="Production Vector Engines: Qdrant, Milvus, Weaviate, Pinecone &amp; PostgreSQL pgvector" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Production Vector Engines: Qdrant, Milvus, Weaviate, Pinecone &amp; PostgreSQL pgvector">🎬YT</a><a href="https://github.com/pgvector/pgvector" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.4.5" data-name="multimodal document visual embeddings clip siglip colpali vision first pdf retrieval">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Multimodal &amp; Document-Visual Embeddings: CLIP, SigLIP &amp; ColPali Vision-First PDF Retrieval</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Joint vision-language contrastive latent spaces (CLIP/SigLIP) and bypassing fragile OCR/layout parsing with ColPali VLM page-image multi-vector retrieval over charts, tables, and diagrams.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=wgjqDsdX9CE" data-vtitle="Multimodal &amp; Document-Visual Embeddings: CLIP, SigLIP &amp; ColPali Vision-First PDF Retrieval" data-vchannel="Professor Py: AI Engineering" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multimodal &amp; Document-Visual Embeddings: CLIP, SigLIP &amp; ColPali Vision-First PDF Retrieval">🎬YT</a><a href="https://huggingface.co/blog/manu/colpali" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.5</span>
+<h3>Retrieval-Augmented Generation (RAG): Core &amp; Advanced Architectures</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">High-fidelity document parsing (Docling/Unstructured), chunking topologies including parent-child &amp; late chunking, hybrid BM25 + dense RRF &amp; cross-encoder reranking, HyDE &amp; Anthropic Contextual Retrieval, and GraphRAG &amp; Agentic RAG.</div>
+<ol class="concepts">
+<li data-cid="1.5.1" data-name="document ingestion parsing pipelines unstructured docling ocr table layout extraction">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Document Ingestion &amp; Parsing Pipelines: Unstructured, Docling, OCR &amp; Table/Layout Extraction</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Reading-order layout segmentation, preserving nested Markdown/HTML tables, VLM-assisted PDF extraction via Docling, content-hash incremental re-indexing, and RBAC ACL metadata propagation.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zSA7ylHP6AY" data-vtitle="Document Ingestion &amp; Parsing Pipelines: Unstructured, Docling, OCR &amp; Table/Layout Extraction" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Document Ingestion &amp; Parsing Pipelines: Unstructured, Docling, OCR &amp; Table/Layout Extraction">🎬YT</a><a href="https://docling-project.github.io/docling/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.5.2" data-name="chunking topologies fixed recursive semantic parent child late chunking">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Chunking Topologies: Fixed/Recursive, Semantic, Parent-Child &amp; Late Chunking</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Recursive structural splitting with overlap, embedding-similarity breakpoint chunking, small-to-big parent-document expansion, and Jina Late Chunking preserving cross-chunk pronoun context.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8OJC21T2SL4" data-vtitle="Chunking Topologies: Fixed/Recursive, Semantic, Parent-Child &amp; Late Chunking" data-vchannel="Greg Kamradt" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Chunking Topologies: Fixed/Recursive, Semantic, Parent-Child &amp; Late Chunking">🎬YT</a><a href="https://jina.ai/news/late-chunking-in-long-context-embedding-models/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.5.3" data-name="hybrid retrieval fusion dense vectors bm25 lexical search reciprocal rank fusion rrf cross encoders">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Hybrid Retrieval &amp; Fusion: Dense Vectors + BM25 Lexical Search, Reciprocal Rank Fusion (RRF) &amp; Cross-Encoders</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Fixing exact-SKU, error-code, and acronym misses by pairing BM25 sparse search with dense embeddings, merging ranked lists via RRF, and two-stage Cross-Encoder reranking.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=r0Dciuq0knU" data-vtitle="Hybrid Retrieval &amp; Fusion: Dense Vectors + BM25 Lexical Search, Reciprocal Rank Fusion (RRF) &amp; Cross-Encoders" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Hybrid Retrieval &amp; Fusion: Dense Vectors + BM25 Lexical Search, Reciprocal Rank Fusion (RRF) &amp; Cross-Encoders">🎬YT</a><a href="https://qdrant.tech/documentation/search-tuning/hybrid-search/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.5.4" data-name="query transformation contextual retrieval hyde query decomposition step back anthropic contextual rag">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Query Transformation &amp; Contextual Retrieval: HyDE, Query Decomposition, Step-Back &amp; Anthropic Contextual RAG</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Hypothetical Document Embeddings (HyDE), multi-query sub-decomposition, step-back abstraction, and Anthropic Contextual Retrieval prepending situational context to every chunk before embedding + BM25.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=tmiBae2goJM" data-vtitle="Query Transformation &amp; Contextual Retrieval: HyDE, Query Decomposition, Step-Back &amp; Anthropic Contextual RAG" data-vchannel="Prompt Engineering" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Query Transformation &amp; Contextual Retrieval: HyDE, Query Decomposition, Step-Back &amp; Anthropic Contextual RAG">🎬YT</a><a href="https://www.anthropic.com/news/contextual-retrieval" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.5.5" data-name="agentic rag graphrag long context vs rag architecture trade offs">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Agentic RAG, GraphRAG &amp; Long-Context vs RAG Architecture Trade-offs</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Corrective RAG (CRAG) self-grading &amp; query reformulation, Microsoft GraphRAG Leiden entity-community summaries for global corpus sensemaking, and latency/cost break-even vs 1M+ token windows.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zZswoghDF3k" data-vtitle="Agentic RAG, GraphRAG &amp; Long-Context vs RAG Architecture Trade-offs" data-vchannel="10 Minutes of AI" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Agentic RAG, GraphRAG &amp; Long-Context vs RAG Architecture Trade-offs">🎬YT</a><a href="https://microsoft.github.io/graphrag/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.6</span>
+<h3>Tool Use, Function Calling &amp; Model Context Protocol (MCP)</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">JSON tool schemas &amp; parallel function calling, Model Context Protocol (MCP) hosts/clients/servers, Agent2Agent (A2A) interoperability &amp; semantic tool discovery, Firecracker/gVisor/E2B execution sandboxes, and idempotent tool error recovery.</div>
+<ol class="concepts">
+<li data-cid="1.6.1" data-name="function calling mechanics json tool schemas parallel tool execution strict mode">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Function Calling Mechanics: JSON Tool Schemas, Parallel Tool Execution &amp; Strict Mode</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Schema-driven tool declarations, parallel multi-tool invocation loops keyed by call_id, strict schema enforcement, context-token bloat from large toolsets, and crisp parameter descriptions.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=FtWHUC3fyUc" data-vtitle="Function Calling Mechanics: JSON Tool Schemas, Parallel Tool Execution &amp; Strict Mode" data-vchannel="DPO" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Function Calling Mechanics: JSON Tool Schemas, Parallel Tool Execution &amp; Strict Mode">🎬YT</a><a href="https://platform.openai.com/docs/guides/function-calling" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.6.2" data-name="model context protocol mcp hosts clients servers resources tools prompts">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Model Context Protocol (MCP): Hosts, Clients, Servers, Resources, Tools &amp; Prompts</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Standardized open protocol for model-to-tool integration: JSON-RPC 2.0 over stdio and Streamable HTTP transports, capability negotiation, Tools vs Resources vs Prompts, and client sampling.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=CQywdSdi5iA" data-vtitle="Model Context Protocol (MCP): Hosts, Clients, Servers, Resources, Tools &amp; Prompts" data-vchannel="Anthropic" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Model Context Protocol (MCP): Hosts, Clients, Servers, Resources, Tools &amp; Prompts">🎬YT</a><a href="https://modelcontextprotocol.io/docs/learn/architecture" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.6.3" data-name="agent2agent a2a protocol remote tool discovery dynamic tool indexing">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Agent2Agent (A2A) Protocol, Remote Tool Discovery &amp; Dynamic Tool Indexing</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Cross-vendor agent collaboration via Agent Cards, async task state machines &amp; SSE artifact streaming, and dynamic semantic tool retrieval when catalogs exceed hundreds of APIs.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Tud9HLTk8hg" data-vtitle="Agent2Agent (A2A) Protocol, Remote Tool Discovery &amp; Dynamic Tool Indexing" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Agent2Agent (A2A) Protocol, Remote Tool Discovery &amp; Dynamic Tool Indexing">🎬YT</a><a href="https://a2a-protocol.org/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.6.4" data-name="secure execution sandboxes firecracker microvms gvisor docker sandboxes e2b code interpreters">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Secure Execution Sandboxes: Firecracker MicroVMs, gVisor, Docker Sandboxes &amp; E2B Code Interpreters</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Isolating untrusted LLM-generated Python/Bash execution with hardware-virtualized Firecracker microVMs or gVisor user-space kernels, egress firewall rules, filesystem snapshots, and execution timeouts.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8hWb6yvcBCA" data-vtitle="Secure Execution Sandboxes: Firecracker MicroVMs, gVisor, Docker Sandboxes &amp; E2B Code Interpreters" data-vchannel="base case" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Secure Execution Sandboxes: Firecracker MicroVMs, gVisor, Docker Sandboxes &amp; E2B Code Interpreters">🎬YT</a><a href="https://e2b.dev/docs" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.6.5" data-name="idempotent tool design error recovery retries confirmation gates">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Idempotent Tool Design, Error Recovery, Retries &amp; Confirmation Gates</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Designing tools with idempotency keys, returning structured self-healing error hints to the model rather than stack traces, dry-run diff previews, and human-in-the-loop approval gates.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=9iS-YYLIXiw" data-vtitle="Idempotent Tool Design, Error Recovery, Retries &amp; Confirmation Gates" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Idempotent Tool Design, Error Recovery, Retries &amp; Confirmation Gates">🎬YT</a><a href="https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/implement-tool-use" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.7</span>
+<h3>Autonomous AI Agents, Memory &amp; Multi-Agent Orchestration</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Composable agentic workflows vs autonomous loops, Plan-and-Execute &amp; tree-search reasoning, episodic/semantic/procedural agent memory (Mem0/Letta), stateful multi-agent orchestration (LangGraph/CrewAI/Agents SDK), and coding &amp; computer-use agents.</div>
+<ol class="concepts">
+<li data-cid="1.7.1" data-name="agentic workflow patterns routing parallelization orchestrator workers evaluator optimizer">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Agentic Workflow Patterns: Routing, Parallelization, Orchestrator-Workers &amp; Evaluator-Optimizer</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Anthropic&#x27;s composable workflow taxonomy: deterministic prompt chaining, intent routing, fan-out/fan-in voting, dynamic orchestrator-workers, and knowing when workflows beat open-ended agents.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=D7_ipDqhtwk" data-vtitle="Agentic Workflow Patterns: Routing, Parallelization, Orchestrator-Workers &amp; Evaluator-Optimizer" data-vchannel="AI Engineer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Agentic Workflow Patterns: Routing, Parallelization, Orchestrator-Workers &amp; Evaluator-Optimizer">🎬YT</a><a href="https://www.anthropic.com/engineering/building-effective-agents" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.7.2" data-name="planning reasoning loops plan and execute reflection lats state machines">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Planning &amp; Reasoning Loops: Plan-and-Execute, Reflection, LATS &amp; State Machines</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Upfront task DAG decomposition vs interleaved ReAct loops, verbal Reflexion feedback buffers, Language Agent Tree Search (LATS) with value rollouts, and step-budget termination guards.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=K0Bl2ecW5s8" data-vtitle="Planning &amp; Reasoning Loops: Plan-and-Execute, Reflection, LATS &amp; State Machines" data-vchannel="SomethingTalk1 - AI Meets Engineering Thinking" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Planning &amp; Reasoning Loops: Plan-and-Execute, Reflection, LATS &amp; State Machines">🎬YT</a><a href="https://langchain-ai.github.io/langgraph/tutorials/plan-and-execute/plan-and-execute/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.7.3" data-name="agent memory systems short term context episodic semantic procedural memory mem0 letta memgpt">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Agent Memory Systems: Short-Term Context, Episodic, Semantic &amp; Procedural Memory (Mem0 / Letta / MemGPT)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Virtual context paging (MemGPT/Letta), extracting &amp; deduplicating user facts into graph/vector stores (Mem0/Zep), temporal contradiction resolution, and learned procedural skill memories.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=qh5tP6PBZ6U" data-vtitle="Agent Memory Systems: Short-Term Context, Episodic, Semantic &amp; Procedural Memory (Mem0 / Letta / MemGPT)" data-vchannel="Stanford Online" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Agent Memory Systems: Short-Term Context, Episodic, Semantic &amp; Procedural Memory (Mem0 / Letta / MemGPT)">🎬YT</a><a href="https://docs.letta.com/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.7.4" data-name="multi agent orchestration frameworks langgraph crewai autogen openai agents sdk">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Multi-Agent Orchestration Frameworks: LangGraph, CrewAI, AutoGen &amp; OpenAI Agents SDK</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Cyclic stateful execution graphs with Postgres/Redis checkpoints, time-travel replay, supervisor vs decentralized swarm handoff topologies, and durable human-in-the-loop interrupts.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=vJOGC8QJZJQ" data-vtitle="Multi-Agent Orchestration Frameworks: LangGraph, CrewAI, AutoGen &amp; OpenAI Agents SDK" data-vchannel="codebasics" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multi-Agent Orchestration Frameworks: LangGraph, CrewAI, AutoGen &amp; OpenAI Agents SDK">🎬YT</a><a href="https://langchain-ai.github.io/langgraph/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.7.5" data-name="coding agents computer use long horizon reliability engineering">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Coding Agents, Computer Use &amp; Long-Horizon Reliability Engineering</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Repository-scale AST &amp; ripgrep context retrieval, edit-test-fix verification loops (SWE-agent, Claude Code), GUI vision-action loops, context compaction, and preventing multi-step goal drift.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=kx6314HoVPI" data-vtitle="Coding Agents, Computer Use &amp; Long-Horizon Reliability Engineering" data-vchannel="Stanford Online" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Coding Agents, Computer Use &amp; Long-Horizon Reliability Engineering">🎬YT</a><a href="https://www.anthropic.com/engineering/claude-code-best-practices" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.8</span>
+<h3>Fine-Tuning, Parameter-Efficient Adaptation (PEFT) &amp; Alignment</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Prompting vs RAG vs Fine-Tuning decision framework, post-training dataset curation &amp; synthetic data pipelines, SFT/LoRA/QLoRA/DoRA weight mechanics, RLHF/DPO/KTO/ORPO/GRPO preference &amp; reasoning alignment, and model merging &amp; distillation.</div>
+<ol class="concepts">
+<li data-cid="1.8.1" data-name="decision matrix prompting vs context rag vs fine tuning vs continued pre training">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Decision Matrix: Prompting vs Context/RAG vs Fine-Tuning vs Continued Pre-Training</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Separating dynamic factual recall (RAG) from behavioral formatting, domain tone, tool syntax, and frontier-to-small model latency/cost distillation; ROI thresholds before training.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zYGDpG-pTho" data-vtitle="Decision Matrix: Prompting vs Context/RAG vs Fine-Tuning vs Continued Pre-Training" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Decision Matrix: Prompting vs Context/RAG vs Fine-Tuning vs Continued Pre-Training">🎬YT</a><a href="https://platform.openai.com/docs/guides/fine-tuning" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.8.2" data-name="dataset engineering for post training curation deduplication synthetic generation chatml formatting">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Dataset Engineering for Post-Training: Curation, Deduplication, Synthetic Generation &amp; ChatML Formatting</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">LIMA quality-over-quantity curation, MinHash LSH &amp; semantic deduplication, Evol-Instruct / Magpie synthetic data pipelines, decontamination against evals, and assistant-only loss masking.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Cb8DZraP9n0" data-vtitle="Dataset Engineering for Post-Training: Curation, Deduplication, Synthetic Generation &amp; ChatML Formatting" data-vchannel="Meta Developers" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Dataset Engineering for Post-Training: Curation, Deduplication, Synthetic Generation &amp; ChatML Formatting">🎬YT</a><a href="https://huggingface.co/docs/trl/sft_trainer" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.8.3" data-name="supervised fine tuning sft lora qlora dora internals">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Supervised Fine-Tuning (SFT), LoRA, QLoRA &amp; DoRA Internals</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Low-rank weight decomposition (W + BA), rank r / alpha / target-module selection, NF4 double quantization + paged optimizers in QLoRA, and magnitude-direction decoupled DoRA adapters.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=t1caDsMzWBk" data-vtitle="Supervised Fine-Tuning (SFT), LoRA, QLoRA &amp; DoRA Internals" data-vchannel="Mark Hennings" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Supervised Fine-Tuning (SFT), LoRA, QLoRA &amp; DoRA Internals">🎬YT</a><a href="https://huggingface.co/docs/peft/conceptual_guides/lora" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.8.4" data-name="preference alignment reasoning rl rlhf ppo dpo kto orpo grpo">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Preference Alignment &amp; Reasoning RL: RLHF (PPO), DPO, KTO, ORPO &amp; GRPO</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Reward-model training &amp; PPO instability vs closed-form Direct Preference Optimization (DPO), unpaired binary KTO, and critic-free Group Relative Policy Optimization (GRPO) for verifiable math/code RL.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=lBzw9ku86dg" data-vtitle="Preference Alignment &amp; Reasoning RL: RLHF (PPO), DPO, KTO, ORPO &amp; GRPO" data-vchannel="Snorkel AI" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Preference Alignment &amp; Reasoning RL: RLHF (PPO), DPO, KTO, ORPO &amp; GRPO">🎬YT</a><a href="https://huggingface.co/docs/trl/dpo_trainer" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.8.5" data-name="model merging knowledge distillation training infrastructure axolotl unsloth torchtune">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Model Merging, Knowledge Distillation &amp; Training Infrastructure (Axolotl, Unsloth, Torchtune)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">SLERP, TIES, and DARE weight merging (MergeKit), teacher-to-student logit &amp; reasoning trace distillation, and high-throughput fine-tuning with Unsloth Triton kernels, Axolotl, and FSDP.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=0ZFWRxeTVo0" data-vtitle="Model Merging, Knowledge Distillation &amp; Training Infrastructure (Axolotl, Unsloth, Torchtune)" data-vchannel="Parag Dhawan" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Model Merging, Knowledge Distillation &amp; Training Infrastructure (Axolotl, Unsloth, Torchtune)">🎬YT</a><a href="https://docs.unsloth.ai/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.9</span>
+<h3>LLM Evaluation, Benchmarks &amp; Continuous Regression Testing</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Deterministic, AST &amp; retrieval evaluation metrics, the RAG Triad (Ragas/DeepEval/TruLens), calibrated LLM-as-a-Judge rubrics &amp; bias mitigation, golden datasets &amp; agent trajectory grading, and Eval-Driven Development (EDD) CI gates.</div>
+<ol class="concepts">
+<li data-cid="1.9.1" data-name="reference based semantic deterministic eval metrics exact match ast check recall k mrr ndcg">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Reference-Based, Semantic &amp; Deterministic Eval Metrics: Exact Match, AST Check, Recall@k &amp; MRR/nDCG</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Decoupling retrieval evaluation (Recall@k, Precision@k, MRR, nDCG) from generation, deterministic JSON/regex/AST assertions, and pass@k execution grading for code generation.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Zg0do894s9w" data-vtitle="Reference-Based, Semantic &amp; Deterministic Eval Metrics: Exact Match, AST Check, Recall@k &amp; MRR/nDCG" data-vchannel="The AI Foundry" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Reference-Based, Semantic &amp; Deterministic Eval Metrics: Exact Match, AST Check, Recall@k &amp; MRR/nDCG">🎬YT</a><a href="https://www.evidentlyai.com/llm-guide/rag-evaluation" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.9.2" data-name="the rag triad automated eval frameworks ragas deepeval trulens braintrust">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">The RAG Triad &amp; Automated Eval Frameworks: Ragas, DeepEval, TruLens &amp; Braintrust</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Measuring Context Precision/Recall, Faithfulness (claim-level NLI groundedness vs hallucination), and Answer Relevance automatically via Ragas, DeepEval, and TruLens pipelines.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Iyb7Y89oR-A" data-vtitle="The RAG Triad &amp; Automated Eval Frameworks: Ragas, DeepEval, TruLens &amp; Braintrust" data-vchannel="The ThinkLab by Saurabh" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: The RAG Triad &amp; Automated Eval Frameworks: Ragas, DeepEval, TruLens &amp; Braintrust">🎬YT</a><a href="https://docs.ragas.io/en/stable/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.9.3" data-name="llm as a judge engineering rubrics pairwise calibration position verbosity bias judge alignment">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">LLM-as-a-Judge Engineering: Rubrics, Pairwise Calibration, Position/Verbosity Bias &amp; Judge Alignment</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Designing binary pass/fail vs anchored rubrics, mitigating position, verbosity, and self-enhancement biases via A/B swap checks, and validating judge agreement (Cohen&#x27;s kappa) against human SMEs.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=trfUBIDeI1Y" data-vtitle="LLM-as-a-Judge Engineering: Rubrics, Pairwise Calibration, Position/Verbosity Bias &amp; Judge Alignment" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: LLM-as-a-Judge Engineering: Rubrics, Pairwise Calibration, Position/Verbosity Bias &amp; Judge Alignment">🎬YT</a><a href="https://deepeval.com/docs/metrics-llm-evals" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.9.4" data-name="golden datasets synthetic eval generation trajectory agent evaluation">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Golden Datasets, Synthetic Eval Generation &amp; Trajectory/Agent Evaluation</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Bootstrapping 100+ production error-bucket examples, adversarial persona synthesis, grading multi-step agent tool-call trajectories (order, arguments, final state), and dataset drift refreshes.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=LOqM5WlD5BE" data-vtitle="Golden Datasets, Synthetic Eval Generation &amp; Trajectory/Agent Evaluation" data-vchannel="AgentCodeAcademy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Golden Datasets, Synthetic Eval Generation &amp; Trajectory/Agent Evaluation">🎬YT</a><a href="https://docs.smith.langchain.com/evaluation" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.9.5" data-name="eval driven development edd ci cd regression gates promptfoo langsmith arize phoenix">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Eval-Driven Development (EDD) &amp; CI/CD Regression Gates (Promptfoo, LangSmith, Arize Phoenix)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Running declarative Promptfoo assertion suites on every prompt/model PR, enforcing cost/latency/accuracy regression thresholds before merge, and shadow A/B production rollouts.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=eO93hVDQij0" data-vtitle="Eval-Driven Development (EDD) &amp; CI/CD Regression Gates (Promptfoo, LangSmith, Arize Phoenix)" data-vchannel="TestMu AI (Formerly LambdaTest)" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Eval-Driven Development (EDD) &amp; CI/CD Regression Gates (Promptfoo, LangSmith, Arize Phoenix)">🎬YT</a><a href="https://www.promptfoo.dev/docs/intro/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.10</span>
+<h3>AI Security, Guardrails, Red-Teaming &amp; Compliance</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">OWASP Top 10 for LLM applications &amp; indirect prompt injection, programmable &amp; classifier guardrails (NeMo/Llama Guard), agentic Confused Deputy &amp; least-privilege security, Presidio PII redaction &amp; Zero-Data-Retention, and automated red-teaming (Garak/PyRIT).</div>
+<ol class="concepts">
+<li data-cid="1.10.1" data-name="owasp top 10 for llm applications direct indirect prompt injection data poisoning">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">OWASP Top 10 for LLM Applications: Direct &amp; Indirect Prompt Injection &amp; Data Poisoning</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Defending against untrusted RAG/email/web payloads hijacking model instructions (LLM01), system prompt leakage, training/RAG corpus poisoning, and spotlighting untrusted data boundaries.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=gUNXZMcd2jU" data-vtitle="OWASP Top 10 for LLM Applications: Direct &amp; Indirect Prompt Injection &amp; Data Poisoning" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: OWASP Top 10 for LLM Applications: Direct &amp; Indirect Prompt Injection &amp; Data Poisoning">🎬YT</a><a href="https://genai.owasp.org/llm-top-10/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.10.2" data-name="input output guardrails nemo guardrails llama guard shieldgemma semantic rails">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Input/Output Guardrails: NeMo Guardrails, Llama Guard, ShieldGemma &amp; Semantic Rails</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Executing low-latency parallel safety classifiers (Llama Guard, ShieldGemma), Colang topical rails in NVIDIA NeMo Guardrails, groundedness fact-checking, and deterministic output validators.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=-7VgYNiGxYw" data-vtitle="Input/Output Guardrails: NeMo Guardrails, Llama Guard, ShieldGemma &amp; Semantic Rails" data-vchannel="Krish Naik" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Input/Output Guardrails: NeMo Guardrails, Llama Guard, ShieldGemma &amp; Semantic Rails">🎬YT</a><a href="https://docs.nvidia.com/nemo/guardrails/latest/index.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.10.3" data-name="agentic security confused deputy excessive agency ssrf least privilege tool scopes">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Agentic Security: Confused Deputy, Excessive Agency, SSRF &amp; Least-Privilege Tool Scopes</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating shared over-privileged service tokens via per-user OAuth delegation on MCP servers, scoping read/write tool permissions, blocking SSRF/markdown exfiltration, and human-in-the-loop gates.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=soFWS8NBcSU" data-vtitle="Agentic Security: Confused Deputy, Excessive Agency, SSRF &amp; Least-Privilege Tool Scopes" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Agentic Security: Confused Deputy, Excessive Agency, SSRF &amp; Least-Privilege Tool Scopes">🎬YT</a><a href="https://modelcontextprotocol.io/specification/draft/basic/security_best_practices" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.10.4" data-name="pii redaction data residency zero data retention zdr secret scanning">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">PII Redaction, Data Residency, Zero-Data-Retention (ZDR) &amp; Secret Scanning</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Masking &amp; reversible synthetic vaulting of PII/PHI/secrets via Microsoft Presidio before LLM egress, enforcing EU/US regional endpoints, PrivateLink isolation, and Zero-Data-Retention (ZDR) policies.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=DQLvz1IPESw" data-vtitle="PII Redaction, Data Residency, Zero-Data-Retention (ZDR) &amp; Secret Scanning" data-vchannel="The AI Opus" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: PII Redaction, Data Residency, Zero-Data-Retention (ZDR) &amp; Secret Scanning">🎬YT</a><a href="https://microsoft.github.io/presidio/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.10.5" data-name="automated ai red teaming adversarial jailbreak testing governance garak pyrit eu ai act">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Automated AI Red-Teaming, Adversarial Jailbreak Testing &amp; Governance (Garak, PyRIT, EU AI Act)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Probing multi-turn crescendo jailbreaks, encoding bypasses, and policy violations automatically with Microsoft PyRIT and NVIDIA Garak, plus EU AI Act / NIST AI RMF audit logging.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=DabrWAKNQZc" data-vtitle="Automated AI Red-Teaming, Adversarial Jailbreak Testing &amp; Governance (Garak, PyRIT, EU AI Act)" data-vchannel="Microsoft Developer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Automated AI Red-Teaming, Adversarial Jailbreak Testing &amp; Governance (Garak, PyRIT, EU AI Act)">🎬YT</a><a href="https://docs.garak.ai/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">1.11</span>
+<h3>Production AI Systems: Observability, Cost Engineering &amp; Architecture</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">OpenTelemetry GenAI tracing (Langfuse/LangSmith/Arize Phoenix), model routing, semantic caching &amp; Batch API cost engineering, LiteLLM multi-provider AI gateways &amp; circuit breakers, real-time voice/WebRTC &amp; edge AI, and staff-level AI system design.</div>
+<ol class="concepts">
+<li data-cid="1.11.1" data-name="llm observability opentelemetry genai tracing langfuse langsmith arize phoenix span trees">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">LLM Observability &amp; OpenTelemetry GenAI Tracing: Langfuse, LangSmith, Arize Phoenix &amp; Span Trees</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Capturing nested traces across retrieval, reranking, tool calls, and generations using OpenTelemetry GenAI semantic conventions, tracking TTFT/TPOT/cost, and closing implicit user-feedback loops.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=fHGSxOhWO-g" data-vtitle="LLM Observability &amp; OpenTelemetry GenAI Tracing: Langfuse, LangSmith, Arize Phoenix &amp; Span Trees" data-vchannel="Arize AI" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: LLM Observability &amp; OpenTelemetry GenAI Tracing: Langfuse, LangSmith, Arize Phoenix &amp; Span Trees">🎬YT</a><a href="https://langfuse.com/docs" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.11.2" data-name="ai cost engineering model routing cascades semantic caching batch apis">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">AI Cost Engineering: Model Routing/Cascades, Semantic Caching &amp; Batch APIs</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Cascading easy queries to fast/cheap models before escalating to frontier models (RouteLLM/FrugalGPT), Redis embedding semantic caching for recurring queries, and 50%-discount async Batch APIs.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=AtVTT_s8AGc" data-vtitle="AI Cost Engineering: Model Routing/Cascades, Semantic Caching &amp; Batch APIs" data-vchannel="Redis" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: AI Cost Engineering: Model Routing/Cascades, Semantic Caching &amp; Batch APIs">🎬YT</a><a href="https://redis.io/docs/latest/develop/interact/search-and-query/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.11.3" data-name="resilience ai gateways litellm portkey token bucket rate limits fallbacks circuit breakers">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Resilience &amp; AI Gateways: LiteLLM, Portkey, Token-Bucket Rate Limits, Fallbacks &amp; Circuit Breakers</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Unified OpenAI-compatible AI gateways (LiteLLM/Portkey) managing virtual keys, TPM/RPM token-bucket budgets, automatic multi-region/multi-provider failover, and jittered 429/503 retries.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=mwP4sdp7gW0" data-vtitle="Resilience &amp; AI Gateways: LiteLLM, Portkey, Token-Bucket Rate Limits, Fallbacks &amp; Circuit Breakers" data-vchannel="Elestio" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Resilience &amp; AI Gateways: LiteLLM, Portkey, Token-Bucket Rate Limits, Fallbacks &amp; Circuit Breakers">🎬YT</a><a href="https://docs.litellm.ai/docs/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.11.4" data-name="real time voice multimodal streaming edge ai systems webrtc realtime api webllm">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Real-Time Voice, Multimodal Streaming &amp; Edge AI Systems (WebRTC, Realtime API, WebLLM)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Sub-300ms conversational voice pipelines (VAD + STT + streaming LLM + TTS vs native speech-to-speech WebRTC Realtime APIs), barge-in interruption handling, and on-device WebGPU/CoreML/ExecuTorch.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=TcOytsfva0o" data-vtitle="Real-Time Voice, Multimodal Streaming &amp; Edge AI Systems (WebRTC, Realtime API, WebLLM)" data-vchannel="Cloudflare Developers" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Real-Time Voice, Multimodal Streaming &amp; Edge AI Systems (WebRTC, Realtime API, WebLLM)">🎬YT</a><a href="https://platform.openai.com/docs/guides/realtime" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="1.11.5" data-name="end to end staff ai systems design enterprise rag deep research agents coding copilots">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">End-to-End Staff AI Systems Design: Enterprise RAG, Deep Research Agents &amp; Coding Copilots</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Architecting production AI systems at scale: ACL-enforced hybrid retrieval, async background agent queues with SSE progress streaming, token/GPU capacity math, and continuous eval flywheels.</div>
+</div>
+<div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=4KiiKQ9RVvA" data-vtitle="End-to-End Staff AI Systems Design: Enterprise RAG, Deep Research Agents &amp; Coding Copilots" data-vchannel="ByteMonk" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: End-to-End Staff AI Systems Design: Enterprise RAG, Deep Research Agents &amp; Coding Copilots">🎬YT</a><a href="https://arize.com/docs/phoenix" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+</section>
+
+  <div class="sister-guides-card">
+    <div class="sister-title">🤖 Companion AI &amp; Data Masterclasses</div>
+    <div class="sister-grid">
+      <a class="sister-link" href="tech_ai.html">🤖 AI Engineering Masterclass (11 Subsections · 55 Concepts)</a>
+      <a class="sister-link" href="ai_engineering.html">📘 AI Engineering from Scratch (542-Lesson Curriculum)</a>
+      <a class="sister-link" href="tech_ml.html">🧠 Machine Learning Engineering Masterclass</a>
+      <a class="sister-link" href="tech_data_science.html">📊 Data Science &amp; Applied Analytics Masterclass</a>
+      <a class="sister-link" href="tech_data_eng.html">⚡ Data Engineering &amp; Lakehouse Masterclass</a>
+      <a class="sister-link active-hub" href="ai_data.html">🌐 Unified AI &amp; Data Hub (4 Tracks) &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<script>
+window.SITE_SLUG = "ai_data";
+</script>
+<script>
+(function() {
+  const SLUG = window.SITE_SLUG || 'ai_data';
+  const KEY_DONE = 'hub_done_' + SLUG;
+  const KEY_BM = 'hub_bm_' + SLUG;
+
+  let doneSet = new Set();
+  try {
+    const raw = localStorage.getItem(KEY_DONE);
+    if (raw) doneSet = new Set(JSON.parse(raw));
+  } catch (e) {}
+
+  let bmSet = new Set();
+  try {
+    const raw = localStorage.getItem(KEY_BM);
+    if (raw) bmSet = new Set(JSON.parse(raw));
+  } catch (e) {}
+
+  function saveDone() {
+    try { localStorage.setItem(KEY_DONE, JSON.stringify([...doneSet])); } catch (e) {}
+  }
+  function saveBm() {
+    try { localStorage.setItem(KEY_BM, JSON.stringify([...bmSet])); } catch (e) {}
+  }
+
+  function updateProgress() {
+    const all = document.querySelectorAll('li[data-cid]');
+    const total = all.length;
+    let done = 0;
+    all.forEach(li => {
+      const cid = li.getAttribute('data-cid');
+      const isDone = doneSet.has(cid);
+      li.classList.toggle('done', isDone);
+      li.classList.toggle('is-done', isDone);
+      const chk = li.querySelector('.done-check');
+      if (chk) {
+        chk.classList.toggle('checked', isDone);
+        chk.innerHTML = isDone ? '✓' : '';
+      }
+      if (isDone) done++;
+      const isBm = bmSet.has(cid);
+      li.classList.toggle('is-bm', isBm);
+      const star = li.querySelector('.bookmark-star');
+      if (star) {
+        star.classList.toggle('active', isBm);
+        star.textContent = isBm ? '★' : '☆';
+      }
+    });
+    const pct = total ? Math.round((done / total) * 100) : 0;
+    const bar = document.getElementById('overall-bar');
+    if (bar) bar.style.width = pct + '%';
+    const txt = document.getElementById('overall-pct');
+    if (txt) txt.textContent = done + ' / ' + total + ' (' + pct + '%)';
+    document.querySelectorAll('.section.domain-section').forEach(sec => {
+      const items = sec.querySelectorAll('li[data-cid]');
+      if (!items.length) return;
+      let sDone = 0;
+      items.forEach(li => { if (doneSet.has(li.getAttribute('data-cid'))) sDone++; });
+      const sPct = Math.round((sDone / items.length) * 100);
+      const pTxt = sec.querySelector('[data-pp-text]');
+      if (pTxt) pTxt.textContent = sDone + ' / ' + items.length;
+      const pFill = sec.querySelector('[data-pp-fill]');
+      if (pFill) pFill.style.width = sPct + '%';
+    });
+  }
+
+  document.querySelectorAll('li[data-cid]').forEach(li => {
+    const cid = li.getAttribute('data-cid');
+    const chk = li.querySelector('.done-check');
+    if (chk) {
+      chk.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (doneSet.has(cid)) doneSet.delete(cid);
+        else doneSet.add(cid);
+        saveDone();
+        updateProgress();
+      });
+    }
+    const star = li.querySelector('.bookmark-star');
+    if (star) {
+      star.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (bmSet.has(cid)) bmSet.delete(cid);
+        else bmSet.add(cid);
+        saveBm();
+        updateProgress();
+      });
+    }
+  });
+
+  let activeFilter = null;
+  document.querySelectorAll('.filter-btn[data-filter]').forEach(b => {
+    b.addEventListener('click', () => {
+      const val = b.getAttribute('data-val');
+      if (activeFilter === val) {
+        activeFilter = null;
+        b.classList.remove('active');
+      } else {
+        document.querySelectorAll('.filter-btn[data-filter]').forEach(x => x.classList.remove('active'));
+        activeFilter = val;
+        b.classList.add('active');
+      }
+      applyFilters();
+    });
+  });
+
+  const sInput = document.getElementById('search-input');
+  if (sInput) sInput.addEventListener('input', applyFilters);
+
+  const clearBtn = document.getElementById('clear-filters');
+  if (clearBtn) {
+    clearBtn.addEventListener('click', () => {
+      activeFilter = null;
+      document.querySelectorAll('.filter-btn').forEach(x => x.classList.remove('active'));
+      if (sInput) sInput.value = '';
+      applyFilters();
+    });
+  }
+
+  function applyFilters() {
+    const q = (sInput ? sInput.value : '').toLowerCase().trim();
+    document.querySelectorAll('li[data-cid]').forEach(li => {
+      const cid = li.getAttribute('data-cid');
+      const text = (li.getAttribute('data-name') || li.textContent).toLowerCase();
+      let match = true;
+      if (activeFilter === 'done' && !doneSet.has(cid)) match = false;
+      if (activeFilter === 'undone' && doneSet.has(cid)) match = false;
+      if (activeFilter === 'bookmarked' && !bmSet.has(cid)) match = false;
+      if (q && !text.includes(q)) match = false;
+      li.style.display = match ? '' : 'none';
+    });
+  }
+
+  const randBtn = document.getElementById('random-btn');
+  if (randBtn) {
+    randBtn.addEventListener('click', () => {
+      const all = Array.from(document.querySelectorAll('li[data-cid]')).filter(li => li.style.display !== 'none');
+      if (!all.length) return;
+      const pick = all[Math.floor(Math.random() * all.length)];
+      pick.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      pick.style.outline = '3px solid var(--accent)';
+      setTimeout(() => { pick.style.outline = ''; }, 2000);
+    });
+  }
+
+  const themeBtn = document.getElementById('theme-toggle');
+  if (themeBtn) themeBtn.addEventListener('click', () => {
+    const navBtn = document.querySelector('[data-hub-theme]');
+    if (navBtn) { navBtn.click(); return; }
+  });
+
+  updateProgress();
+})();
+</script>
+</body>
+</html>
