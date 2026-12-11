@@ -27,7 +27,7 @@
 | `index.html` | Universal landing hub, 7 site cards, global catalog search | ✅ Up to date | `build-learning-hub.mjs` |
 | `DSA_Ultimate_Index.html` | 47 patterns, 219 subpatterns, 940 problems, default-collapsed pattern sidebar & full-width layout | ✅ Upgraded & Verified | Playwright + Audit |
 | `cloud_aws_azure.html` | **Cloud Platforms Hub**: AWS (55 concepts), Microsoft Azure (55 concepts), GCP (55 concepts) — 33 subsections, 165 concepts, Multi-Cloud Command Deck, sticky domain switcher, focused view isolation | ✅ Expanded & Active | Playwright + Audit |
-| `all_tech.html` | **All-in-One Tech & Software Engineering Portal**: 13 disciplines (Linux, Git, Docker, K8s, Terraform, CI/CD, Kafka, Spark, PostgreSQL, Redis, Java, FastAPI, APIs) — 80 subsections, 324 concepts | ✅ Redesigned & Active | Playwright + Audit |
+| `all_tech.html` | **All-in-One Tech & Software Engineering Portal**: 13 disciplines (Linux, Git, Docker, K8s, Terraform, CI/CD, Kafka, Spark, PostgreSQL, Redis, Java, FastAPI, APIs) — 85 subsections, 355 concepts | ✅ Expanded & Active | Playwright + Audit |
 | `ai_data.html` | **AI & Data Hub**: 4 tracks (AI Engineering, Machine Learning Engineering, Data Science, Data Engineering) — 44 subsections, 220 concepts, Command Deck, sticky pill bar, Domain Isolation Engine | ✅ Expanded & Active | Playwright + Audit |
 | `tech_ai.html` | Standalone AI Engineering (Generative AI, LLMs & Agents) Masterclass (11 subsections, 55 concepts, Transformers/GQA/MLA/MoE/Mamba, vLLM/SGLang/Quantization, Context/Structured Outputs, Vector DBs/ColPali, Hybrid/GraphRAG, MCP/A2A/Sandboxes, LangGraph/Mem0, LoRA/DPO/GRPO, Ragas/Promptfoo, OWASP/Presidio/PyRIT & OpenTelemetry/LiteLLM) | ✅ Created & Verified | Playwright + Audit |
 | `ai_engineering.html` | **AI Engineering from Scratch Masterclass**: 20 phases, 542 lessons, full MIT curriculum snapshot, direct link integration | ✅ Active with Hub Breadcrumb | Playwright + Audit |
@@ -35,7 +35,7 @@
 | `tech_azure.html` | Standalone Microsoft Azure Cloud Architecture Masterclass (11 subsections, 55 concepts, Entra ID, VNet/Private Link, VMSS/Functions, ADLS Gen2, SQL Hyperscale/Cosmos DB, AKS/ACA, Service Bus/Event Hubs/APIM, Fabric/OpenAI, Defender/Sentinel, Monitor KQL, Bicep/Terraform/Arc/FinOps) | ✅ Expanded & Verified | Playwright + Audit |
 | `tech_gcp.html` | Standalone Google Cloud Platform Architecture Masterclass (11 subsections, 55 concepts, Resource Hierarchy/IAM/Workload Identity, Andromeda Global VPC/PSC, GCE/Cloud Run/Eventarc, GCS/Filestore, Cloud SQL/AlloyDB/Spanner/Bigtable/Firestore, GKE Autopilot/Dataplane V2, Pub/Sub/Managed Kafka/Apigee, BigQuery/Dataflow/Vertex AI, KMS/SCC/IAP/Confidential Computing, Monitoring/Trace/DR, Terraform/Cloud Deploy/GKE Enterprise/FinOps) | ✅ Expanded & Verified | Playwright + Audit |
 | `tech_spark.html` | Standalone Apache Spark Big Data Processing Masterclass (6 subsections, 24 concepts, Driver/Executors, Spark Connect, RDD Lineage, Catalyst/Tungsten/AQE, Joins/Memory/Skew, PySpark Arrow, Parquet/Iceberg/Delta, Structured Streaming, Spark UI) | ✅ Expanded & Verified | Playwright + Audit |
-| `tech_linux.html` | Standalone Linux & Terminal Power Engineering Masterclass (6 subsections, 24 concepts, VFS, ACLs, CFS, Memory & Networking) | ✅ Deployed & Verified | Playwright + Audit |
+| `tech_linux.html` | Standalone Linux & Terminal Power Engineering Masterclass (11 subsections, 55 concepts, Syscalls/UEFI, FHS/VFS/ext4/XFS/Btrfs/ZFS, LVM/RAID/LUKS, DAC/ACLs/SELinux/Capabilities, Signals/EEVDF/Systemd, Virtual Memory/OOM/NUMA, Namespaces/Cgroups v2/OverlayFS/KVM, iproute2/Netfilter, tcpdump/BBR/SSH, Streams/sed/awk/jq/Bash/IPC, tmux/Ansible & USE/strace/perf/eBPF) | ✅ Expanded & Verified | Playwright + Audit |
 | `tech_git.html` | Standalone Git & GitHub Architecture Masterclass (6 subsections, 28 concepts, Beej's Guide integration) | ✅ Deployed | Playwright + Audit |
 | `Git_Tutorial/index.html` | **Git Master Tutorial (Beej's Guide to Git)**: Split-pane interactive reader (38 chapters, 270 topics, instant search, reading tracker) | ✅ Deployed & Verified | Playwright + Audit |
 | `ConvertedDocs/Git/beej_guide_to_git.html` | Brian "Beej" Hall's Quick Guide to Git (Unabridged offline split tutorial, 38 chapters) | ✅ Deployed & Integrated | Playwright + Audit |
@@ -1540,3 +1540,89 @@ The autonomous agent is scheduled via recurring cron notification (`0 */3 * * *`
     - Verified 55 concepts, 11 subsections, 0 Wikipedia stubs, progress toggle (`hub_done_ai_data`) syncing both `#overall-pct` and `[data-pp-text="1"]`, and study-rail mount (3 buttons) in `tech_ai.html`.
     - Verified 220 total concepts, 44 subsections, synced progress, and `switchDomain('ai-eng')` isolation in `ai_data.html`.
     - Verified 55 AI Engineering entries in `search-index.json`, zero page/console errors, and zero horizontal overflow (`scrollWidth === clientWidth === 1440px`) across Light and Black themes.
+
+### [2026-12-11 12:48 EST] Daily Expansion: Linux & Terminal Power Engineering Masterclass Deep Expansion (11 Subsections, 55 Concepts)
+- **Domain Sequence Identification**:
+  - Identified Linux & Terminal Power Engineering (`tech_linux.html` & `all_tech.html` Domain 01 / Section 4) as the next domain in sequence following completion of all 3 cloud providers (`tech_aws.html`, `tech_azure.html`, `tech_gcp.html`) in `cloud_aws_azure.html` and all 4 AI & Data tracks (`tech_ai.html`, `tech_ml.html`, `tech_data_science.html`, `tech_data_eng.html`) in `ai_data.html` at the 11-subsection / 55-concept standard.
+  - Synchronized across standalone masterclass `tech_linux.html` and central portal `all_tech.html` (Section 4).
+- **Linux & Terminal Power Engineering Curriculum Architecture (11 Subsections, 55 Concepts: 4.1.1 to 4.11.5)**:
+  - `4.1 Linux Architecture, Boot Process, Kernel & Filesystem Hierarchy`:
+    - `4.1.1` Linux Kernel Architecture, Syscalls, User Space vs Kernel Space & Modules
+    - `4.1.2` Linux Boot Sequence: UEFI/BIOS, GRUB2, Initramfs & PID 1 Initialization
+    - `4.1.3` Linux Filesystem Hierarchy Standard (FHS): /etc, /var, /proc, /sys, /dev & /run
+    - `4.1.4` Virtual Filesystem (VFS), Inodes, Hard Links vs Symbolic Links & Dentries
+    - `4.1.5` Filesystem Engines: ext4 Journaling, XFS Allocation Groups, Btrfs, ZFS & tmpfs
+  - `4.2 Storage Subsystems, Block Devices, LVM & RAID`:
+    - `4.2.1` Block Devices (/dev/sdX, /dev/nvmeXnY), GPT vs MBR Partitioning & Loop Devices
+    - `4.2.2` Mounting Filesystems, /etc/fstab UUID Automation, Mount Options & findmnt
+    - `4.2.3` Logical Volume Management (LVM): PVs, VGs, Thin Pools & Online Resizing
+    - `4.2.4` Software RAID (mdadm: RAID 0/1/5/6/10), NVMe Multipathing & dm-crypt / LUKS
+    - `4.2.5` Storage I/O Stack: Page Cache, I/O Schedulers (none/mq-deadline/bfq) & iostat
+  - `4.3 Users, Permissions, POSIX ACLs & Kernel Security Modules`:
+    - `4.3.1` Users, Groups, /etc/passwd, /etc/shadow, PAM Authentication & sudoers
+    - `4.3.2` Discretionary Access Control (DAC): Octal/Symbolic chmod, chown & Default umask
+    - `4.3.3` Special Permission Bits: SUID (4000), SGID (2000), Sticky Bit (1000) & Auditing
+    - `4.3.4` POSIX Access Control Lists (getfacl/setfacl), Default Inheritance & chattr
+    - `4.3.5` Mandatory Access Control: SELinux Contexts, AppArmor, Capabilities & seccomp
+  - `4.4 Process Lifecycle, Signals, CPU Scheduling & Systemd`:
+    - `4.4.1` Process Lifecycle: fork(), clone(), execve(), wait(), Zombie (Z) & Orphan States
+    - `4.4.2` Linux Kernel Signals: SIGTERM (15), SIGKILL (9), SIGHUP (1), SIGINT & Signal Traps
+    - `4.4.3` CPU Scheduling Internals: CFS vs EEVDF, nice/renice, Real-Time & taskset Affinity
+    - `4.4.4` Systemd Service Architecture: Unit Files, Targets, Dependencies & Watchdogs
+    - `4.4.5` Structured Logging & Auditing: journalctl Queries, rsyslog, Logrotate & auditd
+  - `4.5 Memory Management, Virtual Memory, Paging & OOM Internals`:
+    - `4.5.1` Virtual Memory Architecture: 4KB Pages, Multi-Level Page Tables, MMU & TLB
+    - `4.5.2` Process Address Space: Text, Data, Heap (brk/mmap), Stack & /proc/PID/maps
+    - `4.5.3` Page Cache, Buffer Cache, Swap, vm.swappiness & Transparent HugePages (THP)
+    - `4.5.4` Memory Overcommit, Dirty Page Writeback & OOM Killer (oom_score_adj)
+    - `4.5.5` NUMA Architecture, Kernel Slab/Slub Allocator & Memory Forensics (vmstat/smem)
+  - `4.6 Kernel Namespaces, Cgroups v2 & Container Primitives`:
+    - `4.6.1` Linux Namespaces (pid, net, mnt, ipc, uts, user, cgroup) & unshare / nsenter
+    - `4.6.2` Control Groups v2 (cgroups v2): Unified Hierarchy, CPU/Memory Limits & PSI
+    - `4.6.3` Union & Overlay Filesystems: OverlayFS (lowerdir, upperdir, workdir, merged)
+    - `4.6.4` Rootless Isolation & Sandboxing: User Namespace UID Mapping, chroot & pivot_root
+    - `4.6.5` Kernel Virtualization Internals: KVM, QEMU, Virtio Drivers & Firecracker MicroVMs
+  - `4.7 Linux Networking Stack, Sockets, Routing & Firewalls`:
+    - `4.7.1` Modern iproute2 Networking: ip addr, ip link, ip route, Policy Routing & ARP
+    - `4.7.2` Virtual Interfaces & L2 Topologies: veth Pairs, Linux Bridges, 802.1Q VLANs & Bonding
+    - `4.7.3` Socket & TCP State Forensics: ss -tulpn, lsof -i, TIME_WAIT & Ephemeral Ports
+    - `4.7.4` DNS Resolution Stack: /etc/hosts, /etc/resolv.conf, systemd-resolved, NSSwitch & dig
+    - `4.7.5` Kernel Firewalls & NAT: Netfilter Hooks, iptables, nftables, conntrack & ufw
+  - `4.8 Packet Capture, Network Tuning & SSH Remote Engineering`:
+    - `4.8.1` Deep Packet Inspection: tcpdump BPF Filters, Pcap Capture & Wireshark Forensics
+    - `4.8.2` Kernel TCP/IP sysctl Tuning: Socket Buffers, somaxconn, SYN Backlog & BBR
+    - `4.8.3` OpenSSH Power Engineering: Ed25519 Keys, ssh-agent, ~/.ssh/config & sshd_config
+    - `4.8.4` SSH Tunneling & Bastion Pivoting: Local (-L), Remote (-R), SOCKS5 (-D) & ProxyJump
+    - `4.8.5` High-Speed File Sync & Network Utilities: rsync Delta Sync, scp/sftp, curl & socat
+  - `4.9 Shell Mechanics, Streams, Text Processing & IPC`:
+    - `4.9.1` Shell Internals & POSIX Streams: FDs (0, 1, 2), Redirections & Process Substitution
+    - `4.9.2` Regex & Parallel File Search: BRE/ERE/PCRE, grep, ripgrep (rg) & find + xargs
+    - `4.9.3` Stream Transformation & Extraction: sed, awk (BEGIN/END/NR/NF), jq & yq
+    - `4.9.4` Defensive Production Bash Scripting: set -euo pipefail, trap, Arrays & shellcheck
+    - `4.9.5` Inter-Process Communication (IPC): Pipes, FIFOs, Unix Domain Sockets & /dev/shm
+  - `4.10 Terminal Power Workflow, Packaging, Cron & Server Automation`:
+    - `4.10.1` Terminal Multiplexing & Job Control: tmux Sessions, Panes, nohup & disown
+    - `4.10.2` Modal Editing & Binary Diffing: vim/neovim, diff/patch, strings & xxd/hexdump
+    - `4.10.3` Package Managers & Dynamic Linking: apt/dpkg, dnf/rpm, GPG Repos & ldd/ldconfig
+    - `4.10.4` Scheduled Automation: cron/anacron, Systemd Timers (.timer), at & flock Locking
+    - `4.10.5` Server Provisioning & Config Automation: cloud-init, Ansible & Golden Images
+  - `4.11 Performance Engineering, eBPF, Tracing & Kernel Observability`:
+    - `4.11.1` Brendan Gregg's USE Method & Triage: Load Averages, vmstat, mpstat, pidstat & sar
+    - `4.11.2` Syscall & Library Tracing: strace, ltrace, lsof +L1 Deleted Open Files & Core Dumps
+    - `4.11.3` Hardware & Kernel Profiling: Linux perf (perf record/top), Call Graphs & Flame Graphs
+    - `4.11.4` eBPF & bpftrace: Kernel Verifier, kprobes/uprobes/Tracepoints, XDP & Cilium
+    - `4.11.5` Production sysctl Hardening, Pressure Stall Information (PSI) & Runbooks
+- **Portal, Masterclass & Search Synchronization**:
+  - `tech_linux.html`: Expanded from 6 subsections (24 concepts) to **11 subsections (55 concepts)** with 55 unique oEmbed-verified YouTube walkthroughs (replacing 22 broken/404 video links) and 55 HTTP-200 verified official documentation URLs (man7.org, kernel.org, systemd.io, openbsd.org, ebpf.io); removed stale `.focus-bar-right` buttons, updated `sister-guides-card` to 17 links, added `data-site="cloud"`, synced section banner progress, and delegated `#theme-toggle` to shared navbar control.
+  - `all_tech.html`: Expanded Section 4 (Linux & Terminal Power Engineering) to 55 concepts, updated `card-linux` and portal totals to **13 Disciplines · 85 Subsections · 355 Concepts**, and added `.bookmark-star`, section banner progress sync, and `#theme-toggle` wiring.
+  - `tools/build-learning-hub.mjs` & `search-index.json`: Added all 55 Linux concepts (`linux-4.1.1` to `linux-4.11.5`) to the global search catalog.
+  - `tools/verify-learning-hub.mjs`: Added `tech_linux.html` to the verified pages suite.
+  - `tools/expand_linux_masterclass.py`: Upgraded to atomic, idempotent 11-subsection / 55-concept builder.
+- **Verification Suite**:
+  - `python tools/audit_site.py`: **0 findings** across all 793 scanned pages.
+  - `node tools/verify-learning-hub.mjs`: All 18 hub pages passed with all checks green.
+  - `node --check assets/*.js`: All JS syntax checks passed.
+  - Headless Playwright test suite (`scratch/test_linux_expansion_playwright.py`):
+    - Verified 55 concepts, 11 subsections, 17 sister links, progress toggle (`hub_done_cloud`) syncing both `#overall-pct` and `[data-pp-text="4"]`, and study-rail mount (3 buttons) in `tech_linux.html`.
+    - Verified 355 total concepts, 85 subsections, synced progress, and `switchDomain('linux')` isolation in `all_tech.html`.
+    - Verified 55 Linux entries in `search-index.json`, zero page/console errors, and zero horizontal overflow (`scrollWidth === clientWidth === 1440px`) across Light and Black themes.
