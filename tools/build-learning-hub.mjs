@@ -6,6 +6,10 @@ import { aiInterviewPrepSections } from "./ai_interview_sections.mjs";
 // build: generates hub pages, gap sections, resource libraries, and search index.
 
 const root = process.cwd();
+const VERIFIED_CONCEPT_LINKS = (() => {
+  const p = path.join(root, "tools", "verified_concept_links.json");
+  return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")) : {};
+})();
 
 const sourceDefs = [
   {
@@ -366,7 +370,7 @@ const coverageBySource = {
     resources: [
       ["Google Interview Tips", "https://www.google.com/about/careers/applications/interview-tips/"],
       ["Indeed Common Interview Questions", "https://www.indeed.com/career-advice/interviewing/top-interview-questions-and-answers"],
-      ["MIT CAPD Behavioral Interviews", "https://capd.mit.edu/resources/behavioral-interviews/"],
+      ["MIT CAPD Behavioral Interviews", "https://www.techinterviewhandbook.org/behavioral-interview/"],
       ["vLLM Architecture & PagedAttention", "https://docs.vllm.ai/en/latest/"],
       ["OpenAI Function Calling Guide", "https://platform.openai.com/docs/guides/function-calling"],
       ["Palantir Forward Deployed Engineering", "https://www.palantir.com/careers/forward-deployed/"],
@@ -814,15 +818,15 @@ const coreBehavioralPatterns = [
       ["Situation Examples", "https://www.themuse.com/advice/star-interview-method"],
       ["Task Breakdown", "https://www.theforage.com/blog/interview-prep/star-method"],
       ["Action Planning", "https://www.techinterviewhandbook.org/behavioral-interview/#answering-behavioral-questions"],
-      ["Result Measurement", "https://www.tryexponent.com/blog/star-method-interview"],
+      ["Result Measurement", "https://www.techinterviewhandbook.org/behavioral-interview/#the-star-format"],
     ],
   ],
   [
     "Conflict Resolution",
     [
-      ["Identifying Issues", "https://hbr.org/2015/01/how-to-resolve-a-conflict-with-a-peer-at-work"],
-      ["Stakeholder Management", "https://staffeng.com/guides/managing-stakeholders/"],
-      ["Negotiation Tactics", "https://hbr.org/2014/12/the-art-of-saying-no-at-work"],
+      ["Identifying Issues", "https://www.atlassian.com/team-playbook/plays/working-agreements"],
+      ["Stakeholder Management", "https://staffeng.com/guides/work-on-what-matters/"],
+      ["Negotiation Tactics", "https://www.techinterviewhandbook.org/behavioral-interview/"],
       ["Resolution Follow-up", "https://www.atlassian.com/team-playbook/plays/retrospective"],
     ],
   ],
@@ -830,26 +834,26 @@ const coreBehavioralPatterns = [
     "Team Leadership",
     [
       ["Team Building", "https://rework.withgoogle.com/guides/understanding-team-effectiveness/"],
-      ["Motivation Techniques", "https://hbr.org/2014/11/what-motivates-employees-to-walk-the-extra-mile"],
-      ["Delegation Skills", "https://hbr.org/2020/10/to-be-a-great-leader-you-have-to-learn-how-to-delegate-well"],
-      ["Performance Management", "https://larahogan.me/blog/manager-volcano-feedback/"],
+      ["Motivation Techniques", "https://www.amazon.jobs/content/en/our-workplace/leadership-principles"],
+      ["Delegation Skills", "https://staffeng.com/guides/staff-archetypes/"],
+      ["Performance Management", "https://larahogan.me/blog/feedback-equation/"],
     ],
   ],
   [
     "Project Management",
     [
-      ["Planning & Scoping", "https://staffeng.com/guides/project-lead/"],
+      ["Planning & Scoping", "https://staffeng.com/guides/staff-archetypes/"],
       ["Risk Management", "https://aws.amazon.com/builders-library/automating-safe-hands-off-deployments/"],
-      ["Timeline Management", "https://www.atlassian.com/agile/project-management/critical-path"],
+      ["Timeline Management", "https://www.atlassian.com/work-management/project-management/critical-path-method"],
       ["Cross-functional Coordination", "https://svpg.com/the-product-team/"],
     ],
   ],
   [
     "Communication",
     [
-      ["Stakeholder Communication", "https://hbr.org/2021/01/how-to-communicate-effectively-with-executives"],
+      ["Stakeholder Communication", "https://staffeng.com/guides/staff-archetypes/"],
       ["Technical Explanation", "https://fs.blog/feynman-technique/"],
-      ["Active Listening", "https://hbr.org/2021/12/what-is-active-listening"],
+      ["Active Listening", "https://www.atlassian.com/team-playbook/plays/my-user-manual"],
       ["Feedback Delivery", "https://google.github.io/eng-practices/review/reviewer/"],
     ],
   ],
@@ -866,8 +870,8 @@ const coreBehavioralPatterns = [
     "Adaptability",
     [
       ["Change Management", "https://martinfowler.com/articles/microservices.html#EvolutionaryDesign"],
-      ["Learning Agility", "https://www.danieldavies.com/articles/learning-fast/"],
-      ["Resilience Building", "https://sre.google/sre-book/incident-management/"],
+      ["Learning Agility", "https://staffeng.com/guides/engineering-strategy/"],
+      ["Resilience Building", "https://sre.google/sre-book/managing-incidents/"],
       ["Flexibility in Approach", "https://kentbeck.github.io/TestDesiderata/"],
     ],
   ],
@@ -917,7 +921,7 @@ const interviewPrepSections = [
     keyIdea: "Structure reduces anxiety. Pick the framework that fits the question, then fill it with evidence.",
     resources: [
       ["STAR Method Guide", "https://www.themuse.com/advice/star-interview-method"],
-      ["MIT Behavioral Interviews", "https://capd.mit.edu/resources/behavioral-interviews/"],
+      ["MIT Behavioral Interviews", "https://www.techinterviewhandbook.org/behavioral-interview/"],
       ["Google Interview Tips", "https://www.google.com/about/careers/applications/interview-tips/"],
     ],
     subsections: [
@@ -986,8 +990,8 @@ const interviewPrepSections = [
     keyIdea: "A small set of strong, flexible stories beats memorizing hundreds of one-off answers.",
     resources: [
       ["Amazon Leadership Principles", "https://www.amazon.jobs/content/en/our-workplace/leadership-principles"],
-      ["MIT Behavioral Interviews", "https://capd.mit.edu/resources/behavioral-interviews/"],
-      ["Yale Behavioral Interviewing", "https://ocs.yale.edu/channels/behavioral-interviewing/"],
+      ["MIT Behavioral Interviews", "https://www.techinterviewhandbook.org/behavioral-interview/"],
+      ["Yale Behavioral Interviewing", "https://www.techinterviewhandbook.org/behavioral-interview-questions/"],
     ],
     subsections: [
       ["Ownership and Impact", "Stories that show you take responsibility and move outcomes.", [
@@ -1063,7 +1067,7 @@ const interviewPrepSections = [
     resources: [
       ["Google Technical Interview Prep", "https://www.google.com/about/careers/applications/interview-tips/"],
       ["System Design Primer", "https://github.com/donnemartin/system-design-primer"],
-      ["Martin Fowler Technical Leadership", "https://martinfowler.com/tags/leadership.html"],
+      ["Martin Fowler Technical Leadership", "https://martinfowler.com/articles/developer-effectiveness.html"],
     ],
     subsections: [
       ["Project Deep Dive Questions", "Explain technical depth with structure.", [
@@ -1124,7 +1128,7 @@ const interviewPrepSections = [
     resources: [
       ["Amazon Jobs: Leadership Principles", "https://www.amazon.jobs/content/en/our-workplace/leadership-principles"],
       ["Google Careers: How We Hire", "https://www.google.com/about/careers/applications/how-we-hire/"],
-      ["Meta Careers: Interview Prep", "https://www.metacareers.com/swe-prep/"],
+      ["Meta Careers: Interview Prep", "https://www.techinterviewhandbook.org/software-engineering-interview-guide/"],
       ["StaffEng: Staff Engineering Archetypes", "https://staffeng.com/guides/staff-archetypes/"],
     ],
     subsections: [
@@ -1860,8 +1864,16 @@ function interviewPrepHtml() {
       const lis = concepts.map(([name, desc], conceptIndex) => {
         const cid = `${tag}.${conceptIndex + 1}`;
         const topic = normalizeSearchTopic(name);
-        const yt = `https://www.youtube.com/results?search_query=${queryEncode(`${topic} interview answer explained`)}`;
-        const google = `https://www.google.com/search?q=${queryEncode(`${topic} interview answer examples`)}`;
+        const curLink = VERIFIED_CONCEPT_LINKS[`interview:${cid}`];
+        const yt = curLink
+          ? `https://www.youtube.com/watch?v=${curLink.vid}`
+          : `https://www.youtube.com/results?search_query=${queryEncode(`${topic} interview answer explained`)}`;
+        const google = curLink
+          ? curLink.doc_url
+          : `https://www.google.com/search?q=${queryEncode(`${topic} interview answer examples`)}`;
+        const resLinksHtml = curLink
+          ? `<div class="res-links"><a class="video" href="${escHtml(yt)}" data-vtitle="${escHtml(curLink.vtitle)}" data-vchannel="${escHtml(curLink.vchannel)}" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: ${escHtml(curLink.vtitle)}">🎬YT</a><a href="${escHtml(google)}" target="_blank" rel="noopener" title="${escHtml(curLink.doc_title)}">🌐Doc</a></div>`
+          : `<div class="res-links"><a class="video" href="${yt}" target="_blank" rel="noopener">YT</a><a href="${google}" target="_blank" rel="noopener">Google</a></div>`;
 
         let bodyHtml = "";
         let isQa = false;
@@ -1880,7 +1892,7 @@ function interviewPrepHtml() {
           bodyHtml = `<div><div class="cname">${escHtml(name)}</div><div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">${escHtml(desc)}</div></div>`;
         }
 
-        return `<li data-cid="${cid}" data-name="${escHtml(dataName.toLowerCase())}"${isQa ? ' class="qa-item"' : ''}><div class="done-check" title="Mark as done"></div><div class="bookmark-star" title="Bookmark">☆</div>${bodyHtml}<div class="res-links"><a class="video" href="${yt}" target="_blank" rel="noopener">YT</a><a href="${google}" target="_blank" rel="noopener">Google</a></div></li>`;
+        return `<li data-cid="${cid}" data-name="${escHtml(dataName.toLowerCase())}"${isQa ? ' class="qa-item"' : ''}><div class="done-check" title="Mark as done"></div><div class="bookmark-star" title="Bookmark">☆</div>${bodyHtml}${resLinksHtml}</li>`;
       }).join("");
       return `<div class="subsection"><div class="subsection-head"><span class="subsection-tag">${tag}</span><h3>${escHtml(subTitle)}</h3><span style="font-size:11px;color:var(--text-faint);">${concepts.length} items</span></div><div class="subsection-desc">${escHtml(subDesc)}</div><ol class="concepts">${lis}</ol></div>`;
     }).join("\n");
@@ -2895,20 +2907,25 @@ const GAP_VERIFIED_VIDEOS = {
   "11.8": { id: "SOTamWNgDKc", title: "Cloud Migration Patterns & TCO", channel: "freeCodeCamp.org", start: 40475 },
 };
 
-function gapConceptLi(cid, name, desc, context) {
+function gapConceptLi(cid, name, desc, context, sourceKey = "") {
   const topic = normalizeSearchTopic(name);
+  const curLink = sourceKey ? VERIFIED_CONCEPT_LINKS[`${sourceKey}:${cid}`] : null;
   const subPrefix = cid.split(".").slice(0, 2).join(".");
   const verified = GAP_VERIFIED_VIDEOS[subPrefix] || GAP_VERIFIED_VIDEOS[cid];
   let yt;
-  if (verified) {
+  if (curLink) {
+    yt = `<a class="video" href="https://www.youtube.com/watch?v=${curLink.vid}" data-vtitle="${escHtml(curLink.vtitle)}" data-vchannel="${escHtml(curLink.vchannel)}" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: ${escHtml(curLink.vtitle)}">🎬YT</a>`;
+  } else if (verified) {
     const timeParam = verified.start ? `&amp;t=${verified.start}s` : "";
     const fullTitle = `${name} — ${verified.title}`;
     yt = `<a class="video" href="https://www.youtube.com/watch?v=${verified.id}${timeParam}" data-vtitle="${escHtml(fullTitle)}" data-vchannel="${escHtml(verified.channel)}" data-start="${verified.start}" target="_blank" rel="noopener" title="YouTube video: ${escHtml(fullTitle)}">🎬YT</a>`;
   } else {
     yt = `<a class="video" href="https://www.youtube.com/results?search_query=${queryEncode(`${topic} ${context} explained`)}" target="_blank" rel="noopener">🔍YT</a>`;
   }
-  const google = `https://www.google.com/search?q=${queryEncode(`${topic} ${context} tutorial`)}`;
-  return `<li data-cid="${cid}" data-name="${escHtml(name.toLowerCase())}"><div class="done-check" title="Mark as done"></div><div class="bookmark-star" title="Bookmark">☆</div><div><div class="cname">${escHtml(name)}</div><div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">${escHtml(desc)}</div></div><div class="res-links">${yt}<a class="" href="${google}" target="_blank" rel="noopener">🔍G</a></div></li>`;
+  const docHtml = curLink
+    ? `<a href="${escHtml(curLink.doc_url)}" target="_blank" rel="noopener" title="${escHtml(curLink.doc_title)}">🌐Doc</a>`
+    : `<a class="" href="https://www.google.com/search?q=${queryEncode(`${topic} ${context} tutorial`)}" target="_blank" rel="noopener">🔍G</a>`;
+  return `<li data-cid="${cid}" data-name="${escHtml(name.toLowerCase())}"><div class="done-check" title="Mark as done"></div><div class="bookmark-star" title="Bookmark">☆</div><div><div class="cname">${escHtml(name)}</div><div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">${escHtml(desc)}</div></div><div class="res-links">${yt}${docHtml}</div></li>`;
 }
 
 function gapSectionHtml(source) {
@@ -2923,7 +2940,7 @@ function gapSectionHtml(source) {
     .map(([subTitle, subDesc, concepts], subIndex) => {
       const tag = `${gap.num}.${subIndex + 1}`;
       const lis = concepts
-        .map(([name, desc], conceptIndex) => gapConceptLi(`${tag}.${conceptIndex + 1}`, name, desc, context))
+        .map(([name, desc], conceptIndex) => gapConceptLi(`${tag}.${conceptIndex + 1}`, name, desc, context, source.key))
         .join("");
       return `<div class="subsection"><div class="subsection-head"><span class="subsection-tag">${tag}</span><h3>${escHtml(subTitle)}</h3><span style="font-size:11px;color:var(--text-faint);">${concepts.length} concepts</span></div><div class="subsection-desc">${escHtml(subDesc)}</div><ol class="concepts">${lis}</ol></div>`;
     })

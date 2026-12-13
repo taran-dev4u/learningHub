@@ -1,6 +1,6 @@
 # Taran's Learning Hub Content Audit
 
-Generated: 2026-12-04T14:24:58.962Z
+Generated: 2026-12-13T06:38:44.590Z
 
 ## Research References
 
@@ -26,7 +26,7 @@ Generated: 2026-12-04T14:24:58.962Z
 
 ## DSA Ultimate Index
 
-- Inventory: 47 sections, 219 subsections, 940 problems, 425 resources.
+- Inventory: 47 sections, 219 subsections, 940 problems, 364 resources.
 - Formatting focus: consistent navigation, closed resources, clean headings, and better fallback search links.
 - Duplicate subsection names to review: Striver: Learn the basics (7), Striver: Learn Important Sorting Techniques (2), Striver: Solve Problems on Arrays [Easy -> Medium -> Hard] (3), Striver: Binary Search [1D, 2D Arrays, Search Space] (3), Striver: Strings [Basic and Medium] (2), Striver: Learn LinkedList [Single LL, Double LL, Medium, Hard Problems] (5), Striver: Recursion [PatternWise] (3), Striver: Bit Manipulation [Concepts & Problems] (3)
 - Weak/generic subsection names to review: none found by heuristic.

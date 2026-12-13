@@ -34,19 +34,19 @@ GIT_SUBSECTIONS = [
         "concepts": [
             ("5.1.1", "Git Object Model: Blobs, Trees, Commits & Annotated Tags in .git/objects",
              "Content-addressable key-value store, SHA-1/SHA-256 cryptographic hashing, immutable zlib blob compression, tree directory snapshots, and commit DAG parent pointers.",
-             "https://www.youtube.com/watch?v=fctCbTWsPvg", "00:00", "Computerphile", "Git_Tutorial/index.html#the-git-log-and-head"),
+             "https://www.youtube.com/watch?v=9PGvN6k7xxE", "00:00", "Computerphile", "Git_Tutorial/index.html#the-git-log-and-head"),
             ("5.1.2", "The Three Trees: Working Directory, Staging Area (Index) & Git Repository",
              "The tripartite architecture: untracked and modified files on disk, binary index staging area (.git/index), and committed object snapshots in HEAD.",
              "https://www.youtube.com/watch?v=HVsySz-h9r4", "00:00", "freeCodeCamp.org", "Git_Tutorial/index.html#git-basics"),
             ("5.1.3", "Git Diff Internals: Working vs Staging vs Commit Comparisons",
              "Computing unified diffs with Myers and Histogram algorithms; comparing working tree to stage (git diff), stage to HEAD (git diff --staged), and branch comparisons (git diff A..B).",
-             "https://www.youtube.com/watch?v=usS9A_E_260", "00:00", "Corey Schafer", "Git_Tutorial/index.html#diff"),
+             "https://www.youtube.com/watch?v=kv89q222ehk", "00:00", "Corey Schafer", "Git_Tutorial/index.html#diff"),
             ("5.1.4", "Atomic Commits, git add -p Patch Staging & Commit Hygiene",
              "Single-responsibility commits, interactive hunk-by-hunk staging with git add -p and s (split), and crafting conventional commit messages (feat, fix, chore, refactor).",
-             "https://www.youtube.com/watch?v=sPvg_9gQ9jU", "00:00", "Fireship", "Git_Tutorial/index.html#patch-mode-applying-partial-changes"),
+             "https://www.youtube.com/watch?v=TpPjsOqT4TA", "00:00", "Fireship", "Git_Tutorial/index.html#patch-mode-applying-partial-changes"),
             ("5.1.5", "File States, Short Status Flags & .gitignore Pattern Syntax",
              "Untracked, unmodified, modified, and staged lifecycle; rapid diagnostics with git status -s; .gitignore globbing rules, negation patterns (!), and cleaning untracked files (git clean -fd).",
-             "https://www.youtube.com/watch?v=8JJ101D3KnE", "00:00", "Traversy Media", "Git_Tutorial/index.html#file-states")
+             "https://www.youtube.com/watch?v=ErJyWO8TGoM", "00:00", "Traversy Media", "Git_Tutorial/index.html#file-states")
         ]
     },
     {
@@ -57,13 +57,13 @@ GIT_SUBSECTIONS = [
              "https://www.youtube.com/watch?v=e2IbNHi4uCI", "00:00", "freeCodeCamp.org", "Git_Tutorial/index.html#branches-and-fast-forward-merges"),
             ("5.2.2", "Merge Mechanics: Fast-Forward Merges vs True 3-Way Merge Commits",
              "Fast-forward pointer updates without new commits, 3-way merges identifying common merge bases, --no-ff merge commits, and recursive vs ort merge strategies.",
-             "https://www.youtube.com/watch?v=3a2x1kA_G7U", "00:00", "The Net Ninja", "Git_Tutorial/index.html#merge"),
+             "https://www.youtube.com/watch?v=W5ek8Y3UUs4", "00:00", "The Net Ninja", "Git_Tutorial/index.html#merge"),
             ("5.2.3", "Merge Conflict Anatomy, Conflict Markers & Resolution Workflows",
              "Dissecting conflict markers (<<<<<<< HEAD, =======, >>>>>>>), resolving overlapping line changes, using git status during conflict states, and git merge --abort.",
              "https://www.youtube.com/watch?v=JtIX3HJKwfo", "00:00", "freeCodeCamp.org", "Git_Tutorial/index.html#merge"),
             ("5.2.4", "Interactive Rebasing (git rebase -i): Pick, Squash, Reword & Fixup",
              "Rewriting local commit histories, squashing fix commits, rewording commit messages, dropping unwanted commits, and handling rebase pauses (git rebase --continue / --abort).",
-             "https://www.youtube.com/watch?v=Tyd3zp_6b00", "00:00", "Fireship", "Git_Tutorial/index.html#rebase"),
+             "https://www.youtube.com/watch?v=T470Rwop11Q", "00:00", "Fireship", "Git_Tutorial/index.html#rebase"),
             ("5.2.5", "Merge vs Rebase Trade-Offs & Safe Force Pushing (--force-with-lease)",
              "Linear commit history vs preserved historical context; golden rule of rebasing on public branches; preventing collaborator overwrites with git push --force-with-lease.",
              "https://www.youtube.com/watch?v=0chZFIZLR_0", "00:00", "freeCodeCamp.org", "Git_Tutorial/index.html#rebase")
@@ -74,19 +74,19 @@ GIT_SUBSECTIONS = [
         "concepts": [
             ("5.3.1", "Git Reflog: Recovering Lost Commits, Deleted Branches & Broken Rebases",
              "The local reference log tracking every HEAD movement (.git/logs/HEAD), finding orphaned commit hashes, and restoring deleted branches using git branch <name> HEAD@{n}.",
-             "https://www.youtube.com/watch?v=339jxX7b9oY", "00:00", "Fireship", "Git_Tutorial/index.html#the-reference-log-reflog"),
+             "https://www.youtube.com/watch?v=fyhYSl-ACPc", "00:00", "Fireship", "Git_Tutorial/index.html#the-reference-log-reflog"),
             ("5.3.2", "Git Reset Modes: --soft, --mixed & --hard Demystified",
              "Moving HEAD pointer: --soft (keeps changes staged in index), --mixed (resets index, keeps changes in working tree), and --hard (discards both index and working tree modifications).",
-             "https://www.youtube.com/watch?v=Xh0Y9Z0l75g", "00:00", "Corey Schafer", "Git_Tutorial/index.html#reset"),
+             "https://www.youtube.com/watch?v=s1idhUiCk38", "00:00", "Corey Schafer", "Git_Tutorial/index.html#reset"),
             ("5.3.3", "Git Revert: Safe Public Undos via Inverse Commits",
              "Generating new commits that invert previous commit diffs without rewriting history; reverting single commits, merge commits with -m 1, and ranges of commits.",
-             "https://www.youtube.com/watch?v=mJ-Te3kG1iU", "00:00", "The Net Ninja", "Git_Tutorial/index.html#revert"),
+             "https://www.youtube.com/watch?v=ofEZoRhJn-s", "00:00", "The Net Ninja", "Git_Tutorial/index.html#revert"),
             ("5.3.4", "Modern Git Ergonomics: git restore & git switch vs Overloaded Checkout",
              "Disentangling overloaded git checkout: using git switch for branch navigation and creation (-c), and git restore for discarding uncommitted changes (--staged vs working copy).",
-             "https://www.youtube.com/watch?v=sPvg_9gQ9jU", "00:00", "Fireship", "Git_Tutorial/index.html#file-states"),
+             "https://www.youtube.com/watch?v=TpPjsOqT4TA", "00:00", "Fireship", "Git_Tutorial/index.html#file-states"),
             ("5.3.5", "Git Bisect: Binary Searching History to Pinpoint Regressions",
              "Identifying the exact commit introducing a bug in O(log N) steps; git bisect start, git bisect bad, git bisect good, and automated binary searching with git bisect run <script>.",
-             "https://www.youtube.com/watch?v=P21Vj0FjIos", "00:00", "Fireship", "Git_Tutorial/index.html#appendix-other-references")
+             "https://www.youtube.com/watch?v=rPQVgCgFEqg", "00:00", "Fireship", "Git_Tutorial/index.html#appendix-other-references")
         ]
     },
     {
@@ -97,16 +97,16 @@ GIT_SUBSECTIONS = [
              "https://www.youtube.com/watch?v=KLEDKgMmbBI", "00:00", "Corey Schafer", "Git_Tutorial/index.html#stash"),
             ("5.4.2", "Git Cherry-Pick & Git Worktrees for Isolated Multi-Branch Working",
              "Splicing specific commits across divergent branches; utilizing git worktree add to check out and build multiple branches simultaneously in linked separate directories.",
-             "https://www.youtube.com/watch?v=2uEqYw-N8u8", "00:00", "Fireship", "Git_Tutorial/index.html#worktrees"),
+             "https://www.youtube.com/watch?v=efVKPUr9D1A", "00:00", "Fireship", "Git_Tutorial/index.html#worktrees"),
             ("5.4.3", "Git Submodules & Subtrees for Multi-Repository Dependency Management",
              "Embedding foreign Git repositories as submodules at pinned commit hashes; .gitmodules configuration, git submodule update --init --recursive, and git subtree comparisons.",
-             "https://www.youtube.com/watch?v=gSlXo2iLFig", "00:00", "freeCodeCamp.org", "Git_Tutorial/index.html#submodules"),
+             "https://www.youtube.com/watch?v=gSlXo2iLBro", "00:00", "freeCodeCamp.org", "Git_Tutorial/index.html#submodules"),
             ("5.4.4", "Configuration Architecture, Global vs Local Scopes & Power Aliases",
              "Hierarchical configuration files (system, global ~/.gitconfig, local .git/config); setting core editors, credential helpers, line endings, and custom productivity aliases.",
-             "https://www.youtube.com/watch?v=hwP7mwU4ycQ", "00:00", "Corey Schafer", "Git_Tutorial/index.html#configuration"),
+             "https://www.youtube.com/watch?v=8wFhYlsf8Z4", "00:00", "Corey Schafer", "Git_Tutorial/index.html#configuration"),
             ("5.4.5", "Git Blame, Commit Attribution & Ignoring Whitespace Noise",
              "Line-by-line file attribution with git blame -L, tracing origin commits, ignoring whitespace and formatting churn with .git-blame-ignore-revs, and git log -S pickaxe search.",
-             "https://www.youtube.com/watch?v=9Z0l75g-1aU", "00:00", "The Net Ninja", "Git_Tutorial/index.html#whos-to-blame-for-this-code")
+             "https://www.youtube.com/watch?v=zbrvZPKEbDU", "00:00", "The Net Ninja", "Git_Tutorial/index.html#whos-to-blame-for-this-code")
         ]
     },
     {
@@ -131,13 +131,13 @@ GIT_SUBSECTIONS = [
         "concepts": [
             ("5.6.1", "Error Survival: [rejected] non-fast-forward (fetch first)",
              "Why Git rejects pushes when the remote branch has new commits; why blind force pushing is dangerous; resolving smoothly with git pull --rebase and pushing cleanly.",
-             "https://www.youtube.com/watch?v=vV_X1j_B13Y", "00:00", "Corey Schafer", "Git_Tutorial/index.html#appendix-errors-and-scary-messages"),
+             "https://www.youtube.com/watch?v=6O13IuACCxE", "00:00", "Corey Schafer", "Git_Tutorial/index.html#appendix-errors-and-scary-messages"),
             ("5.6.2", "Error Survival: You are in 'detached HEAD' state",
              "What a detached HEAD actually means (HEAD points directly to a commit hash rather than a named branch); how to inspect code safely, save experiments to a new branch, and get back to main.",
-             "https://www.youtube.com/watch?v=2ReR1YJnNUM", "00:00", "Fireship", "Git_Tutorial/index.html#the-git-log-and-head"),
+             "https://www.youtube.com/watch?v=C9BcYYMhTOo", "00:00", "Fireship", "Git_Tutorial/index.html#the-git-log-and-head"),
             ("5.6.3", "Error Survival: fatal: refusing to merge unrelated histories",
              "Diagnosing why this occurs when combining independently initialized Git repositories; utilizing --allow-unrelated-histories safely and stitching root commit histories.",
-             "https://www.youtube.com/watch?v=fctCbTWsPvg", "00:00", "Computerphile", "Git_Tutorial/index.html#appendix-errors-and-scary-messages"),
+             "https://www.youtube.com/watch?v=9PGvN6k7xxE", "00:00", "Computerphile", "Git_Tutorial/index.html#appendix-errors-and-scary-messages"),
             ("5.6.4", "Emergency Exit: Escaping Vim/Nano & Aborting Hazardous Git Operations",
              "Beej's essential guide to escaping the default terminal editor when trapped in a commit message (:wq, :q!, ZZ); safely aborting runaway merges (git merge --abort) and rebases (git rebase --abort).",
              "https://www.youtube.com/watch?v=ggSyF1SVFr4", "00:00", "Fireship", "Git_Tutorial/index.html#editor-get-out")

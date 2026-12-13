@@ -87,7 +87,7 @@
         }
         continue;
       }
-      if (isLocal(a)) continue;
+      if (isLocal(a) && !a.closest(".res-links")) continue;
       if (out.docs.length < MAX && !out.docs.some(function (d) { return d[1] === a.href; })) {
         out.docs.push([clean(a.textContent).replace(/^[📝🎥🔗📄↗\s]+/, "") || "Link", a.href]);
       }

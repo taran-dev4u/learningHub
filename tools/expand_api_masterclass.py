@@ -41,7 +41,7 @@ API_SUBSECTIONS = [
              "https://www.youtube.com/watch?v=yWzKJPw_VzM", "00:00", "Fireship", "https://graphql.org/learn/"),
             ("16.1.3", "gRPC & Protocol Buffers (Protobuf v3)",
              "HTTP/2 multiplexed framing, binary wire encoding (varints, zigzag, length-delimited), proto3 interface definition, communication patterns (Unary, Server Streaming, Client Streaming, Bidirectional Streaming), gRPC-Web bridging, deadlines/cancellations, and metadata interceptors.",
-             "https://www.youtube.com/watch?v=gnchfOoj9Ec", "00:00", "Hussein Nasser", "https://grpc.io/docs/what-is-grpc/core-concepts/"),
+             "https://www.youtube.com/watch?v=wcY7bvyE4q4", "00:00", "Hussein Nasser", "https://grpc.io/docs/what-is-grpc/core-concepts/"),
             ("16.1.4", "Real-Time & Streaming APIs: WebSockets, SSE & Webhooks",
              "WebSockets full-duplex persistent TCP frames (ws://, wss://), Server-Sent Events (SSE) unidirectional HTTP streaming (text/event-stream), Webhook outbound delivery patterns (HMAC-SHA256 signature verification, idempotency, exponential backoff retries, and dead-letter queues), and long polling fallback mechanics.",
              "https://www.youtube.com/watch?v=1BfCnjr_Vjg", "00:00", "Fireship", "https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events")
@@ -54,16 +54,16 @@ API_SUBSECTIONS = [
         "concepts": [
             ("16.2.1", "OpenAPI Specification (OAS 3.0 & 3.1) & Swagger Ecosystem",
              "Contract-first design, YAML/JSON schemas, paths, operations, request bodies, reusable components, discriminators, automated client/server SDK code generation (OpenAPI Generator), and interactive documentation (Swagger UI, Redoc, Stoplight).",
-             "https://www.youtube.com/watch?v=7PrxUe7vL5k", "00:00", "freeCodeCamp.org", "https://spec.openapis.org/oas/v3.1.0"),
+             "https://www.youtube.com/watch?v=mViFmjcDOoA", "00:00", "freeCodeCamp.org", "https://spec.openapis.org/oas/v3.1.0"),
             ("16.2.2", "AsyncAPI & Event-Driven Message Contracts",
              "Machine-readable specifications for asynchronous event architectures (Kafka topics, RabbitMQ queues, MQTT channels, WebSocket messages), channels, operations (send/receive), payload schemas, and protocol bindings.",
-             "https://www.youtube.com/watch?v=nN40NqQfKx8", "00:00", "IBM Technology", "https://www.asyncapi.com/docs/concepts/overview"),
+             "https://www.youtube.com/watch?v=A_fp7RaG5UY", "00:00", "IBM Technology", "https://www.asyncapi.com/docs/concepts"),
             ("16.2.3", "JSON Schema Validation & Consumer-Driven Contract Testing (Pact)",
              "Draft 2020-12 / Draft-07 schema validation engines (ajv, pydantic), consumer-driven contract testing with Pact, broker verification, preventing breaking schema regressions, and CI/CD contract validation gates.",
-             "https://www.youtube.com/watch?v=sAAX4W_G_1Q", "00:00", "Continuous Delivery", "https://json-schema.org/learn/getting-started-step-by-step"),
+             "https://www.youtube.com/watch?v=o3ViNZpTaKE", "00:00", "Continuous Delivery", "https://json-schema.org/learn/getting-started-step-by-step"),
             ("16.2.4", "API Versioning Strategies & Schema Evolution",
              "URI path versioning (/v1/), custom header versioning (Accept: application/vnd.company.v1+json), query parameter versioning, backward and forward compatibility rules (Additive Changes, Deprecation workflows via Sunset and Deprecation RFC headers, breaking change policies).",
-             "https://www.youtube.com/watch?v=XhIq6V4Xh2M", "00:00", "ByteByteGo", "https://restfulapi.net/versioning/")
+             "https://www.youtube.com/watch?v=vsb4ZkUytrU", "00:00", "ByteByteGo", "https://restfulapi.net/versioning/")
         ]
     },
     {
@@ -73,16 +73,16 @@ API_SUBSECTIONS = [
         "concepts": [
             ("16.3.1", "Pagination Patterns: Offset-Limit vs Keyset (Cursor-Based)",
              "Performance degradation of SQL OFFSET on large datasets, keyset/cursor pagination using indexed sort keys (created_at, id), encoding opaque cursors (Base64), RFC 5988 Link navigation headers, and infinite scrolling data contracts.",
-             "https://www.youtube.com/watch?v=zwBXIdn_3qI", "00:00", "Hussein Nasser", "https://jsonapi.org/format/#fetching-pagination"),
+             "https://www.youtube.com/watch?v=WUICbOOtAic", "00:00", "Hussein Nasser", "https://jsonapi.org/format/#fetching-pagination"),
             ("16.3.2", "Advanced Filtering, Multi-Field Sorting & Sparse Fieldsets",
              "JSON:API style compound filtering (?filter[status]=active&filter[price_gte]=100), dynamic multi-column ordering (?sort=-created_at,price), sparse fieldsets (?fields=id,title,author), and GraphQL field selection comparison.",
-             "https://www.youtube.com/watch?v=u18N7rZ-xL8", "00:00", "Web Dev Simplified", "https://jsonapi.org/format/#fetching-filtering"),
+             "https://www.youtube.com/watch?v=eR3mYCNEIbU", "00:00", "Web Dev Simplified", "https://jsonapi.org/format/#fetching-filtering"),
             ("16.3.3", "HTTP Caching, Conditional Requests & CDN Edge Validation",
              "Cache-Control directives (max-age, s-maxage, no-cache, no-store, must-revalidate, stale-while-revalidate), validator headers (Strong ETag vs Weak W/..., Last-Modified), conditional requests (If-None-Match -> 304 Not Modified, If-Match optimistic concurrency), and CDN edge caching.",
-             "https://www.youtube.com/watch?v=HiBdZskyv2A", "00:00", "Computerphile", "https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching"),
+             "https://www.youtube.com/watch?v=za182ut2vgQ", "00:00", "Computerphile", "https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching"),
             ("16.3.4", "Payload Compression, Streaming & Binary Encodings",
              "HTTP payload compression algorithms (Gzip, Brotli br), Content-Encoding vs Transfer-Encoding: chunked, newline-delimited JSON (NDJSON) streaming for large tabular exports, and binary payload serialization (MessagePack, CBOR, Avro).",
-             "https://www.youtube.com/watch?v=4b4MUYve_U8", "00:00", "Computerphile", "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Encoding")
+             "https://www.youtube.com/watch?v=vNQqe6PGCH4", "00:00", "Computerphile", "https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Encoding")
         ]
     },
     {
@@ -101,7 +101,7 @@ API_SUBSECTIONS = [
              "https://www.youtube.com/watch?v=ADHcBxEXvFA", "00:00", "ByteByteGo", "https://martinfowler.com/bliki/CircuitBreaker.html"),
             ("16.4.4", "RFC 7807 / RFC 9457 Problem Details & Standardized Errors",
              "Structured machine-readable error representations (application/problem+json), standard fields (type, title, status, detail, instance, invalid_params), correlation/request trace IDs, suppressing internal stack traces, and developer-friendly error taxonomies.",
-             "https://www.youtube.com/watch?v=2n3xS8eR2J8", "00:00", "IBM Technology", "https://datatracker.ietf.org/doc/html/rfc7807")
+             "https://www.youtube.com/watch?v=5vC-IZFkwkg", "00:00", "IBM Technology", "https://datatracker.ietf.org/doc/html/rfc7807")
         ]
     },
     {
@@ -117,10 +117,10 @@ API_SUBSECTIONS = [
              "https://www.youtube.com/watch?v=CPbvxxslDTU", "00:00", "ByteByteGo", "https://oauth.net/2/"),
             ("16.5.3", "Fine-Grained Authorization: RBAC, ABAC & Policy as Code",
              "Role-Based Access Control (RBAC), Attribute-Based Access Control (ABAC) evaluating user/resource/environment attributes, OAuth scopes vs JWT claims, and Policy-as-Code engines (Open Policy Agent OPA / Rego, AWS Cedar, Zanzibar relationship-based access control ReBAC).",
-             "https://www.youtube.com/watch?v=R6tUNpR4flk", "00:00", "IBM Technology", "https://www.openpolicyagent.org/docs/latest/"),
+             "https://www.youtube.com/watch?v=rvZ35YW4t5k", "00:00", "IBM Technology", "https://www.openpolicyagent.org/docs/latest/"),
             ("16.5.4", "OWASP API Security Top 10 Vulnerabilities & Defense in Depth",
              "Broken Object Level Authorization (BOLA/IDOR) mitigations, Broken Function Level Authorization (BFLA), Unrestricted Resource Consumption, Mass Assignment / Object Property Level Authorization, Server-Side Request Forgery (SSRF) in webhook dispatchers, CORS policy (Access-Control-Allow-Origin, preflight OPTIONS), and input sanitization.",
-             "https://www.youtube.com/watch?v=4sE1a4Yk9_o", "00:00", "freeCodeCamp.org", "https://owasp.org/API-Security/editions/2023/en/0x11-t10/")
+             "https://www.youtube.com/watch?v=YYe0FdfdgDU", "00:00", "freeCodeCamp.org", "https://owasp.org/API-Security/editions/2023/en/0x11-t10/")
         ]
     },
     {
@@ -130,16 +130,16 @@ API_SUBSECTIONS = [
         "concepts": [
             ("16.6.1", "API Gateway Architectural Patterns & Topologies",
              "Edge gateway vs internal microgateway, reverse proxy routing, SSL/TLS termination, protocol translation (REST-to-gRPC, JSON-to-Kafka), request transformation, and top modern gateways (Kong Gateway, Apache APISIX, Traefik, AWS API Gateway, Envoy Proxy).",
-             "https://www.youtube.com/watch?v=hRP5VvC9r0I", "00:00", "ByteByteGo", "https://docs.konghq.com/gateway/latest/"),
+             "https://www.youtube.com/watch?v=6ULyxuHKxg8", "00:00", "ByteByteGo", "https://docs.konghq.com/gateway/latest/"),
             ("16.6.2", "Service Mesh & Microservice East-West Traffic",
              "Envoy data plane sidecars, Istio / Linkerd control planes, mTLS automatic encryption, traffic management (canary deployments, percentage traffic splitting, fault injection), and circuit breaking at the infrastructure mesh layer.",
              "https://www.youtube.com/watch?v=16fgzklcF7Y", "00:00", "IBM Technology", "https://istio.io/latest/about/service-mesh/"),
             ("16.6.3", "Distributed Tracing, Metrics & Observability (OpenTelemetry)",
              "W3C Trace Context standards (traceparent, tracestate), OpenTelemetry (OTel) instrumentation, distributed trace context propagation across HTTP/gRPC boundaries, Jaeger and Zipkin visualization, and API Golden Signals (Latency, Traffic, Errors, Saturation).",
-             "https://www.youtube.com/watch?v=l_tQ_h6_ZlE", "00:00", "ByteByteGo", "https://opentelemetry.io/docs/concepts/what-is-opentelemetry/"),
+             "https://www.youtube.com/watch?v=lbrZ25eKUoI", "00:00", "ByteByteGo", "https://opentelemetry.io/docs/concepts/what-is-opentelemetry/"),
             ("16.6.4", "API Developer Experience (DX), Mocking & Governance",
              "Developer self-service onboarding portals, interactive API documentation, sandbox environments and mock servers (Prism, Mockoon), API monetization and quota tiers, SDK maintenance automation, and enterprise schema linters (Spectral).",
-             "https://www.youtube.com/watch?v=rTmyJkZk37g", "00:00", "Continuous Delivery", "https://stoplight.io/open-source/spectral")
+             "https://www.youtube.com/watch?v=_gQaygjm_hg", "00:00", "Continuous Delivery", "https://stoplight.io/open-source/spectral")
         ]
     }
 ]

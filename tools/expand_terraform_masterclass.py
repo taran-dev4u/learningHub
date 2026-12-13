@@ -100,7 +100,7 @@ TERRAFORM_SUBSECTIONS = [
              "https://www.youtube.com/watch?v=SLB_c_ayRMo&t=6200s", "01:43:20", "freeCodeCamp.org", "https://developer.hashicorp.com/terraform/language/import"),
             ("8.4.4", "Declarative Architecture Refactoring: moved Blocks (Terraform 1.1+)",
              "Refactoring legacy monolithic codebases into modular architectures without resource destruction: declarative moved { from = ... to = ... } blocks, recording rename history in version control, and eliminating hazardous manual state mv commands across distributed teams.",
-             "https://www.youtube.com/watch?v=Yc53L_V39-Q", "00:00", "Christian Lempa", "https://developer.hashicorp.com/terraform/language/modules/develop/refactoring")
+             "https://www.youtube.com/watch?v=4iwULqoBCk4", "00:00", "Christian Lempa", "https://developer.hashicorp.com/terraform/language/modules/develop/refactoring")
         ]
     },
     {
@@ -110,13 +110,13 @@ TERRAFORM_SUBSECTIONS = [
         "concepts": [
             ("8.5.1", "DRY Architecture with Terragrunt: Remote State Inheritance & Dependency Blocks",
              "Terragrunt orchestration layer for keeping Terraform configurations DRY, automated S3/DynamoDB remote state backend generation, hierarchical variable inheritance (find_in_parent_folders()), and DAG-directed multi-module execution (terragrunt run-all apply).",
-             "https://www.youtube.com/watch?v=u3O28tB0D70", "00:00", "TechWorld with Nana", "https://terragrunt.gruntwork.io/docs/"),
+             "https://www.youtube.com/watch?v=-frSsUOYFuA", "00:00", "TechWorld with Nana", "https://terragrunt.gruntwork.io/docs/"),
             ("8.5.2", "Automated CI/CD Pipelines: GitHub Actions, GitLab CI & Speculative PR Plans",
              "Enterprise IaC CI/CD delivery: automated linting, security scanning, generating speculative plan diffs posted as PR comments, branch protection rules, OIDC token authentication for AWS/Azure/GCP (eliminating long-lived cloud keys), and automated gated apply on main branch merge.",
-             "https://www.youtube.com/watch?v=GpzPzM5xLp0", "00:00", "Abhishek Veeramalla", "https://developer.hashicorp.com/terraform/tutorials/automation/github-actions"),
+             "https://www.youtube.com/watch?v=YLtlz88zrLg", "00:00", "Abhishek Veeramalla", "https://developer.hashicorp.com/terraform/tutorials/automation/github-actions"),
             ("8.5.3", "Terraform Cloud (HCP Terraform) & Terraform Enterprise Architecture",
              "Hosted remote execution environments, team access controls (RBAC), private module registries, automated plan execution on Git push, Cost Estimation engines, Sentinel policy enforcement, audit logs, and self-hosted private agent pools.",
-             "https://www.youtube.com/watch?v=Vl0v_6N4Kk8", "00:00", "TechWorld with Nana", "https://developer.hashicorp.com/terraform/cloud-docs"),
+             "https://www.youtube.com/watch?v=l5k1ai_GBDE", "00:00", "TechWorld with Nana", "https://developer.hashicorp.com/terraform/cloud-docs"),
             ("8.5.4", "Multi-Provider & Multi-Region Orchestration: Provider Aliases & AssumeRole Delegation",
              "Managing multi-region cloud architectures with provider aliases (provider aws { alias = us_west }), cross-account infrastructure provisioning using AWS STS assume_role blocks, and multi-cloud orchestration combining AWS, Cloudflare, Datadog, and Kubernetes providers in a single deployment graph.",
              "https://www.youtube.com/watch?v=SLB_c_ayRMo&t=7800s", "02:10:00", "freeCodeCamp.org", "https://developer.hashicorp.com/terraform/language/providers/configuration#alias-multiple-provider-configurations")
@@ -129,16 +129,16 @@ TERRAFORM_SUBSECTIONS = [
         "concepts": [
             ("8.6.1", "Static Code Analysis, Linting & Security Scanning: TFLint, tfsec & Checkov",
              "Shift-left IaC security: pre-commit static analysis, catching syntax errors and deprecated cloud arguments with TFLint, scanning Abstract Syntax Trees (AST) for insecure defaults (unencrypted S3 buckets, open 0.0.0.0/0 security groups) using Checkov and tfsec/Trivy.",
-             "https://www.youtube.com/watch?v=f_VpP3Wj85w", "00:00", "Christian Lempa", "https://www.checkov.io/"),
+             "https://www.youtube.com/watch?v=ao6lDslxnoM", "00:00", "Christian Lempa", "https://www.checkov.io/"),
             ("8.6.2", "Policy as Code & Guardrails: HashiCorp Sentinel & Open Policy Agent (OPA / Rego)",
              "Enforcing enterprise compliance before provisioning: Sentinel advisory/soft-mandatory/hard-mandatory policies, OPA Rego evaluation over terraform show -json plan outputs, enforcing mandatory tagging, CIDR restrictions, approved instance types, and cost guardrails.",
-             "https://www.youtube.com/watch?v=q6gI6A6Y2l4", "00:00", "TechWorld with Nana", "https://developer.hashicorp.com/sentinel/docs"),
+             "https://www.youtube.com/watch?v=lZMkAZz1ZvQ", "00:00", "TechWorld with Nana", "https://developer.hashicorp.com/sentinel/docs"),
             ("8.6.3", "Native Integration Testing: The terraform test Framework (Terraform 1.6+)",
              "First-class HCL-native unit and integration testing: .tftest.hcl test files, run blocks for execution phases, mock providers for zero-cost testing, assertions on output values and resource attributes, and validating module edge cases without deploying actual cloud infrastructure.",
-             "https://www.youtube.com/watch?v=uX37F2xS_aM", "00:00", "Christian Lempa", "https://developer.hashicorp.com/terraform/language/tests"),
+             "https://www.youtube.com/watch?v=o5mtHtfR45Q", "00:00", "Christian Lempa", "https://developer.hashicorp.com/terraform/language/tests"),
             ("8.6.4", "Continuous Drift Detection & Automated Self-Healing Workflows",
              "Mitigating out-of-band manual changes made via cloud web consoles: scheduled cron-triggered terraform plan -detailed-exitcode jobs, drift alerting to Slack and PagerDuty, automated remediation via GitOps controllers (Weave TF-Controller, Flux, ArgoCD), and human-in-the-loop review strategies.",
-             "https://www.youtube.com/watch?v=jWd7vK4_f44", "00:00", "TechWorld with Nana", "https://developer.hashicorp.com/terraform/tutorials/state/drift-detection")
+             "https://www.youtube.com/watch?v=FHoPzQQJw_Y", "00:00", "TechWorld with Nana", "https://developer.hashicorp.com/terraform/language/state")
         ]
     }
 ]
