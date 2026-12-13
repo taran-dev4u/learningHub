@@ -790,7 +790,7 @@ html.black, html[data-theme="black"] {
 
 </style>
 </head>
-<body>
+<body data-site="cloud">
 <div class="wrap">
   <div class="tech-breadcrumb">
     <a href="all_tech.html" class="tech-bc-home">← All-in-One Tech Portal</a>
@@ -799,22 +799,22 @@ html.black, html[data-theme="black"] {
   </div>
 
   <div class="hero">
-    <div class="edition">Infrastructure as Code &middot; Masterclass 06 &middot; 6 Subsections &middot; 24 Concepts</div>
+    <div class="edition">Infrastructure as Code &middot; Masterclass 06 &middot; 11 Subsections &middot; 55 Concepts</div>
     <h1>Terraform & Infrastructure as Code Masterclass</h1>
-    <p class="subtitle">Enterprise IaC: declarative HCL syntax, provider patterns, remote S3/GCS state backends, DynamoDB locking, modular architectures, and drift management.</p>
+    <p class="subtitle">Enterprise IaC with Terraform &amp; OpenTofu: HCL2 type system &amp; plugin RPC lifecycle, DAG dependency graphs &amp; for_each/dynamic comprehensions, remote state &amp; S3/DynamoDB locking, ephemeral &amp; write-only secrets, reusable modules &amp; semantic versioning, moved/removed/import/check refactoring, Terragrunt &amp; Terraform Stacks, OIDC CI/CD &amp; Atlantis/HCP/Crossplane, OPA/Sentinel/Checkov/TFLint, native .tftest.hcl mocks &amp; Infracost, and multi-account landing zones.</p>
   </div>
 
   <div class="stats">
-    <div class="stat"><div class="n">6</div><div class="l">Subsections</div></div>
-    <div class="stat"><div class="n">24</div><div class="l">Concepts</div></div>
+    <div class="stat"><div class="n">11</div><div class="l">Subsections</div></div>
+    <div class="stat"><div class="n">55</div><div class="l">Concepts</div></div>
     <div class="stat"><div class="n">100%</div><div class="l">Curated</div></div>
-    <div class="stat"><div class="n">25+</div><div class="l">Verified Docs &amp; Labs</div></div>
+    <div class="stat"><div class="n">60+</div><div class="l">Verified Docs &amp; Labs</div></div>
   </div>
 
   <div class="overall-progress">
     <span class="lbl">Masterclass Progress</span>
     <div class="bar-track"><div class="bar-fill" id="overall-bar"></div></div>
-    <span class="pct" id="overall-pct">0 / 24</span>
+    <span class="pct" id="overall-pct">0 / 55</span>
   </div>
 
   <div class="controls">
@@ -824,7 +824,7 @@ html.black, html[data-theme="black"] {
       <button class="filter-btn" data-filter="status" data-val="undone">Not Done</button>
       <button class="filter-btn status-bookmarked" data-filter="status" data-val="bookmarked">★ Bookmarked</button>
       <span class="sep"></span>
-      <div class="search"><input id="search-input" placeholder="Search 24 concepts…" type="search"/></div>
+      <div class="search"><input id="search-input" placeholder="Search 55 concepts…" type="search"/></div>
       <button class="icon-btn" id="random-btn" title="Random concept">🎲</button>
       <button class="icon-btn" id="theme-toggle" title="Toggle theme">🌓</button>
       <button class="icon-btn" onclick="window.print()" title="Print">🖨️</button>
@@ -838,13 +838,7 @@ html.black, html[data-theme="black"] {
     <div class="focus-bar-left">
       <span class="focus-bar-pill">Domain 8 of 16</span>
       <span class="focus-bar-title">Infrastructure as Code (IaC) with Terraform</span>
-      <span class="focus-bar-stats">24 concepts &bull; 6 subsections</span>
-    </div>
-    <div class="focus-bar-right">
-      <button type="button" class="focus-btn" onclick="navigateDomain(-1)">← Prev Domain</button>
-      <button type="button" class="focus-btn view-all-btn" onclick="switchDomain('all')">🌐 View All (16)</button>
-      <button type="button" class="focus-btn" onclick="navigateDomain(1)">Next Domain →</button>
-      
+      <span class="focus-bar-stats">55 concepts &bull; 11 subsections</span>
     </div>
   </div>
   <div class="section-banner" style="background:linear-gradient(135deg, hsl(270, 85%, 45%), hsl(290, 75%, 35%))">
@@ -852,308 +846,639 @@ html.black, html[data-theme="black"] {
     <div class="info">
       <div class="label">Section 8 of 16</div>
       <h2>8. Infrastructure as Code (IaC) with Terraform</h2>
-      <div class="meta">6 subsections · 24 concepts</div>
+      <div class="meta">11 subsections · 55 concepts</div>
     </div>
     <div class="ppg">
-      <div class="pct-text" data-pp-text="8">0 / 24</div>
+      <div class="pct-text" data-pp-text="8">0 / 55</div>
       <div class="pp-track"><div class="pp-fill" data-pp-fill="8"></div></div>
     </div>
   </div>
   <div class="section-desc">
-    <div class="tagline">Declarative cloud provisioning, state graph dependency resolution, and immutable infrastructure delivery.</div>
-    <div class="row"><b>Core Focus:</b> HCL configuration, remote state locking with S3 &amp; DynamoDB, reusable module design, and drift reconciliation.</div>
-    <div class="row"><b>Production Trade-offs:</b> State lock concurrency bottlenecks vs concurrent team updates, monolithic state files vs layered workspaces.</div>
+    <div class="tagline">End-to-end Infrastructure as Code (IaC) with Terraform &amp; OpenTofu: HCL2 type system &amp; core RPC plugin lifecycle, DAG dependency graphs &amp; for_each/dynamic comprehensions, remote state backends &amp; S3 native/DynamoDB locking, ephemeral &amp; write-only secrets, modular composition &amp; semantic versioning, lifecycle/check/moved/removed/import refactoring, Terragrunt &amp; Terraform Stacks, OIDC CI/CD &amp; Atlantis/HCP/Crossplane, OPA/Sentinel/Checkov/TFLint security, native .tftest.hcl mocks &amp; Infracost, and multi-account landing zones.</div>
+    <div class="row"><b>Core Focus:</b> Desired-state DAG reconciliation, remote state locking &amp; zero-secret ephemeral resources, clean reusable module boundaries, declarative moved/removed/import refactoring, Policy as Code guardrails, and layered blast-radius state architecture.</div>
+    <div class="row"><b>Production Trade-offs:</b> Workspaces vs directory-isolated roots, count vs for_each index stability, Terragrunt/Terraform Stacks vs monolith roots, OpenTofu client-side encryption vs HCP Terraform, and mocked .tftest.hcl unit tests vs live Terratest sandboxes.</div>
   </div>
-  <div class="resources-section">
-    <div class="head" onclick="this.parentElement.classList.toggle('open')">
-      <h4>📚 Learn this domain</h4>
-      <div><span class="count">4 curated resources</span><span class="chevron">▶</span></div>
-    </div>
-    <div class="resources-body">
-      <div class="res-grid">
-        <a class="res-link" href="https://developer.hashicorp.com/terraform/docs" target="_blank" rel="noopener"><span class="res-icon">📖</span><span class="res-title">Terraform Documentation &amp; Tutorials</span><span class="res-source">HashiCorp</span></a>
-        <a class="res-link" href="https://www.youtube.com/watch?v=SLB_c_ayRMo" target="_blank" rel="noopener"><span class="res-icon">🎥</span><span class="res-title">Terraform Course - Automate Your AWS Cloud Infrastructure (YouTube)</span><span class="res-source">freeCodeCamp</span></a>
-        <a class="res-link" href="https://www.terraform-best-practices.com/" target="_blank" rel="noopener"><span class="res-icon">📝</span><span class="res-title">Terraform Best Practices (Anton Babenko)</span><span class="res-source">Community</span></a>
-        <a class="res-link" href="https://registry.terraform.io/" target="_blank" rel="noopener"><span class="res-icon">📦</span><span class="res-title">Terraform Registry: Official Cloud Providers</span><span class="res-source">HashiCorp</span></a>
-      </div>
-    </div>
-  </div>
-    <div class="subsection">
-    <div class="subsection-head">
-      <span class="subsection-tag">8.1</span>
-      <h3>Terraform Core Architecture, HCL2 Syntax &amp; Execution Lifecycle</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
-    </div>
-    <div class="subsection-desc">Declarative infrastructure paradigms, HCL2 syntax constructs, input variable validation, execution graph generation, and provider plugin architectures.</div>
-    <ol class="concepts">
-      <li data-cid="8.1.1" data-name="iac declarative paradigm desired state vs imperative scripting">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">IaC Declarative Paradigm: Desired State vs Imperative Scripting</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Declarative state models vs imperative scripts, idempotency, convergence, immutable infrastructure principles, avoiding manual configuration drift, and infrastructure reproducibility across environments.</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=7xngnjfIlK4&amp;t=56s" data-vtitle="IaC Declarative Paradigm: Desired State vs Imperative Scripting" data-vchannel="DevOps Directive" data-start="56" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: IaC Declarative Paradigm: Desired State vs Imperative Scripting">🎬YT</a><a href="https://developer.hashicorp.com/terraform/intro" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-      <li data-cid="8.1.2" data-name="hcl2 syntax foundations blocks arguments types variable validation">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">HCL2 Syntax Foundations: Blocks, Arguments, Types &amp; Variable Validation</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">HashiCorp Configuration Language (HCL2) block types (terraform, provider, resource, variable, output, locals), strict type constraints (string, number, bool, list, map, object, tuple), custom validation blocks with regex and condition rules, and sensitive output masking.</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=7xngnjfIlK4&amp;t=251s" data-vtitle="HCL2 Syntax Foundations: Blocks, Arguments, Types &amp; Variable Validation" data-vchannel="DevOps Directive" data-start="251" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: HCL2 Syntax Foundations: Blocks, Arguments, Types &amp; Variable Validation">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/syntax/configuration" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-      <li data-cid="8.1.3" data-name="the core terraform lifecycle init validate plan apply destroy">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">The Core Terraform Lifecycle: init, validate, plan, apply &amp; destroy</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Provider plugin resolution, .terraform.lock.hcl dependency lockfiles, static configuration validation, execution plan computation (terraform plan -out=tfplan), spec-driven atomic applies, targeted destroys, and CI/CD exit codes (-detailed-exitcode).</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=7xngnjfIlK4&amp;t=876s" data-vtitle="The Core Terraform Lifecycle: init, validate, plan, apply &amp; destroy" data-vchannel="DevOps Directive" data-start="876" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: The Core Terraform Lifecycle: init, validate, plan, apply &amp; destroy">🎬YT</a><a href="https://developer.hashicorp.com/terraform/cli/commands" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-      <li data-cid="8.1.4" data-name="resource dependency graph engine implicit vs explicit depends on execution graphs">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">Resource Dependency Graph Engine: Implicit vs Explicit (depends_on) Execution Graphs</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Directed Acyclic Graph (DAG) construction, topological sorting, implicit references via attribute interpolation, explicit ordering via depends_on, parallel resource walking, cycle detection algorithms, and graph export (terraform graph | dot -Tsvg).</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=7xngnjfIlK4&amp;t=1213s" data-vtitle="Resource Dependency Graph Engine: Implicit vs Explicit (depends_on) Execution Graphs" data-vchannel="DevOps Directive" data-start="1213" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Resource Dependency Graph Engine: Implicit vs Explicit (depends_on) Execution Graphs">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/resources/behavior#dependencies" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-    </ol>
-  </div>
-  <div class="subsection">
-    <div class="subsection-head">
-      <span class="subsection-tag">8.2</span>
-      <h3>State Management, Remote Backends &amp; Distributed Concurrency</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
-    </div>
-    <div class="subsection-desc">State file schema internals, centralized remote backends, distributed lock acquisition, sensitive value protections, and environment state isolation.</div>
-    <ol class="concepts">
-      <li data-cid="8.2.1" data-name="terraform state internals terraform tfstate schema lineage serial">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">Terraform State Internals: terraform.tfstate Schema, Lineage &amp; Serial</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Mapping declarative HCL blocks to real cloud provider resource IDs, state metadata schema v4, cryptographic checksums, serial version increments, lineage UUID tracking, and out-of-band drift discovery during refresh phases.</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=7xngnjfIlK4&amp;t=1712s" data-vtitle="Terraform State Internals: terraform.tfstate Schema, Lineage &amp; Serial" data-vchannel="DevOps Directive" data-start="1712" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Terraform State Internals: terraform.tfstate Schema, Lineage &amp; Serial">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/state" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-      <li data-cid="8.2.2" data-name="remote backends distributed state locking s3 dynamodb azure blob gcs">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">Remote Backends &amp; Distributed State Locking: S3 + DynamoDB, Azure Blob &amp; GCS</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Centralized remote state architectures, server-side encryption (KMS / customer-managed keys), distributed mutual exclusion locking with DynamoDB LockID / Azure blob leases, preventing catastrophic concurrent apply collisions in multi-engineer teams.</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=7xngnjfIlK4&amp;t=2711s" data-vtitle="Remote Backends &amp; Distributed State Locking: S3 + DynamoDB, Azure Blob &amp; GCS" data-vchannel="DevOps Directive" data-start="2711" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Remote Backends &amp; Distributed State Locking: S3 + DynamoDB, Azure Blob &amp; GCS">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/settings/backends/configuration" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-      <li data-cid="8.2.3" data-name="sensitive data in state backend security hardening">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">Sensitive Data in State &amp; Backend Security Hardening</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Risks of plaintext secrets (database passwords, private keys, API tokens) stored inside state files, ephemeral values, KMS envelope encryption at rest, IAM least-privilege backend bucket policies, and decoupling secrets via HashiCorp Vault.</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=7xngnjfIlK4&amp;t=4280s" data-vtitle="Sensitive Data in State &amp; Backend Security Hardening" data-vchannel="DevOps Directive" data-start="4280" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Sensitive Data in State &amp; Backend Security Hardening">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/state/sensitive-data" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-      <li data-cid="8.2.4" data-name="environment isolation workspaces vs directory isolated root modules">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">Environment Isolation: Workspaces vs Directory-Isolated Root Modules</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">State isolation trade-offs: terraform workspace single-backend branch switching vs directory-isolated environment roots (environments/dev, environments/prod), blast radius containment, and preventing accidental cross-environment destruction.</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=SLB_c_ayRMo&amp;t=2820s" data-vtitle="Environment Isolation: Workspaces vs Directory-Isolated Root Modules" data-vchannel="freeCodeCamp.org" data-start="2820" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Environment Isolation: Workspaces vs Directory-Isolated Root Modules">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/state/workspaces" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-    </ol>
-  </div>
-  <div class="subsection">
-    <div class="subsection-head">
-      <span class="subsection-tag">8.3</span>
-      <h3>Dynamic Configuration, Meta-Arguments &amp; Reusable Module Engineering</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
-    </div>
-    <div class="subsection-desc">Standard module composition, count vs for_each iteration semantics, dynamic nested blocks, HCL collection comprehensions, and data source lookups.</div>
-    <ol class="concepts">
-      <li data-cid="8.3.1" data-name="reusable module architecture root vs child modules clean interface contracts">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">Reusable Module Architecture: Root vs Child Modules &amp; Clean Interface Contracts</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Standard module structure (main.tf, variables.tf, outputs.tf, versions.tf), input variable defaults and descriptions, output encapsulation, public registry vs private Git/HTTP module sourcing, and semantic version pinning (~&gt; 2.0).</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=7xngnjfIlK4&amp;t=4802s" data-vtitle="Reusable Module Architecture: Root vs Child Modules &amp; Clean Interface Contracts" data-vchannel="DevOps Directive" data-start="4802" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Reusable Module Architecture: Root vs Child Modules &amp; Clean Interface Contracts">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/modules" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-      <li data-cid="8.3.2" data-name="meta arguments count vs for each dynamic nested blocks">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">Meta-Arguments: count vs for_each &amp; Dynamic Nested Blocks</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Conditional resource instantiation (count = var.enabled ? 1 : 0), map/set iteration with for_each avoiding index shifting bugs, dynamic nested configuration blocks (dynamic tag { for_each = ... content { ... } }), and iterator variables.</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=7xngnjfIlK4&amp;t=5340s" data-vtitle="Meta-Arguments: count vs for_each &amp; Dynamic Nested Blocks" data-vchannel="DevOps Directive" data-start="5340" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Meta-Arguments: count vs for_each &amp; Dynamic Nested Blocks">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/meta-arguments/for_each" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-      <li data-cid="8.3.3" data-name="hcl advanced functions expressions collection comprehensions">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">HCL Advanced Functions, Expressions &amp; Collection Comprehensions</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Built-in collection transformations: merge(), flatten(), lookup(), slice(), zipmap(); conditional ternary operators, for list and map comprehensions with filtering ([for k, v in var.map : v if v.active]), and splat expressions (aws_subnet.public[*].id).</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=SLB_c_ayRMo&amp;t=4500s" data-vtitle="HCL Advanced Functions, Expressions &amp; Collection Comprehensions" data-vchannel="freeCodeCamp.org" data-start="4500" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: HCL Advanced Functions, Expressions &amp; Collection Comprehensions">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/functions" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-      <li data-cid="8.3.4" data-name="data sources cross stack state sharing terraform remote state">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">Data Sources &amp; Cross-Stack State Sharing: terraform_remote_state</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Reading existing cloud infrastructure metadata without managing its lifecycle (data aws_ami, data aws_vpc), cross-layer state sharing via terraform_remote_state data sources, and loosely coupled alternatives (SSM Parameter Store, AWS Cloud Map).</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=7xngnjfIlK4&amp;t=5766s" data-vtitle="Data Sources &amp; Cross-Stack State Sharing: terraform_remote_state" data-vchannel="DevOps Directive" data-start="5766" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Data Sources &amp; Cross-Stack State Sharing: terraform_remote_state">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/data-sources" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-    </ol>
-  </div>
-  <div class="subsection">
-    <div class="subsection-head">
-      <span class="subsection-tag">8.4</span>
-      <h3>Resource Lifecycle Hooks, Refactoring &amp; Advanced State Operations</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
-    </div>
-    <div class="subsection-desc">Lifecycle meta-arguments, surgical state modifications, brownfield import automation, and zero-downtime declarative refactoring using moved blocks.</div>
-    <ol class="concepts">
-      <li data-cid="8.4.1" data-name="resource lifecycle meta arguments create before destroy prevent destroy ignore changes">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">Resource Lifecycle Meta-Arguments: create_before_destroy, prevent_destroy &amp; ignore_changes</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Zero-downtime resource replacement semantics (create_before_destroy = true), safety guards preventing accidental destruction of mission-critical databases (prevent_destroy = true), and ignoring auto-scaled or externally mutated attributes (ignore_changes = [tags, desired_count]).</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=7xngnjfIlK4&amp;t=6210s" data-vtitle="Resource Lifecycle Meta-Arguments: create_before_destroy, prevent_destroy &amp; ignore_changes" data-vchannel="DevOps Directive" data-start="6210" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Resource Lifecycle Meta-Arguments: create_before_destroy, prevent_destroy &amp; ignore_changes">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/meta-arguments/lifecycle" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-      <li data-cid="8.4.2" data-name="state inspection surgical cli manipulation state list show mv rm replace">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">State Inspection &amp; Surgical CLI Manipulation: state list, show, mv, rm &amp; replace</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Targeted debugging with terraform state list and terraform state show, safe resource address renaming with terraform state mv, unbinding resources with terraform state rm, and forcing targeted rebuilds via terraform apply -replace=....</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=7xngnjfIlK4&amp;t=3503s" data-vtitle="State Inspection &amp; Surgical CLI Manipulation: state list, show, mv, rm &amp; replace" data-vchannel="DevOps Directive" data-start="3503" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: State Inspection &amp; Surgical CLI Manipulation: state list, show, mv, rm &amp; replace">🎬YT</a><a href="https://developer.hashicorp.com/terraform/cli/commands/state" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-      <li data-cid="8.4.3" data-name="declarative resource import code generation import blocks terraform 1 5">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">Declarative Resource Import &amp; Code Generation: import Blocks (Terraform 1.5+)</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Adopting brownfield infrastructure: interactive terraform import CLI command vs modern declarative import { to = ... id = ... } blocks, automatic HCL code generation with terraform plan -generate-config-out=generated.tf, and bringing unmanaged cloud assets under IaC control.</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=SLB_c_ayRMo&amp;t=6200s" data-vtitle="Declarative Resource Import &amp; Code Generation: import Blocks (Terraform 1.5+)" data-vchannel="freeCodeCamp.org" data-start="6200" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Declarative Resource Import &amp; Code Generation: import Blocks (Terraform 1.5+)">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/import" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-      <li data-cid="8.4.4" data-name="declarative architecture refactoring moved blocks terraform 1 1">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">Declarative Architecture Refactoring: moved Blocks (Terraform 1.1+)</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Refactoring legacy monolithic codebases into modular architectures without resource destruction: declarative moved { from = ... to = ... } blocks, recording rename history in version control, and eliminating hazardous manual state mv commands across distributed teams.</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=4iwULqoBCk4" data-vtitle="Declarative Architecture Refactoring: moved Blocks (Terraform 1.1+)" data-vchannel="Christian Lempa" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Declarative Architecture Refactoring: moved Blocks (Terraform 1.1+)">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/modules/develop/refactoring" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-    </ol>
-  </div>
-  <div class="subsection">
-    <div class="subsection-head">
-      <span class="subsection-tag">8.5</span>
-      <h3>Multi-Environment Orchestration, Terragrunt &amp; CI/CD GitOps</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
-    </div>
-    <div class="subsection-desc">Terragrunt DRY orchestration, automated PR plan reviews with GitHub Actions, Terraform Cloud / Enterprise workflows, and multi-region / multi-account provider patterns.</div>
-    <ol class="concepts">
-      <li data-cid="8.5.1" data-name="dry architecture with terragrunt remote state inheritance dependency blocks">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">DRY Architecture with Terragrunt: Remote State Inheritance &amp; Dependency Blocks</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Terragrunt orchestration layer for keeping Terraform configurations DRY, automated S3/DynamoDB remote state backend generation, hierarchical variable inheritance (find_in_parent_folders()), and DAG-directed multi-module execution (terragrunt run-all apply).</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=-frSsUOYFuA" data-vtitle="DRY Architecture with Terragrunt: Remote State Inheritance &amp; Dependency Blocks" data-vchannel="TechWorld with Nana" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: DRY Architecture with Terragrunt: Remote State Inheritance &amp; Dependency Blocks">🎬YT</a><a href="https://terragrunt.gruntwork.io/docs/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-      <li data-cid="8.5.2" data-name="automated ci cd pipelines github actions gitlab ci speculative pr plans">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">Automated CI/CD Pipelines: GitHub Actions, GitLab CI &amp; Speculative PR Plans</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enterprise IaC CI/CD delivery: automated linting, security scanning, generating speculative plan diffs posted as PR comments, branch protection rules, OIDC token authentication for AWS/Azure/GCP (eliminating long-lived cloud keys), and automated gated apply on main branch merge.</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=YLtlz88zrLg" data-vtitle="Automated CI/CD Pipelines: GitHub Actions, GitLab CI &amp; Speculative PR Plans" data-vchannel="Abhishek Veeramalla" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Automated CI/CD Pipelines: GitHub Actions, GitLab CI &amp; Speculative PR Plans">🎬YT</a><a href="https://developer.hashicorp.com/terraform/tutorials/automation/github-actions" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-      <li data-cid="8.5.3" data-name="terraform cloud hcp terraform terraform enterprise architecture">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">Terraform Cloud (HCP Terraform) &amp; Terraform Enterprise Architecture</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Hosted remote execution environments, team access controls (RBAC), private module registries, automated plan execution on Git push, Cost Estimation engines, Sentinel policy enforcement, audit logs, and self-hosted private agent pools.</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=l5k1ai_GBDE" data-vtitle="Terraform Cloud (HCP Terraform) &amp; Terraform Enterprise Architecture" data-vchannel="TechWorld with Nana" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Terraform Cloud (HCP Terraform) &amp; Terraform Enterprise Architecture">🎬YT</a><a href="https://developer.hashicorp.com/terraform/cloud-docs" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-      <li data-cid="8.5.4" data-name="multi provider multi region orchestration provider aliases assumerole delegation">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">Multi-Provider &amp; Multi-Region Orchestration: Provider Aliases &amp; AssumeRole Delegation</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Managing multi-region cloud architectures with provider aliases (provider aws { alias = us_west }), cross-account infrastructure provisioning using AWS STS assume_role blocks, and multi-cloud orchestration combining AWS, Cloudflare, Datadog, and Kubernetes providers in a single deployment graph.</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=SLB_c_ayRMo&amp;t=7800s" data-vtitle="Multi-Provider &amp; Multi-Region Orchestration: Provider Aliases &amp; AssumeRole Delegation" data-vchannel="freeCodeCamp.org" data-start="7800" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multi-Provider &amp; Multi-Region Orchestration: Provider Aliases &amp; AssumeRole Delegation">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/providers/configuration#alias-multiple-provider-configurations" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-    </ol>
-  </div>
-  <div class="subsection">
-    <div class="subsection-head">
-      <span class="subsection-tag">8.6</span>
-      <h3>IaC Security, Policy as Code, Testing &amp; Drift Automation</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
-    </div>
-    <div class="subsection-desc">Shift-left security scanning, Sentinel and OPA policy guardrails, native HCL test frameworks, and automated continuous drift detection.</div>
-    <ol class="concepts">
-      <li data-cid="8.6.1" data-name="static code analysis linting security scanning tflint tfsec checkov">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">Static Code Analysis, Linting &amp; Security Scanning: TFLint, tfsec &amp; Checkov</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Shift-left IaC security: pre-commit static analysis, catching syntax errors and deprecated cloud arguments with TFLint, scanning Abstract Syntax Trees (AST) for insecure defaults (unencrypted S3 buckets, open 0.0.0.0/0 security groups) using Checkov and tfsec/Trivy.</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ao6lDslxnoM" data-vtitle="Static Code Analysis, Linting &amp; Security Scanning: TFLint, tfsec &amp; Checkov" data-vchannel="Christian Lempa" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Static Code Analysis, Linting &amp; Security Scanning: TFLint, tfsec &amp; Checkov">🎬YT</a><a href="https://www.checkov.io/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-      <li data-cid="8.6.2" data-name="policy as code guardrails hashicorp sentinel open policy agent opa rego">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">Policy as Code &amp; Guardrails: HashiCorp Sentinel &amp; Open Policy Agent (OPA / Rego)</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enforcing enterprise compliance before provisioning: Sentinel advisory/soft-mandatory/hard-mandatory policies, OPA Rego evaluation over terraform show -json plan outputs, enforcing mandatory tagging, CIDR restrictions, approved instance types, and cost guardrails.</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=lZMkAZz1ZvQ" data-vtitle="Policy as Code &amp; Guardrails: HashiCorp Sentinel &amp; Open Policy Agent (OPA / Rego)" data-vchannel="TechWorld with Nana" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Policy as Code &amp; Guardrails: HashiCorp Sentinel &amp; Open Policy Agent (OPA / Rego)">🎬YT</a><a href="https://developer.hashicorp.com/sentinel/docs" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-      <li data-cid="8.6.3" data-name="native integration testing the terraform test framework terraform 1 6">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">Native Integration Testing: The terraform test Framework (Terraform 1.6+)</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">First-class HCL-native unit and integration testing: .tftest.hcl test files, run blocks for execution phases, mock providers for zero-cost testing, assertions on output values and resource attributes, and validating module edge cases without deploying actual cloud infrastructure.</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=o5mtHtfR45Q" data-vtitle="Native Integration Testing: The terraform test Framework (Terraform 1.6+)" data-vchannel="Christian Lempa" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Native Integration Testing: The terraform test Framework (Terraform 1.6+)">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/tests" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-      <li data-cid="8.6.4" data-name="continuous drift detection automated self healing workflows">
-        <div class="done-check" title="Mark as done"></div>
-        <div class="bookmark-star" title="Bookmark">☆</div>
-        <div>
-          <div class="cname">Continuous Drift Detection &amp; Automated Self-Healing Workflows</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Mitigating out-of-band manual changes made via cloud web consoles: scheduled cron-triggered terraform plan -detailed-exitcode jobs, drift alerting to Slack and PagerDuty, automated remediation via GitOps controllers (Weave TF-Controller, Flux, ArgoCD), and human-in-the-loop review strategies.</div>
-        </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=FHoPzQQJw_Y" data-vtitle="Continuous Drift Detection &amp; Automated Self-Healing Workflows" data-vchannel="TechWorld with Nana" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Continuous Drift Detection &amp; Automated Self-Healing Workflows">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/state" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
-      </li>
-    </ol>
-  </div>
+<div class="resources-section">
+<div class="head" onclick="this.parentElement.classList.toggle('open')">
+<h4>📚 Learn this domain</h4>
+<div><span class="count">6 curated resources</span><span class="chevron">▶</span></div>
+</div>
+<div class="resources-body">
+<div class="res-grid">
+<a class="res-link" href="https://developer.hashicorp.com/terraform/docs" rel="noopener" target="_blank"><span class="res-icon">📖</span><span class="res-title">Official Terraform Documentation &amp; Language Spec</span><span class="res-source">HashiCorp</span></a>
+<a class="res-link" href="https://www.youtube.com/watch?v=SPcwo0Gq9T8" rel="noopener" target="_blank"><span class="res-icon">🎥</span><span class="res-title">HashiCorp Terraform Associate (003) Full Course</span><span class="res-source">freeCodeCamp</span></a>
+<a class="res-link" href="https://opentofu.org/docs/" rel="noopener" target="_blank"><span class="res-icon">🔓</span><span class="res-title">OpenTofu Documentation &amp; State Encryption</span><span class="res-source">OpenTofu</span></a>
+<a class="res-link" href="https://terragrunt.gruntwork.io/docs/" rel="noopener" target="_blank"><span class="res-icon">🧩</span><span class="res-title">Terragrunt DRY Orchestration &amp; Stacks Docs</span><span class="res-source">Gruntwork</span></a>
+<a class="res-link" href="https://www.terraform-best-practices.com/" rel="noopener" target="_blank"><span class="res-icon">📝</span><span class="res-title">Terraform Best Practices (Anton Babenko)</span><span class="res-source">Community</span></a>
+<a class="res-link" href="https://registry.terraform.io/" rel="noopener" target="_blank"><span class="res-icon">📦</span><span class="res-title">Terraform Registry: Official Providers &amp; Modules</span><span class="res-source">HashiCorp</span></a>
+</div>
+</div>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">8.1</span>
+<h3>Terraform Core Architecture, HCL2 Foundations &amp; Execution Lifecycle</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Declarative desired-state reconciliation, Core-to-Provider gRPC plugin architecture, HCL2 syntax &amp; variable precedence, strict type constraints &amp; custom validation, and the core init/validate/plan/apply/destroy CLI lifecycle.</div>
+<ol class="concepts">
+<li data-cid="8.1.1" data-name="iac declarative paradigm desired state idempotency immutable infrastructure">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">IaC Declarative Paradigm: Desired State, Idempotency &amp; Immutable Infrastructure</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Desired-state declarative HCL vs imperative provisioning scripts, idempotent convergence, immutable server replacement vs in-place configuration drift, and environment reproducibility.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="TechWorld with Nana" data-vdur="" data-vtitle="IaC Declarative Paradigm: Desired State, Idempotency &amp; Immutable Infrastructure" href="https://www.youtube.com/watch?v=l5k1ai_GBDE" rel="noopener" target="_blank" title="Watch walkthrough: IaC Declarative Paradigm: Desired State, Idempotency &amp; Immutable Infrastructure">🎬YT</a><a href="https://developer.hashicorp.com/terraform/intro" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.1.2" data-name="terraform plugin architecture core rpc protocol providers provisioners lockfiles">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Terraform Plugin Architecture: Core RPC Protocol, Providers, Provisioners &amp; Lockfiles</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Separation between Terraform Core binary and out-of-process gRPC provider plugins (Plugin Framework / SDKv2), registry resolution, required_providers version constraints, and .terraform.lock.hcl checksums.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="HashiCorp, an IBM Company" data-vdur="" data-vtitle="Terraform Plugin Architecture: Core RPC Protocol, Providers, Provisioners &amp; Lockfiles" href="https://www.youtube.com/watch?v=3_w9Wg6fHL0" rel="noopener" target="_blank" title="Watch walkthrough: Terraform Plugin Architecture: Core RPC Protocol, Providers, Provisioners &amp; Lockfiles">🎬YT</a><a href="https://developer.hashicorp.com/terraform/plugin" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.1.3" data-name="hcl2 syntax foundations blocks arguments expressions locals output masking">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">HCL2 Syntax Foundations: Blocks, Arguments, Expressions, Locals &amp; Output Masking</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">HCL2 block taxonomy (terraform, provider, resource, data, variable, output, locals), variable precedence order (env TF_VAR_ -&gt; tfvars -&gt; CLI -var), and sensitive = true output redaction.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Cloud Champ" data-vdur="" data-vtitle="HCL2 Syntax Foundations: Blocks, Arguments, Expressions, Locals &amp; Output Masking" href="https://www.youtube.com/watch?v=seZXHDoE5Bc" rel="noopener" target="_blank" title="Watch walkthrough: HCL2 Syntax Foundations: Blocks, Arguments, Expressions, Locals &amp; Output Masking">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/syntax/configuration" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.1.4" data-name="strict type constraints input validation primitives collections objects optional attributes">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Strict Type Constraints &amp; Input Validation: Primitives, Collections, Objects &amp; Optional Attributes</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Primitive (string, number, bool) vs structural (object, tuple) and collection (list, set, map) types, optional(type, default) attributes, and multi-rule variable validation blocks.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Code with Bisshwajit" data-vdur="" data-vtitle="Strict Type Constraints &amp; Input Validation: Primitives, Collections, Objects &amp; Optional Attributes" href="https://www.youtube.com/watch?v=hNZiZEQfV4Q" rel="noopener" target="_blank" title="Watch walkthrough: Strict Type Constraints &amp; Input Validation: Primitives, Collections, Objects &amp; Optional Attributes">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/expressions/type-constraints" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.1.5" data-name="the core cli workflow init validate fmt plan out detailed exitcode apply destroy">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">The Core CLI Workflow: init, validate, fmt, plan (-out / -detailed-exitcode), apply &amp; destroy</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Provider &amp; backend initialization, static syntax checks (validate/fmt -check), deterministic binary plan files (plan -out=tfplan), CI exit code 2 drift signaling, and atomic apply/destroy.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="TechnologyFirst" data-vdur="" data-vtitle="The Core CLI Workflow: init, validate, fmt, plan (-out / -detailed-exitcode), apply &amp; destroy" href="https://www.youtube.com/watch?v=P18Zg0LYR7o" rel="noopener" target="_blank" title="Watch walkthrough: The Core CLI Workflow: init, validate, fmt, plan (-out / -detailed-exitcode), apply &amp; destroy">🎬YT</a><a href="https://developer.hashicorp.com/terraform/cli/commands" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">8.2</span>
+<h3>Resource Dependency Graph, Meta-Arguments &amp; HCL Expressions</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Directed Acyclic Graph (DAG) topological execution, count vs for_each index stability, dynamic nested blocks &amp; comprehensions, built-in HCL2 functions (cidrsubnet, merge, flatten, try), and read-only data sources.</div>
+<ol class="concepts">
+<li data-cid="8.2.1" data-name="dependency graph dag engine implicit interpolation depends on graph visualization">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Dependency Graph (DAG) Engine: Implicit Interpolation, depends_on &amp; Graph Visualization</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How Terraform Core builds and topologically walks the resource DAG, implicit attribute-reference edges vs explicit depends_on ordering, cycle detection, and terraform graph DOT export.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Rahul Wagh" data-vdur="" data-vtitle="Dependency Graph (DAG) Engine: Implicit Interpolation, depends_on &amp; Graph Visualization" href="https://www.youtube.com/watch?v=v0Qt-ltvmXU" rel="noopener" target="_blank" title="Watch walkthrough: Dependency Graph (DAG) Engine: Implicit Interpolation, depends_on &amp; Graph Visualization">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/resources/behavior#dependencies" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.2.2" data-name="iteration conditional provisioning count index pitfalls vs for each map set stability">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Iteration &amp; Conditional Provisioning: count Index Pitfalls vs for_each Map/Set Stability</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Avoiding catastrophic list-index shifts when removing middle elements under count, keyed map/set resource addressing with for_each, and conditional toggle idioms (count = var.enabled ? 1 : 0).</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Rahul Wagh" data-vdur="" data-vtitle="Iteration &amp; Conditional Provisioning: count Index Pitfalls vs for_each Map/Set Stability" href="https://www.youtube.com/watch?v=4qO7WK6D3cA" rel="noopener" target="_blank" title="Watch walkthrough: Iteration &amp; Conditional Provisioning: count Index Pitfalls vs for_each Map/Set Stability">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/meta-arguments/for_each" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.2.3" data-name="dynamic blocks splat expressions for list map comprehensions">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Dynamic Blocks, Splat Expressions ([*]) &amp; for List/Map Comprehensions</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Generating repeatable nested blocks (security group rules, tags) with dynamic/for_each/iterator, filtering/transforming collections via [for k, v in ... : ... if ...], and splat projections.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Rahul Wagh" data-vdur="" data-vtitle="Dynamic Blocks, Splat Expressions ([*]) &amp; for List/Map Comprehensions" href="https://www.youtube.com/watch?v=s-Q5oTVVC_o" rel="noopener" target="_blank" title="Watch walkthrough: Dynamic Blocks, Splat Expressions ([*]) &amp; for List/Map Comprehensions">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/expressions/dynamic-blocks" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.2.4" data-name="built in hcl functions merge flatten cidrsubnet coalesce try templatestring">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Built-In HCL Functions: merge(), flatten(), cidrsubnet(), coalesce(), try() &amp; templatestring</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Calculating non-overlapping VPC/subnet CIDRs with cidrsubnet(), reshaping nested module inputs with flatten()/merge(), safe fallback handling via try()/can()/coalesce(), and templatefile() rendering.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Cloud Technology Consulting with JP" data-vdur="" data-vtitle="Built-In HCL Functions: merge(), flatten(), cidrsubnet(), coalesce(), try() &amp; templatestring" href="https://www.youtube.com/watch?v=g1tuGDfe6gY" rel="noopener" target="_blank" title="Watch walkthrough: Built-In HCL Functions: merge(), flatten(), cidrsubnet(), coalesce(), try() &amp; templatestring">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/functions" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.2.5" data-name="data sources cross stack read patterns avoiding terraform remote state coupling">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Data Sources, Cross-Stack Read Patterns &amp; Avoiding terraform_remote_state Coupling</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Querying existing cloud resources read-only (aws_ami, aws_caller_identity), why terraform_remote_state leaks state IAM privileges, and loose coupling via SSM Parameter Store or data lookups.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="PythonDevOps" data-vdur="" data-vtitle="Data Sources, Cross-Stack Read Patterns &amp; Avoiding terraform_remote_state Coupling" href="https://www.youtube.com/watch?v=dMRrjz7E5XI" rel="noopener" target="_blank" title="Watch walkthrough: Data Sources, Cross-Stack Read Patterns &amp; Avoiding terraform_remote_state Coupling">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/data-sources" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">8.3</span>
+<h3>State Internals, Remote Backends, Locking &amp; Concurrency</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">terraform.tfstate v4 JSON schema &amp; lineage, refresh-only drift reconciliation, S3/GCS/Azure remote state with distributed locking (S3 native lockfile &amp; DynamoDB), ephemeral/write-only secret safety, and workspace vs directory isolation.</div>
+<ol class="concepts">
+<li data-cid="8.3.1" data-name="state file internals terraform tfstate v4 schema lineage serial resource addressing">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">State File Internals: terraform.tfstate v4 Schema, Lineage, Serial &amp; Resource Addressing</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How state maps HCL addresses to real cloud resource IDs, lineage UUID collision guards, monotonic serial increments, attribute caching, and dependency metadata stored inside state JSON.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="THE LAST PACKET" data-vdur="" data-vtitle="State File Internals: terraform.tfstate v4 Schema, Lineage, Serial &amp; Resource Addressing" href="https://www.youtube.com/watch?v=VJzOeUpVqS4" rel="noopener" target="_blank" title="Watch walkthrough: State File Internals: terraform.tfstate v4 Schema, Lineage, Serial &amp; Resource Addressing">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/state" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.3.2" data-name="refresh plan drift mechanics refresh only refresh false state sync pipelines">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Refresh, Plan &amp; Drift Mechanics: -refresh-only, -refresh=false &amp; State Sync Pipelines</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">In-memory state refresh before planning, safely reconciling out-of-band console edits with terraform apply -refresh-only, and speeding up massive read-heavy plans using -refresh=false.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Ajeet Kumar" data-vdur="" data-vtitle="Refresh, Plan &amp; Drift Mechanics: -refresh-only, -refresh=false &amp; State Sync Pipelines" href="https://www.youtube.com/watch?v=tHPQZkx5QzQ" rel="noopener" target="_blank" title="Watch walkthrough: Refresh, Plan &amp; Drift Mechanics: -refresh-only, -refresh=false &amp; State Sync Pipelines">🎬YT</a><a href="https://developer.hashicorp.com/terraform/cli/commands/plan" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.3.3" data-name="remote backends distributed locking s3 use lockfile dynamodb gcs azure blob">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Remote Backends &amp; Distributed Locking: S3 (use_lockfile / DynamoDB), GCS &amp; Azure Blob</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Centralized remote state with versioning &amp; KMS encryption, native S3 conditional-write locking (use_lockfile = true in 1.10+) vs DynamoDB LockID, GCS object locks, and Azure Blob leases.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Rahul Wagh" data-vdur="" data-vtitle="Remote Backends &amp; Distributed Locking: S3 (use_lockfile / DynamoDB), GCS &amp; Azure Blob" href="https://www.youtube.com/watch?v=MxdvSgoWK7E" rel="noopener" target="_blank" title="Watch walkthrough: Remote Backends &amp; Distributed Locking: S3 (use_lockfile / DynamoDB), GCS &amp; Azure Blob">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/backend/s3" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.3.4" data-name="sensitive state protection kms encryption ephemeral resources 1 10 write only arguments">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Sensitive State Protection: KMS Encryption, Ephemeral Resources (1.10+) &amp; Write-Only Arguments</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating plaintext credentials from state files using ephemeral variables/outputs/resources (Terraform 1.10+) and write-only resource attributes (1.11+), plus KMS envelope encryption and least-privilege IAM.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Zeal Vora" data-vdur="" data-vtitle="Sensitive State Protection: KMS Encryption, Ephemeral Resources (1.10+) &amp; Write-Only Arguments" href="https://www.youtube.com/watch?v=BmEUbr9PN4Q" rel="noopener" target="_blank" title="Watch walkthrough: Sensitive State Protection: KMS Encryption, Ephemeral Resources (1.10+) &amp; Write-Only Arguments">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/manage-sensitive-data/ephemeral" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.3.5" data-name="environment isolation topologies workspaces vs directory separated root modules partial configs">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Environment Isolation Topologies: Workspaces vs Directory-Separated Root Modules &amp; Partial Configs</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Trade-offs between CLI workspaces (shared backend &amp; code, high blast radius) vs directory-per-environment roots (dev/staging/prod), partial backend configs (-backend-config), and IAM boundaries.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Naveed Kumbhar | DevOps &amp; SRE" data-vdur="" data-vtitle="Environment Isolation Topologies: Workspaces vs Directory-Separated Root Modules &amp; Partial Configs" href="https://www.youtube.com/watch?v=o3eKBf-WdY8" rel="noopener" target="_blank" title="Watch walkthrough: Environment Isolation Topologies: Workspaces vs Directory-Separated Root Modules &amp; Partial Configs">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/state/workspaces" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">8.4</span>
+<h3>Reusable Module Engineering, Composition &amp; Registry Governance</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Standard module anatomy &amp; dependency inversion, semantic version pinning across registries &amp; Git monorepos, facade &amp; factory module composition patterns, proxy provider configuration_aliases, and automated terraform-docs &amp; release pipelines.</div>
+<ol class="concepts">
+<li data-cid="8.4.1" data-name="standard module structure root vs child modules clean contracts dependency inversion">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Standard Module Structure: Root vs Child Modules, Clean Contracts &amp; Dependency Inversion</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Canonical main.tf/variables.tf/outputs.tf/versions.tf layout, encapsulating internal resources behind narrow outputs, passing data dependencies as inputs instead of hardcoding lookups inside child modules.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Carl Lindberg" data-vdur="" data-vtitle="Standard Module Structure: Root vs Child Modules, Clean Contracts &amp; Dependency Inversion" href="https://www.youtube.com/watch?v=j0SNRZM-CzY" rel="noopener" target="_blank" title="Watch walkthrough: Standard Module Structure: Root vs Child Modules, Clean Contracts &amp; Dependency Inversion">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/modules" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.4.2" data-name="module sources semantic versioning public registry private git tags monorepos ref pinning">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Module Sources &amp; Semantic Versioning: Public Registry, Private Git Tags, Monorepos &amp; Ref Pinning</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Consuming Terraform Registry modules (~&gt; 5.0), pinning immutable Git tags/commit SHAs (?ref=v2.1.0), monorepo subdirectory syntax (//modules/vpc), and private module registry governance.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="NimbusDevOps" data-vdur="" data-vtitle="Module Sources &amp; Semantic Versioning: Public Registry, Private Git Tags, Monorepos &amp; Ref Pinning" href="https://www.youtube.com/watch?v=aTWJlWkp7pY" rel="noopener" target="_blank" title="Watch walkthrough: Module Sources &amp; Semantic Versioning: Public Registry, Private Git Tags, Monorepos &amp; Ref Pinning">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/modules/sources" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.4.3" data-name="composition patterns facade modules object inputs submodules factory loops">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Composition Patterns: Facade Modules, Object Inputs, Submodules &amp; Factory Loops</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Keeping modules flat and composable rather than deeply nested, combining independent building-block modules in root stacks, optional object defaults, and for_each module factories.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Azure Terraformer" data-vdur="" data-vtitle="Composition Patterns: Facade Modules, Object Inputs, Submodules &amp; Factory Loops" href="https://www.youtube.com/watch?v=DBjBcNotPBQ" rel="noopener" target="_blank" title="Watch walkthrough: Composition Patterns: Facade Modules, Object Inputs, Submodules &amp; Factory Loops">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/modules/develop/composition" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.4.4" data-name="provider configuration inside modules proxy configuration aliases cross account delegation">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Provider Configuration Inside Modules: proxy configuration_aliases &amp; Cross-Account Delegation</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why child modules must never declare provider blocks directly (breaking count/for_each), using required_providers configuration_aliases, and passing aliased multi-region or multi-account providers.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="THE LAST PACKET" data-vdur="" data-vtitle="Provider Configuration Inside Modules: proxy configuration_aliases &amp; Cross-Account Delegation" href="https://www.youtube.com/watch?v=AysD_vp-nHA" rel="noopener" target="_blank" title="Watch walkthrough: Provider Configuration Inside Modules: proxy configuration_aliases &amp; Cross-Account Delegation">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/modules/develop/providers" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.4.5" data-name="module documentation release automation terraform docs semantic release breaking upgrades">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Module Documentation &amp; Release Automation: terraform-docs, Semantic Release &amp; Breaking Upgrades</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Auto-generating README input/output/provider tables via terraform-docs in pre-commit/CI, conventional-commit SemVer tagging, CHANGELOG generation, and safe major-version upgrade paths.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="RepoRadar" data-vdur="" data-vtitle="Module Documentation &amp; Release Automation: terraform-docs, Semantic Release &amp; Breaking Upgrades" href="https://www.youtube.com/watch?v=yNLJwwgev5M" rel="noopener" target="_blank" title="Watch walkthrough: Module Documentation &amp; Release Automation: terraform-docs, Semantic Release &amp; Breaking Upgrades">🎬YT</a><a href="https://terraform-docs.io/user-guide/introduction/" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">8.5</span>
+<h3>Lifecycle Hooks, Refactoring, Brownfield Import &amp; State Surgery</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Zero-downtime lifecycle rules (create_before_destroy, prevent_destroy, ignore_changes, replace_triggered_by), preconditions/postconditions &amp; check assertions, declarative moved &amp; removed blocks, declarative import codegen, and surgical CLI state repair.</div>
+<ol class="concepts">
+<li data-cid="8.5.1" data-name="resource lifecycle rules create before destroy prevent destroy ignore changes replace triggered by">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Resource Lifecycle Rules: create_before_destroy, prevent_destroy, ignore_changes &amp; replace_triggered_by</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Zero-downtime blue/green resource replacement via create_before_destroy, hard database deletion locks (prevent_destroy), ignoring autoscaler/external tags, and cascading replacement via replace_triggered_by.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Zain Entrepreneur" data-vdur="" data-vtitle="Resource Lifecycle Rules: create_before_destroy, prevent_destroy, ignore_changes &amp; replace_triggered_by" href="https://www.youtube.com/watch?v=GkrudbuWkco" rel="noopener" target="_blank" title="Watch walkthrough: Resource Lifecycle Rules: create_before_destroy, prevent_destroy, ignore_changes &amp; replace_triggered_by">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/meta-arguments/lifecycle" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.5.2" data-name="preconditions postconditions check blocks 1 5 continuous infrastructure assertions">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Preconditions, Postconditions &amp; Check Blocks (1.5+): Continuous Infrastructure Assertions</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Fail-fast resource/output precondition and postcondition contracts that halt unsafe applies vs non-blocking check { data ... assert { ... } } blocks for continuous post-apply health verification.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="DevOps in Practice" data-vdur="" data-vtitle="Preconditions, Postconditions &amp; Check Blocks (1.5+): Continuous Infrastructure Assertions" href="https://www.youtube.com/watch?v=fbeG8oPJW-E" rel="noopener" target="_blank" title="Watch walkthrough: Preconditions, Postconditions &amp; Check Blocks (1.5+): Continuous Infrastructure Assertions">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/expressions/custom-conditions" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.5.3" data-name="declarative refactoring moved blocks 1 1 removed blocks 1 7 without destruction">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Declarative Refactoring: moved Blocks (1.1+) &amp; removed Blocks (1.7+) Without Destruction</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Safely renaming resources or extracting modules via moved { from = ... to = ... } and dropping resources from state without cloud deletion via removed { from = ... lifecycle { destroy = false } }.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Merge Ready" data-vdur="" data-vtitle="Declarative Refactoring: moved Blocks (1.1+) &amp; removed Blocks (1.7+) Without Destruction" href="https://www.youtube.com/watch?v=4iwULqoBCk4" rel="noopener" target="_blank" title="Watch walkthrough: Declarative Refactoring: moved Blocks (1.1+) &amp; removed Blocks (1.7+) Without Destruction">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/modules/develop/refactoring" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.5.4" data-name="brownfield adoption declarative import blocks 1 5 generate config out automation">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Brownfield Adoption: Declarative import Blocks (1.5+) &amp; -generate-config-out Automation</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Bringing click-ops cloud infrastructure under IaC using plan-reviewed import { to = ... id = ... } blocks and auto-synthesizing starter HCL with terraform plan -generate-config-out=generated.tf.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="TeKanAid - Platform Engineering and AI" data-vdur="" data-vtitle="Brownfield Adoption: Declarative import Blocks (1.5+) &amp; -generate-config-out Automation" href="https://www.youtube.com/watch?v=TJlbXUKgBHg" rel="noopener" target="_blank" title="Watch walkthrough: Brownfield Adoption: Declarative import Blocks (1.5+) &amp; -generate-config-out Automation">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/import" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.5.5" data-name="surgical cli state recovery state list show mv rm force unlock targeted replace">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Surgical CLI State Recovery: state list/show/mv/rm, force-unlock &amp; Targeted -replace</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Inspecting state addresses with state list/show, repairing broken states via state pull/push, detaching resources with state rm, breaking stuck locks with force-unlock, and replacing tainted nodes via -replace.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="ProgrammingKnowledge" data-vdur="" data-vtitle="Surgical CLI State Recovery: state list/show/mv/rm, force-unlock &amp; Targeted -replace" href="https://www.youtube.com/watch?v=6tcR4TxVRTM" rel="noopener" target="_blank" title="Watch walkthrough: Surgical CLI State Recovery: state list/show/mv/rm, force-unlock &amp; Targeted -replace">🎬YT</a><a href="https://developer.hashicorp.com/terraform/cli/commands/state" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">8.6</span>
+<h3>Multi-Cloud Providers, Kubernetes/Helm &amp; Cloud Foundation Patterns</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Multi-region &amp; cross-account provider aliases, AWS/Azure (azurerm vs azapi)/GCP provider idioms, separating Kubernetes cluster vs Helm workload state, terraform_data vs provisioner anti-patterns, and Packer + cloud-init immutable golden images.</div>
+<ol class="concepts">
+<li data-cid="8.6.1" data-name="provider lifecycle aliases default tags multi region multi account sts assumerole">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Provider Lifecycle, Aliases, Default Tags &amp; Multi-Region/Multi-Account STS AssumeRole</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Configuring provider default_tags for automated FinOps attribution, orchestrating multi-region failover with provider aliases, and cross-account AWS STS assume_role / GCP impersonation.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="Provider Lifecycle, Aliases, Default Tags &amp; Multi-Region/Multi-Account STS AssumeRole" href="https://www.youtube.com/watch?v=SLB_c_ayRMo" rel="noopener" target="_blank" title="Watch walkthrough: Provider Lifecycle, Aliases, Default Tags &amp; Multi-Region/Multi-Account STS AssumeRole">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/providers/configuration" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.6.2" data-name="aws azure gcp provider idioms azurerm vs azapi google beta iam policy builders">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">AWS, Azure &amp; GCP Provider Idioms: azurerm vs azapi, google-beta &amp; IAM Policy Builders</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Handling day-zero cloud API features using Azure azapi alongside azurerm, GCP google-beta preview resources, and composable iam_policy_document data sources over raw JSON heredocs.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Nubenetes" data-vdur="" data-vtitle="AWS, Azure &amp; GCP Provider Idioms: azurerm vs azapi, google-beta &amp; IAM Policy Builders" href="https://www.youtube.com/watch?v=ptetbW0C0P8" rel="noopener" target="_blank" title="Watch walkthrough: AWS, Azure &amp; GCP Provider Idioms: azurerm vs azapi, google-beta &amp; IAM Policy Builders">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/developer/terraform/overview" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.6.3" data-name="managing kubernetes helm via terraform cluster vs workload state separation traps">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Managing Kubernetes &amp; Helm via Terraform: Cluster vs Workload State Separation Traps</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why provisioning EKS/GKE/AKS and kubernetes_manifest/helm_release in one state causes circular plan failures on bootstrap, and cleanly splitting cluster infrastructure from GitOps add-ons.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Anais Urlichs" data-vdur="" data-vtitle="Managing Kubernetes &amp; Helm via Terraform: Cluster vs Workload State Separation Traps" href="https://www.youtube.com/watch?v=Qq1cfVw1Mx4" rel="noopener" target="_blank" title="Watch walkthrough: Managing Kubernetes &amp; Helm via Terraform: Cluster vs Workload State Separation Traps">🎬YT</a><a href="https://registry.terraform.io/providers/hashicorp/kubernetes/latest/docs" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.6.4" data-name="cloud agnostic vs cloud native iac terraform data null resource local exec provisioner anti patterns">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Cloud-Agnostic vs Cloud-Native IaC: terraform_data, null_resource, local-exec &amp; Provisioner Anti-Patterns</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Replacing legacy null_resource with built-in terraform_data (1.4+) triggers_replace/input, why remote-exec/local-exec provisioners break state guarantees, and idempotent alternatives.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Fierem" data-vdur="" data-vtitle="Cloud-Agnostic vs Cloud-Native IaC: terraform_data, null_resource, local-exec &amp; Provisioner Anti-Patterns" href="https://www.youtube.com/watch?v=brb1by-MBtw" rel="noopener" target="_blank" title="Watch walkthrough: Cloud-Agnostic vs Cloud-Native IaC: terraform_data, null_resource, local-exec &amp; Provisioner Anti-Patterns">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/resources/terraform-data" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.6.5" data-name="immutable golden images hybrid pipelines packer terraform cloud init user data">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Immutable Golden Images &amp; Hybrid Pipelines: Packer + Terraform + cloud-init / User Data</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Baking hardened OS AMIs/VHDs with HashiCorp Packer, passing baked AMI IDs into Terraform ASGs/Launch Templates, and minimal runtime bootstrapping via cloud-init user_data.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Sandip Das" data-vdur="" data-vtitle="Immutable Golden Images &amp; Hybrid Pipelines: Packer + Terraform + cloud-init / User Data" href="https://www.youtube.com/watch?v=uNuXAXvSjAc" rel="noopener" target="_blank" title="Watch walkthrough: Immutable Golden Images &amp; Hybrid Pipelines: Packer + Terraform + cloud-init / User Data">🎬YT</a><a href="https://developer.hashicorp.com/packer/docs" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">8.7</span>
+<h3>Terragrunt, Stacks &amp; Multi-Environment DRY Orchestration</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Terragrunt DRY backend/provider generation, cross-module DAG dependency &amp; run-all execution, Terragrunt Stacks &amp; catalogs, HCP Terraform Stacks deferred changes, and OpenTofu/Pulumi/CDK/Crossplane ecosystem comparisons.</div>
+<ol class="concepts">
+<li data-cid="8.7.1" data-name="terragrunt architecture dry backend generation provider injection hierarchical locals">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Terragrunt Architecture: DRY Backend Generation, Provider Injection &amp; Hierarchical locals</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating repetitive backend.tf and provider.tf boilerplate across dozens of roots using root.hcl generate blocks, find_in_parent_folders(), and read_terragrunt_config() inheritance.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Lionel Gurret" data-vdur="" data-vtitle="Terragrunt Architecture: DRY Backend Generation, Provider Injection &amp; Hierarchical locals" href="https://www.youtube.com/watch?v=-frSsUOYFuA" rel="noopener" target="_blank" title="Watch walkthrough: Terragrunt Architecture: DRY Backend Generation, Provider Injection &amp; Hierarchical locals">🎬YT</a><a href="https://terragrunt.gruntwork.io/docs/" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.7.2" data-name="cross module dag orchestration dependency blocks mock outputs terragrunt run all">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Cross-Module DAG Orchestration: dependency Blocks, Mock Outputs &amp; terragrunt run-all</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Wiring outputs between decoupled Terragrunt units with dependency blocks and mock_outputs for clean plan-only runs, and parallelizing multi-stack applies via terragrunt run-all apply.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="env zero" data-vdur="" data-vtitle="Cross-Module DAG Orchestration: dependency Blocks, Mock Outputs &amp; terragrunt run-all" href="https://www.youtube.com/watch?v=5kbHMlwi290" rel="noopener" target="_blank" title="Watch walkthrough: Cross-Module DAG Orchestration: dependency Blocks, Mock Outputs &amp; terragrunt run-all">🎬YT</a><a href="https://terragrunt.gruntwork.io/docs/features/execute-terraform-commands-on-multiple-modules-at-once/" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.7.3" data-name="terragrunt stacks unit catalogs scaling environments across dev staging production">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Terragrunt Stacks &amp; Unit Catalogs: Scaling Environments Across Dev, Staging &amp; Production</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Composing versioned infrastructure unit catalogs and explicit terragrunt.stack.hcl blueprints to stamp out identical dev/stage/prod topologies with minimal duplication.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="academeez" data-vdur="" data-vtitle="Terragrunt Stacks &amp; Unit Catalogs: Scaling Environments Across Dev, Staging &amp; Production" href="https://www.youtube.com/watch?v=pJt4PKx4Wro" rel="noopener" target="_blank" title="Watch walkthrough: Terragrunt Stacks &amp; Unit Catalogs: Scaling Environments Across Dev, Staging &amp; Production">🎬YT</a><a href="https://terragrunt.gruntwork.io/docs/features/stacks/" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.7.4" data-name="terraform stacks hcp component orchestration multi region deferred changes">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Terraform Stacks (HCP) &amp; Component Orchestration: Multi-Region Deferred Changes</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Native Terraform Stacks (.tfcomponent.hcl / .tfdeploy.hcl) coordinating linked components, multi-region deployments, and deferred provider plans when upstream cluster endpoints do not yet exist.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="HashiCorp, an IBM Company" data-vdur="" data-vtitle="Terraform Stacks (HCP) &amp; Component Orchestration: Multi-Region Deferred Changes" href="https://www.youtube.com/watch?v=UPQowCwlnWc" rel="noopener" target="_blank" title="Watch walkthrough: Terraform Stacks (HCP) &amp; Component Orchestration: Multi-Region Deferred Changes">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/stacks" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.7.5" data-name="alternative iac ecosystems opentofu state encryption early eval pulumi aws cdk crossplane">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Alternative IaC Ecosystems: OpenTofu (State Encryption &amp; Early Eval), Pulumi, AWS CDK &amp; Crossplane</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comparing MPL-licensed OpenTofu (client-side state encryption, early variable evaluation in backends/for_each) against HashiCorp BSL Terraform, general-purpose Pulumi/CDK, and K8s Crossplane.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="EngStreets" data-vdur="" data-vtitle="Alternative IaC Ecosystems: OpenTofu (State Encryption &amp; Early Eval), Pulumi, AWS CDK &amp; Crossplane" href="https://www.youtube.com/watch?v=673aAI5F6TA" rel="noopener" target="_blank" title="Watch walkthrough: Alternative IaC Ecosystems: OpenTofu (State Encryption &amp; Early Eval), Pulumi, AWS CDK &amp; Crossplane">🎬YT</a><a href="https://opentofu.org/docs/" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">8.8</span>
+<h3>CI/CD GitOps Automation, Runners &amp; Enterprise Platforms</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Speculative PR plans &amp; artifact-pinned applies, secretless GitHub Actions &amp; GitLab OIDC cloud auth, Atlantis/Spacelift/env0/Scalr orchestrators, HCP Terraform workspaces &amp; private agents, and Kubernetes-native Tofu/Crossplane controllers.</div>
+<ol class="concepts">
+<li data-cid="8.8.1" data-name="pr driven iac gitops speculative plans plan artifact persistence merge gated applies">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">PR-Driven IaC GitOps: Speculative Plans, Plan Artifact Persistence &amp; Merge-Gated Applies</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Posting formatted plan diffs on pull requests, persisting exact .tfplan artifacts (or re-validating on merge) to prevent TOCTOU race conditions, and protecting main with required approvals.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Java Home Cloud" data-vdur="" data-vtitle="PR-Driven IaC GitOps: Speculative Plans, Plan Artifact Persistence &amp; Merge-Gated Applies" href="https://www.youtube.com/watch?v=AV0VG3cBntw" rel="noopener" target="_blank" title="Watch walkthrough: PR-Driven IaC GitOps: Speculative Plans, Plan Artifact Persistence &amp; Merge-Gated Applies">🎬YT</a><a href="https://developer.hashicorp.com/terraform/tutorials/automation/github-actions" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.8.2" data-name="secretless cloud authentication in ci github actions gitlab oidc federation">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Secretless Cloud Authentication in CI: GitHub Actions &amp; GitLab OIDC Federation</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating static IAM Access Keys by exchanging short-lived signed OIDC JWTs for scoped AWS STS, Azure Federated Identity, or GCP Workload Identity Federation tokens.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="CloudScalr" data-vdur="" data-vtitle="Secretless Cloud Authentication in CI: GitHub Actions &amp; GitLab OIDC Federation" href="https://www.youtube.com/watch?v=GowFk_5Rx_I" rel="noopener" target="_blank" title="Watch walkthrough: Secretless Cloud Authentication in CI: GitHub Actions &amp; GitLab OIDC Federation">🎬YT</a><a href="https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-aws" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.8.3" data-name="self hosted iac orchestrators atlantis pull request automation spacelift env0 scalr">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Self-Hosted IaC Orchestrators: Atlantis Pull Request Automation, Spacelift, env0 &amp; Scalr</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Running PR-locked `atlantis plan` / `atlantis apply` workflows inside your own VPC vs commercial TACOS platforms (Spacelift, env0, Scalr) offering RBAC, stack dependencies, and drift scheduling.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="EasyDeploy Technologies Pvt Ltd" data-vdur="" data-vtitle="Self-Hosted IaC Orchestrators: Atlantis Pull Request Automation, Spacelift, env0 &amp; Scalr" href="https://www.youtube.com/watch?v=sV9IBczE3IA" rel="noopener" target="_blank" title="Watch walkthrough: Self-Hosted IaC Orchestrators: Atlantis Pull Request Automation, Spacelift, env0 &amp; Scalr">🎬YT</a><a href="https://www.runatlantis.io/docs/" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.8.4" data-name="hcp terraform terraform cloud enterprise run triggers private agents variable sets">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">HCP Terraform (Terraform Cloud) &amp; Enterprise: Run Triggers, Private Agents &amp; Variable Sets</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Remote execution workspaces, cross-workspace Run Triggers, shared organizational Variable Sets, self-hosted private agents for internal networks, and audit trails.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Automation Creations" data-vdur="" data-vtitle="HCP Terraform (Terraform Cloud) &amp; Enterprise: Run Triggers, Private Agents &amp; Variable Sets" href="https://www.youtube.com/watch?v=wGthv5gkuXk" rel="noopener" target="_blank" title="Watch walkthrough: HCP Terraform (Terraform Cloud) &amp; Enterprise: Run Triggers, Private Agents &amp; Variable Sets">🎬YT</a><a href="https://developer.hashicorp.com/terraform/cloud-docs" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.8.5" data-name="kubernetes native iac gitops tofu controller weave tf controller crossplane reconciliation">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Kubernetes-Native IaC GitOps: Tofu Controller / Weave TF-Controller &amp; Crossplane Reconciliation</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Continuous Kubernetes control-loop reconciliation of Terraform/OpenTofu modules via Flux Tofu Controller vs native K8s CRDs in Crossplane eliminating external state files.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="CyberDefenderHub" data-vdur="" data-vtitle="Kubernetes-Native IaC GitOps: Tofu Controller / Weave TF-Controller &amp; Crossplane Reconciliation" href="https://www.youtube.com/watch?v=-ufEukY4DxM" rel="noopener" target="_blank" title="Watch walkthrough: Kubernetes-Native IaC GitOps: Tofu Controller / Weave TF-Controller &amp; Crossplane Reconciliation">🎬YT</a><a href="https://docs.crossplane.io/latest/" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">8.9</span>
+<h3>IaC Security, Supply Chain &amp; Policy as Code (OPA / Sentinel)</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Shift-left static scanners (TFLint, Trivy, Checkov), Open Policy Agent (OPA / Rego) plan JSON evaluation, HashiCorp Sentinel enforcement levels, Vault dynamic secrets &amp; zero-secret state, and provider GPG/mirror supply-chain hardening.</div>
+<ol class="concepts">
+<li data-cid="8.9.1" data-name="static security linting pipelines tflint trivy tfsec checkov pre commit hooks">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Static Security &amp; Linting Pipelines: TFLint, Trivy (tfsec), Checkov &amp; pre-commit Hooks</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Catching provider-specific invalid SKUs/types via TFLint and scanning HCL + plan files for misconfigurations (public S3, unencrypted EBS, wildcard IAM) using Checkov and Trivy.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Oluwaseun Alausa" data-vdur="" data-vtitle="Static Security &amp; Linting Pipelines: TFLint, Trivy (tfsec), Checkov &amp; pre-commit Hooks" href="https://www.youtube.com/watch?v=ao6lDslxnoM" rel="noopener" target="_blank" title="Watch walkthrough: Static Security &amp; Linting Pipelines: TFLint, Trivy (tfsec), Checkov &amp; pre-commit Hooks">🎬YT</a><a href="https://github.com/terraform-linters/tflint" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.9.2" data-name="policy as code with open policy agent opa rego conftest over plan json">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Policy as Code with Open Policy Agent (OPA / Rego) &amp; Conftest Over Plan JSON</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Converting binary plans via terraform show -json tfplan and evaluating Rego deny/warn rules with Conftest or OPA to enforce tagging, approved regions, and network blast-radius guardrails.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Ned in the Cloud" data-vdur="" data-vtitle="Policy as Code with Open Policy Agent (OPA / Rego) &amp; Conftest Over Plan JSON" href="https://www.youtube.com/watch?v=DpUDYbFK4IE" rel="noopener" target="_blank" title="Watch walkthrough: Policy as Code with Open Policy Agent (OPA / Rego) &amp; Conftest Over Plan JSON">🎬YT</a><a href="https://www.openpolicyagent.org/docs/latest/terraform/" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.9.3" data-name="hashicorp sentinel policy framework advisory soft mandatory hard mandatory guardrails">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">HashiCorp Sentinel Policy Framework: Advisory, Soft-Mandatory &amp; Hard-Mandatory Guardrails</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Writing Sentinel policies inside HCP Terraform / Enterprise across tfplan/v2, tfconfig/v2, and tfstate/v2 imports with advisory logging, soft-mandatory overrides, and hard-mandatory blocks.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="HashiCorp, an IBM Company" data-vdur="" data-vtitle="HashiCorp Sentinel Policy Framework: Advisory, Soft-Mandatory &amp; Hard-Mandatory Guardrails" href="https://www.youtube.com/watch?v=lZMkAZz1ZvQ" rel="noopener" target="_blank" title="Watch walkthrough: HashiCorp Sentinel Policy Framework: Advisory, Soft-Mandatory &amp; Hard-Mandatory Guardrails">🎬YT</a><a href="https://developer.hashicorp.com/sentinel/docs" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.9.4" data-name="secrets management patterns hashicorp vault aws secrets manager zero secret state design">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Secrets Management Patterns: HashiCorp Vault, AWS Secrets Manager &amp; Zero-Secret State Design</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Issuing short-lived dynamic DB/cloud leases via Vault Terraform provider, bootstrapping KMS-encrypted secrets without exposing values in HCL, and combining with ephemeral resources.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="KodeKloud" data-vdur="" data-vtitle="Secrets Management Patterns: HashiCorp Vault, AWS Secrets Manager &amp; Zero-Secret State Design" href="https://www.youtube.com/watch?v=FQE_gyEwu0Q" rel="noopener" target="_blank" title="Watch walkthrough: Secrets Management Patterns: HashiCorp Vault, AWS Secrets Manager &amp; Zero-Secret State Design">🎬YT</a><a href="https://developer.hashicorp.com/vault/docs" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.9.5" data-name="provider supply chain security gpg signature verification private mirrors terraform lock hcl">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Provider Supply-Chain Security: GPG Signature Verification, Private Mirrors &amp; .terraform.lock.hcl</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Committing cross-platform .terraform.lock.hcl hashes (terraform providers lock -platform=...), verifying HashiCorp/partner GPG signatures, and air-gapped filesystem/network provider mirrors.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Ned in the Cloud" data-vdur="" data-vtitle="Provider Supply-Chain Security: GPG Signature Verification, Private Mirrors &amp; .terraform.lock.hcl" href="https://www.youtube.com/watch?v=tN7AhIpsSfc" rel="noopener" target="_blank" title="Watch walkthrough: Provider Supply-Chain Security: GPG Signature Verification, Private Mirrors &amp; .terraform.lock.hcl">🎬YT</a><a href="https://developer.hashicorp.com/terraform/cli/config/config-file#provider-installation" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">8.10</span>
+<h3>Testing, Validation, Cost Estimation &amp; Drift Observability</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Native HCL .tftest.hcl integration testing, zero-cost unit tests with mock_provider &amp; overrides (1.7+), real-cloud Go testing with Terratest, FinOps Infracost PR diffs, and automated drift detection &amp; remediation pipelines.</div>
+<ol class="concepts">
+<li data-cid="8.10.1" data-name="native hcl testing framework 1 6 tftest hcl files run blocks assert conditions">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Native HCL Testing Framework (1.6+): .tftest.hcl Files, run Blocks &amp; Assert Conditions</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Writing declarative unit (command = plan) and integration (command = apply) tests in *.tftest.hcl with chained run blocks, assert expressions, expect_failures, and automatic teardown.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Learn with GVR" data-vdur="" data-vtitle="Native HCL Testing Framework (1.6+): .tftest.hcl Files, run Blocks &amp; Assert Conditions" href="https://www.youtube.com/watch?v=o5mtHtfR45Q" rel="noopener" target="_blank" title="Watch walkthrough: Native HCL Testing Framework (1.6+): .tftest.hcl Files, run Blocks &amp; Assert Conditions">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/tests" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.10.2" data-name="zero cost unit testing mock providers override blocks ephemeral test fixtures">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Zero-Cost Unit Testing: Mock Providers, Override Blocks &amp; Ephemeral Test Fixtures</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Simulating computed cloud outputs (ARNs, IDs, IPs) via mock_provider and override_resource/override_data blocks (Terraform 1.7+) to validate complex module logic in milliseconds with zero cloud spend.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Merge Ready" data-vdur="" data-vtitle="Zero-Cost Unit Testing: Mock Providers, Override Blocks &amp; Ephemeral Test Fixtures" href="https://www.youtube.com/watch?v=EFeYNxsVXI8" rel="noopener" target="_blank" title="Watch walkthrough: Zero-Cost Unit Testing: Mock Providers, Override Blocks &amp; Ephemeral Test Fixtures">🎬YT</a><a href="https://developer.hashicorp.com/terraform/language/tests/mocking" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.10.3" data-name="real cloud integration testing terratest go parallel suites ephemeral sandboxes">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Real-Cloud Integration Testing: Terratest (Go) Parallel Suites &amp; Ephemeral Sandboxes</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Using Gruntwork Terratest in Go (t.Parallel(), defer terraform.Destroy, http_helper/aws assertions) to provision real ephemeral cloud sandboxes and verify live network/API behavior.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="The Automation Stack" data-vdur="" data-vtitle="Real-Cloud Integration Testing: Terratest (Go) Parallel Suites &amp; Ephemeral Sandboxes" href="https://www.youtube.com/watch?v=fwa4IoJVaDE" rel="noopener" target="_blank" title="Watch walkthrough: Real-Cloud Integration Testing: Terratest (Go) Parallel Suites &amp; Ephemeral Sandboxes">🎬YT</a><a href="https://terratest.gruntwork.io/docs/" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.10.4" data-name="automated finops in prs infracost diffs budget thresholds usage file modeling">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Automated FinOps in PRs: Infracost Diffs, Budget Thresholds &amp; Usage File Modeling</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Parsing HCL and plan JSON with Infracost in CI pull requests to display monthly cost deltas, model usage-based resources (NAT gateway GB, DynamoDB RCU), and fail PRs exceeding budget policies.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Pablo&#x27;s Spot" data-vdur="" data-vtitle="Automated FinOps in PRs: Infracost Diffs, Budget Thresholds &amp; Usage File Modeling" href="https://www.youtube.com/watch?v=l0x2ItInMRY" rel="noopener" target="_blank" title="Watch walkthrough: Automated FinOps in PRs: Infracost Diffs, Budget Thresholds &amp; Usage File Modeling">🎬YT</a><a href="https://www.infracost.io/docs/" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.10.5" data-name="continuous drift detection remediation scheduled exit code checks driftctl auto prs">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Continuous Drift Detection &amp; Remediation: Scheduled Exit-Code Checks, Driftctl &amp; Auto-PRs</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Running scheduled `terraform plan -detailed-exitcode` / `-refresh-only` workflows in GitHub Actions or HCP Health Assessments, alerting Slack/PagerDuty, and opening automated remediation PRs.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Tech Tutorials with Piyush" data-vdur="" data-vtitle="Continuous Drift Detection &amp; Remediation: Scheduled Exit-Code Checks, Driftctl &amp; Auto-PRs" href="https://www.youtube.com/watch?v=nRgNIy-SDEw" rel="noopener" target="_blank" title="Watch walkthrough: Continuous Drift Detection &amp; Remediation: Scheduled Exit-Code Checks, Driftctl &amp; Auto-PRs">🎬YT</a><a href="https://developer.hashicorp.com/terraform/tutorials/state/resource-drift" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
+<div class="subsection">
+<div class="subsection-head">
+<span class="subsection-tag">8.11</span>
+<h3>Enterprise Landing Zones, Blast Radius &amp; Production Architecture</h3>
+<span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+</div>
+<div class="subsection-desc">Layered blast-radius state boundaries, multi-account AWS/Azure/GCP Landing Zones, large-state performance tuning (-parallelism &amp; state splitting), zero-downtime blue/green migrations, and production incident state-recovery runbooks.</div>
+<ol class="concepts">
+<li data-cid="8.11.1" data-name="designing blast radius boundaries monolith vs layered state network data compute app">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Designing Blast-Radius Boundaries: Monolith vs Layered State (Network, Data, Compute, App)</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Splitting infrastructure by rate-of-change and risk (core VPC/IAM -&gt; stateful RDS/KMS -&gt; EKS/compute -&gt; apps) so a bad app deploy never risks destroying foundational networking or databases.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="HashiCorp, an IBM Company" data-vdur="" data-vtitle="Designing Blast-Radius Boundaries: Monolith vs Layered State (Network, Data, Compute, App)" href="https://www.youtube.com/watch?v=aYRG_jvtn4o" rel="noopener" target="_blank" title="Watch walkthrough: Designing Blast-Radius Boundaries: Monolith vs Layered State (Network, Data, Compute, App)">🎬YT</a><a href="https://www.terraform-best-practices.com/" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.11.2" data-name="multi account landing zones aws control tower aft azure lz gcp cloud foundation toolkit">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Multi-Account Landing Zones: AWS Control Tower/AFT, Azure LZ &amp; GCP Cloud Foundation Toolkit</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Vending governed cloud accounts at scale using AWS Account Factory for Terraform (AFT), Azure Landing Zones (ALZ) Management Groups, and GCP Cloud Foundation Toolkit blueprints.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Cloud Explainers" data-vdur="" data-vtitle="Multi-Account Landing Zones: AWS Control Tower/AFT, Azure LZ &amp; GCP Cloud Foundation Toolkit" href="https://www.youtube.com/watch?v=Tjx1DMYw28c" rel="noopener" target="_blank" title="Watch walkthrough: Multi-Account Landing Zones: AWS Control Tower/AFT, Azure LZ &amp; GCP Cloud Foundation Toolkit">🎬YT</a><a href="https://docs.aws.amazon.com/controltower/latest/userguide/taf-account-factory-terraform.html" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.11.3" data-name="large state performance tuning parallelism provider rate limits splitting state targeted plans">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Large-State Performance Tuning: -parallelism, Provider Rate Limits, Splitting State &amp; Targeted Plans</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Diagnosing sluggish 500+ resource plans, tuning -parallelism=N against cloud API throttling (429 backoff), disabling unnecessary refresh, and decomposing oversized state files into bounded stacks.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="Stackdrawn" data-vdur="" data-vtitle="Large-State Performance Tuning: -parallelism, Provider Rate Limits, Splitting State &amp; Targeted Plans" href="https://www.youtube.com/watch?v=sqarHjWIndc" rel="noopener" target="_blank" title="Watch walkthrough: Large-State Performance Tuning: -parallelism, Provider Rate Limits, Splitting State &amp; Targeted Plans">🎬YT</a><a href="https://developer.hashicorp.com/terraform/cli/commands/apply#parallelism-n" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.11.4" data-name="zero downtime infrastructure migrations blue green networking db cutovers alias swaps">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Zero-Downtime Infrastructure Migrations: Blue/Green Networking, DB Cutovers &amp; Alias Swaps</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Executing live production migrations (VPC CIDR changes, RDS engine upgrades, load balancer swaps) using parallel green modules, weighted Route53/DNS cutovers, and safe state cleanup.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="DevOps Mind" data-vdur="" data-vtitle="Zero-Downtime Infrastructure Migrations: Blue/Green Networking, DB Cutovers &amp; Alias Swaps" href="https://www.youtube.com/watch?v=F0STBUxjtUo" rel="noopener" target="_blank" title="Watch walkthrough: Zero-Downtime Infrastructure Migrations: Blue/Green Networking, DB Cutovers &amp; Alias Swaps">🎬YT</a><a href="https://developer.hashicorp.com/terraform/tutorials/state/state-cli" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+<li data-cid="8.11.5" data-name="production incident runbooks corrupted state recovery circular dependencies lock contention">
+<div class="done-check" title="Mark as done"></div>
+<div class="bookmark-star" title="Bookmark">☆</div>
+<div>
+<div class="cname">Production Incident Runbooks: Corrupted State Recovery, Circular Dependencies &amp; Lock Contention</div>
+<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Recovering from mid-apply crashes or corrupted serials via S3 object versioning + state push, breaking resource dependency cycles with intermediary data/locals, and auditing stale locks before force-unlock.</div>
+</div>
+<div class="res-links"><a class="video" data-start="0" data-vchannel="AS Technologies" data-vdur="" data-vtitle="Production Incident Runbooks: Corrupted State Recovery, Circular Dependencies &amp; Lock Contention" href="https://www.youtube.com/watch?v=gAZtVP7I-GM" rel="noopener" target="_blank" title="Watch walkthrough: Production Incident Runbooks: Corrupted State Recovery, Circular Dependencies &amp; Lock Contention">🎬YT</a><a href="https://developer.hashicorp.com/terraform/cli/commands/force-unlock" rel="noopener" target="_blank" title="Official Documentation">🌐Doc</a></div>
+</li>
+</ol>
+</div>
 </section>
   <div class="sister-guides-card">
     <div class="sister-title">🚀 Complete Engineering &amp; Cloud Masterclasses</div>
@@ -1206,6 +1531,8 @@ window.SITE_SLUG = "cloud";
 
   const themeBtn = document.getElementById('theme-toggle');
   if (themeBtn) themeBtn.addEventListener('click', () => {
+    const navBtn = document.querySelector('[data-hub-theme]');
+    if (navBtn) { navBtn.click(); return; }
     let cur = localStorage.getItem(KEY_THEME) || 'dark';
     let next = cur === 'light' ? 'dark' : (cur === 'dark' ? 'black' : 'light');
     localStorage.setItem(KEY_THEME, next);
@@ -1233,6 +1560,17 @@ window.SITE_SLUG = "cloud";
     const txt = document.getElementById('overall-pct');
     if (bar) bar.style.width = pct + '%';
     if (txt) txt.textContent = d + ' / ' + all.length;
+    document.querySelectorAll('.section.domain-section').forEach(sec => {
+      const items = sec.querySelectorAll('.concepts li[data-cid]');
+      if (!items.length) return;
+      let sDone = 0;
+      items.forEach(li => { if (doneSet.has(li.dataset.cid)) sDone++; });
+      const sPct = Math.round((sDone / items.length) * 100);
+      const pTxt = sec.querySelector('[data-pp-text]');
+      if (pTxt) pTxt.textContent = sDone + ' / ' + items.length;
+      const pFill = sec.querySelector('[data-pp-fill]');
+      if (pFill) pFill.style.width = sPct + '%';
+    });
   }
 
   document.querySelectorAll('.concepts li[data-cid]').forEach(li => {
