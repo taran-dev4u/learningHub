@@ -10,7 +10,7 @@ A personal static learning hub generated from the HTML sites in this folder.
 - Behavioral and Leadership: 145 concepts, 6 sections, 25 resources
 - AI Engineering: 2543 study items, 38 sections, 2269 resources
 - Cloud & DevOps Engineering: 0 concepts, 0 sections, 18 resources
-- Interview Prep: 153 concepts, 11 sections, 44 resources
+- Interview Prep: 185 concepts, 12 sections, 48 resources
 
 ## Added tutorial sub-sites
 

@@ -987,5 +987,173 @@ html.black .qa-badge.ai-system-design {
   }
 }
 
+/* Taran Profile-Specific Exact Interview Answer Cards & Anchor Strip */
+.profile-anchor-card {
+  border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--border));
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 10%, var(--bg-elev)), var(--bg-elev));
+  border-radius: 14px;
+  padding: 16px 20px;
+  margin: 0 0 18px;
+  box-shadow: var(--shadow-card);
+}
+.profile-anchor-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.profile-anchor-title {
+  font-size: 16px;
+  font-weight: 900;
+  color: var(--text);
+  margin: 0;
+}
+.profile-anchor-sub {
+  font-size: 12.5px;
+  color: var(--text-dim);
+  margin: 2px 0 0;
+}
+.profile-anchor-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.profile-anchor-chip {
+  font-size: 11.5px;
+  font-weight: 750;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.qa-badge.pitch {
+  background: rgba(224, 71, 104, 0.16);
+  color: #e11d48;
+  border: 1px solid rgba(224, 71, 104, 0.35);
+}
+html.dark .qa-badge.pitch,
+html.black .qa-badge.pitch {
+  color: #fb7185;
+}
+.qa-badge.behavioral-star {
+  background: rgba(16, 185, 129, 0.16);
+  color: #059669;
+  border: 1px solid rgba(16, 185, 129, 0.35);
+}
+html.dark .qa-badge.behavioral-star,
+html.black .qa-badge.behavioral-star {
+  color: #34d399;
+}
+.qa-badge.hr-screen {
+  background: rgba(14, 165, 233, 0.16);
+  color: #0284c7;
+  border: 1px solid rgba(14, 165, 233, 0.35);
+}
+html.dark .qa-badge.hr-screen,
+html.black .qa-badge.hr-screen {
+  color: #38bdf8;
+}
+.qa-badge.deep-dive {
+  background: rgba(139, 92, 246, 0.16);
+  color: #7c3aed;
+  border: 1px solid rgba(139, 92, 246, 0.35);
+}
+html.dark .qa-badge.deep-dive,
+html.black .qa-badge.deep-dive {
+  color: #c4b5fd;
+}
+.qa-badge.oss-pr {
+  background: rgba(245, 158, 11, 0.16);
+  color: #d97706;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+}
+html.dark .qa-badge.oss-pr,
+html.black .qa-badge.oss-pr {
+  color: #fbbf24;
+}
+.qa-badge.transcript,
+.qa-badge.situational,
+.qa-badge.coding {
+  background: rgba(59, 130, 246, 0.16);
+  color: #2563eb;
+  border: 1px solid rgba(59, 130, 246, 0.35);
+}
+html.dark .qa-badge.transcript,
+html.black .qa-badge.transcript,
+html.dark .qa-badge.situational,
+html.black .qa-badge.situational,
+html.dark .qa-badge.coding,
+html.black .qa-badge.coding {
+  color: #60a5fa;
+}
+
+.qa-block.qa-exact {
+  padding-bottom: 8px;
+  border-bottom: 1px dashed var(--border);
+}
+.qa-block.qa-exact .qa-k {
+  color: var(--accent);
+}
+.qa-block.qa-exact .qa-v {
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.6;
+  font-weight: 500;
+}
+.qa-block.qa-proof .qa-k {
+  color: #10b981;
+}
+.qa-block.qa-proof .qa-v {
+  color: var(--text-dim);
+  font-weight: 600;
+}
+.qa-block.qa-followup .qa-k {
+  color: #f59e0b;
+}
+.qa-block.qa-followup .qa-v {
+  color: var(--text-dim);
+}
+.qa-block.qa-avoid .qa-k {
+  color: #ef4444;
+}
+html.dark .qa-block.qa-avoid .qa-k,
+html.black .qa-block.qa-avoid .qa-k {
+  color: #f87171;
+}
+.qa-block.qa-avoid .qa-v {
+  color: var(--text-dim);
+}
+
+.qa-answer-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-top: 6px;
+}
+.qa-tool-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--bg-elev);
+  color: var(--text);
+  font-size: 11.5px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+.qa-tool-btn:hover {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 14%, var(--bg-elev));
+  color: var(--accent);
+}
+
+
 
 

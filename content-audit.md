@@ -1,6 +1,6 @@
 # Taran's Learning Hub Content Audit
 
-Generated: 2026-12-13T06:38:44.590Z
+Generated: 2026-12-17T01:36:45.422Z
 
 ## Research References
 
@@ -441,7 +441,7 @@ Sections:
 
 ## Interview Prep
 
-- Inventory: 11 sections, 34 subsections, 153 concepts, 44 resources.
+- Inventory: 12 sections, 38 subsections, 185 concepts, 48 resources.
 - Formatting focus: consistent navigation, closed resources, clean headings, and better fallback search links.
 - Duplicate subsection names to review: none found by title.
 - Weak/generic subsection names to review: none found by heuristic.
@@ -461,4 +461,5 @@ Sections:
 - AI Agents & Autonomous Tool Calling: 11 items, 3 subsections, 4 resources.
 - Forward Deployed Engineering (FDE) & Enterprise AI: 11 items, 3 subsections, 4 resources.
 - AI System Design & Real-World Case Studies: 9 items, 3 subsections, 4 resources.
+- Taran's Profile Deep-Dives, 2026 Bar-Raiser & QA Bank: 32 items, 4 subsections, 4 resources.
 

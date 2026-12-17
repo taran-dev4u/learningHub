@@ -3,6 +3,12 @@ import path from "node:path";
 import { gapSections, resourceLibraries } from "./gap-content.mjs";
 import { simpleHubHtml, redirectHtml } from "./hub-page.mjs";
 import { aiInterviewPrepSections } from "./ai_interview_sections.mjs";
+import {
+  TARAN_PROFILE_ANCHOR,
+  TARAN_TRANSCRIPT_SCRIPTS,
+  TARAN_SECTION_OVERRIDES,
+  taranProfileDeepDiveSection,
+} from "./taran_interview_answers.mjs";
 // build: generates hub pages, gap sections, resource libraries, and search index.
 
 const root = process.cwd();
@@ -1160,7 +1166,12 @@ const interviewPrepSections = [
     ],
   },
   ...aiInterviewPrepSections,
-];
+  taranProfileDeepDiveSection,
+].map((section) => (
+  TARAN_SECTION_OVERRIDES[section.title]
+    ? { ...section, ...TARAN_SECTION_OVERRIDES[section.title] }
+    : section
+));
 
 function read(file) {
   return fs.readFileSync(path.join(root, file), "utf8");
@@ -1723,6 +1734,7 @@ function conceptPageRuntimeScript(slug) {
       if (filters.status === 'done' && !done.has(li.dataset.cid)) show = false;
       if (filters.status === 'undone' && done.has(li.dataset.cid)) show = false;
       if (filters.status === 'bookmarked' && !bookmarks.has(li.dataset.cid)) show = false;
+      if (filters.status === 'profile' && li.dataset.profileAnswer !== '1') show = false;
       if (filters.search) {
         const hay = ((li.dataset.name || '') + ' ' + (li.textContent || '')).toLowerCase();
         if (!hay.includes(filters.search)) show = false;
@@ -1767,17 +1779,15 @@ function conceptPageRuntimeScript(slug) {
 }
 
 function transcriptRunnerScript() {
+  const scriptsMap = Object.fromEntries(
+    Object.entries(TARAN_TRANSCRIPT_SCRIPTS).map(([k, v]) => [k, v.text])
+  );
+  const serializedScripts = JSON.stringify(scriptsMap).replace(/</g, "\\u003c");
   return `<script>
 (function () {
   const lab = document.querySelector('[data-transcript-lab]');
   if (!lab) return;
-  const scripts = {
-    pitch: "I am Taran, and I am preparing for software engineering interviews with a strong focus on data structures, system design, cloud, AI engineering, and behavioral communication. Recently I have been organizing my learning into one connected hub so I can practice in a structured way instead of jumping between random resources. My strongest pattern is that I learn deeply, build practical systems, and keep improving from feedback. In my next role, I want to contribute to real engineering problems, keep growing technically, and bring ownership, clarity, and consistency to the team.",
-    conflict: "In one project, a teammate and I disagreed about whether to ship quickly with a simpler design or spend extra time building a more flexible version. I first made sure I understood their concern, then wrote down the trade-offs: delivery risk, future maintenance, and user impact. We agreed to ship the smaller version with clear extension points and added a follow-up task for the larger design only if usage justified it. The result was that we delivered on time without blocking future work, and I learned to turn disagreement into a decision framework instead of a personal debate.",
-    failure: "A failure I learned from was underestimating the testing needed for a change that looked small. The change worked in the main case, but it missed an edge case and created rework. I took responsibility, fixed the issue, and added a checklist for edge cases, rollback thinking, and targeted regression tests. Since then, I slow down at the risk points even when the implementation looks simple, because the cost of prevention is much lower than the cost of surprise.",
-    project: "The project I would explain is my personal learning hub. The problem was scattered interview material across DSA, system design, cloud, AI, behavioral, and external resources. I organized the content into dedicated websites, added navigation, progress tracking, bookmarks, direct resources, and deeper tutorial sub-sites. The main trade-off was keeping it static and simple enough for GitHub Pages while still making it feel like a connected app. The impact is that the study path is clearer, progress is preserved, and I can practice consistently across different interview areas.",
-    closing: "Thank you so much for walking through these problems with me today. Based on our discussion, I would love to ask two questions. First, what is the biggest technical bottleneck or architectural challenge your team is aiming to solve over the next two quarters? Second, for an engineer joining this group, what does exceptional performance look like in the first six months, and what differentiates engineers who truly thrive on your team?"
-  };
+  const scripts = ${serializedScripts};
   const select = lab.querySelector('[data-script-select]');
   const viewport = lab.querySelector('[data-transcript-viewport]');
   const play = lab.querySelector('[data-transcript-play]');
@@ -1798,15 +1808,18 @@ function transcriptRunnerScript() {
     viewport.innerHTML = words.map((word, i) => '<button type="button" class="transcript-word ' + (i === index ? 'active' : '') + (i < index ? ' past' : '') + '" data-word-index="' + i + '">' + word.replace(/[&<>"']/g, function (ch) { return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[ch]; }) + '</button>').join(' ');
     const active = viewport.querySelector('.active');
     if (active) active.scrollIntoView({ block: 'nearest', inline: 'nearest' });
-    const elapsed = timer ? (Date.now() - startedAt) / 1000 : index * Number(speed.value || 420) / 1000;
-    const total = words.length * Number(speed.value || 420) / 1000;
+    const elapsed = timer ? (Date.now() - startedAt) / 1000 : index * Number(speed.value || 400) / 1000;
+    const total = words.length * Number(speed.value || 400) / 1000;
     time.textContent = format(elapsed) + ' / ' + format(total);
   }
-  function loadScript(name) {
+  function loadText(text) {
     stop();
-    words = (scripts[name] || scripts.pitch).split(/\\s+/).filter(Boolean);
+    words = String(text || '').split(/\\s+/).filter(Boolean);
     index = 0;
     render();
+  }
+  function loadScript(name) {
+    loadText(scripts[name] || scripts.pitch);
   }
   function step() {
     if (index < words.length - 1) {
@@ -1819,8 +1832,8 @@ function transcriptRunnerScript() {
   function start() {
     if (timer) return;
     play.textContent = 'Pause';
-    startedAt = Date.now() - (index * Number(speed.value || 420));
-    timer = setInterval(step, Number(speed.value || 420));
+    startedAt = Date.now() - (index * Number(speed.value || 400));
+    timer = setInterval(step, Number(speed.value || 400));
   }
   function stop() {
     if (timer) clearInterval(timer);
@@ -1838,6 +1851,43 @@ function transcriptRunnerScript() {
     index = Number(btn.dataset.wordIndex || 0);
     render();
   });
+
+  document.addEventListener('click', (event) => {
+    const rehearseBtn = event.target.closest('[data-rehearse-answer]');
+    if (rehearseBtn) {
+      const li = rehearseBtn.closest('li[data-cid]');
+      const exactEl = li && li.querySelector('.qa-exact .qa-v');
+      const titleEl = li && li.querySelector('.qa-qtitle');
+      if (exactEl) {
+        const customKey = '__custom__';
+        scripts[customKey] = exactEl.textContent.trim();
+        let opt = select.querySelector('option[value="' + customKey + '"]');
+        if (!opt) {
+          opt = document.createElement('option');
+          opt.value = customKey;
+          select.appendChild(opt);
+        }
+        opt.textContent = 'Loaded: ' + (titleEl ? titleEl.textContent.trim().slice(0, 48) : 'Selected Answer');
+        select.value = customKey;
+        loadText(scripts[customKey]);
+        lab.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+      return;
+    }
+    const copyBtn = event.target.closest('[data-copy-answer]');
+    if (copyBtn) {
+      const li = copyBtn.closest('li[data-cid]');
+      const exactEl = li && li.querySelector('.qa-exact .qa-v');
+      if (exactEl && navigator.clipboard) {
+        navigator.clipboard.writeText(exactEl.textContent.trim()).then(() => {
+          const orig = copyBtn.textContent;
+          copyBtn.textContent = '✓ Copied';
+          setTimeout(() => { copyBtn.textContent = orig; }, 1400);
+        }).catch(() => {});
+      }
+    }
+  });
+
   loadScript(select.value || 'pitch');
 })();
 </script>`;
@@ -1877,22 +1927,33 @@ function interviewPrepHtml() {
 
         let bodyHtml = "";
         let isQa = false;
+        let isProfileAnswer = false;
         let dataName = name;
         if (typeof desc === "object" && desc !== null) {
           isQa = true;
           const tagClass = (desc.tag || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
           const tagBadge = desc.tag ? `<span class="qa-badge ${tagClass}">${escHtml(desc.tag)}</span>` : "";
-          const tldr = desc.tldr ? `<p class="qa-block qa-tldr"><span class="qa-k">TL;DR:</span> <span class="qa-v">${escHtml(desc.tldr)}</span></p>` : "";
-          const arch = desc.architecture ? `<p class="qa-block qa-arch"><span class="qa-k">Core Mechanism:</span> <span class="qa-v">${escHtml(desc.architecture)}</span></p>` : "";
-          const trade = desc.tradeoffs ? `<p class="qa-block qa-trade"><span class="qa-k">Trade-offs &amp; Failure Modes:</span> <span class="qa-v">${escHtml(desc.tradeoffs)}</span></p>` : "";
-          const metric = desc.metrics ? `<p class="qa-block qa-metric"><span class="qa-k">Production Impact:</span> <span class="qa-v">${escHtml(desc.metrics)}</span></p>` : "";
-          bodyHtml = `<div><div class="cname">${tagBadge} <span class="qa-qtitle">${escHtml(name)}</span></div><div class="qa-details" style="font-size:11.5px;color:var(--text-faint);margin-top:2px">${tldr}${arch}${trade}${metric}</div></div>`;
+          if (desc.exact) {
+            isProfileAnswer = true;
+            const exact = `<p class="qa-block qa-exact"><span class="qa-k">Exact Answer (Say This):</span> <span class="qa-v">${escHtml(desc.exact)}</span></p>`;
+            const proof = desc.proof ? `<p class="qa-block qa-proof"><span class="qa-k">Profile Proof:</span> <span class="qa-v">${escHtml(desc.proof)}</span></p>` : "";
+            const followup = desc.followup ? `<p class="qa-block qa-followup"><span class="qa-k">Bar-Raiser Follow-Up:</span> <span class="qa-v">${escHtml(desc.followup)}</span></p>` : "";
+            const avoid = desc.avoid ? `<p class="qa-block qa-avoid"><span class="qa-k">Avoid Trap:</span> <span class="qa-v">${escHtml(desc.avoid)}</span></p>` : "";
+            const tools = `<div class="qa-answer-tools"><button type="button" class="qa-tool-btn" data-rehearse-answer>▶ Rehearse in Runner</button><button type="button" class="qa-tool-btn" data-copy-answer>📋 Copy Answer</button></div>`;
+            bodyHtml = `<div><div class="cname">${tagBadge} <span class="qa-qtitle">${escHtml(name)}</span></div><div class="qa-details" style="font-size:11.5px;color:var(--text-faint);margin-top:2px">${exact}${proof}${followup}${avoid}${tools}</div></div>`;
+          } else {
+            const tldr = desc.tldr ? `<p class="qa-block qa-tldr"><span class="qa-k">TL;DR:</span> <span class="qa-v">${escHtml(desc.tldr)}</span></p>` : "";
+            const arch = desc.architecture ? `<p class="qa-block qa-arch"><span class="qa-k">Core Mechanism:</span> <span class="qa-v">${escHtml(desc.architecture)}</span></p>` : "";
+            const trade = desc.tradeoffs ? `<p class="qa-block qa-trade"><span class="qa-k">Trade-offs &amp; Failure Modes:</span> <span class="qa-v">${escHtml(desc.tradeoffs)}</span></p>` : "";
+            const metric = desc.metrics ? `<p class="qa-block qa-metric"><span class="qa-k">Production Impact:</span> <span class="qa-v">${escHtml(desc.metrics)}</span></p>` : "";
+            bodyHtml = `<div><div class="cname">${tagBadge} <span class="qa-qtitle">${escHtml(name)}</span></div><div class="qa-details" style="font-size:11.5px;color:var(--text-faint);margin-top:2px">${tldr}${arch}${trade}${metric}</div></div>`;
+          }
           dataName = name;
         } else {
           bodyHtml = `<div><div class="cname">${escHtml(name)}</div><div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">${escHtml(desc)}</div></div>`;
         }
 
-        return `<li data-cid="${cid}" data-name="${escHtml(dataName.toLowerCase())}"${isQa ? ' class="qa-item"' : ''}><div class="done-check" title="Mark as done"></div><div class="bookmark-star" title="Bookmark">☆</div>${bodyHtml}${resLinksHtml}</li>`;
+        return `<li data-cid="${cid}" data-name="${escHtml(dataName.toLowerCase())}"${isQa ? ' class="qa-item"' : ''}${isProfileAnswer ? ' data-profile-answer="1"' : ''}><div class="done-check" title="Mark as done"></div><div class="bookmark-star" title="Bookmark">☆</div>${bodyHtml}${resLinksHtml}</li>`;
       }).join("");
       return `<div class="subsection"><div class="subsection-head"><span class="subsection-tag">${tag}</span><h3>${escHtml(subTitle)}</h3><span style="font-size:11px;color:var(--text-faint);">${concepts.length} items</span></div><div class="subsection-desc">${escHtml(subDesc)}</div><ol class="concepts">${lis}</ol></div>`;
     }).join("\n");
@@ -1981,7 +2042,7 @@ a { color:inherit; } .wrap { max-width:1280px; margin:0 auto; padding:24px 20px 
 <body>
 <div class="wrap">
 <header class="hero">
-<div><span class="edition">Taran's Interview Prep</span><h1>Interview Prep</h1><p>Comprehensive practice space for behavioral answers, recruiter screens, Generative AI &amp; LLM systems, Autonomous AI Agents, Forward Deployed Engineering (FDE) client architectures, and AI system design case studies.</p></div>
+<div><span class="edition">Taran's Interview Prep</span><h1>Interview Prep</h1><p>Taran Mamidala's Bar-Raiser-vetted, resume-verified exact interview answers (104 word-for-word scripts across iVinGo, NRSC/ISRO IJRS 2025, UB, Rebecca Everlene Trust, 12 merged OSS PRs, 2026 GenAI behavioral probes &amp; RAG), interactive 15-script Teleprompter Runner, plus Generative AI, Agents &amp; AI System Design tracks.</p></div>
 <div class="interview-diagram" aria-label="Interview prep flow diagram">
 <div class="diagram-row" style="--chip-color:#e04768"><span class="diagram-chip">Structure</span><span class="diagram-line"></span></div>
 <div class="diagram-row" style="--chip-color:#ef8a3a"><span class="diagram-chip">Story</span><span class="diagram-line"></span></div>
@@ -1990,11 +2051,15 @@ a { color:inherit; } .wrap { max-width:1280px; margin:0 auto; padding:24px 20px 
 <div class="diagram-row" style="--chip-color:#7b61d8"><span class="diagram-chip">Mock</span><span class="diagram-line"></span></div>
 </div>
 </header>
-<div class="resources-section open" id="amazon-sde-hub"><div class="head" onclick="this.parentElement.classList.toggle('open')"><h4>Amazon SDE Preparation Hub &mdash; live companion site</h4><div><span class="count">9 direct links</span><span class="chevron">&#9654;</span></div></div><div class="resources-body"><p style="margin:0 0 10px;color:var(--text-dim);font-size:13px;">The Amazon-specific loop lives on its own deployed site. Use this page for general interview craft, and jump straight into the Amazon rounds or explore the <a href="companies.html" style="color:var(--accent);font-weight:700">Real Companies Hub</a>.</p><div class="res-grid"><a class="res-link" href="companies.html"><span class="res-icon">🏢</span><span class="res-title">Real Companies Hub</span><span class="res-source">Amazon, Google, Meta tracks</span></a><a class="res-link" href="https://amazon.interview-prep-hub.workers.dev/" target="_blank" rel="noopener"><span class="res-icon">Live site</span><span class="res-title">Open the live hub</span><span class="res-source">Full Amazon SDE prep site</span></a><a class="res-link" href="https://amazon.interview-prep-hub.workers.dev/#/interview" target="_blank" rel="noopener"><span class="res-icon">Live site</span><span class="res-title">Interview process &amp; rounds</span><span class="res-source">Loop structure, timelines, what each round tests</span></a><a class="res-link" href="https://amazon.interview-prep-hub.workers.dev/#/lp16" target="_blank" rel="noopener"><span class="res-icon">Live site</span><span class="res-title">16 Leadership Principles</span><span class="res-source">Every LP with signals interviewers look for</span></a><a class="res-link" href="https://amazon.interview-prep-hub.workers.dev/#/stories" target="_blank" rel="noopener"><span class="res-icon">Live site</span><span class="res-title">STAR story bank</span><span class="res-source">Your stories mapped to the LPs</span></a><a class="res-link" href="https://amazon.interview-prep-hub.workers.dev/#/reported" target="_blank" rel="noopener"><span class="res-icon">Live site</span><span class="res-title">Reported questions</span><span class="res-source">Questions candidates reported, by round</span></a><a class="res-link" href="https://amazon.interview-prep-hub.workers.dev/#/mocks" target="_blank" rel="noopener"><span class="res-icon">Live site</span><span class="res-title">Mock interviews</span><span class="res-source">Timed mock loops with feedback prompts</span></a><a class="res-link" href="https://amazon.interview-prep-hub.workers.dev/#/drill" target="_blank" rel="noopener"><span class="res-icon">Live site</span><span class="res-title">Daily drill</span><span class="res-source">Short daily reps across DSA, LLD and LP</span></a><a class="res-link" href="https://amazon.interview-prep-hub.workers.dev/#/dashboard" target="_blank" rel="noopener"><span class="res-icon">Live site</span><span class="res-title">Readiness dashboard</span><span class="res-source">Progress across every track</span></a></div></div></div>
+<section class="profile-anchor-card" aria-label="Taran Mamidala profile anchors">
+<div class="profile-anchor-head"><div><h2 class="profile-anchor-title">${escHtml(TARAN_PROFILE_ANCHOR.headline)}</h2><p class="profile-anchor-sub">${escHtml(TARAN_PROFILE_ANCHOR.subtitle)}</p></div></div>
+<div class="profile-anchor-chips">${TARAN_PROFILE_ANCHOR.chips.map((c) => `<span class="profile-anchor-chip">${escHtml(c)}</span>`).join("")}</div>
+</section>
+<div class="resources-section" id="amazon-sde-hub"><div class="head" onclick="this.parentElement.classList.toggle('open')"><h4>Amazon SDE Preparation Hub &mdash; live companion site</h4><div><span class="count">9 direct links</span><span class="chevron">&#9654;</span></div></div><div class="resources-body"><p style="margin:0 0 10px;color:var(--text-dim);font-size:13px;">The Amazon-specific loop lives on its own deployed site. Use this page for general interview craft, and jump straight into the Amazon rounds or explore the <a href="companies.html" style="color:var(--accent);font-weight:700">Real Companies Hub</a>.</p><div class="res-grid"><a class="res-link" href="companies.html"><span class="res-icon">🏢</span><span class="res-title">Real Companies Hub</span><span class="res-source">Amazon, Google, Meta tracks</span></a><a class="res-link" href="https://amazon.interview-prep-hub.workers.dev/" target="_blank" rel="noopener"><span class="res-icon">Live site</span><span class="res-title">Open the live hub</span><span class="res-source">Full Amazon SDE prep site</span></a><a class="res-link" href="https://amazon.interview-prep-hub.workers.dev/#/interview" target="_blank" rel="noopener"><span class="res-icon">Live site</span><span class="res-title">Interview process &amp; rounds</span><span class="res-source">Loop structure, timelines, what each round tests</span></a><a class="res-link" href="https://amazon.interview-prep-hub.workers.dev/#/lp16" target="_blank" rel="noopener"><span class="res-icon">Live site</span><span class="res-title">16 Leadership Principles</span><span class="res-source">Every LP with signals interviewers look for</span></a><a class="res-link" href="https://amazon.interview-prep-hub.workers.dev/#/stories" target="_blank" rel="noopener"><span class="res-icon">Live site</span><span class="res-title">STAR story bank</span><span class="res-source">Your stories mapped to the LPs</span></a><a class="res-link" href="https://amazon.interview-prep-hub.workers.dev/#/reported" target="_blank" rel="noopener"><span class="res-icon">Live site</span><span class="res-title">Reported questions</span><span class="res-source">Questions candidates reported, by round</span></a><a class="res-link" href="https://amazon.interview-prep-hub.workers.dev/#/mocks" target="_blank" rel="noopener"><span class="res-icon">Live site</span><span class="res-title">Mock interviews</span><span class="res-source">Timed mock loops with feedback prompts</span></a><a class="res-link" href="https://amazon.interview-prep-hub.workers.dev/#/drill" target="_blank" rel="noopener"><span class="res-icon">Live site</span><span class="res-title">Daily drill</span><span class="res-source">Short daily reps across DSA, LLD and LP</span></a><a class="res-link" href="https://amazon.interview-prep-hub.workers.dev/#/dashboard" target="_blank" rel="noopener"><span class="res-icon">Live site</span><span class="res-title">Readiness dashboard</span><span class="res-source">Progress across every track</span></a></div></div></div>
 <div class="overall-progress"><span class="lbl">Overall progress</span><div class="bar-track"><div class="bar-fill" id="overall-bar"></div></div><span class="pct" id="overall-pct">0 / ${total}</span></div>
-<div class="controls"><div class="controls-row"><span class="label">Filter:</span><button class="filter-btn status-done" data-filter="status" data-val="done">Done</button><button class="filter-btn" data-filter="status" data-val="undone">Not Done</button><button class="filter-btn status-bookmarked" data-filter="status" data-val="bookmarked">Bookmarked</button><span class="search"><input type="search" id="search-input" placeholder="Search methods, HR questions, stories, transcripts"></span><button class="icon-btn" id="random-btn" title="Random item">Random</button><button class="icon-btn" id="theme-toggle" title="Toggle theme">Theme</button><button class="filter-btn" id="clear-filters">Clear</button></div></div>
+<div class="controls"><div class="controls-row"><span class="label">Filter:</span><button class="filter-btn" data-filter="status" data-val="profile">My Exact Answers</button><button class="filter-btn status-done" data-filter="status" data-val="done">Done</button><button class="filter-btn" data-filter="status" data-val="undone">Not Done</button><button class="filter-btn status-bookmarked" data-filter="status" data-val="bookmarked">Bookmarked</button><span class="search"><input type="search" id="search-input" placeholder="Search Taran's exact answers, NeMo, ISRO, iVinGo, Pintos, RAG..."></span><button class="icon-btn" id="random-btn" title="Random item">Random</button><button class="icon-btn" id="theme-toggle" title="Toggle theme">Theme</button><button class="filter-btn" id="clear-filters">Clear</button></div></div>
 <section class="transcript-lab" data-transcript-lab>
-<div class="transcript-head"><h2>Word-by-word Transcript Runner</h2><div class="transcript-controls"><select data-script-select><option value="pitch">Opening pitch</option><option value="conflict">Conflict story</option><option value="failure">Failure story</option><option value="project">Project deep dive</option><option value="closing">Closing questions</option></select><button type="button" data-transcript-play>Play</button><button type="button" data-transcript-reset>Reset</button><label>Speed <input type="range" min="180" max="850" value="420" step="20" data-transcript-speed></label><span class="transcript-time" data-transcript-time>00:00 / 00:00</span></div></div>
+<div class="transcript-head"><h2>Word-by-word Transcript Runner</h2><div class="transcript-controls"><select data-script-select>${Object.entries(TARAN_TRANSCRIPT_SCRIPTS).map(([key, item]) => `<option value="${escHtml(key)}">${escHtml(item.label)}</option>`).join("")}</select><button type="button" data-transcript-play>Play</button><button type="button" data-transcript-reset>Reset</button><label>Speed <input type="range" min="180" max="850" value="400" step="20" data-transcript-speed></label><span class="transcript-time" data-transcript-time>00:00 / 00:00</span></div></div>
 <div class="transcript-viewport" data-transcript-viewport aria-live="polite"></div>
 </section>
 <nav class="toc"><h2>Interview Prep Map</h2><div class="toc-grid">${toc}</div></nav>
@@ -3868,30 +3933,61 @@ const terraformSearchItems = terraformConcepts.map((item) => ({
 }));
 
 const cicdConcepts = [
-  { cid: "9.1.1", t: "Continuous Integration vs Continuous Delivery vs Continuous Deployment" },
-  { cid: "9.1.2", t: "Trunk-Based Development, Short-Lived Feature Branches & Merge Queues" },
-  { cid: "9.1.3", t: "Deterministic Builds, Dependency Caching, Hermetic Environments & Bazel/Nix" },
-  { cid: "9.1.4", t: "Automated Testing Pyramid in CI: Unit, Integration, Contract, E2E & Flaky Test Quarantine" },
-  { cid: "9.2.1", t: "Rolling Updates & Recreate Strategies: Readiness Gates & PodDisruptionBudgets" },
-  { cid: "9.2.2", t: "Blue/Green Deployments: Traffic Cutover, Instant Rollbacks & Database Schema Compatibility" },
-  { cid: "9.2.3", t: "Canary Releases & Traffic Splitting: Argo Rollouts, Flagger & Automated Metric Rollbacks" },
-  { cid: "9.2.4", t: "Feature Flags, Dark Launches, Shadow Traffic & Decoupling Deploy from Release" },
-  { cid: "9.3.1", t: "GitHub Actions Core: Events, Triggers, Jobs, Matrix Strategies & Concurrency Controls" },
-  { cid: "9.3.2", t: "Reusable Workflows, Composite Actions & Marketplace Action Version Pinning (SHA Pinning)" },
-  { cid: "9.3.3", t: "Secretless Cloud Auth: OIDC Federation with AWS IAM, Azure & GCP Workload Identity" },
-  { cid: "9.3.4", t: "Runners & Build Optimization: Ephemeral Self-Hosted Runners, ARC & BuildKit Cache" },
-  { cid: "9.4.1", t: "Jenkins Architecture: Controller-Agent Topology, Ephemeral Kubernetes Agents & JCasC" },
-  { cid: "9.4.2", t: "Declarative vs Scripted Jenkinsfiles: Stages, Parallel Execution, Shared Libraries & Post Blocks" },
-  { cid: "9.4.3", t: "GitLab CI/CD Architecture: .gitlab-ci.yml DAG (needs:), Environments, Review Apps & Runners" },
-  { cid: "9.4.4", t: "Cloud-Native & Code-Native CI: Tekton Pipelines (Kubernetes CRDs) & Dagger Engines" },
-  { cid: "9.5.1", t: "Artifact Repositories & Semantic Versioning: JFrog Artifactory, Sonatype Nexus, GHCR & Immutable Tags" },
-  { cid: "9.5.2", t: "Shift-Left Security Scanning: SAST (Semgrep/CodeQL), DAST, SCA Dependency Audits & Secret Detection" },
-  { cid: "9.5.3", t: "Software Supply Chain Integrity: SBOM Generation (Syft), SLSA Provenance & Sigstore Cosign Verification" },
-  { cid: "9.5.4", t: "Dynamic Secrets & Environment Promotion Gates: HashiCorp Vault, OIDC Secrets & Manual Approvals" },
-  { cid: "9.6.1", t: "Push vs Pull Deployment Models: GitOps Principles, State Reconciliation & Drift Prevention" },
-  { cid: "9.6.2", t: "ArgoCD Architecture: Application CRDs, ApplicationSets, Sync Waves, Hooks & Multi-Cluster Delivery" },
-  { cid: "9.6.3", t: "Flux CD Architecture: GitRepository/Kustomization Controllers, Image Automation & Helm Releases" },
-  { cid: "9.6.4", t: "Release Observability & DORA Metrics: Deployment Frequency, Lead Time, CFR, MTTR & OTel CI Traces" },
+  { cid: "9.1.1", t: "CI vs Continuous Delivery vs Continuous Deployment: Merge Gates, Release Candidates & Blast Radius" },
+  { cid: "9.1.2", t: "Trunk-Based Development, Short-Lived Branches, Merge Queues & Stacked PRs" },
+  { cid: "9.1.3", t: "Semantic Versioning (SemVer), Conventional Commits & Automated Changelogs" },
+  { cid: "9.1.4", t: "Build-Once-Promote-Everywhere Principle, Immutable Artifacts & Environment Parity" },
+  { cid: "9.1.5", t: "Monorepo vs Polyrepo CI Topologies: Path Filtering, Affected Graphs & Sparse Checkout" },
+  { cid: "9.2.1", t: "Deterministic & Hermetic Builds: Lockfiles, Reproducible Toolchains & Nix Flakes" },
+  { cid: "9.2.2", t: "Monorepo Build & Remote Caching Engines: Bazel Remote Execution, Turborepo & Nx" },
+  { cid: "9.2.3", t: "Automated Testing Pyramid in CI: Unit, Testcontainers Integration & Smoke Gates" },
+  { cid: "9.2.4", t: "Consumer-Driven Contract Testing (Pact), OpenAPI Diffing & Schema Compatibility Gates" },
+  { cid: "9.2.5", t: "Parallel Test Sharding, Intelligent Test Selection & Flaky Test Quarantine" },
+  { cid: "9.3.1", t: "GitHub Actions Core: Events, Job DAGs (needs:), Matrix Builds & Concurrency Controls" },
+  { cid: "9.3.2", t: "Reusable Workflows (workflow_call), Composite Actions & Mandatory Commit-SHA Pinning" },
+  { cid: "9.3.3", t: "Secretless Cloud Federation: GitHub Actions OIDC (id-token: write) with AWS, Azure & GCP" },
+  { cid: "9.3.4", t: "Ephemeral Self-Hosted Runners on Kubernetes: Actions Runner Controller (ARC) Scale Sets" },
+  { cid: "9.3.5", t: "Pipeline Acceleration: BuildKit GHA/Registry Caching, Dependency Caches & Artifacts" },
+  { cid: "9.4.1", t: "GitLab CI/CD Internals: .gitlab-ci.yml DAG (needs:), Child Pipelines & Review Apps" },
+  { cid: "9.4.2", t: "Jenkins Scale Architecture: Controller-Agent Topology, Ephemeral K8s Pods & JCasC" },
+  { cid: "9.4.3", t: "Declarative Jenkinsfiles, Groovy Shared Libraries & Credential Isolation" },
+  { cid: "9.4.4", t: "Cloud-Native CI with Kubernetes CRDs: Tekton Tasks, Pipelines, Workspaces & Triggers" },
+  { cid: "9.4.5", t: "Code-Native & Hybrid CI Engines: Dagger Programmable Pipelines & Local-CI Parity" },
+  { cid: "9.5.1", t: "Enterprise Artifact Registries: JFrog Artifactory, Sonatype Nexus, GHCR & Proxy Caching" },
+  { cid: "9.5.2", t: "OCI Container Pipelines: Multi-Stage Buildx, Distroless Images & Digest (@sha256) Promotion" },
+  { cid: "9.5.3", t: "Binary & Chart Distribution: GoReleaser, PyPI/npm Provenance & Helm OCI Registries" },
+  { cid: "9.5.4", t: "Infrastructure & Database CI/CD: Terraform Gates & Zero-Downtime Expand-Contract Migrations" },
+  { cid: "9.5.5", t: "Artifact Lifecycle Governance: Retention Policies, Tag Immutability & Garbage Collection" },
+  { cid: "9.6.1", t: "Rolling Updates & Recreate Strategies: maxSurge, Readiness Probes & PodDisruptionBudgets" },
+  { cid: "9.6.2", t: "Blue/Green Deployments: Instant Traffic Cutover, Parallel Readiness & Fast Rollbacks" },
+  { cid: "9.6.3", t: "Canary Releases & Automated Metric Analysis: Argo Rollouts, Flagger & Prometheus Gates" },
+  { cid: "9.6.4", t: "Traffic Shadowing (Dark Mirroring), Ring Deployments & Blast-Radius Cell Architecture" },
+  { cid: "9.6.5", t: "Feature Flags & Release Decoupling: OpenFeature, Dark Launches & Kill-Switch Hygiene" },
+  { cid: "9.7.1", t: "Shift-Left Static & Composition Analysis: SAST (CodeQL, Semgrep) & SCA (Trivy, Snyk)" },
+  { cid: "9.7.2", t: "Secret Scanning & Pre-Receive Prevention: Gitleaks, TruffleHog & GitHub Push Protection" },
+  { cid: "9.7.3", t: "Software Bill of Materials (SBOM): Syft/Trivy CycloneDX & SPDX Vulnerability Matching" },
+  { cid: "9.7.4", t: "Cryptographic Provenance & Signing: SLSA v1.0, Sigstore Cosign Keyless OIDC & Rekor" },
+  { cid: "9.7.5", t: "Dynamic Secrets, DAST & Policy Gates: HashiCorp Vault JWT Auth, ZAP & OPA/Kyverno" },
+  { cid: "9.8.1", t: "Push CI vs Pull GitOps Models: OpenGitOps Principles, Reconciliation & Drift Healing" },
+  { cid: "9.8.2", t: "ArgoCD Architecture: Repo Server, Application CRD, Sync Waves, Hooks & RBAC" },
+  { cid: "9.8.3", t: "Multi-Cluster & Multi-Tenant ArgoCD: ApplicationSets, App-of-Apps & PR Generators" },
+  { cid: "9.8.4", t: "Flux CD GitOps Toolkit: Source/Kustomize/Helm Controllers & Image Automation" },
+  { cid: "9.8.5", t: "GitOps Secret Management: External Secrets Operator (ESO), Sealed Secrets & SOPS/Age" },
+  { cid: "9.9.1", t: "Golden Paths & Paved Roads: Standardizing CI/CD Templates, Scaffolds & Guardrails" },
+  { cid: "9.9.2", t: "Internal Developer Portals (IDP): Backstage Software Templates, Catalog & TechDocs" },
+  { cid: "9.9.3", t: "Ephemeral Environments on Demand: PR Preview Namespaces, vCluster & TTL Teardown" },
+  { cid: "9.9.4", t: "Environment Promotion Topologies: Folder-per-Env vs Kargo Multi-Stage GitOps Promotion" },
+  { cid: "9.9.5", t: "Engineering Scorecards, Compliance Checks & Developer Experience (DevEx) Metrics" },
+  { cid: "9.10.1", t: "DORA Four Key Metrics: Deployment Frequency, Lead Time, Change Failure Rate & MTTR" },
+  { cid: "9.10.2", t: "OpenTelemetry CI/CD Tracing: Build Spans, Queue Wait Times & Bottleneck Flamegraphs" },
+  { cid: "9.10.3", t: "Post-Deploy Continuous Verification: Synthetic Probes & Error-Budget Burn Alerts" },
+  { cid: "9.10.4", t: "CI/CD FinOps & Runner Optimization: Spot/Preemptible Fleets, Cache ROI & Right-Sizing" },
+  { cid: "9.10.5", t: "Immutable Release Audit Trails: Change Logs, SOX/SOC2 Separation of Duties & Evidence" },
+  { cid: "9.11.1", t: "Securing CI Runners & Workflows: pull_request_target Traps, Script Injection & Egress" },
+  { cid: "9.11.2", t: "Mainline Recovery: Automated git bisect, Auto-Revert Bots & Roll-Forward vs Rollback" },
+  { cid: "9.11.3", t: "Multi-Region & Edge Deployment Orchestration: Staged Wave Rollouts & Bake Times" },
+  { cid: "9.11.4", t: "Disaster Recovery for CI/CD Control Planes: Backing Up Registries, Git & ArgoCD State" },
+  { cid: "9.11.5", t: "Production Release Incident Runbooks: Stuck Rollouts, Poisoned Caches & Hotfix Lanes" },
 ];
 
 const cicdSearchItems = cicdConcepts.map((item) => ({
