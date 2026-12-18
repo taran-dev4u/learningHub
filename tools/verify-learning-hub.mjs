@@ -20,6 +20,7 @@ const pages = [
   "tech_docker_k8s.html",
   "tech_cicd.html",
   "tech_terraform.html",
+  "tech_kafka.html",
   "tech_azure.html",
   "tech_gcp.html",
   "tech_spark.html",

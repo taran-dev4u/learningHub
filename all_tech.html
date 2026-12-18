@@ -627,15 +627,15 @@ body {
 <body data-site="all_tech">
 <div class="wrap">
   <div class="hero">
-    <div class="edition">v4 · All-in-One Tech &amp; Engineering Portal · 13 Disciplines · 103 Subsections · 471 Concepts</div>
+    <div class="edition">v4 · All-in-One Tech &amp; Engineering Portal · 13 Disciplines · 108 Subsections · 502 Concepts</div>
     <h1>All-in-One Tech &amp; Engineering Portal</h1>
     <p class="subtitle">Complete interactive curriculum across Core Linux OS, GitOps, Containerization, Kubernetes Orchestration, Infrastructure as Code, CI/CD Automation, Distributed Streaming, Databases &amp; High-Performance Backend Engineering.</p>
   </div>
 
   <div class="stats">
     <div class="stat"><div class="n">13</div><div class="l">Disciplines</div></div>
-    <div class="stat"><div class="n">103</div><div class="l">Subsections</div></div>
-    <div class="stat"><div class="n">471</div><div class="l">Concepts</div></div>
+    <div class="stat"><div class="n">108</div><div class="l">Subsections</div></div>
+    <div class="stat"><div class="n">502</div><div class="l">Concepts</div></div>
     <div class="stat"><div class="n">13</div><div class="l">Masterclasses</div></div>
     <div class="stat"><div class="n">85+</div><div class="l">Resources</div></div>
   </div>
@@ -643,7 +643,7 @@ body {
   <div class="overall-progress">
     <span class="lbl">Your Progress</span>
     <div class="bar-track"><div class="bar-fill" id="overall-bar"></div></div>
-    <span class="pct" id="overall-pct">0 / 471</span>
+    <span class="pct" id="overall-pct">0 / 502</span>
   </div>
 
   <div class="controls">
@@ -653,7 +653,7 @@ body {
       <button class="filter-btn" data-filter="status" data-val="undone">Not Done</button>
       <button class="filter-btn status-bookmarked" data-filter="status" data-val="bookmarked">★ Bookmarked</button>
       <span class="sep"></span>
-      <div class="search"><input id="search-input" placeholder="Search 471 engineering &amp; infrastructure concepts…" type="search"/></div>
+      <div class="search"><input id="search-input" placeholder="Search 502 engineering &amp; infrastructure concepts…" type="search"/></div>
       <button class="icon-btn" id="random-btn" title="Random concept">🎲</button>
       <button class="icon-btn" id="theme-toggle" title="Toggle theme">🌓</button>
       <button class="icon-btn" onclick="window.print()" title="Print">🖨️</button>
@@ -784,11 +784,11 @@ body {
 <h3 class="domain-card-title">Apache Kafka Distributed Streaming</h3>
 </div>
 </div>
-<p class="domain-card-desc">Distributed commit log, KRaft quorum, ISR &amp; compaction, idempotent EOS producers, CooperativeSticky rebalancing, Schema Registry, Connect/Debezium CDC, Streams, Tiered Storage &amp; MirrorMaker 2.</p>
+<p class="domain-card-desc">Commit log &amp; KRaft quorum, ISR/ELR &amp; compaction, EOS &amp; Share Groups (KIP-932), Schema Registry &amp; CSFLE, Debezium CDC &amp; Outbox, Kafka Streams, KIP-405 Tiered Storage, MirrorMaker 2, ACLs/Quotas &amp; Cruise Control.</p>
 <div class="domain-card-chips">
-<span class="domain-card-chip">6 Subsections</span>
-<span class="domain-card-chip">24 Concepts</span>
-<span class="domain-card-chip highlight">KRaft, EOS, Connect/CDC, Streams &amp; KIP-405</span>
+<span class="domain-card-chip">11 Subsections</span>
+<span class="domain-card-chip">55 Concepts</span>
+<span class="domain-card-chip highlight">KRaft, EOS, Debezium CDC, Streams &amp; KIP-405</span>
 </div>
 <div class="domain-card-actions">
 <button class="domain-btn-view" onclick="event.stopPropagation(); switchDomain('kafka')" type="button">Focus Domain</button>
@@ -4533,12 +4533,13 @@ body {
 <div class="focus-bar-left">
 <span class="focus-bar-pill">Domain 10 of 16</span>
 <span class="focus-bar-title">Apache Kafka Distributed Streaming</span>
-<span class="focus-bar-stats">24 concepts &bull; 6 subsections</span>
+<span class="focus-bar-stats">55 concepts &bull; 11 subsections</span>
 </div>
 <div class="focus-bar-right">
 <button class="focus-btn" onclick="navigateDomain(-1)" type="button">← Prev Domain</button>
 <button class="focus-btn view-all-btn" onclick="switchDomain('all')" type="button">🌐 View All (16)</button>
 <button class="focus-btn" onclick="navigateDomain(1)" type="button">Next Domain →</button>
+<a class="focus-btn masterclass-btn" href="tech_kafka.html">Dedicated Masterclass ↗</a>
 </div>
 </div>
 <div class="section-banner" style="background:linear-gradient(135deg, hsl(25, 85%, 45%), hsl(45, 75%, 35%))">
@@ -4546,17 +4547,17 @@ body {
 <div class="info">
 <div class="label">Section 10 of 16</div>
 <h2>10. Apache Kafka Distributed Streaming</h2>
-<div class="meta">6 subsections · 24 concepts</div>
+<div class="meta">11 subsections · 55 concepts</div>
 </div>
 <div class="ppg">
-<div class="pct-text" data-pp-text="10">0 / 24</div>
+<div class="pct-text" data-pp-text="10">0 / 55</div>
 <div class="pp-track"><div class="pp-fill" data-pp-fill="10"></div></div>
 </div>
 </div>
 <div class="section-desc">
-    <div class="tagline">High-throughput partitioned commit log architecture, KRaft Raft consensus, ISR durability, idempotent EOS, Connect/CDC, Streams &amp; Tiered Storage.</div>
-    <div class="row"><b>Core Focus:</b> Zero-copy sendfile() &amp; page cache, KRaft quorum, High Watermark &amp; log compaction, CooperativeSticky rebalancing, Schema Registry, Debezium CDC &amp; MirrorMaker 2.</div>
-    <div class="row"><b>Production Trade-offs:</b> At-least-once idempotency vs transactional EOS latency overhead, partition parallelism vs rebalance duration &amp; file handles, local NVMe vs KIP-405 Tiered Storage.</div>
+    <div class="tagline">End-to-end Apache Kafka Distributed Streaming: commit logs, sendfile() page cache &amp; KRaft quorum, ISR/ELR replication &amp; log compaction, idempotent EOS producers &amp; claim-check backpressure, CooperativeSticky/KIP-848/KIP-932 Share Groups, Schema Registry &amp; CSFLE data contracts, Kafka Connect/Debezium CDC &amp; Outbox, Kafka Streams RocksDB &amp; Flink, KIP-405 Tiered Storage &amp; MirrorMaker 2, TLS/SASL/ACL/Quotas, Prometheus/Cruise Control, and rebalance/disk/KRaft incident runbooks.</div>
+    <div class="row"><b>Core Focus:</b> Zero-copy commit logs &amp; KRaft consensus, acks=all/ELR durability &amp; transactional EOS, Schema Registry compatibility &amp; Outbox CDC, stateful Streams topologies, KIP-405 Tiered Storage, and multi-tenant isolation.</div>
+    <div class="row"><b>Production Trade-offs:</b> At-least-once idempotency vs transactional EOS latency overhead, partition parallelism vs rebalance duration, Consumer Groups vs KIP-932 Share Groups, local NVMe vs Tiered/Diskless storage, and Kafka Streams vs Apache Flink.</div>
   </div>
   <div class="resources-section">
     <div class="head" onclick="this.parentElement.classList.toggle('open')">
@@ -4577,10 +4578,10 @@ body {
   <div class="subsection">
     <div class="subsection-head">
       <span class="subsection-tag">10.1</span>
-      <h3>Kafka Architecture, Distributed Commit Log &amp; KRaft Quorum</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <h3>Kafka Core Architecture, Commit Log &amp; KRaft Quorum</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">Foundational storage and control-plane internals: immutable partitioned commit logs, Linux OS page-cache zero-copy transfers, and Raft-based KRaft metadata consensus.</div>
+    <div class="subsection-desc">Foundational storage and control-plane internals: immutable partitioned commit logs, Linux OS page-cache zero-copy sendfile(), Raft-based KRaft metadata consensus, Murmur2 sharding, and binary wire protocol pipelining.</div>
     <ol class="concepts">
       <li data-cid="10.1.1" data-name="distributed commit log append only segments offsets sequential disk i o">
         <div class="done-check" title="Mark as done"></div>
@@ -4591,14 +4592,14 @@ body {
         </div>
         <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=R873BlNVUB4" data-vtitle="Distributed Commit Log: Append-Only Segments, Offsets &amp; Sequential Disk I/O" data-vchannel="Hussein Nasser" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Distributed Commit Log: Append-Only Segments, Offsets &amp; Sequential Disk I/O">🎬YT</a><a href="https://kafka.apache.org/44/getting-started/introduction/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="10.1.2" data-name="broker internals linux os page cache zero copy sendfile network threads">
+      <li data-cid="10.1.2" data-name="broker internals linux os page cache zero copy sendfile reactor thread pools">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Broker Internals: Linux OS Page Cache, Zero-Copy sendfile() &amp; Network Threads</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Bypassing JVM heap overhead by relying on Linux OS page cache for writes/reads, DMA zero-copy socket transfers via sendfile() (4 copies -&gt; 2 copies, 4 context switches -&gt; 2), and acceptor/processor reactor thread pools.</div>
+          <div class="cname">Broker Internals: Linux OS Page Cache, Zero-Copy sendfile() &amp; Reactor Thread Pools</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Bypassing JVM heap overhead by relying on Linux OS page cache for writes/reads, DMA zero-copy socket transfers via sendfile(), and acceptor/processor reactor thread pools.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=V2tQ4kHZefw" data-vtitle="Broker Internals: Linux OS Page Cache, Zero-Copy sendfile() &amp; Network Threads" data-vchannel="Pipeline Whiteboard" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Broker Internals: Linux OS Page Cache, Zero-Copy sendfile() &amp; Network Threads">🎬YT</a><a href="https://kafka.apache.org/44/design/design/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=V2tQ4kHZefw" data-vtitle="Broker Internals: Linux OS Page Cache, Zero-Copy sendfile() &amp; Reactor Thread Pools" data-vchannel="Pipeline Whiteboard" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Broker Internals: Linux OS Page Cache, Zero-Copy sendfile() &amp; Reactor Thread Pools">🎬YT</a><a href="https://kafka.apache.org/44/design/design/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
       <li data-cid="10.1.3" data-name="kraft consensus architecture zookeeper elimination raft controller quorum metadata log">
         <div class="done-check" title="Mark as done"></div>
@@ -4609,42 +4610,51 @@ body {
         </div>
         <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=6YL0L4lb9iM" data-vtitle="KRaft Consensus Architecture: ZooKeeper Elimination, Raft Controller Quorum &amp; Metadata Log" data-vchannel="Confluent, an IBM Company" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: KRaft Consensus Architecture: ZooKeeper Elimination, Raft Controller Quorum &amp; Metadata Log">🎬YT</a><a href="https://kafka.apache.org/44/operations/kraft/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="10.1.4" data-name="topics partitions key based sharding ordering guarantees partition sizing hot partitions">
+      <li data-cid="10.1.4" data-name="topics partitions key based sharding ordering guarantees partition sizing hot keys">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Topics, Partitions &amp; Key-Based Sharding: Ordering Guarantees, Partition Sizing &amp; Hot Partitions</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Scaling horizontal throughput via partition sharding, per-partition total order vs global non-ordering, Murmur2 key hashing, mitigating skewed hot keys, and balancing partition count against file descriptors and rebalance latency.</div>
+          <div class="cname">Topics, Partitions &amp; Key-Based Sharding: Ordering Guarantees, Partition Sizing &amp; Hot Keys</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Scaling horizontal throughput via partition sharding, per-partition total order vs global non-ordering, Murmur2 key hashing, and mitigating skewed hot keys without breaking ordering.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=y9BStKvVzSs" data-vtitle="Topics, Partitions &amp; Key-Based Sharding: Ordering Guarantees, Partition Sizing &amp; Hot Partitions" data-vchannel="Confluent, an IBM Company" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Topics, Partitions &amp; Key-Based Sharding: Ordering Guarantees, Partition Sizing &amp; Hot Partitions">🎬YT</a><a href="https://kafka.apache.org/44/implementation/distribution/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=y9BStKvVzSs" data-vtitle="Topics, Partitions &amp; Key-Based Sharding: Ordering Guarantees, Partition Sizing &amp; Hot Keys" data-vchannel="Confluent, an IBM Company" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Topics, Partitions &amp; Key-Based Sharding: Ordering Guarantees, Partition Sizing &amp; Hot Keys">🎬YT</a><a href="https://kafka.apache.org/44/implementation/distribution/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.1.5" data-name="kafka binary wire protocol request pipelining correlation ids request purgatory">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Kafka Binary Wire Protocol: Request Pipelining, Correlation IDs &amp; Request Purgatory</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How TCP clients pipeline Produce/Fetch frames using API keys, versions, and correlation IDs, while brokers park long-polling Fetch and acks=all requests inside hierarchical timing wheels (Purgatory).</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=de8Nq4sb01E" data-vtitle="Kafka Binary Wire Protocol: Request Pipelining, Correlation IDs &amp; Request Purgatory" data-vchannel="Confluent Developer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Kafka Binary Wire Protocol: Request Pipelining, Correlation IDs &amp; Request Purgatory">🎬YT</a><a href="https://kafka.apache.org/44/design/protocol/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
   <div class="subsection">
     <div class="subsection-head">
       <span class="subsection-tag">10.2</span>
-      <h3>Replication, Durability, Storage &amp; Log Compaction</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <h3>Replication, Durability, Storage Segments &amp; Log Compaction</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">High-availability replication protocols, In-Sync Replicas, High Watermark safety, segment index structures, and key-based log compaction mechanics.</div>
+    <div class="subsection-desc">High-availability replication protocols, In-Sync Replicas and ELR, High Watermark and Leader Epoch safety, segment index layouts, key-based compaction, and rack-aware follower fetching.</div>
     <ol class="concepts">
-      <li data-cid="10.2.1" data-name="partition replication leader follower model in sync replicas isr unclean leader election">
+      <li data-cid="10.2.1" data-name="partition replication leader follower model in sync replicas isr eligible leader replicas">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Partition Replication: Leader/Follower Model, In-Sync Replicas (ISR) &amp; Unclean Leader Election</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How partition leaders serve all client reads/writes while followers pull replication batches, ISR membership thresholds (replica.lag.time.max.ms), Eligible Leader Replicas (ELR), and availability vs data-loss under unclean.leader.election.enable.</div>
+          <div class="cname">Partition Replication: Leader/Follower Model, In-Sync Replicas (ISR) &amp; Eligible Leader Replicas</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How partition leaders serve writes while followers pull replication batches, ISR membership thresholds (replica.lag.time.max.ms), Eligible Leader Replicas (ELR), and unclean leader election trade-offs.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=MDKQWx4Zvqs" data-vtitle="Partition Replication: Leader/Follower Model, In-Sync Replicas (ISR) &amp; Unclean Leader Election" data-vchannel="SystemDR - Scalable System Design" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Partition Replication: Leader/Follower Model, In-Sync Replicas (ISR) &amp; Unclean Leader Election">🎬YT</a><a href="https://kafka.apache.org/44/operations/eligible-leader-replicas/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=MDKQWx4Zvqs" data-vtitle="Partition Replication: Leader/Follower Model, In-Sync Replicas (ISR) &amp; Eligible Leader Replicas" data-vchannel="SystemDR - Scalable System Design" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Partition Replication: Leader/Follower Model, In-Sync Replicas (ISR) &amp; Eligible Leader Replicas">🎬YT</a><a href="https://kafka.apache.org/44/operations/eligible-leader-replicas/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="10.2.2" data-name="high watermark hw leader epoch log truncation consistency">
+      <li data-cid="10.2.2" data-name="high watermark hw leader epoch deterministic log truncation consistency">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">High Watermark (HW), Leader Epoch &amp; Log Truncation Consistency</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Preventing consumers from reading uncommitted records via the High Watermark offset, why HW-only truncation caused silent divergence on rapid leader flaps, and how Leader Epochs guarantee deterministic log convergence.</div>
+          <div class="cname">High Watermark (HW), Leader Epoch &amp; Deterministic Log Truncation Consistency</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Preventing consumers from reading uncommitted records via the High Watermark offset, why HW-only truncation caused divergence on rapid leader flaps, and how Leader Epochs guarantee log convergence.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=9g5LdsnrM1o" data-vtitle="High Watermark (HW), Leader Epoch &amp; Log Truncation Consistency" data-vchannel="DevXOps Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: High Watermark (HW), Leader Epoch &amp; Log Truncation Consistency">🎬YT</a><a href="https://kafka.apache.org/44/design/protocol/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=9g5LdsnrM1o" data-vtitle="High Watermark (HW), Leader Epoch &amp; Deterministic Log Truncation Consistency" data-vchannel="DevXOps Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: High Watermark (HW), Leader Epoch &amp; Deterministic Log Truncation Consistency">🎬YT</a><a href="https://kafka.apache.org/44/design/protocol/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
       <li data-cid="10.2.3" data-name="log segments index files index timeindex retention policies time size">
         <div class="done-check" title="Mark as done"></div>
@@ -4664,24 +4674,33 @@ body {
         </div>
         <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=VAkhYxu1qII" data-vtitle="Log Compaction (cleanup.policy=compact): Tombstones, Cleaner Threads &amp; State Materialization" data-vchannel="Confluent, an IBM Company" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Log Compaction (cleanup.policy=compact): Tombstones, Cleaner Threads &amp; State Materialization">🎬YT</a><a href="https://kafka.apache.org/44/configuration/topic-configs/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
+      <li data-cid="10.2.5" data-name="rack aware replication follower fetching kip 392 cross az bandwidth optimization">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Rack-Aware Replication, Follower Fetching (KIP-392) &amp; Cross-AZ Bandwidth Optimization</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Spreading partition replicas across cloud availability zones via broker.rack and allowing consumers to fetch from the closest AZ follower replica (client.rack) to cut cross-AZ egress costs.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=hrs4H7giyJw" data-vtitle="Rack-Aware Replication, Follower Fetching (KIP-392) &amp; Cross-AZ Bandwidth Optimization" data-vchannel="System Design Lab" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Rack-Aware Replication, Follower Fetching (KIP-392) &amp; Cross-AZ Bandwidth Optimization">🎬YT</a><a href="https://kafka.apache.org/44/operations/basic-kafka-operations/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
     </ol>
   </div>
   <div class="subsection">
     <div class="subsection-head">
       <span class="subsection-tag">10.3</span>
       <h3>Producer Internals, Delivery Guarantees &amp; Exactly-Once Semantics (EOS)</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">Client-side batching pipelines, compression trade-offs, durability acks, idempotent sequence numbers, and cross-partition transactional semantics.</div>
+    <div class="subsection-desc">Client-side batching pipelines, compression trade-offs, durability acks, idempotent sequence numbers, cross-partition transactional semantics, and large-payload/backpressure engineering.</div>
     <ol class="concepts">
-      <li data-cid="10.3.1" data-name="producer pipeline serialization partitioners sticky custom recordaccumulator sender thread">
+      <li data-cid="10.3.1" data-name="producer pipeline interceptors partitioners recordaccumulator sender thread">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Producer Pipeline: Serialization, Partitioners (Sticky/Custom), RecordAccumulator &amp; Sender Thread</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Thread-safe producer architecture: interceptors, serializers, UniformStickyPartitioner batch filling, per-partition Deque buffers in RecordAccumulator (buffer.memory, max.block.ms), and asynchronous Sender I/O.</div>
+          <div class="cname">Producer Pipeline: Interceptors, Partitioners, RecordAccumulator &amp; Sender Thread</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Thread-safe producer architecture: interceptors, serializers, UniformStickyPartitioner batch filling, per-partition Deque buffers in RecordAccumulator, and asynchronous Sender I/O.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=dGCDrKmapoQ" data-vtitle="Producer Pipeline: Serialization, Partitioners (Sticky/Custom), RecordAccumulator &amp; Sender Thread" data-vchannel="Concept &amp;&amp; Coding - by Shrayansh" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Producer Pipeline: Serialization, Partitioners (Sticky/Custom), RecordAccumulator &amp; Sender Thread">🎬YT</a><a href="https://kafka.apache.org/44/implementation/network-layer/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=dGCDrKmapoQ" data-vtitle="Producer Pipeline: Interceptors, Partitioners, RecordAccumulator &amp; Sender Thread" data-vchannel="Concept &amp;&amp; Coding - by Shrayansh" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Producer Pipeline: Interceptors, Partitioners, RecordAccumulator &amp; Sender Thread">🎬YT</a><a href="https://kafka.apache.org/44/implementation/network-layer/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
       <li data-cid="10.3.2" data-name="batching compression tuning linger ms batch size lz4 zstd snappy throughput vs latency">
         <div class="done-check" title="Mark as done"></div>
@@ -4692,23 +4711,32 @@ body {
         </div>
         <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=0oaMYAy7OYg" data-vtitle="Batching &amp; Compression Tuning: linger.ms, batch.size, LZ4/Zstd/Snappy &amp; Throughput vs Latency" data-vchannel="Interview Deep Dives" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Batching &amp; Compression Tuning: linger.ms, batch.size, LZ4/Zstd/Snappy &amp; Throughput vs Latency">🎬YT</a><a href="https://kafka.apache.org/44/configuration/producer-configs/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="10.3.3" data-name="durability ack semantics acks 0 1 all min insync replicas retries delivery timeout ms">
+      <li data-cid="10.3.3" data-name="durability ack semantics acks 0 1 all min insync replicas delivery timeout ms">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Durability &amp; Ack Semantics: acks=0/1/all, min.insync.replicas &amp; retries / delivery.timeout.ms</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Configuring zero-loss writes with acks=all paired with topic min.insync.replicas=2 (RF=3), bounded delivery.timeout.ms retries, and understanding max.in.flight.requests.per.connection ordering interactions.</div>
+          <div class="cname">Durability &amp; Ack Semantics: acks=0/1/all, min.insync.replicas &amp; delivery.timeout.ms</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Configuring zero-loss writes with acks=all paired with topic min.insync.replicas=2 (RF=3), bounded delivery.timeout.ms retries, and max.in.flight.requests.per.connection ordering safety.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=nW2EYHNuBKk" data-vtitle="Durability &amp; Ack Semantics: acks=0/1/all, min.insync.replicas &amp; retries / delivery.timeout.ms" data-vchannel="Codetuber" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Durability &amp; Ack Semantics: acks=0/1/all, min.insync.replicas &amp; retries / delivery.timeout.ms">🎬YT</a><a href="https://docs.confluent.io/platform/current/installation/configuration/topic-configs.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=nW2EYHNuBKk" data-vtitle="Durability &amp; Ack Semantics: acks=0/1/all, min.insync.replicas &amp; delivery.timeout.ms" data-vchannel="Codetuber" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Durability &amp; Ack Semantics: acks=0/1/all, min.insync.replicas &amp; delivery.timeout.ms">🎬YT</a><a href="https://docs.confluent.io/platform/current/installation/configuration/topic-configs.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="10.3.4" data-name="idempotent producers pid sequence numbers transactional eos transactioncoordinator read committed">
+      <li data-cid="10.3.4" data-name="idempotent producers pid sequence numbers transactional eos transactioncoordinator">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Idempotent Producers (PID, Sequence Numbers) &amp; Transactional EOS (TransactionCoordinator, read_committed)</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating retry duplicates via Producer ID + per-partition monotonic sequence numbers, and achieving atomic multi-partition read-process-write EOS via transactional.id, __transaction_state two-phase commits, and isolation.level=read_committed.</div>
+          <div class="cname">Idempotent Producers (PID, Sequence Numbers) &amp; Transactional EOS (TransactionCoordinator)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating retry duplicates via Producer ID + monotonic sequence numbers, and achieving atomic multi-partition read-process-write EOS via transactional.id, __transaction_state 2PC, and read_committed.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Ki2D2o9aVl8" data-vtitle="Idempotent Producers (PID, Sequence Numbers) &amp; Transactional EOS (TransactionCoordinator, read_committed)" data-vchannel="Confluent, an IBM Company" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Idempotent Producers (PID, Sequence Numbers) &amp; Transactional EOS (TransactionCoordinator, read_committed)">🎬YT</a><a href="https://kafka.apache.org/44/operations/transaction-protocol/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Ki2D2o9aVl8" data-vtitle="Idempotent Producers (PID, Sequence Numbers) &amp; Transactional EOS (TransactionCoordinator)" data-vchannel="Confluent, an IBM Company" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Idempotent Producers (PID, Sequence Numbers) &amp; Transactional EOS (TransactionCoordinator)">🎬YT</a><a href="https://kafka.apache.org/44/operations/transaction-protocol/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.3.5" data-name="large payloads claim check pattern producer backpressure buffer memory max block ms">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Large Payloads, Claim-Check Pattern &amp; Producer Backpressure (buffer.memory / max.block.ms)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Handling oversized messages without choking broker replication via S3 Claim-Check pointers vs max.message.bytes tuning, and bounding caller latency under buffer exhaustion.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=u15fn1ngZko" data-vtitle="Large Payloads, Claim-Check Pattern &amp; Producer Backpressure (buffer.memory / max.block.ms)" data-vchannel="TechPathway" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Large Payloads, Claim-Check Pattern &amp; Producer Backpressure (buffer.memory / max.block.ms)">🎬YT</a><a href="https://docs.confluent.io/platform/current/installation/configuration/producer-configs.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
@@ -4716,34 +4744,34 @@ body {
     <div class="subsection-head">
       <span class="subsection-tag">10.4</span>
       <h3>Consumer Groups, Rebalancing Protocols &amp; Resilience Patterns</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">Group coordination, incremental cooperative rebalancing, safe offset commit mechanics, and production dead-letter / non-blocking retry topologies.</div>
+    <div class="subsection-desc">Group coordination, incremental cooperative and KIP-848 rebalancing, safe offset commit mechanics, dead-letter retry topologies, and KIP-932 Share Groups queue consumption.</div>
     <ol class="concepts">
       <li data-cid="10.4.1" data-name="consumer group coordination groupcoordinator consumer offsets poll loop heartbeats">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
           <div class="cname">Consumer Group Coordination: GroupCoordinator, __consumer_offsets, Poll Loop &amp; Heartbeats</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Scaling consumption across group instances (max 1 consumer per partition), background heartbeat threads (session.timeout.ms, heartbeat.interval.ms), and avoiding poll-loop eviction (max.poll.interval.ms, max.poll.records).</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Scaling consumption across group instances (max 1 consumer per partition), background heartbeat threads (session.timeout.ms, heartbeat.interval.ms), and avoiding poll-loop eviction.</div>
         </div>
         <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=e5uAhoT1hhU" data-vtitle="Consumer Group Coordination: GroupCoordinator, __consumer_offsets, Poll Loop &amp; Heartbeats" data-vchannel="Hussein Nasser" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Consumer Group Coordination: GroupCoordinator, __consumer_offsets, Poll Loop &amp; Heartbeats">🎬YT</a><a href="https://kafka.apache.org/44/configuration/group-configs/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="10.4.2" data-name="partition assignment rebalancing eager stop the world cooperativestickyassignor kip 848">
+      <li data-cid="10.4.2" data-name="partition assignment rebalancing eager cooperativestickyassignor kip 848 protocol">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Partition Assignment &amp; Rebalancing: Eager (Stop-the-World), CooperativeStickyAssignor &amp; KIP-848</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comparing Range, RoundRobin, and Sticky assignors; eliminating stop-the-world pauses with incremental CooperativeStickyAssignor; and the server-side KIP-848 next-gen consumer rebalance protocol.</div>
+          <div class="cname">Partition Assignment &amp; Rebalancing: Eager, CooperativeStickyAssignor &amp; KIP-848 Protocol</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comparing Range, RoundRobin, and Sticky assignors; eliminating stop-the-world pauses with incremental CooperativeStickyAssignor; and server-side KIP-848 next-gen consumer rebalancing.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=CRz_2ygimgA" data-vtitle="Partition Assignment &amp; Rebalancing: Eager (Stop-the-World), CooperativeStickyAssignor &amp; KIP-848" data-vchannel="DevXOps Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Partition Assignment &amp; Rebalancing: Eager (Stop-the-World), CooperativeStickyAssignor &amp; KIP-848">🎬YT</a><a href="https://kafka.apache.org/44/operations/consumer-rebalance-protocol/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=CRz_2ygimgA" data-vtitle="Partition Assignment &amp; Rebalancing: Eager, CooperativeStickyAssignor &amp; KIP-848 Protocol" data-vchannel="DevXOps Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Partition Assignment &amp; Rebalancing: Eager, CooperativeStickyAssignor &amp; KIP-848 Protocol">🎬YT</a><a href="https://kafka.apache.org/44/operations/consumer-rebalance-protocol/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
       <li data-cid="10.4.3" data-name="offset commit strategies auto commit risks manual commitsync commitasync static membership">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
           <div class="cname">Offset Commit Strategies: Auto-Commit Risks, Manual commitSync/commitAsync &amp; Static Membership</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why enable.auto.commit=true risks at-most-once loss or duplicate spikes on crash, combining commitAsync() in the hot loop with commitSync() in rebalance listeners, and preventing rolling-restart storms via group.instance.id.</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why enable.auto.commit=true risks at-most-once loss or duplicate spikes on crash, combining commitAsync() in hot loops with commitSync() in rebalance listeners, and static group.instance.id.</div>
         </div>
         <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=0OvLr6_wkn0" data-vtitle="Offset Commit Strategies: Auto-Commit Risks, Manual commitSync/commitAsync &amp; Static Membership" data-vchannel="Interview Deep Dives" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Offset Commit Strategies: Auto-Commit Risks, Manual commitSync/commitAsync &amp; Static Membership">🎬YT</a><a href="https://kafka.apache.org/44/configuration/consumer-configs/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
@@ -4752,101 +4780,403 @@ body {
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
           <div class="cname">Poison Pills, Non-Blocking Retry Topics &amp; Dead-Letter Queues (DLQ) with Backpressure</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Isolating malformed deserialization or transient downstream failures without stalling partition progress: tiered exponential retry topics, pause()/resume() backpressure, and dead-letter topic inspection/replay.</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Isolating malformed deserialization or transient downstream failures without stalling partition progress: tiered exponential retry topics, pause()/resume() backpressure, and DLQ replay.</div>
         </div>
         <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=imD0PIR_Qdc" data-vtitle="Poison Pills, Non-Blocking Retry Topics &amp; Dead-Letter Queues (DLQ) with Backpressure" data-vchannel="Code with Sam" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Poison Pills, Non-Blocking Retry Topics &amp; Dead-Letter Queues (DLQ) with Backpressure">🎬YT</a><a href="https://www.confluent.io/blog/error-handling-patterns-in-kafka/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.4.5" data-name="queues for kafka kip 932 share groups cooperative work queue scaling beyond partitions">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Queues for Kafka (KIP-932 Share Groups): Cooperative Work-Queue Scaling Beyond Partitions</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Breaking the 1-consumer-per-partition ceiling with Share Groups for point-to-point queue workloads featuring per-record ack/release/reject semantics and lock-based delivery.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Wb0xyqgaIqw" data-vtitle="Queues for Kafka (KIP-932 Share Groups): Cooperative Work-Queue Scaling Beyond Partitions" data-vchannel="Confluent Developer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Queues for Kafka (KIP-932 Share Groups): Cooperative Work-Queue Scaling Beyond Partitions">🎬YT</a><a href="https://cwiki.apache.org/confluence/display/KAFKA/KIP-932%3A+Queues+for+Kafka" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
   <div class="subsection">
     <div class="subsection-head">
       <span class="subsection-tag">10.5</span>
-      <h3>Kafka Ecosystem: Schema Registry, Kafka Connect &amp; Kafka Streams</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <h3>Schema Registry, Serialization &amp; Event Contract Governance</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">Schema contract governance, declarative CDC and connector pipelines, and stateful real-time stream processing with local RocksDB state stores.</div>
+    <div class="subsection-desc">Schema contract enforcement via 5-byte wire headers, Avro/Protobuf/JSON evolution rules, subject naming strategies, Data Contracts with client-side field encryption, and HA Schema Registry deployments.</div>
     <ol class="concepts">
-      <li data-cid="10.5.1" data-name="schema registry wire format avro protobuf json schema compatibility modes">
+      <li data-cid="10.5.1" data-name="schema registry 5 byte wire format avro protobuf json schema id caching">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Schema Registry &amp; Wire Format: Avro, Protobuf, JSON Schema &amp; Compatibility Modes</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Decoupling payload schemas from event bytes via 5-byte magic + schema ID headers, enforcing safe evolution rules (BACKWARD, FORWARD, FULL, TRANSITIVE), and preventing consumer deserialization breakages.</div>
+          <div class="cname">Schema Registry &amp; 5-Byte Wire Format: Avro, Protobuf, JSON Schema &amp; ID Caching</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Decoupling payload schemas from event bytes via magic byte + 4-byte schema ID headers, client schema caching, and comparing Avro, Protobuf, and JSON Schema wire footprints.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=fT_tml-0eSw" data-vtitle="Schema Registry &amp; Wire Format: Avro, Protobuf, JSON Schema &amp; Compatibility Modes" data-vchannel="The Lazy Senior" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Schema Registry &amp; Wire Format: Avro, Protobuf, JSON Schema &amp; Compatibility Modes">🎬YT</a><a href="https://docs.confluent.io/platform/current/schema-registry/fundamentals/schema-evolution.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=fT_tml-0eSw" data-vtitle="Schema Registry &amp; 5-Byte Wire Format: Avro, Protobuf, JSON Schema &amp; ID Caching" data-vchannel="The Lazy Senior" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Schema Registry &amp; 5-Byte Wire Format: Avro, Protobuf, JSON Schema &amp; ID Caching">🎬YT</a><a href="https://docs.confluent.io/platform/current/schema-registry/fundamentals/schema-evolution.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="10.5.2" data-name="kafka connect architecture workers standalone vs distributed source sink connectors smts">
+      <li data-cid="10.5.2" data-name="schema evolution compatibility modes backward forward full transitive rules">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Kafka Connect Architecture: Workers (Standalone vs Distributed), Source/Sink Connectors &amp; SMTs</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Declarative data integration via Connector/Task parallelism, distributed internal config/offset/status topics, Single Message Transforms (SMTs) for lightweight routing/masking, and dead-letter error tolerance.</div>
+          <div class="cname">Schema Evolution &amp; Compatibility Modes: BACKWARD, FORWARD, FULL &amp; TRANSITIVE Rules</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enforcing non-breaking producer/consumer upgrades with default values, optional fields, and strict compatibility checks across latest or all historical schema versions.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=mdsNGujpsF8" data-vtitle="Kafka Connect Architecture: Workers (Standalone vs Distributed), Source/Sink Connectors &amp; SMTs" data-vchannel="Confluent, an IBM Company" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Kafka Connect Architecture: Workers (Standalone vs Distributed), Source/Sink Connectors &amp; SMTs">🎬YT</a><a href="https://kafka.apache.org/44/kafka-connect/overview/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=2bPx3hfKX04" data-vtitle="Schema Evolution &amp; Compatibility Modes: BACKWARD, FORWARD, FULL &amp; TRANSITIVE Rules" data-vchannel="Confluent, an IBM Company" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Schema Evolution &amp; Compatibility Modes: BACKWARD, FORWARD, FULL &amp; TRANSITIVE Rules">🎬YT</a><a href="https://docs.confluent.io/platform/current/schema-registry/fundamentals/serdes-develop/index.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="10.5.3" data-name="change data capture cdc with debezium wal log mining outbox pattern snapshot modes">
+      <li data-cid="10.5.3" data-name="subject naming strategies topicname recordname topicrecordname multi event topics">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Change Data Capture (CDC) with Debezium: WAL Log Mining, Outbox Pattern &amp; Snapshot Modes</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Streaming zero-impact row-level changes from PostgreSQL WAL / MySQL binlog, eliminating dual-write race conditions with the Transactional Outbox Pattern, and incremental lock-free snapshotting.</div>
+          <div class="cname">Subject Naming Strategies: TopicName, RecordName &amp; TopicRecordName Multi-Event Topics</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Routing single-type topics via TopicNameStrategy vs multiplexing ordered heterogeneous domain events onto one partition using RecordNameStrategy or TopicRecordNameStrategy.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=0Ib0hv90kvc" data-vtitle="Change Data Capture (CDC) with Debezium: WAL Log Mining, Outbox Pattern &amp; Snapshot Modes" data-vchannel="ByteDistrict" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Change Data Capture (CDC) with Debezium: WAL Log Mining, Outbox Pattern &amp; Snapshot Modes">🎬YT</a><a href="https://debezium.io/documentation/reference/stable/architecture.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=3xy-FbfqCPs" data-vtitle="Subject Naming Strategies: TopicName, RecordName &amp; TopicRecordName Multi-Event Topics" data-vchannel="Data platform with behrooz" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Subject Naming Strategies: TopicName, RecordName &amp; TopicRecordName Multi-Event Topics">🎬YT</a><a href="https://docs.confluent.io/platform/current/schema-registry/fundamentals/serdes-develop/index.html#subject-name-strategy" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="10.5.4" data-name="kafka streams ksqldb kstream ktable rocksdb state stores changelog topics windowing">
+      <li data-cid="10.5.4" data-name="data contracts schema rules client side field level encryption csfle">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Kafka Streams &amp; ksqlDB: KStream, KTable, RocksDB State Stores, Changelog Topics &amp; Windowing</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Stream-table duality, topology sub-task repartitioning, embedded RocksDB stateful aggregations backed by compacted changelog topics, standby replicas, and Tumbling/Hopping/Session event-time windows with grace periods.</div>
+          <div class="cname">Data Contracts, Schema Rules &amp; Client-Side Field Level Encryption (CSFLE)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Embedding domain validation rules (CEL), metadata PII tags, migration rules, and KMS-backed per-field encryption directly in schemas so sensitive fields stay encrypted on brokers.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=eLugQaBSdPg" data-vtitle="Kafka Streams &amp; ksqlDB: KStream, KTable, RocksDB State Stores, Changelog Topics &amp; Windowing" data-vchannel="Interview Deep Dives" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Kafka Streams &amp; ksqlDB: KStream, KTable, RocksDB State Stores, Changelog Topics &amp; Windowing">🎬YT</a><a href="https://kafka.apache.org/44/streams/architecture/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=_SzeO8j7yx4" data-vtitle="Data Contracts, Schema Rules &amp; Client-Side Field Level Encryption (CSFLE)" data-vchannel="Confluent Developer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Data Contracts, Schema Rules &amp; Client-Side Field Level Encryption (CSFLE)">🎬YT</a><a href="https://docs.confluent.io/platform/current/schema-registry/fundamentals/data-contracts.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.5.5" data-name="schema registry high availability schemas compacted topic ci cd compatibility gates">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Schema Registry High Availability, _schemas Compacted Topic &amp; CI/CD Compatibility Gates</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Running primary-follower HA Schema Registry nodes backed by a single-partition compacted _schemas topic and gating pull requests with automated schema compatibility checks.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=RgEoYw6u0sg" data-vtitle="Schema Registry High Availability, _schemas Compacted Topic &amp; CI/CD Compatibility Gates" data-vchannel="Confluent Developer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Schema Registry High Availability, _schemas Compacted Topic &amp; CI/CD Compatibility Gates">🎬YT</a><a href="https://docs.confluent.io/platform/current/schema-registry/installation/deployment.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
   <div class="subsection">
     <div class="subsection-head">
       <span class="subsection-tag">10.6</span>
-      <h3>Enterprise Operations, Tiered Storage, Geo-Replication &amp; Observability</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <h3>Kafka Connect, CDC Pipelines &amp; Enterprise Integration</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">Cloud-native object-storage offloading, multi-region disaster recovery, zero-trust mTLS/SASL/ACL security, and production lag/cluster telemetry.</div>
+    <div class="subsection-desc">Distributed Connect clusters, Debezium log-based CDC, the Transactional Outbox Pattern, Single Message Transforms and dead-letter handling, and production sink tuning.</div>
     <ol class="concepts">
-      <li data-cid="10.6.1" data-name="tiered storage kip 405 remotelogmanager s3 gcs object offloading infinite retention">
+      <li data-cid="10.6.1" data-name="kafka connect architecture standalone vs distributed workers tasks internal topics">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Tiered Storage (KIP-405) &amp; RemoteLogManager: S3/GCS Object Offloading &amp; Infinite Retention</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Separating compute from storage by asynchronously copying closed log segments to S3/GCS/Azure Blob while retaining hot segments on local NVMe, enabling fast broker replacements and historical replay without local disk bloat.</div>
+          <div class="cname">Kafka Connect Architecture: Standalone vs Distributed Workers, Tasks &amp; Internal Topics</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Declarative integration via Connector/Task parallelism, distributed internal config/offset/status topics, incremental cooperative worker rebalancing, and REST control planes.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=vzkOqLORBR8" data-vtitle="Tiered Storage (KIP-405) &amp; RemoteLogManager: S3/GCS Object Offloading &amp; Infinite Retention" data-vchannel="Interview Deep Dives" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Tiered Storage (KIP-405) &amp; RemoteLogManager: S3/GCS Object Offloading &amp; Infinite Retention">🎬YT</a><a href="https://kafka.apache.org/44/operations/tiered-storage/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=mdsNGujpsF8" data-vtitle="Kafka Connect Architecture: Standalone vs Distributed Workers, Tasks &amp; Internal Topics" data-vchannel="Confluent, an IBM Company" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Kafka Connect Architecture: Standalone vs Distributed Workers, Tasks &amp; Internal Topics">🎬YT</a><a href="https://kafka.apache.org/44/kafka-connect/overview/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="10.6.2" data-name="multi cluster geo replication mirrormaker 2 mm2 active active topologies offset translation">
+      <li data-cid="10.6.2" data-name="change data capture cdc with debezium wal log mining binlog signal snapshots">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Multi-Cluster Geo-Replication: MirrorMaker 2 (MM2), Active-Active Topologies &amp; Offset Translation</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Cross-region disaster recovery and active-active mirroring using Kafka Connect-based MM2, preventing replication loops via topic prefixing, checkpointing, and RemoteClusterUtils offset translation on failover.</div>
+          <div class="cname">Change Data Capture (CDC) with Debezium: WAL Log Mining, Binlog &amp; Signal Snapshots</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Streaming zero-impact row-level changes from PostgreSQL pgoutput WAL / MySQL binlog, heartbeat topics for slot advancement, and incremental lock-free chunked snapshots.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=S-qUM6kdtDw" data-vtitle="Multi-Cluster Geo-Replication: MirrorMaker 2 (MM2), Active-Active Topologies &amp; Offset Translation" data-vchannel="Interview Deep Dives" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multi-Cluster Geo-Replication: MirrorMaker 2 (MM2), Active-Active Topologies &amp; Offset Translation">🎬YT</a><a href="https://kafka.apache.org/44/operations/geo-replication-cross-cluster-data-mirroring/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=0Ib0hv90kvc" data-vtitle="Change Data Capture (CDC) with Debezium: WAL Log Mining, Binlog &amp; Signal Snapshots" data-vchannel="ByteDistrict" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Change Data Capture (CDC) with Debezium: WAL Log Mining, Binlog &amp; Signal Snapshots">🎬YT</a><a href="https://debezium.io/documentation/reference/stable/architecture.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="10.6.3" data-name="kafka security tls encryption sasl scram plain oauthbearer mtls granular acls">
+      <li data-cid="10.6.3" data-name="transactional outbox pattern eliminating dual write races with debezium routing">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Kafka Security: TLS Encryption, SASL (SCRAM/PLAIN/OAUTHBEARER), mTLS &amp; Granular ACLs</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Securing client-broker and inter-broker traffic with TLS 1.3, authenticating principals via SASL/SCRAM-SHA-512, OIDC OAUTHBEARER, or mTLS certificates, and enforcing least-privilege topic/group ACLs.</div>
+          <div class="cname">Transactional Outbox Pattern: Eliminating Dual-Write Races with Debezium Routing</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Persisting domain state and outbox events inside one ACID database transaction and using Debezium&#x27;s EventRouter SMT to publish reliable domain events without 2PC.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=1woDczncJyA" data-vtitle="Kafka Security: TLS Encryption, SASL (SCRAM/PLAIN/OAUTHBEARER), mTLS &amp; Granular ACLs" data-vchannel="Interview Deep Dives" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Kafka Security: TLS Encryption, SASL (SCRAM/PLAIN/OAUTHBEARER), mTLS &amp; Granular ACLs">🎬YT</a><a href="https://kafka.apache.org/44/security/security-overview/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=5YLpjPmsPCA" data-vtitle="Transactional Outbox Pattern: Eliminating Dual-Write Races with Debezium Routing" data-vchannel="Confluent, an IBM Company" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Transactional Outbox Pattern: Eliminating Dual-Write Races with Debezium Routing">🎬YT</a><a href="https://debezium.io/documentation/reference/stable/transformations/outbox-event-router.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="10.6.4" data-name="production observability capacity planning consumer lag underreplicatedpartitions jmx cruise control">
+      <li data-cid="10.6.4" data-name="single message transforms smts predicates converters connect dead letter queues">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Production Observability &amp; Capacity Planning: Consumer Lag, UnderReplicatedPartitions, JMX &amp; Cruise Control</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Alerting on critical broker health invariants (UnderReplicatedPartitions, OfflinePartitionsCount, ActiveControllerCount, RequestHandlerAvgIdlePercent), tracking consumer lag with Burrow/Lag Exporter, and self-healing partition rebalancing via Cruise Control.</div>
+          <div class="cname">Single Message Transforms (SMTs), Predicates, Converters &amp; Connect Dead-Letter Queues</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Chaining lightweight in-flight record transformations (ExtractField, MaskField, TimestampRouter), conditional predicates, and errors.tolerance=all DLQ isolation.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=aTipSaBHSaA" data-vtitle="Production Observability &amp; Capacity Planning: Consumer Lag, UnderReplicatedPartitions, JMX &amp; Cruise Control" data-vchannel="Interview Deep Dives" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Production Observability &amp; Capacity Planning: Consumer Lag, UnderReplicatedPartitions, JMX &amp; Cruise Control">🎬YT</a><a href="https://kafka.apache.org/44/operations/monitoring/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=3Gj_SoyuTYk" data-vtitle="Single Message Transforms (SMTs), Predicates, Converters &amp; Connect Dead-Letter Queues" data-vchannel="Robin Moffatt" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Single Message Transforms (SMTs), Predicates, Converters &amp; Connect Dead-Letter Queues">🎬YT</a><a href="https://docs.confluent.io/platform/current/connect/transforms/overview.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.6.5" data-name="sink connector delivery guarantees parallelism tuning offset management">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Sink Connector Delivery Guarantees, Parallelism Tuning &amp; Offset Management</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Scaling JDBC/S3/Elasticsearch sinks via tasks.max, tuning batch.size and flush intervals, understanding idempotent upserts vs EOS sink commits, and resetting connector offsets.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=_RdMCc4HGPY" data-vtitle="Sink Connector Delivery Guarantees, Parallelism Tuning &amp; Offset Management" data-vchannel="Robin Moffatt" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Sink Connector Delivery Guarantees, Parallelism Tuning &amp; Offset Management">🎬YT</a><a href="https://docs.confluent.io/platform/current/connect/concepts.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">10.7</span>
+      <h3>Kafka Streams, Stateful Processing &amp; Streaming SQL</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Stream-table duality, embedded RocksDB state stores with standby replicas, event-time windowing and grace periods, co-partitioned joins, and interactive queries vs Flink/ksqlDB.</div>
+    <ol class="concepts">
+      <li data-cid="10.7.1" data-name="kafka streams topology kstream ktable globalktable stream table duality">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Kafka Streams Topology: KStream, KTable, GlobalKTable &amp; Stream-Table Duality</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Building embeddable Java stream topologies with event streams (KStream), changelog-backed materialized views (KTable), broadcast lookup tables (GlobalKTable), and sub-topology tasks.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=C9aXtOy5pPc" data-vtitle="Kafka Streams Topology: KStream, KTable, GlobalKTable &amp; Stream-Table Duality" data-vchannel="Confluent, an IBM Company" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Kafka Streams Topology: KStream, KTable, GlobalKTable &amp; Stream-Table Duality">🎬YT</a><a href="https://kafka.apache.org/44/streams/developer-guide/dsl-api/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.7.2" data-name="stateful processing embedded rocksdb state stores changelog topics standby replicas">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Stateful Processing: Embedded RocksDB State Stores, Changelog Topics &amp; Standby Replicas</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Scaling local NVMe RocksDB state stores beyond JVM heap limits, backing state with compacted Kafka changelog topics, and accelerating failover via num.standby.replicas.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=OSlnhsKXru4" data-vtitle="Stateful Processing: Embedded RocksDB State Stores, Changelog Topics &amp; Standby Replicas" data-vchannel="SystemDR - Scalable System Design" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Stateful Processing: Embedded RocksDB State Stores, Changelog Topics &amp; Standby Replicas">🎬YT</a><a href="https://kafka.apache.org/44/streams/developer-guide/processor-api/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.7.3" data-name="time semantics windowing event time tumbling hopping session grace periods">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Time Semantics &amp; Windowing: Event Time, Tumbling, Hopping, Session &amp; Grace Periods</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Handling out-of-order late events using TimestampExtractors, bounded Tumbling/Hopping/Sliding/Session windows, grace() retention limits, and Suppression emissions.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=7eO1toucB74" data-vtitle="Time Semantics &amp; Windowing: Event Time, Tumbling, Hopping, Session &amp; Grace Periods" data-vchannel="Confluent, an IBM Company" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Time Semantics &amp; Windowing: Event Time, Tumbling, Hopping, Session &amp; Grace Periods">🎬YT</a><a href="https://kafka.apache.org/44/streams/developer-guide/dsl-api/#windowing" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.7.4" data-name="stream joins repartitioning stream stream stream table fk joins co partitioning">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Stream Joins &amp; Repartitioning: Stream-Stream, Stream-Table, FK Joins &amp; Co-Partitioning</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Satisfying equal-partition and identical-key co-partitioning requirements for joins, automatic repartition topics after key changes, and KTable-KTable foreign-key joins.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=yre8-u7umLE" data-vtitle="Stream Joins &amp; Repartitioning: Stream-Stream, Stream-Table, FK Joins &amp; Co-Partitioning" data-vchannel="vlogize" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Stream Joins &amp; Repartitioning: Stream-Stream, Stream-Table, FK Joins &amp; Co-Partitioning">🎬YT</a><a href="https://kafka.apache.org/44/streams/developer-guide/dsl-api/#joining" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.7.5" data-name="interactive queries processor api punctuators ksqldb apache flink on kafka">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Interactive Queries, Processor API Punctuators, ksqlDB &amp; Apache Flink on Kafka</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Serving RPC state lookups directly from Kafka Streams pods, low-level Processor API punctuators, declarative SQL via ksqlDB, and when to graduate to distributed Apache Flink.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Wqko7MunKZs" data-vtitle="Interactive Queries, Processor API Punctuators, ksqlDB &amp; Apache Flink on Kafka" data-vchannel="Confluent, an IBM Company" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Interactive Queries, Processor API Punctuators, ksqlDB &amp; Apache Flink on Kafka">🎬YT</a><a href="https://kafka.apache.org/44/streams/developer-guide/interactive-queries/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">10.8</span>
+      <h3>Cloud-Native Storage, Tiered Storage &amp; Geo-Replication</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">KIP-405 Tiered Storage offloading, diskless object-first Kafka engines, MirrorMaker 2 multi-cluster replication, cross-region failover offset translation, and Strimzi Kubernetes operations.</div>
+    <ol class="concepts">
+      <li data-cid="10.8.1" data-name="tiered storage kip 405 remotelogmanager s3 gcs object offloading fast recovery">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Tiered Storage (KIP-405) &amp; RemoteLogManager: S3/GCS Object Offloading &amp; Fast Recovery</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Separating compute from storage by asynchronously copying closed log segments to S3/GCS/Azure Blob while retaining hot segments on NVMe for rapid broker replacement and replay.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=vzkOqLORBR8" data-vtitle="Tiered Storage (KIP-405) &amp; RemoteLogManager: S3/GCS Object Offloading &amp; Fast Recovery" data-vchannel="Interview Deep Dives" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Tiered Storage (KIP-405) &amp; RemoteLogManager: S3/GCS Object Offloading &amp; Fast Recovery">🎬YT</a><a href="https://kafka.apache.org/44/operations/tiered-storage/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.8.2" data-name="diskless object first kafka architectures warpstream automq zero az fee designs">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Diskless &amp; Object-First Kafka Architectures: WarpStream, AutoMQ &amp; Zero-AZ-Fee Designs</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating local broker disks and cross-AZ replication charges by batching writes directly into S3/object storage with stateless agents and metadata coordinators.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=tptwbl4Pe5Y" data-vtitle="Diskless &amp; Object-First Kafka Architectures: WarpStream, AutoMQ &amp; Zero-AZ-Fee Designs" data-vchannel="NetApp Instaclustr" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Diskless &amp; Object-First Kafka Architectures: WarpStream, AutoMQ &amp; Zero-AZ-Fee Designs">🎬YT</a><a href="https://docs.warpstream.com/warpstream/overview/architecture" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.8.3" data-name="multi cluster geo replication mirrormaker 2 mm2 active active loop prevention">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Multi-Cluster Geo-Replication: MirrorMaker 2 (MM2), Active-Active &amp; Loop Prevention</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Cross-region mirroring using Kafka Connect-based MM2, preventing infinite replication cycles via source-cluster topic prefixes and ReplicationPolicy customization.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=S-qUM6kdtDw" data-vtitle="Multi-Cluster Geo-Replication: MirrorMaker 2 (MM2), Active-Active &amp; Loop Prevention" data-vchannel="Interview Deep Dives" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multi-Cluster Geo-Replication: MirrorMaker 2 (MM2), Active-Active &amp; Loop Prevention">🎬YT</a><a href="https://kafka.apache.org/44/operations/geo-replication-cross-cluster-data-mirroring/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.8.4" data-name="disaster recovery failover offset translation remoteclusterutils rpo rto failback">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Disaster Recovery Failover: Offset Translation (RemoteClusterUtils), RPO/RTO &amp; Failback</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Syncing consumer group checkpoints across regions, translating consumer offsets cleanly via RemoteClusterUtils during failover, and orchestrating split-free failback.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Y4ctPuDIXhY" data-vtitle="Disaster Recovery Failover: Offset Translation (RemoteClusterUtils), RPO/RTO &amp; Failback" data-vchannel="Nubenetes" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Disaster Recovery Failover: Offset Translation (RemoteClusterUtils), RPO/RTO &amp; Failback">🎬YT</a><a href="https://docs.confluent.io/platform/current/multi-dc-deployments/overview.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.8.5" data-name="kubernetes native kafka strimzi operator kraft nodepools local nvme pdbs">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Kubernetes-Native Kafka: Strimzi Operator, KRaft NodePools, Local NVMe &amp; PDBs</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Running production Kafka on Kubernetes using Strimzi CRDs (Kafka, KafkaNodePool, KafkaTopic, KafkaUser), anti-affinity scheduling, rolling upgrades, and PodDisruptionBudgets.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=144O4YumfWk" data-vtitle="Kubernetes-Native Kafka: Strimzi Operator, KRaft NodePools, Local NVMe &amp; PDBs" data-vchannel="Strimzi" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Kubernetes-Native Kafka: Strimzi Operator, KRaft NodePools, Local NVMe &amp; PDBs">🎬YT</a><a href="https://strimzi.io/docs/operators/latest/overview.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">10.9</span>
+      <h3>Kafka Security, Multi-Tenancy &amp; Governance</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Zero-trust TLS 1.3 and SASL/OIDC authentication, StandardAuthorizer ACLs, multi-tenant client quotas, KMS envelope encryption &amp; PrivateLink networking, and GitOps topic governance.</div>
+    <ol class="concepts">
+      <li data-cid="10.9.1" data-name="transport authentication tls 1 3 encryption sasl scram oauthbearer mtls">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Transport &amp; Authentication: TLS 1.3 Encryption, SASL (SCRAM/OAUTHBEARER) &amp; mTLS</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Securing client-broker and inter-broker traffic with TLS 1.3, authenticating principals via SASL/SCRAM-SHA-512, OIDC OAUTHBEARER tokens, or mutual TLS client certificates.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=1woDczncJyA" data-vtitle="Transport &amp; Authentication: TLS 1.3 Encryption, SASL (SCRAM/OAUTHBEARER) &amp; mTLS" data-vchannel="Interview Deep Dives" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Transport &amp; Authentication: TLS 1.3 Encryption, SASL (SCRAM/OAUTHBEARER) &amp; mTLS">🎬YT</a><a href="https://kafka.apache.org/44/security/security-overview/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.9.2" data-name="authorization auditing standardauthorizer acls prefixed resources super users">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Authorization &amp; Auditing: StandardAuthorizer ACLs, Prefixed Resources &amp; Super Users</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enforcing least-privilege Read/Write/Create/Describe ACLs on topics, consumer groups, and transactional IDs via StandardAuthorizer and auditing denied requests.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Jb7XTUFhUHY" data-vtitle="Authorization &amp; Auditing: StandardAuthorizer ACLs, Prefixed Resources &amp; Super Users" data-vchannel="Confluent, an IBM Company" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Authorization &amp; Auditing: StandardAuthorizer ACLs, Prefixed Resources &amp; Super Users">🎬YT</a><a href="https://kafka.apache.org/44/security/authorization-and-acls/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.9.3" data-name="multi tenant isolation client produce fetch byte quotas request cpu throttling">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Multi-Tenant Isolation: Client Produce/Fetch Byte Quotas &amp; Request CPU Throttling</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Protecting shared clusters from noisy-neighbor producers and backfill consumers using per-user/client-id byte-rate quotas (producer_byte_rate) and request_percentage caps.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8hcUBhLE6_U" data-vtitle="Multi-Tenant Isolation: Client Produce/Fetch Byte Quotas &amp; Request CPU Throttling" data-vchannel="Confluent, an IBM Company" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multi-Tenant Isolation: Client Produce/Fetch Byte Quotas &amp; Request CPU Throttling">🎬YT</a><a href="https://kafka.apache.org/44/operations/basic-kafka-operations/#quotas" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.9.4" data-name="encryption at rest envelope kms encryption network isolation aws privatelink">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Encryption at Rest, Envelope KMS Encryption &amp; Network Isolation (AWS PrivateLink)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Combining EBS/NVMe KMS volume encryption with AWS PrivateLink / VPC Endpoints so Kafka traffic never traverses the public internet and multi-VPC clients connect privately.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=_mHLkFeTuFo" data-vtitle="Encryption at Rest, Envelope KMS Encryption &amp; Network Isolation (AWS PrivateLink)" data-vchannel="Amazon Web Services" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Encryption at Rest, Envelope KMS Encryption &amp; Network Isolation (AWS PrivateLink)">🎬YT</a><a href="https://docs.aws.amazon.com/msk/latest/developerguide/msk-encryption.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.9.5" data-name="cluster governance gitops topic management terraform kafka provider self service">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Cluster Governance &amp; GitOps Topic Management: Terraform Kafka Provider &amp; Self-Service</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating ad-hoc topic creation via declarative GitOps pipelines (Terraform Confluent/Kafka providers, JulieOps) enforcing partition limits, retention caps, and ACL reviews.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=sr3udPmXJZ8" data-vtitle="Cluster Governance &amp; GitOps Topic Management: Terraform Kafka Provider &amp; Self-Service" data-vchannel="Titus Wachira" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cluster Governance &amp; GitOps Topic Management: Terraform Kafka Provider &amp; Self-Service">🎬YT</a><a href="https://registry.terraform.io/providers/confluentinc/confluent/latest/docs" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">10.10</span>
+      <h3>Observability, Capacity Planning &amp; Performance Tuning</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Critical JMX broker health invariants, Prometheus/Burrow consumer lag forensics, Cruise Control automated rebalancing, capacity/OS hardware sizing, and kafka-producer-perf-test benchmarking.</div>
+    <ol class="concepts">
+      <li data-cid="10.10.1" data-name="broker health invariants underreplicatedpartitions offlinepartitions request idle">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Broker Health Invariants: UnderReplicatedPartitions, OfflinePartitions &amp; Request Idle %</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Alerting on P0 cluster invariants (UnderReplicatedPartitions, OfflinePartitionsCount, ActiveControllerCount, RequestHandlerAvgIdlePercent) via JMX and Prometheus Exporter.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=aTipSaBHSaA" data-vtitle="Broker Health Invariants: UnderReplicatedPartitions, OfflinePartitions &amp; Request Idle %" data-vchannel="Interview Deep Dives" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Broker Health Invariants: UnderReplicatedPartitions, OfflinePartitions &amp; Request Idle %">🎬YT</a><a href="https://kafka.apache.org/44/operations/monitoring/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.10.2" data-name="consumer lag forensics committed vs end offsets burrow prometheus lag exporter">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Consumer Lag Forensics: Committed vs End Offsets, Burrow &amp; Prometheus Lag Exporter</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Distinguishing transient traffic spikes from stalled consumer groups using offset lag, time-lag estimation, LinkedIn Burrow state evaluation, and Grafana dashboards.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=3fsquXqgb5w" data-vtitle="Consumer Lag Forensics: Committed vs End Offsets, Burrow &amp; Prometheus Lag Exporter" data-vchannel="DevOps Hint" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Consumer Lag Forensics: Committed vs End Offsets, Burrow &amp; Prometheus Lag Exporter">🎬YT</a><a href="https://github.com/linkedin/Burrow" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.10.3" data-name="automated partition rebalancing self healing cruise control reassignment throttles">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Automated Partition Rebalancing &amp; Self-Healing: Cruise Control &amp; Reassignment Throttles</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Continuously balancing disk, CPU, network, and leader skew across brokers via LinkedIn Cruise Control anomaly detectors while throttling replication bandwidth.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ZUQuv8flHDY" data-vtitle="Automated Partition Rebalancing &amp; Self-Healing: Cruise Control &amp; Reassignment Throttles" data-vchannel="The Lazy Senior" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Automated Partition Rebalancing &amp; Self-Healing: Cruise Control &amp; Reassignment Throttles">🎬YT</a><a href="https://github.com/linkedin/cruise-control" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.10.4" data-name="capacity sizing os tuning partition budgets file descriptors xfs vm dirty ratio">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Capacity Sizing &amp; OS Tuning: Partition Budgets, File Descriptors, XFS &amp; vm.dirty_ratio</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Calculating broker counts, NVMe storage headroom (retention * RF * throughput), ulimit -n descriptors, vm.max_map_count, and page-cache writeback sysctl tuning.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=aXkqUOGRAXg" data-vtitle="Capacity Sizing &amp; OS Tuning: Partition Budgets, File Descriptors, XFS &amp; vm.dirty_ratio" data-vchannel="The Interview Loop" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Capacity Sizing &amp; OS Tuning: Partition Budgets, File Descriptors, XFS &amp; vm.dirty_ratio">🎬YT</a><a href="https://docs.confluent.io/platform/current/kafka/deployment.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.10.5" data-name="benchmarking chaos testing kafka producer perf test consumer perf trogdor">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Benchmarking &amp; Chaos Testing: kafka-producer-perf-test, Consumer Perf &amp; Trogdor</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Measuring real p99 tail latency and throughput limits under acks=all and compression with kafka-producer-perf-test.sh and injecting broker/network faults via Trogdor.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=tnD1NZ8C6Gk" data-vtitle="Benchmarking &amp; Chaos Testing: kafka-producer-perf-test, Consumer Perf &amp; Trogdor" data-vchannel="Smart Data Camp" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Benchmarking &amp; Chaos Testing: kafka-producer-perf-test, Consumer Perf &amp; Trogdor">🎬YT</a><a href="https://kafka.apache.org/44/operations/monitoring/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">10.11</span>
+      <h3>Production Architecture Patterns &amp; Incident Runbooks</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Choreography vs orchestration and CQRS/Event Sourcing, scaling ordered per-key consumption with Parallel Consumer, rebalance storm triage, disk/ISR recovery, and zero-downtime KRaft migrations.</div>
+    <ol class="concepts">
+      <li data-cid="10.11.1" data-name="event driven microservices choreography vs orchestration event sourcing cqrs">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Event-Driven Microservices: Choreography vs Orchestration, Event Sourcing &amp; CQRS</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Choosing decentralized Kafka event choreography vs Temporal/Saga orchestrators, using Kafka as an immutable event-sourcing store, and projecting CQRS read models.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=YbSC1OsLp20" data-vtitle="Event-Driven Microservices: Choreography vs Orchestration, Event Sourcing &amp; CQRS" data-vchannel="Java Guides" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Event-Driven Microservices: Choreography vs Orchestration, Event Sourcing &amp; CQRS">🎬YT</a><a href="https://microservices.io/patterns/data/event-sourcing.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.11.2" data-name="ordering vs scalability per key concurrency confluent parallel consumer">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Ordering vs Scalability: Per-Key Concurrency &amp; Confluent Parallel Consumer</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Unlocking high-concurrency async/IO processing inside a single partition while preserving strict per-key or per-record ordering via Confluent Parallel Consumer.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=mVYe_r0SBV8" data-vtitle="Ordering vs Scalability: Per-Key Concurrency &amp; Confluent Parallel Consumer" data-vchannel="Andrey Fadeev" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Ordering vs Scalability: Per-Key Concurrency &amp; Confluent Parallel Consumer">🎬YT</a><a href="https://github.com/confluentinc/parallel-consumer" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.11.3" data-name="rebalance storm consumer stall runbook max poll interval ms worker thread pools">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Rebalance Storm &amp; Consumer Stall Runbook: max.poll.interval.ms &amp; Worker Thread Pools</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Diagnosing zero-throughput consumer groups caught in endless rebalances by tuning max.poll.records, max.poll.interval.ms, GC pauses, and decoupling slow I/O onto bounded workers.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=JDOonnR5ACk" data-vtitle="Rebalance Storm &amp; Consumer Stall Runbook: max.poll.interval.ms &amp; Worker Thread Pools" data-vchannel="Iamnikspatle" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Rebalance Storm &amp; Consumer Stall Runbook: max.poll.interval.ms &amp; Worker Thread Pools">🎬YT</a><a href="https://docs.confluent.io/platform/current/clients/consumer.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.11.4" data-name="disk exhaustion isr shrink runbooks emergency retention throttle recovery">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Disk Exhaustion &amp; ISR Shrink Runbooks: Emergency Retention &amp; Throttle Recovery</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Rescuing full-disk brokers without data corruption by temporarily lowering topic retention.bytes/ms, throttling catch-up replication, and recovering stuck ISR followers.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=RwVi-erpfqU" data-vtitle="Disk Exhaustion &amp; ISR Shrink Runbooks: Emergency Retention &amp; Throttle Recovery" data-vchannel="vcloudlabs" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Disk Exhaustion &amp; ISR Shrink Runbooks: Emergency Retention &amp; Throttle Recovery">🎬YT</a><a href="https://kafka.apache.org/44/configuration/broker-configs/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="10.11.5" data-name="zero downtime upgrades zookeeper to kraft dual write migration playbooks">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Zero-Downtime Upgrades &amp; ZooKeeper-to-KRaft Dual-Write Migration Playbooks</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Executing rolling broker upgrades using inter.broker.protocol.version / metadata.version gates and migrating live ZooKeeper clusters cleanly to KRaft quorum.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=gZfQE7apMZk" data-vtitle="Zero-Downtime Upgrades &amp; ZooKeeper-to-KRaft Dual-Write Migration Playbooks" data-vchannel="Confluent Developer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Zero-Downtime Upgrades &amp; ZooKeeper-to-KRaft Dual-Write Migration Playbooks">🎬YT</a><a href="https://kafka.apache.org/44/operations/kraft/#kraft_zk_migration" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
