@@ -799,22 +799,22 @@ html.black, html[data-theme="black"] {
   </div>
 
   <div class="hero">
-    <div class="edition">Database Engineering &amp; Internals &middot; Masterclass 09 &middot; 6 Subsections &middot; 24 Concepts</div>
+    <div class="edition">Database Engineering &amp; Internals &middot; Masterclass 09 &middot; 11 Subsections &middot; 55 Concepts</div>
     <h1>Database Engineering & PostgreSQL Internals Masterclass</h1>
-    <p class="subtitle">Deep relational database engineering: schema &amp; partitioning, 8KB heap slotted pages, MVCC &amp; HOT updates, WAL crash recovery, Autovacuum, ACID isolation &amp; locks, zero-downtime DDL, B-Tree/GIN/GiST/BRIN indexes, CBO &amp; EXPLAIN, PgBouncer, Patroni HA, PITR, RLS &amp; Linux tuning.</p>
+    <p class="subtitle">Deep PostgreSQL &amp; database engineering: partitioning &amp; JSONB/UUIDv7/PostGIS/pgvector, 8KB slotted pages, MVCC &amp; HOT updates, WAL &amp; Autovacuum/pg_repack, locking &amp; SSI, zero-downtime DDL, B-Tree/GIN/GiST/BRIN/partial/FTS indexes, CBO &amp; EXPLAIN, Physical/Logical CDC, Patroni/CNPG HA, PgBouncer/Citus/Aurora/Neon, PITR, SCRAM/RLS/pgaudit, io_uring tuning &amp; incident runbooks.</p>
   </div>
 
   <div class="stats">
-    <div class="stat"><div class="n">6</div><div class="l">Subsections</div></div>
-    <div class="stat"><div class="n">24</div><div class="l">Concepts</div></div>
+    <div class="stat"><div class="n">11</div><div class="l">Subsections</div></div>
+    <div class="stat"><div class="n">55</div><div class="l">Concepts</div></div>
     <div class="stat"><div class="n">100%</div><div class="l">Curated</div></div>
-    <div class="stat"><div class="n">25+</div><div class="l">Verified Docs &amp; Labs</div></div>
+    <div class="stat"><div class="n">60+</div><div class="l">Verified Docs &amp; Labs</div></div>
   </div>
 
   <div class="overall-progress">
     <span class="lbl">Masterclass Progress</span>
     <div class="bar-track"><div class="bar-fill" id="overall-bar"></div></div>
-    <span class="pct" id="overall-pct">0 / 24</span>
+    <span class="pct" id="overall-pct">0 / 55</span>
   </div>
 
   <div class="controls">
@@ -824,7 +824,7 @@ html.black, html[data-theme="black"] {
       <button class="filter-btn" data-filter="status" data-val="undone">Not Done</button>
       <button class="filter-btn status-bookmarked" data-filter="status" data-val="bookmarked">★ Bookmarked</button>
       <span class="sep"></span>
-      <div class="search"><input id="search-input" placeholder="Search 24 concepts…" type="search"/></div>
+      <div class="search"><input id="search-input" placeholder="Search 55 concepts…" type="search"/></div>
       <button class="icon-btn" id="random-btn" title="Random concept">🎲</button>
       <button class="icon-btn" id="theme-toggle" title="Toggle theme">🌓</button>
       <button class="icon-btn" onclick="window.print()" title="Print">🖨️</button>
@@ -838,7 +838,7 @@ html.black, html[data-theme="black"] {
     <div class="focus-bar-left">
       <span class="focus-bar-pill">Domain 12 of 16</span>
       <span class="focus-bar-title">Database Engineering & PostgreSQL Internals</span>
-      <span class="focus-bar-stats">24 concepts &bull; 6 subsections</span>
+      <span class="focus-bar-stats">55 concepts &bull; 11 subsections</span>
     </div>
   </div>
   <div class="section-banner" style="background:linear-gradient(135deg, hsl(215, 85%, 45%), hsl(235, 75%, 35%))">
@@ -846,17 +846,17 @@ html.black, html[data-theme="black"] {
     <div class="info">
       <div class="label">Section 12 of 16</div>
       <h2>12. Database Engineering &amp; PostgreSQL Internals</h2>
-      <div class="meta">6 subsections · 24 concepts</div>
+      <div class="meta">11 subsections · 55 concepts</div>
     </div>
     <div class="ppg">
-      <div class="pct-text" data-pp-text="12">0 / 24</div>
+      <div class="pct-text" data-pp-text="12">0 / 55</div>
       <div class="pp-track"><div class="pp-fill" data-pp-fill="12"></div></div>
     </div>
   </div>
   <div class="section-desc">
-    <div class="tagline">Relational persistence &amp; database engine internals: slotted 8KB pages, MVCC snapshots &amp; HOT updates, Write-Ahead Logging (WAL), Autovacuum, locking/SSI, B-Tree/GIN/GiST/BRIN indexes, EXPLAIN CBO tuning, PgBouncer, Patroni HA &amp; PITR.</div>
-    <div class="row"><b>Core Focus:</b> Tuple xmin/xmax visibility, ARIES WAL crash recovery, lock-free CONCURRENTLY migrations, Lehman-Yao B-Trees &amp; Index-Only Scans, physical/logical replication, Patroni + etcd consensus &amp; Linux kernel memory tuning.</div>
-    <div class="row"><b>Production Trade-offs:</b> Index write amplification vs read latency, synchronous_commit durability vs tail latency, transaction pooling vs prepared statements, and Autovacuum I/O budget vs dead tuple bloat.</div>
+    <div class="tagline">End-to-end Database Engineering &amp; PostgreSQL Internals: partitioning &amp; JSONB/UUIDv7/PostGIS/pgvector, 8KB slotted pages, MVCC &amp; HOT updates, WAL &amp; Autovacuum/pg_repack, 8-mode locking &amp; SSI, zero-downtime CONCURRENTLY/Expand-Contract DDL, B-Tree/GIN/GiST/BRIN/partial/FTS indexes, CBO histograms &amp; EXPLAIN (ANALYZE, BUFFERS), Physical/Logical CDC, Patroni &amp; CloudNativePG, PgBouncer/Citus/Aurora/Neon, pgBackRest PITR, SCRAM/RLS/pgaudit, pg_stat_statements/io_uring, and SKIP LOCKED/XID wraparound/amcheck runbooks.</div>
+    <div class="row"><b>Core Focus:</b> Tuple xmin/xmax visibility &amp; HOT updates, ARIES WAL crash recovery, lock-free CONCURRENTLY migrations, Lehman-Yao B-Trees &amp; specialized GIN/GiST/BRIN indexes, CBO cardinality statistics, Patroni/CNPG HA, PgBouncer pooling, PITR &amp; kernel HugePages/io_uring tuning.</div>
+    <div class="row"><b>Production Trade-offs:</b> Index write amplification vs read latency, synchronous_commit durability vs tail latency, transaction pooling vs prepared statements, Autovacuum I/O budget vs bloat, and single-primary/Citus scaling vs distributed Raft SQL.</div>
   </div>
   <div class="resources-section">
     <div class="head" onclick="this.parentElement.classList.toggle('open')">
@@ -878,45 +878,54 @@ html.black, html[data-theme="black"] {
     <div class="subsection-head">
       <span class="subsection-tag">12.1</span>
       <h3>Relational Theory, Schema Design, Partitioning &amp; Hybrid Modeling</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">Foundational relational integrity, normalization vs materialized denormalization, declarative table partitioning with pruning, and modern JSONB/UUIDv7/pgvector hybrid modeling.</div>
+    <div class="subsection-desc">Foundational relational integrity, normalization vs materialized denormalization, declarative table partitioning with pruning, JSONB/UUIDv7 modeling, and PostGIS/pgvector/TimescaleDB extensions.</div>
     <ol class="concepts">
-      <li data-cid="12.1.1" data-name="relational theory integrity candidate surrogate keys foreign keys check exclusion constraints domains">
+      <li data-cid="12.1.1" data-name="relational theory integrity keys foreign keys check exclusion constraints domains">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Relational Theory &amp; Integrity: Candidate/Surrogate Keys, Foreign Keys, CHECK, Exclusion Constraints &amp; Domains</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enforcing domain invariants directly in the storage engine with NOT NULL, UNIQUE, cascading Foreign Keys, CHECK constraints, custom DOMAINs, and GiST EXCLUDE USING constraints for non-overlapping intervals.</div>
+          <div class="cname">Relational Theory &amp; Integrity: Keys, Foreign Keys, CHECK, Exclusion Constraints &amp; Domains</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enforcing domain invariants directly in the storage engine with NOT NULL, UNIQUE, cascading Foreign Keys, CHECK constraints, custom DOMAINs, and GiST EXCLUDE USING interval checks.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=qw--VYLpxG4&amp;t=317s" data-vtitle="Relational Theory &amp; Integrity: Candidate/Surrogate Keys, Foreign Keys, CHECK, Exclusion Constraints &amp; Domains" data-vchannel="freeCodeCamp.org" data-start="317" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Relational Theory &amp; Integrity: Candidate/Surrogate Keys, Foreign Keys, CHECK, Exclusion Constraints &amp; Domains">🎬YT</a><a href="https://www.postgresql.org/docs/current/ddl-constraints.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=qw--VYLpxG4&amp;t=317s" data-vtitle="Relational Theory &amp; Integrity: Keys, Foreign Keys, CHECK, Exclusion Constraints &amp; Domains" data-vchannel="freeCodeCamp.org" data-start="317" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Relational Theory &amp; Integrity: Keys, Foreign Keys, CHECK, Exclusion Constraints &amp; Domains">🎬YT</a><a href="https://www.postgresql.org/docs/current/ddl-constraints.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="12.1.2" data-name="functional dependencies normalization 1nf bcnf vs strategic denormalization materialized views">
+      <li data-cid="12.1.2" data-name="normalization 1nf bcnf vs strategic denormalization materialized views">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Functional Dependencies &amp; Normalization (1NF-BCNF) vs Strategic Denormalization &amp; Materialized Views</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating insertion, update, and deletion anomalies across 1NF, 2NF, 3NF, and BCNF versus controlled read-path denormalization, GENERATED ALWAYS AS STORED columns, and REFRESH MATERIALIZED VIEW CONCURRENTLY.</div>
+          <div class="cname">Normalization (1NF-BCNF) vs Strategic Denormalization &amp; Materialized Views</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating insertion/update anomalies across 1NF-BCNF versus controlled read-path denormalization, GENERATED ALWAYS AS STORED columns, and REFRESH MATERIALIZED VIEW CONCURRENTLY.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=va-QO-dhilI" data-vtitle="Functional Dependencies &amp; Normalization (1NF-BCNF) vs Strategic Denormalization &amp; Materialized Views" data-vchannel="Anindita Das Bhattacharjee" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Functional Dependencies &amp; Normalization (1NF-BCNF) vs Strategic Denormalization &amp; Materialized Views">🎬YT</a><a href="https://www.postgresql.org/docs/current/rules-materializedviews.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=va-QO-dhilI" data-vtitle="Normalization (1NF-BCNF) vs Strategic Denormalization &amp; Materialized Views" data-vchannel="Anindita Das Bhattacharjee" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Normalization (1NF-BCNF) vs Strategic Denormalization &amp; Materialized Views">🎬YT</a><a href="https://www.postgresql.org/docs/current/rules-materializedviews.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="12.1.3" data-name="declarative table partitioning range list hash partition pruning time series patterns">
+      <li data-cid="12.1.3" data-name="declarative table partitioning range list hash pruning time series retention">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Declarative Table Partitioning (Range, List, Hash), Partition Pruning &amp; Time-Series Patterns</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Scaling multi-billion-row tables via native RANGE, LIST, and HASH partitioning, static and runtime partition pruning, instant DROP/DETACH PARTITION retention, and default partition pitfalls.</div>
+          <div class="cname">Declarative Table Partitioning (Range, List, Hash), Pruning &amp; Time-Series Retention</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Scaling multi-billion-row tables via native RANGE, LIST, and HASH partitioning, static/runtime partition pruning, and instant DROP/DETACH PARTITION retention without Vacuum I/O.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=dKJyMj_P-XA" data-vtitle="Declarative Table Partitioning (Range, List, Hash), Partition Pruning &amp; Time-Series Patterns" data-vchannel="Microsoft Developer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Declarative Table Partitioning (Range, List, Hash), Partition Pruning &amp; Time-Series Patterns">🎬YT</a><a href="https://www.postgresql.org/docs/current/ddl-partitioning.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=dKJyMj_P-XA" data-vtitle="Declarative Table Partitioning (Range, List, Hash), Pruning &amp; Time-Series Retention" data-vchannel="Microsoft Developer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Declarative Table Partitioning (Range, List, Hash), Pruning &amp; Time-Series Retention">🎬YT</a><a href="https://www.postgresql.org/docs/current/ddl-partitioning.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="12.1.4" data-name="semi structured hybrid data jsonb binary storage toast compression arrays uuidv7 pgvector">
+      <li data-cid="12.1.4" data-name="semi structured hybrid data jsonb binary storage toast compression arrays uuidv7">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Semi-Structured &amp; Hybrid Data: JSONB Binary Storage, TOAST Compression, Arrays, UUIDv7 &amp; pgvector</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why JSONB pre-parses binary key-value structures for GIN indexing unlike raw JSON text, avoiding random UUIDv4 B-Tree page splits with time-ordered UUIDv7, and HNSW/IVFFlat vector similarity with pgvector.</div>
+          <div class="cname">Semi-Structured &amp; Hybrid Data: JSONB Binary Storage, TOAST Compression, Arrays &amp; UUIDv7</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why JSONB pre-parses binary structures for GIN indexing unlike raw JSON text, avoiding random UUIDv4 B-Tree page splits with time-ordered UUIDv7 (PG 18+), and array containment operators.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=wsBGpWBo0Ks" data-vtitle="Semi-Structured &amp; Hybrid Data: JSONB Binary Storage, TOAST Compression, Arrays, UUIDv7 &amp; pgvector" data-vchannel="InterviewBuddies" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Semi-Structured &amp; Hybrid Data: JSONB Binary Storage, TOAST Compression, Arrays, UUIDv7 &amp; pgvector">🎬YT</a><a href="https://www.postgresql.org/docs/current/datatype-json.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=wsBGpWBo0Ks" data-vtitle="Semi-Structured &amp; Hybrid Data: JSONB Binary Storage, TOAST Compression, Arrays &amp; UUIDv7" data-vchannel="InterviewBuddies" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Semi-Structured &amp; Hybrid Data: JSONB Binary Storage, TOAST Compression, Arrays &amp; UUIDv7">🎬YT</a><a href="https://www.postgresql.org/docs/current/datatype-json.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.1.5" data-name="geospatial vector time series extensions postgis pgvector hnsw timescaledb">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Geospatial, Vector &amp; Time-Series Extensions: PostGIS, pgvector (HNSW) &amp; TimescaleDB</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Running spatial R-Tree queries in PostGIS, high-dimensional semantic similarity search with pgvector HNSW/IVFFlat indexes, and compressed hypertable rollups with TimescaleDB.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Ua6LDIOVN1s" data-vtitle="Geospatial, Vector &amp; Time-Series Extensions: PostGIS, pgvector (HNSW) &amp; TimescaleDB" data-vchannel="Tiger Data (creators of TimescaleDB)" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Geospatial, Vector &amp; Time-Series Extensions: PostGIS, pgvector (HNSW) &amp; TimescaleDB">🎬YT</a><a href="https://postgis.net/documentation/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
@@ -924,235 +933,555 @@ html.black, html[data-theme="black"] {
     <div class="subsection-head">
       <span class="subsection-tag">12.2</span>
       <h3>Storage Engine Internals: Slotted Pages, MVCC, WAL &amp; Vacuuming</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">On-disk 8KB heap slotted pages, Shared Buffers clock-sweep eviction, tuple xmin/xmax visibility and HOT updates, Write-Ahead Logging recovery, and Autovacuum freeze mechanics.</div>
+    <div class="subsection-desc">On-disk 8KB heap slotted pages, Shared Buffers clock-sweep eviction, tuple xmin/xmax visibility and HOT updates, Write-Ahead Logging recovery, Autovacuum freeze mechanics, and bloat compaction.</div>
     <ol class="concepts">
-      <li data-cid="12.2.1" data-name="physical storage internals heap slotted pages 8kb ctid fsm vm maps toast shared buffers clock sweep">
+      <li data-cid="12.2.1" data-name="physical storage internals 8kb slotted pages ctid fsm vm maps shared buffers">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Physical Storage Internals: Heap Slotted Pages (8KB), CTID, FSM/VM Maps, TOAST &amp; Shared Buffers Clock-Sweep</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Anatomy of an 8KB PostgreSQL page (PageHeaderData, line pointer array, tuple heap), (block, offset) ctid addressing, TOAST out-of-line &gt;2KB storage, Free Space Map, and Shared Buffers clock-sweep eviction.</div>
+          <div class="cname">Physical Storage Internals: 8KB Slotted Pages, CTID, FSM/VM Maps &amp; Shared Buffers</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Anatomy of an 8KB PostgreSQL page (PageHeaderData, line pointers, tuple heap), (block, offset) ctid addressing, TOAST &gt;2KB out-of-line storage, and Shared Buffers clock-sweep eviction.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8-2yv4z0VZc" data-vtitle="Physical Storage Internals: Heap Slotted Pages (8KB), CTID, FSM/VM Maps, TOAST &amp; Shared Buffers Clock-Sweep" data-vchannel="CMU Database Group" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Physical Storage Internals: Heap Slotted Pages (8KB), CTID, FSM/VM Maps, TOAST &amp; Shared Buffers Clock-Sweep">🎬YT</a><a href="https://www.postgresql.org/docs/current/storage-page-layout.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8-2yv4z0VZc" data-vtitle="Physical Storage Internals: 8KB Slotted Pages, CTID, FSM/VM Maps &amp; Shared Buffers" data-vchannel="CMU Database Group" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Physical Storage Internals: 8KB Slotted Pages, CTID, FSM/VM Maps &amp; Shared Buffers">🎬YT</a><a href="https://www.postgresql.org/docs/current/storage-page-layout.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="12.2.2" data-name="multi version concurrency control mvcc xmin xmax tuple headers snapshots hot updates visibility">
+      <li data-cid="12.2.2" data-name="multi version concurrency control mvcc xmin xmax headers snapshots hot updates">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Multi-Version Concurrency Control (MVCC): xmin/xmax Tuple Headers, Snapshots, HOT Updates &amp; Visibility</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Non-blocking readers and writers via copy-on-write tuple versions stamped with xmin/xmax transaction IDs, Heap-Only Tuple (HOT) same-page updates avoiding index bloat, and Snapshot isolation visibility checks.</div>
+          <div class="cname">Multi-Version Concurrency Control (MVCC): xmin/xmax Headers, Snapshots &amp; HOT Updates</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Non-blocking readers and writers via copy-on-write tuple versions stamped with xmin/xmax transaction IDs, Heap-Only Tuple (HOT) same-page updates, and Snapshot isolation visibility rules.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Q56kljmIN14" data-vtitle="Multi-Version Concurrency Control (MVCC): xmin/xmax Tuple Headers, Snapshots, HOT Updates &amp; Visibility" data-vchannel="Hussein Nasser" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multi-Version Concurrency Control (MVCC): xmin/xmax Tuple Headers, Snapshots, HOT Updates &amp; Visibility">🎬YT</a><a href="https://www.postgresql.org/docs/current/mvcc.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Q56kljmIN14" data-vtitle="Multi-Version Concurrency Control (MVCC): xmin/xmax Headers, Snapshots &amp; HOT Updates" data-vchannel="Hussein Nasser" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multi-Version Concurrency Control (MVCC): xmin/xmax Headers, Snapshots &amp; HOT Updates">🎬YT</a><a href="https://www.postgresql.org/docs/current/mvcc.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="12.2.3" data-name="write ahead logging wal aries steal no force checkpoints full page writes lsns crash recovery">
+      <li data-cid="12.2.3" data-name="write ahead logging wal aries steal no force checkpoints full page writes lsns">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Write-Ahead Logging (WAL): ARIES Steal/No-Force, Checkpoints, Full-Page Writes, LSNs &amp; Crash Recovery</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Sequential WAL persistence before dirty data pages flush, 64-bit Log Sequence Numbers (LSN), torn-page protection via full_page_writes, checkpoint spreading, and automatic crash REDO replay.</div>
+          <div class="cname">Write-Ahead Logging (WAL): ARIES Steal/No-Force, Checkpoints, Full-Page Writes &amp; LSNs</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Sequential WAL persistence before dirty pages flush, 64-bit Log Sequence Numbers (LSN), torn-page protection via full_page_writes, checkpoint spreading, and crash REDO recovery.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=XiH2LzjgWV4" data-vtitle="Write-Ahead Logging (WAL): ARIES Steal/No-Force, Checkpoints, Full-Page Writes, LSNs &amp; Crash Recovery" data-vchannel="New Horizons Bulgaria" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Write-Ahead Logging (WAL): ARIES Steal/No-Force, Checkpoints, Full-Page Writes, LSNs &amp; Crash Recovery">🎬YT</a><a href="https://www.postgresql.org/docs/current/wal-intro.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=XiH2LzjgWV4" data-vtitle="Write-Ahead Logging (WAL): ARIES Steal/No-Force, Checkpoints, Full-Page Writes &amp; LSNs" data-vchannel="New Horizons Bulgaria" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Write-Ahead Logging (WAL): ARIES Steal/No-Force, Checkpoints, Full-Page Writes &amp; LSNs">🎬YT</a><a href="https://www.postgresql.org/docs/current/wal-intro.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="12.2.4" data-name="vacuum autovacuum internals dead tuple bloat visibility map xid anti wraparound freeze">
+      <li data-cid="12.2.4" data-name="vacuum autovacuum internals dead tuple bloat visibility map xid freeze">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">VACUUM &amp; Autovacuum Internals: Dead Tuple Bloat, Visibility Map &amp; XID Anti-Wraparound Freeze</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Reclaiming dead tuple space without table locks, setting Visibility Map all-visible bits for Index-Only Scans, tuning autovacuum_vacuum_scale_factor per hot table, and preventing 32-bit XID wraparound shutdown.</div>
+          <div class="cname">VACUUM &amp; Autovacuum Internals: Dead Tuple Bloat, Visibility Map &amp; XID Freeze</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Reclaiming dead tuples without table locks, setting Visibility Map all-visible bits for Index-Only Scans, per-table autovacuum scale tuning, and preventing 32-bit XID wraparound shutdown.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=GsXIIMttPmI" data-vtitle="VACUUM &amp; Autovacuum Internals: Dead Tuple Bloat, Visibility Map &amp; XID Anti-Wraparound Freeze" data-vchannel="AWS Events" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: VACUUM &amp; Autovacuum Internals: Dead Tuple Bloat, Visibility Map &amp; XID Anti-Wraparound Freeze">🎬YT</a><a href="https://www.postgresql.org/docs/current/routine-vacuuming.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=GsXIIMttPmI" data-vtitle="VACUUM &amp; Autovacuum Internals: Dead Tuple Bloat, Visibility Map &amp; XID Freeze" data-vchannel="AWS Events" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: VACUUM &amp; Autovacuum Internals: Dead Tuple Bloat, Visibility Map &amp; XID Freeze">🎬YT</a><a href="https://www.postgresql.org/docs/current/routine-vacuuming.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.2.5" data-name="table index bloat pg repack online compaction fillfactor subtransaction traps">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Table &amp; Index Bloat, pg_repack Online Compaction, Fillfactor &amp; Subtransaction Traps</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Compacting bloated tables without VACUUM FULL exclusive locks via pg_repack, reserving free page space via fillfactor=70-80 for HOT updates, and avoiding &gt;64 SAVEPOINT pg_subtrans stalls.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zR2pHXwWiog" data-vtitle="Table &amp; Index Bloat, pg_repack Online Compaction, Fillfactor &amp; Subtransaction Traps" data-vchannel="Prateek Goel | GrowAsEngineers" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Table &amp; Index Bloat, pg_repack Online Compaction, Fillfactor &amp; Subtransaction Traps">🎬YT</a><a href="https://reorg.github.io/pg_repack/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
   <div class="subsection">
     <div class="subsection-head">
       <span class="subsection-tag">12.3</span>
-      <h3>Concurrency Control, Locking, Transactions &amp; Zero-Downtime Migrations</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <h3>Concurrency Control, Locking &amp; Zero-Downtime Migrations</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">ACID isolation anomalies and SSI, PostgreSQL&#x27;s 8-mode table/row lock conflict matrix, LWLocks and deadlock resolution, and lock-safe zero-downtime DDL migrations.</div>
+    <div class="subsection-desc">ACID isolation anomalies and SSI, PostgreSQL&#x27;s 8-mode table/row lock conflict matrix, LWLocks and lock queue starvation, lock-safe zero-downtime DDL migrations, and transactional concurrency patterns.</div>
     <ol class="concepts">
-      <li data-cid="12.3.1" data-name="acid isolation levels read committed repeatable read si serializable ssi rw antidependencies">
+      <li data-cid="12.3.1" data-name="acid isolation levels read committed repeatable read si serializable ssi">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">ACID Isolation Levels: Read Committed, Repeatable Read (SI) &amp; Serializable (SSI / RW-Antidependencies)</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why PostgreSQL Read Uncommitted maps to Read Committed, snapshot acquisition per-statement vs per-transaction, phantom &amp; write-skew anomalies, and Serializable Snapshot Isolation (SSI) SIREAD predicate tracking.</div>
+          <div class="cname">ACID Isolation Levels: Read Committed, Repeatable Read (SI) &amp; Serializable (SSI)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why Read Uncommitted maps to Read Committed, per-statement vs per-transaction snapshots, write-skew anomalies, and Serializable Snapshot Isolation (SSI) SIREAD predicate tracking.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Mkz6mmt0sWc" data-vtitle="ACID Isolation Levels: Read Committed, Repeatable Read (SI) &amp; Serializable (SSI / RW-Antidependencies)" data-vchannel="Sri Tech Labs" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: ACID Isolation Levels: Read Committed, Repeatable Read (SI) &amp; Serializable (SSI / RW-Antidependencies)">🎬YT</a><a href="https://www.postgresql.org/docs/current/transaction-iso.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Mkz6mmt0sWc" data-vtitle="ACID Isolation Levels: Read Committed, Repeatable Read (SI) &amp; Serializable (SSI)" data-vchannel="Sri Tech Labs" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: ACID Isolation Levels: Read Committed, Repeatable Read (SI) &amp; Serializable (SSI)">🎬YT</a><a href="https://www.postgresql.org/docs/current/transaction-iso.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="12.3.2" data-name="postgresql lock hierarchy table locks access share to access exclusive row locks deadlocks">
+      <li data-cid="12.3.2" data-name="postgresql lock hierarchy 8 mode table locks row locks skip locked deadlocks">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">PostgreSQL Lock Hierarchy: Table Locks (ACCESS SHARE to ACCESS EXCLUSIVE), Row Locks &amp; Deadlocks</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">The 8-level table lock compatibility matrix, row-level FOR UPDATE / FOR NO KEY UPDATE / SKIP LOCKED job-queue patterns, MultiXact IDs, and automatic cycle-detection deadlock victim rollback.</div>
+          <div class="cname">PostgreSQL Lock Hierarchy: 8-Mode Table Locks, Row Locks (SKIP LOCKED) &amp; Deadlocks</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">The 8-level table lock compatibility matrix, row-level FOR UPDATE / FOR NO KEY UPDATE / SKIP LOCKED patterns, MultiXact IDs, and automatic cycle-detection deadlock victim rollback.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=URwmzTeuHdk" data-vtitle="PostgreSQL Lock Hierarchy: Table Locks (ACCESS SHARE to ACCESS EXCLUSIVE), Row Locks &amp; Deadlocks" data-vchannel="Hussein Nasser" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: PostgreSQL Lock Hierarchy: Table Locks (ACCESS SHARE to ACCESS EXCLUSIVE), Row Locks &amp; Deadlocks">🎬YT</a><a href="https://www.postgresql.org/docs/current/explicit-locking.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=URwmzTeuHdk" data-vtitle="PostgreSQL Lock Hierarchy: 8-Mode Table Locks, Row Locks (SKIP LOCKED) &amp; Deadlocks" data-vchannel="Hussein Nasser" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: PostgreSQL Lock Hierarchy: 8-Mode Table Locks, Row Locks (SKIP LOCKED) &amp; Deadlocks">🎬YT</a><a href="https://www.postgresql.org/docs/current/explicit-locking.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="12.3.3" data-name="lightweight locks lwlocks spinlocks buffer pinning lock queues advisory locks">
+      <li data-cid="12.3.3" data-name="lightweight locks lwlocks spinlocks lock queue starvation pg advisory lock">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Lightweight Locks (LWLocks), Spinlocks, Buffer Pinning, Lock Queues &amp; Advisory Locks</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Internal shared-memory latch coordination (ProcArrayLock, WALInsertLock), how a queued ACCESS EXCLUSIVE DDL request starves concurrent readers behind it, and application-level pg_advisory_lock coordination.</div>
+          <div class="cname">Lightweight Locks (LWLocks), Spinlocks, Lock Queue Starvation &amp; pg_advisory_lock</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Internal shared-memory latches (ProcArrayLock, WALInsertLock), why a queued ACCESS EXCLUSIVE DDL request starves concurrent readers behind it, and application pg_advisory_lock.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=UZUF76-w32U" data-vtitle="Lightweight Locks (LWLocks), Spinlocks, Buffer Pinning, Lock Queues &amp; Advisory Locks" data-vchannel="JaneExplainsIT" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Lightweight Locks (LWLocks), Spinlocks, Buffer Pinning, Lock Queues &amp; Advisory Locks">🎬YT</a><a href="https://www.postgresql.org/docs/current/explicit-locking.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=UZUF76-w32U" data-vtitle="Lightweight Locks (LWLocks), Spinlocks, Lock Queue Starvation &amp; pg_advisory_lock" data-vchannel="JaneExplainsIT" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Lightweight Locks (LWLocks), Spinlocks, Lock Queue Starvation &amp; pg_advisory_lock">🎬YT</a><a href="https://www.postgresql.org/docs/current/explicit-locking.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="12.3.4" data-name="lock free zero downtime schema migrations expand contract concurrently lock timeout guardrails">
+      <li data-cid="12.3.4" data-name="lock free zero downtime ddl lock timeout concurrently not valid expand contract">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Lock-Free Zero-Downtime Schema Migrations: Expand-Contract, CONCURRENTLY &amp; lock_timeout Guardrails</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Avoiding production outages using SET lock_timeout, CREATE INDEX CONCURRENTLY two-phase scans, NOT VALID constraints with VALIDATE CONSTRAINT, and dual-write Expand-Contract schema evolution.</div>
+          <div class="cname">Lock-Free Zero-Downtime DDL: lock_timeout, CONCURRENTLY, NOT VALID &amp; Expand-Contract</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Preventing migration outages using SET lock_timeout, CREATE INDEX CONCURRENTLY two-phase scans, NOT VALID constraints with VALIDATE CONSTRAINT, and Expand-Contract rollouts.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=-1aO6UznfI0" data-vtitle="Lock-Free Zero-Downtime Schema Migrations: Expand-Contract, CONCURRENTLY &amp; lock_timeout Guardrails" data-vchannel="Xata" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Lock-Free Zero-Downtime Schema Migrations: Expand-Contract, CONCURRENTLY &amp; lock_timeout Guardrails">🎬YT</a><a href="https://www.postgresql.org/docs/current/sql-createindex.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=-1aO6UznfI0" data-vtitle="Lock-Free Zero-Downtime DDL: lock_timeout, CONCURRENTLY, NOT VALID &amp; Expand-Contract" data-vchannel="Xata" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Lock-Free Zero-Downtime DDL: lock_timeout, CONCURRENTLY, NOT VALID &amp; Expand-Contract">🎬YT</a><a href="https://www.postgresql.org/docs/current/sql-createindex.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.3.5" data-name="transactional app patterns optimistic versioning on conflict upserts outbox pattern">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Transactional App Patterns: Optimistic Versioning, ON CONFLICT Upserts &amp; Outbox Pattern</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Implementing atomic idempotency keys via INSERT ... ON CONFLICT DO NOTHING, optimistic row versioning (WHERE version = $1), and reliable Transactional Outbox event tables.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=3unOa-OwOm8" data-vtitle="Transactional App Patterns: Optimistic Versioning, ON CONFLICT Upserts &amp; Outbox Pattern" data-vchannel="Michael Olech Coding" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Transactional App Patterns: Optimistic Versioning, ON CONFLICT Upserts &amp; Outbox Pattern">🎬YT</a><a href="https://www.postgresql.org/docs/current/sql-insert.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
   <div class="subsection">
     <div class="subsection-head">
       <span class="subsection-tag">12.4</span>
-      <h3>Indexing Internals &amp; Cost-Based Query Optimization</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <h3>Indexing Engines: B-Tree, GIN, GiST, BRIN &amp; Full-Text Search</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">Lehman-Yao B-Tree mechanics and covering indexes, specialized GIN/GiST/BRIN structures, Cost-Based Optimizer statistics and cardinality math, and EXPLAIN (ANALYZE, BUFFERS) diagnostics.</div>
+    <div class="subsection-desc">Lehman-Yao B-Tree mechanics and covering indexes, specialized GIN/GiST/BRIN structures, partial and expression indexes, native full-text search with pg_trgm, and index bloat maintenance.</div>
     <ol class="concepts">
-      <li data-cid="12.4.1" data-name="b tree index internals lehman yao concurrent b trees composite ordering include index only scans">
+      <li data-cid="12.4.1" data-name="b tree index internals lehman yao b trees composite order include index only scans">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">B-Tree Index Internals: Lehman-Yao Concurrent B-Trees, Composite Ordering, INCLUDE &amp; Index-Only Scans</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Balanced high-fanout page splitting with sibling pointers, leftmost prefix column selectivity, deduplication, INCLUDE non-key covering payloads, and Visibility Map-enabled Index-Only Scans.</div>
+          <div class="cname">B-Tree Index Internals: Lehman-Yao B-Trees, Composite Order, INCLUDE &amp; Index-Only Scans</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Balanced high-fanout page splitting with sibling pointers, leftmost prefix selectivity, deduplication, INCLUDE non-key covering payloads, and Visibility Map Index-Only Scans.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=a1Z40OC553Y" data-vtitle="B-Tree Index Internals: Lehman-Yao Concurrent B-Trees, Composite Ordering, INCLUDE &amp; Index-Only Scans" data-vchannel="Hussein Nasser" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: B-Tree Index Internals: Lehman-Yao Concurrent B-Trees, Composite Ordering, INCLUDE &amp; Index-Only Scans">🎬YT</a><a href="https://www.postgresql.org/docs/current/indexes-types.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=a1Z40OC553Y" data-vtitle="B-Tree Index Internals: Lehman-Yao B-Trees, Composite Order, INCLUDE &amp; Index-Only Scans" data-vchannel="Hussein Nasser" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: B-Tree Index Internals: Lehman-Yao B-Trees, Composite Order, INCLUDE &amp; Index-Only Scans">🎬YT</a><a href="https://www.postgresql.org/docs/current/indexes-types.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="12.4.2" data-name="specialized index engines gin jsonb full text gist r tree postgis brin block range hash">
+      <li data-cid="12.4.2" data-name="specialized index engines gin gist r tree postgis sp gist brin hash">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Specialized Index Engines: GIN (JSONB/Full-Text), GiST (R-Tree/PostGIS), BRIN (Block Range) &amp; Hash</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Matching workload to index engine: GIN inverted posting lists with fastupdate pending lists, GiST lossy bounding boxes for PostGIS &amp; ranges, 100x-smaller BRIN min/max summaries for append-only tables, and Hash equality.</div>
+          <div class="cname">Specialized Index Engines: GIN, GiST (R-Tree/PostGIS), SP-GiST, BRIN &amp; Hash</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Matching workload to index engine: GIN inverted posting lists, GiST lossy bounding boxes for ranges/PostGIS, 100x-smaller BRIN min/max summaries on append-only logs, and Hash equality.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8s35iHLGHww" data-vtitle="Specialized Index Engines: GIN (JSONB/Full-Text), GiST (R-Tree/PostGIS), BRIN (Block Range) &amp; Hash" data-vchannel="JaneExplainsIT" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Specialized Index Engines: GIN (JSONB/Full-Text), GiST (R-Tree/PostGIS), BRIN (Block Range) &amp; Hash">🎬YT</a><a href="https://www.postgresql.org/docs/current/indexes-types.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8s35iHLGHww" data-vtitle="Specialized Index Engines: GIN, GiST (R-Tree/PostGIS), SP-GiST, BRIN &amp; Hash" data-vchannel="JaneExplainsIT" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Specialized Index Engines: GIN, GiST (R-Tree/PostGIS), SP-GiST, BRIN &amp; Hash">🎬YT</a><a href="https://www.postgresql.org/docs/current/indexes-types.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="12.4.3" data-name="query lifecycle cost based optimizer cbo parser rewriter pg statistic histograms mcvs geqo">
+      <li data-cid="12.4.3" data-name="partial indexes expression indexes filtered uniqueness where deleted at is null">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Query Lifecycle &amp; Cost-Based Optimizer (CBO): Parser, Rewriter, pg_statistic Histograms, MCVs &amp; GEQO</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">SQL parse trees, view/rule rewriting, ANALYZE sampling into pg_statistic (Most Common Values, equi-depth histograms, CREATE STATISTICS multi-column correlations), and dynamic programming join ordering.</div>
+          <div class="cname">Partial Indexes, Expression Indexes &amp; Filtered Uniqueness (WHERE deleted_at IS NULL)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Shrinking index size and write overhead by 90% using partial WHERE predicates (active queues, soft-deletes) and indexing normalized functional expressions like lower(email).</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=wLpcVM9qxV0" data-vtitle="Query Lifecycle &amp; Cost-Based Optimizer (CBO): Parser, Rewriter, pg_statistic Histograms, MCVs &amp; GEQO" data-vchannel="Microsoft Developer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Query Lifecycle &amp; Cost-Based Optimizer (CBO): Parser, Rewriter, pg_statistic Histograms, MCVs &amp; GEQO">🎬YT</a><a href="https://www.postgresql.org/docs/current/planner-optimizer.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zdTIrw38YpU" data-vtitle="Partial Indexes, Expression Indexes &amp; Filtered Uniqueness (WHERE deleted_at IS NULL)" data-vchannel="Prateek Goel | GrowAsEngineers" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Partial Indexes, Expression Indexes &amp; Filtered Uniqueness (WHERE deleted_at IS NULL)">🎬YT</a><a href="https://www.postgresql.org/docs/current/indexes-partial.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="12.4.4" data-name="mastering explain analyze buffers scan types nested loop hash merge joins cte materialization">
+      <li data-cid="12.4.4" data-name="full text search engine tsvector tsquery gin fastupdate pg trgm ranking">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Mastering EXPLAIN (ANALYZE, BUFFERS): Scan Types, Nested Loop/Hash/Merge Joins &amp; CTE Materialization</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Reading actual vs estimated rows, shared hit/read/dirtied buffers, Seq Scan vs Bitmap Heap Scan, Nested Loop vs Hash Join vs Merge Join memory trade-offs, and PostgreSQL 12+ CTE inlining.</div>
+          <div class="cname">Full-Text Search Engine: tsvector, tsquery, GIN fastupdate, pg_trgm &amp; Ranking</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Building multi-language stemmed search with generated tsvector columns, websearch_to_tsquery, GIN fastupdate pending-list tuning, ts_rank, and pg_trgm fuzzy ILIKE acceleration.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=GmX8tjT7UcQ" data-vtitle="Mastering EXPLAIN (ANALYZE, BUFFERS): Scan Types, Nested Loop/Hash/Merge Joins &amp; CTE Materialization" data-vchannel="InterviewBuddies" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Mastering EXPLAIN (ANALYZE, BUFFERS): Scan Types, Nested Loop/Hash/Merge Joins &amp; CTE Materialization">🎬YT</a><a href="https://www.postgresql.org/docs/current/using-explain.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=yA5spX5FWB4" data-vtitle="Full-Text Search Engine: tsvector, tsquery, GIN fastupdate, pg_trgm &amp; Ranking" data-vchannel="Hands On Course Demo" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Full-Text Search Engine: tsvector, tsquery, GIN fastupdate, pg_trgm &amp; Ranking">🎬YT</a><a href="https://www.postgresql.org/docs/current/textsearch.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.4.5" data-name="index maintenance bloat forensics unused index pruning reindex concurrently">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Index Maintenance &amp; Bloat Forensics: Unused Index Pruning &amp; REINDEX CONCURRENTLY</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Measuring write amplification from redundant indexes via pg_stat_user_indexes (idx_scan = 0), invalid index cleanup after failed builds, and online rebuilding via REINDEX CONCURRENTLY.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=meOrOHUsvh8" data-vtitle="Index Maintenance &amp; Bloat Forensics: Unused Index Pruning &amp; REINDEX CONCURRENTLY" data-vchannel="Refactorian" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Index Maintenance &amp; Bloat Forensics: Unused Index Pruning &amp; REINDEX CONCURRENTLY">🎬YT</a><a href="https://www.postgresql.org/docs/current/sql-reindex.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
   <div class="subsection">
     <div class="subsection-head">
       <span class="subsection-tag">12.5</span>
-      <h3>Replication, High Availability, Connection Pooling &amp; Horizontal Scaling</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <h3>Query Lifecycle, Cost-Based Optimizer &amp; EXPLAIN Forensics</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">Physical WAL streaming and replication slots, logical pgoutput CDC and zero-downtime upgrades, PgBouncer transaction pooling, and Patroni + etcd failover with Citus sharding.</div>
+    <div class="subsection-desc">Cost-Based Optimizer histograms and extended statistics, EXPLAIN (ANALYZE, BUFFERS) diagnostics, Nested Loop vs Hash vs Merge joins, lateral/window execution, and parallel query workers.</div>
     <ol class="concepts">
-      <li data-cid="12.5.1" data-name="physical streaming replication wal sender receiver replication slots sync vs async cascading">
+      <li data-cid="12.5.1" data-name="query lifecycle cost based optimizer parser rewriter pg statistic create statistics">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Physical Streaming Replication: WAL Sender/Receiver, Replication Slots, Sync vs Async &amp; Cascading</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Byte-for-byte WAL streaming via walsender/walreceiver, preventing WAL premature deletion (and disk exhaustion traps) with physical replication slots, and synchronous_commit levels (off, local, remote_write, on, remote_apply).</div>
+          <div class="cname">Query Lifecycle &amp; Cost-Based Optimizer: Parser, Rewriter, pg_statistic &amp; CREATE STATISTICS</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">SQL parse trees, view/rule rewriting, ANALYZE sampling into pg_statistic (MCVs, histograms), fixing correlated column misestimates via CREATE STATISTICS (dependencies, ndistinct), and GEQO.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=9aFu7APZQmY" data-vtitle="Physical Streaming Replication: WAL Sender/Receiver, Replication Slots, Sync vs Async &amp; Cascading" data-vchannel="Hussein Nasser" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Physical Streaming Replication: WAL Sender/Receiver, Replication Slots, Sync vs Async &amp; Cascading">🎬YT</a><a href="https://www.postgresql.org/docs/current/warm-standby.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=wLpcVM9qxV0" data-vtitle="Query Lifecycle &amp; Cost-Based Optimizer: Parser, Rewriter, pg_statistic &amp; CREATE STATISTICS" data-vchannel="Microsoft Developer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Query Lifecycle &amp; Cost-Based Optimizer: Parser, Rewriter, pg_statistic &amp; CREATE STATISTICS">🎬YT</a><a href="https://www.postgresql.org/docs/current/planner-optimizer.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="12.5.2" data-name="logical replication internals pgoutput decoding publications subscriptions major upgrades cdc">
+      <li data-cid="12.5.2" data-name="mastering explain analyze buffers scan types shared hit read row misestimates">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Logical Replication Internals: pgoutput Decoding, Publications/Subscriptions, Major Upgrades &amp; CDC</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Decoding WAL records with wal_level=logical into row-level tuple changes via pgoutput, selective table Publications/Subscriptions, zero-downtime PostgreSQL major version upgrades, and Debezium CDC integration.</div>
+          <div class="cname">Mastering EXPLAIN (ANALYZE, BUFFERS): Scan Types, Shared Hit/Read &amp; Row Misestimates</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Reading actual vs estimated row ratios, shared hit/read/dirtied/written buffers, temp disk spills, Seq Scan vs Bitmap Heap Scan, and why filter loops expose hidden N+1 latency.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=OvSzLjkMmQo" data-vtitle="Logical Replication Internals: pgoutput Decoding, Publications/Subscriptions, Major Upgrades &amp; CDC" data-vchannel="Code with Lucian" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Logical Replication Internals: pgoutput Decoding, Publications/Subscriptions, Major Upgrades &amp; CDC">🎬YT</a><a href="https://www.postgresql.org/docs/current/logical-replication.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=GmX8tjT7UcQ" data-vtitle="Mastering EXPLAIN (ANALYZE, BUFFERS): Scan Types, Shared Hit/Read &amp; Row Misestimates" data-vchannel="InterviewBuddies" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Mastering EXPLAIN (ANALYZE, BUFFERS): Scan Types, Shared Hit/Read &amp; Row Misestimates">🎬YT</a><a href="https://www.postgresql.org/docs/current/using-explain.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="12.5.3" data-name="connection pooling process per connection limits pgbouncer session transaction statement prepared statements">
+      <li data-cid="12.5.3" data-name="join execution algorithms nested loop hash join work mem batches merge join">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Connection Pooling &amp; Process-Per-Connection Limits: PgBouncer (Session, Transaction, Statement) &amp; Prepared Statements</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why PostgreSQL&#x27;s fork-based process model degrades past hundreds of active connections (context switches, ProcArray snapshot contention), sizing pools with PgBouncer transaction mode, and protocol-level prepared statement handling.</div>
+          <div class="cname">Join Execution Algorithms: Nested Loop, Hash Join (work_mem Batches) &amp; Merge Join</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Choosing O(N*M) index Nested Loop for selective small outer sets, Hash Join (and multi-batch disk spill hazards when exceeding work_mem), and pre-sorted Merge Join for large datasets.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=nzX7yZRhRcU" data-vtitle="Connection Pooling &amp; Process-Per-Connection Limits: PgBouncer (Session, Transaction, Statement) &amp; Prepared Statements" data-vchannel="Chirag Mahto" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Connection Pooling &amp; Process-Per-Connection Limits: PgBouncer (Session, Transaction, Statement) &amp; Prepared Statements">🎬YT</a><a href="https://www.pgbouncer.org/features.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=pJWCwfv983Q" data-vtitle="Join Execution Algorithms: Nested Loop, Hash Join (work_mem Batches) &amp; Merge Join" data-vchannel="The Magic of SQL" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Join Execution Algorithms: Nested Loop, Hash Join (work_mem Batches) &amp; Merge Join">🎬YT</a><a href="https://www.postgresql.org/docs/current/planner-optimizer.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="12.5.4" data-name="high availability horizontal scaling patroni etcd consensus failover split brain fencing citus sharding">
+      <li data-cid="12.5.4" data-name="advanced sql execution cte inlining lateral joins window functions grouping sets">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">High Availability &amp; Horizontal Scaling: Patroni + etcd Consensus Failover, Split-Brain Fencing &amp; Citus Sharding</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Leader lease elections in Patroni backed by etcd/Consul Raft consensus, watchdog/STONITH split-brain prevention, HAProxy read/write routing, and horizontal distributed sharding with Citus &amp; postgres_fdw.</div>
+          <div class="cname">Advanced SQL Execution: CTE Inlining, LATERAL Joins, Window Functions &amp; GROUPING SETS</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">PostgreSQL 12+ automatic CTE inlining vs AS MATERIALIZED fences, correlated top-N-per-group LATERAL subqueries, window frame evaluation, and multi-dimensional ROLLUP/CUBE.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=RHwglGf_z40" data-vtitle="High Availability &amp; Horizontal Scaling: Patroni + etcd Consensus Failover, Split-Brain Fencing &amp; Citus Sharding" data-vchannel="Techno Tim" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: High Availability &amp; Horizontal Scaling: Patroni + etcd Consensus Failover, Split-Brain Fencing &amp; Citus Sharding">🎬YT</a><a href="https://patroni.readthedocs.io/en/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Wu4ZNBlY5HY" data-vtitle="Advanced SQL Execution: CTE Inlining, LATERAL Joins, Window Functions &amp; GROUPING SETS" data-vchannel="Hasu Tube" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Advanced SQL Execution: CTE Inlining, LATERAL Joins, Window Functions &amp; GROUPING SETS">🎬YT</a><a href="https://www.postgresql.org/docs/current/queries-with.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.5.5" data-name="prepared statements plan caching generic vs custom plans parallel query workers">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Prepared Statements, Plan Caching (Generic vs Custom Plans) &amp; Parallel Query Workers</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How Postgres switches from custom plans to a 6th generic plan (plan_cache_mode), inspecting slow queries via auto_explain, and scaling scans/joins across max_parallel_workers_per_gather.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ccEaTwwXlx0" data-vtitle="Prepared Statements, Plan Caching (Generic vs Custom Plans) &amp; Parallel Query Workers" data-vchannel="PostgreSQL Europe" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Prepared Statements, Plan Caching (Generic vs Custom Plans) &amp; Parallel Query Workers">🎬YT</a><a href="https://www.postgresql.org/docs/current/parallel-query.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
   <div class="subsection">
     <div class="subsection-head">
       <span class="subsection-tag">12.6</span>
-      <h3>Backup/PITR, Security, Observability &amp; Production Kernel Tuning</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <h3>Replication, CDC &amp; High Availability Architecture</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">Continuous WAL archiving and Point-in-Time Recovery (pgBackRest), SCRAM-SHA-256 and Row-Level Security, pg_stat_statements &amp; wait-event diagnostics, and Linux/memory parameter tuning.</div>
+    <div class="subsection-desc">Physical WAL streaming and replication slots, logical pgoutput CDC and Debezium pipelines, Patroni + etcd leader lease consensus, and CloudNativePG Kubernetes operators.</div>
     <ol class="concepts">
-      <li data-cid="12.6.1" data-name="physical logical backups pg basebackup pgbackrest continuous wal archiving point in time recovery pitr">
+      <li data-cid="12.6.1" data-name="physical streaming replication wal sender receiver replication slots sync vs async">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Physical &amp; Logical Backups: pg_basebackup, pgBackRest, Continuous WAL Archiving &amp; Point-in-Time Recovery (PITR)</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why pg_dump logical snapshots do not scale to multi-TB recovery, streaming physical base backups plus archive_command WAL segments to S3, incremental/delta restores with pgBackRest, and recovery_target_time PITR.</div>
+          <div class="cname">Physical Streaming Replication: WAL Sender/Receiver, Replication Slots &amp; Sync vs Async</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Byte-for-byte WAL streaming via walsender/walreceiver, bounding slot WAL retention via max_slot_wal_keep_size, and synchronous_commit levels (off, local, remote_write, on, remote_apply).</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=RkESdFnXo8I" data-vtitle="Physical &amp; Logical Backups: pg_basebackup, pgBackRest, Continuous WAL Archiving &amp; Point-in-Time Recovery (PITR)" data-vchannel="mynoteoracledba" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Physical &amp; Logical Backups: pg_basebackup, pgBackRest, Continuous WAL Archiving &amp; Point-in-Time Recovery (PITR)">🎬YT</a><a href="https://www.postgresql.org/docs/current/continuous-archiving.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=9aFu7APZQmY" data-vtitle="Physical Streaming Replication: WAL Sender/Receiver, Replication Slots &amp; Sync vs Async" data-vchannel="Hussein Nasser" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Physical Streaming Replication: WAL Sender/Receiver, Replication Slots &amp; Sync vs Async">🎬YT</a><a href="https://www.postgresql.org/docs/current/warm-standby.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="12.6.2" data-name="postgresql security multi tenancy pg hba conf scram sha 256 tls mtls rbac row level security rls">
+      <li data-cid="12.6.2" data-name="logical replication internals pgoutput decoding publications subscriptions upgrades">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">PostgreSQL Security &amp; Multi-Tenancy: pg_hba.conf, SCRAM-SHA-256, TLS/mTLS, RBAC &amp; Row-Level Security (RLS)</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Host-based authentication rules, migrating from MD5 to SCRAM-SHA-256 salted challenge-response, enforcing TLS 1.3 client certificates, least-privilege schema roles, and tenant-isolating RLS USING / WITH CHECK policies.</div>
+          <div class="cname">Logical Replication Internals: pgoutput Decoding, Publications/Subscriptions &amp; Upgrades</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Decoding wal_level=logical records into row-level tuple streams, selective table/column Publications &amp; Subscriptions, replica identity FULL/INDEX, and conflict handling.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=vZT1Qx2xUCo" data-vtitle="PostgreSQL Security &amp; Multi-Tenancy: pg_hba.conf, SCRAM-SHA-256, TLS/mTLS, RBAC &amp; Row-Level Security (RLS)" data-vchannel="Microsoft Developer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: PostgreSQL Security &amp; Multi-Tenancy: pg_hba.conf, SCRAM-SHA-256, TLS/mTLS, RBAC &amp; Row-Level Security (RLS)">🎬YT</a><a href="https://www.postgresql.org/docs/current/ddl-rowsecurity.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=OvSzLjkMmQo" data-vtitle="Logical Replication Internals: pgoutput Decoding, Publications/Subscriptions &amp; Upgrades" data-vchannel="Code with Lucian" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Logical Replication Internals: pgoutput Decoding, Publications/Subscriptions &amp; Upgrades">🎬YT</a><a href="https://www.postgresql.org/docs/current/logical-replication.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="12.6.3" data-name="observability bottleneck diagnostics pg stat statements pg stat activity wait events bloat metrics">
+      <li data-cid="12.6.3" data-name="change data capture cdc debezium wal mining slot lag pg 17 failover slots">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Observability &amp; Bottleneck Diagnostics: pg_stat_statements, pg_stat_activity, Wait Events &amp; Bloat Metrics</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Identifying top CPU/I/O queries by total_exec_time and shared_blks_read in pg_stat_statements, diagnosing IO/LWLock/Lock wait_event stalls in pg_stat_activity, and tracking dead tuple bloat and cache hit ratios.</div>
+          <div class="cname">Change Data Capture (CDC): Debezium WAL Mining, Slot Lag &amp; PG 17 Failover Slots</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Streaming Postgres tables into Kafka via Debezium pgoutput, keeping replication slots advancing on idle DBs with heartbeat queries, and preserving logical slots across failover (PG 17+).</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=U8UGTyJp-K4" data-vtitle="Observability &amp; Bottleneck Diagnostics: pg_stat_statements, pg_stat_activity, Wait Events &amp; Bloat Metrics" data-vchannel="pganalyze" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Observability &amp; Bottleneck Diagnostics: pg_stat_statements, pg_stat_activity, Wait Events &amp; Bloat Metrics">🎬YT</a><a href="https://www.postgresql.org/docs/current/pgstatstatements.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=9yP_75OBWis" data-vtitle="Change Data Capture (CDC): Debezium WAL Mining, Slot Lag &amp; PG 17 Failover Slots" data-vchannel="BI Insights Inc" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Change Data Capture (CDC): Debezium WAL Mining, Slot Lag &amp; PG 17 Failover Slots">🎬YT</a><a href="https://debezium.io/documentation/reference/stable/connectors/postgresql.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="12.6.4" data-name="production kernel memory tuning shared buffers work mem effective cache size hugepages linux dirty i o">
+      <li data-cid="12.6.4" data-name="high availability consensus patroni etcd leader leases watchdog fencing haproxy">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Production Kernel &amp; Memory Tuning: shared_buffers, work_mem, effective_cache_size, HugePages &amp; Linux Dirty I/O</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Sizing shared_buffers (25% RAM) alongside OS page cache, avoiding OOM multipliers with per-sort/hash node work_mem, tuning random_page_cost=1.1 for NVMe SSDs, enabling Linux HugePages, and vm.dirty_background_bytes.</div>
+          <div class="cname">High Availability Consensus: Patroni + etcd Leader Leases, Watchdog Fencing &amp; HAProxy</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Orchestrating automated failover in Patroni backed by etcd/Consul Raft consensus, Linux softdog/STONITH fencing to prevent split-brain writes, and HAProxy read/write routing.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=UMGaj8KJVmk" data-vtitle="Production Kernel &amp; Memory Tuning: shared_buffers, work_mem, effective_cache_size, HugePages &amp; Linux Dirty I/O" data-vchannel="Postgres Conference" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Production Kernel &amp; Memory Tuning: shared_buffers, work_mem, effective_cache_size, HugePages &amp; Linux Dirty I/O">🎬YT</a><a href="https://www.postgresql.org/docs/current/runtime-config-resource.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=RHwglGf_z40" data-vtitle="High Availability Consensus: Patroni + etcd Leader Leases, Watchdog Fencing &amp; HAProxy" data-vchannel="Techno Tim" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: High Availability Consensus: Patroni + etcd Leader Leases, Watchdog Fencing &amp; HAProxy">🎬YT</a><a href="https://patroni.readthedocs.io/en/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.6.5" data-name="kubernetes native postgresql cloudnativepg cnpg operator declarative failover">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Kubernetes-Native PostgreSQL: CloudNativePG (CNPG) Operator &amp; Declarative Failover</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Running cloud-native Postgres directly via CloudNativePG Cluster CRDs without Patroni, PVC-backed rolling updates, primary-update self-healing, and Barman Cloud S3 archiving.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=g59ki9z2SO8" data-vtitle="Kubernetes-Native PostgreSQL: CloudNativePG (CNPG) Operator &amp; Declarative Failover" data-vchannel="Mischa van den Burg" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Kubernetes-Native PostgreSQL: CloudNativePG (CNPG) Operator &amp; Declarative Failover">🎬YT</a><a href="https://cloudnative-pg.io/documentation/current/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">12.7</span>
+      <h3>Connection Pooling, Scaling &amp; Distributed PostgreSQL</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">PgBouncer transaction pooling, read-replica scaling and hot_standby_feedback, Citus horizontal sharding and FDWs, cloud serverless Postgres (Aurora/Neon), and distributed SQL trade-offs.</div>
+    <ol class="concepts">
+      <li data-cid="12.7.1" data-name="process per connection limits pgbouncer session transaction statement pooling">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Process-Per-Connection Limits &amp; PgBouncer: Session, Transaction &amp; Statement Pooling</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why Postgres&#x27;s process-per-connection model degrades past hundreds of active connections (ProcArray contention, RAM), sizing PgBouncer transaction pools, and prepared statement support.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=nzX7yZRhRcU" data-vtitle="Process-Per-Connection Limits &amp; PgBouncer: Session, Transaction &amp; Statement Pooling" data-vchannel="Chirag Mahto" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Process-Per-Connection Limits &amp; PgBouncer: Session, Transaction &amp; Statement Pooling">🎬YT</a><a href="https://www.pgbouncer.org/features.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.7.2" data-name="read scaling topologies read replicas replication lag hot standby feedback">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Read-Scaling Topologies: Read Replicas, Replication Lag &amp; hot_standby_feedback</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Offloading read traffic safely across standbys, preventing read-your-own-writes staleness via LSN checks, and avoiding primary bloat vs query-cancel conflicts with hot_standby_feedback.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=jVfqblDksRQ" data-vtitle="Read-Scaling Topologies: Read Replicas, Replication Lag &amp; hot_standby_feedback" data-vchannel="Cybersecurity4all" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Read-Scaling Topologies: Read Replicas, Replication Lag &amp; hot_standby_feedback">🎬YT</a><a href="https://www.postgresql.org/docs/current/hot-standby.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.7.3" data-name="horizontal sharding citus distributed tables reference tables postgres fdw">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Horizontal Sharding: Citus Distributed Tables, Reference Tables &amp; postgres_fdw</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Scaling past single-node write limits with Citus shard co-location, broadcasting small Reference tables for local joins, scatter-gather coordinator queries, and postgres_fdw federation.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Fcb9bJnA9_c" data-vtitle="Horizontal Sharding: Citus Distributed Tables, Reference Tables &amp; postgres_fdw" data-vchannel="Jordan has no life" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Horizontal Sharding: Citus Distributed Tables, Reference Tables &amp; postgres_fdw">🎬YT</a><a href="https://docs.citusdata.com/en/stable/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.7.4" data-name="cloud native serverless postgres aws aurora storage neon branching alloydb">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Cloud-Native &amp; Serverless Postgres: AWS Aurora Storage, Neon Branching &amp; AlloyDB</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Decoupling compute from distributed log-structured storage in AWS Aurora, Neon&#x27;s Pageserver + Safekeepers enabling scale-to-zero and instant copy-on-write DB branching, and AlloyDB.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=gADuOgyVE64" data-vtitle="Cloud-Native &amp; Serverless Postgres: AWS Aurora Storage, Neon Branching &amp; AlloyDB" data-vchannel="The Data and AI Guy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud-Native &amp; Serverless Postgres: AWS Aurora Storage, Neon Branching &amp; AlloyDB">🎬YT</a><a href="https://neon.tech/docs/introduction/architecture-overview" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.7.5" data-name="multi master distributed sql trade offs cockroachdb yugabytedb vs native postgres">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Multi-Master &amp; Distributed SQL Trade-Offs: CockroachDB / YugabyteDB vs Native Postgres</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comparing single-primary Postgres vertical/Citus scaling against Raft-replicated active-active distributed SQL engines (YugabyteDB, CockroachDB) on consensus write latency vs geo-resilience.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=LCowYnqSdbo" data-vtitle="Multi-Master &amp; Distributed SQL Trade-Offs: CockroachDB / YugabyteDB vs Native Postgres" data-vchannel="Yugabyte" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multi-Master &amp; Distributed SQL Trade-Offs: CockroachDB / YugabyteDB vs Native Postgres">🎬YT</a><a href="https://www.postgresql.org/docs/current/high-availability.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">12.8</span>
+      <h3>Backup, Point-in-Time Recovery (PITR) &amp; Disaster Recovery</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Physical vs logical backups, pgBackRest incremental WAL archiving, PITR recovery targets and timelines, zero-downtime pg_upgrade and logical major upgrades, and RPO/RTO snapshot math.</div>
+    <ol class="concepts">
+      <li data-cid="12.8.1" data-name="physical vs logical backups pg basebackup parallel pg dump pg restore trade offs">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Physical vs Logical Backups: pg_basebackup, Parallel pg_dump/pg_restore &amp; Trade-Offs</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why logical pg_dump snapshots do not scale to multi-TB RTO targets, using directory-format parallel pg_dump -Fd -j for selective schema restores, and physical pg_basebackup streaming.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=tQkhbFl59wY" data-vtitle="Physical vs Logical Backups: pg_basebackup, Parallel pg_dump/pg_restore &amp; Trade-Offs" data-vchannel="Prateek Goel | GrowAsEngineers" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Physical vs Logical Backups: pg_basebackup, Parallel pg_dump/pg_restore &amp; Trade-Offs">🎬YT</a><a href="https://www.postgresql.org/docs/current/backup.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.8.2" data-name="enterprise pitr continuous wal archiving pgbackrest delta restores s3 repos">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Enterprise PITR &amp; Continuous WAL Archiving: pgBackRest Delta Restores &amp; S3 Repos</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Streaming base backups and compressed archive_command WAL segments to S3/GCS via pgBackRest, executing fast differential/incremental backups, and delta-restoring corrupted nodes.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=RkESdFnXo8I" data-vtitle="Enterprise PITR &amp; Continuous WAL Archiving: pgBackRest Delta Restores &amp; S3 Repos" data-vchannel="mynoteoracledba" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Enterprise PITR &amp; Continuous WAL Archiving: pgBackRest Delta Restores &amp; S3 Repos">🎬YT</a><a href="https://pgbackrest.org/user-guide.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.8.3" data-name="zero data loss dr drills recovery targets time lsn timelines automated restore tests">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Zero-Data-Loss DR Drills: Recovery Targets (time / lsn), Timelines &amp; Automated Restore Tests</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Replaying WAL up to an exact pre-DROP timestamp via recovery_target_time, navigating Timeline ID forks after promotion, and automating continuous backup restore verification.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=CFvT48l-G9M" data-vtitle="Zero-Data-Loss DR Drills: Recovery Targets (time / lsn), Timelines &amp; Automated Restore Tests" data-vchannel="Coded Intuition" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Zero-Data-Loss DR Drills: Recovery Targets (time / lsn), Timelines &amp; Automated Restore Tests">🎬YT</a><a href="https://www.postgresql.org/docs/current/runtime-config-wal.html#RUNTIME-CONFIG-WAL-ARCHIVE-RECOVERY" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.8.4" data-name="blue green major version upgrades pg upgrade link logical replication cutovers">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Blue/Green Major Version Upgrades: pg_upgrade --link &amp; Logical Replication Cutovers</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Minimizing downtime during major PostgreSQL upgrades using hardlink pg_upgrade --link (seconds) vs near-zero-downtime Logical Replication blue/green cutovers + sequence syncing.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=nvmx84OZgXo" data-vtitle="Blue/Green Major Version Upgrades: pg_upgrade --link &amp; Logical Replication Cutovers" data-vchannel="myDBA" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Blue/Green Major Version Upgrades: pg_upgrade --link &amp; Logical Replication Cutovers">🎬YT</a><a href="https://www.postgresql.org/docs/current/pgupgrade.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.8.5" data-name="storage snapshots vs wal streaming ebs zfs crash consistent snapshots rpo rto">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Storage Snapshots vs WAL Streaming: EBS/ZFS Crash-Consistent Snapshots &amp; RPO/RTO</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Taking atomic multi-volume EBS/ZFS snapshots safely (pg_backup_start/stop when spanning tablespaces), pairing snapshots with WAL archiving for seconds-level RPO, and cold-cache warm-up.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=fVMIM3J25qg" data-vtitle="Storage Snapshots vs WAL Streaming: EBS/ZFS Crash-Consistent Snapshots &amp; RPO/RTO" data-vchannel="GitBlamed" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Storage Snapshots vs WAL Streaming: EBS/ZFS Crash-Consistent Snapshots &amp; RPO/RTO">🎬YT</a><a href="https://www.postgresql.org/docs/current/backup-file.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">12.9</span>
+      <h3>Database Security, Multi-Tenancy &amp; Compliance</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">pg_hba.conf SCRAM-SHA-256 and TLS/mTLS auth, least-privilege roles and SECURITY DEFINER hardening, Row-Level Security multi-tenancy, pgaudit/pgcrypto/masking, and SQL injection defense.</div>
+    <ol class="concepts">
+      <li data-cid="12.9.1" data-name="authentication transport pg hba conf scram sha 256 tls 1 3 mtls iam oidc">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Authentication &amp; Transport: pg_hba.conf, SCRAM-SHA-256, TLS 1.3 mTLS &amp; IAM/OIDC</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Securing host-based authentication rules, migrating legacy MD5 hashes to SCRAM-SHA-256 salted challenge-response, enforcing verify-full TLS/mTLS certificates, and cloud IAM tokens.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=dNz336v5mUQ" data-vtitle="Authentication &amp; Transport: pg_hba.conf, SCRAM-SHA-256, TLS 1.3 mTLS &amp; IAM/OIDC" data-vchannel="MoolaVidya Gurukulam" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Authentication &amp; Transport: pg_hba.conf, SCRAM-SHA-256, TLS 1.3 mTLS &amp; IAM/OIDC">🎬YT</a><a href="https://www.postgresql.org/docs/current/auth-pg-hba-conf.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.9.2" data-name="least privilege rbac schema ownership roles default privileges security definer">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Least-Privilege RBAC &amp; Schema Ownership: Roles, Default Privileges &amp; SECURITY DEFINER</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Separating migration-owner roles from narrow read/write app roles, locking down PG 15+ public schema CREATE grants, ALTER DEFAULT PRIVILEGES, and search_path pinning on SECURITY DEFINER.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=mtPM3iZFE04" data-vtitle="Least-Privilege RBAC &amp; Schema Ownership: Roles, Default Privileges &amp; SECURITY DEFINER" data-vchannel="Microsoft Developer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Least-Privilege RBAC &amp; Schema Ownership: Roles, Default Privileges &amp; SECURITY DEFINER">🎬YT</a><a href="https://www.postgresql.org/docs/current/user-manag.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.9.3" data-name="row level security rls multi tenancy using with check bypassrls index tuning">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Row-Level Security (RLS) Multi-Tenancy: USING / WITH CHECK, BYPASSRLS &amp; Index Tuning</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enforcing database-level tenant isolation with ALTER TABLE ... ENABLE ROW LEVEL SECURITY, session GUC policies (current_setting(&#x27;app.tenant_id&#x27;)), and composite tenant_id indexes.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=vZT1Qx2xUCo" data-vtitle="Row-Level Security (RLS) Multi-Tenancy: USING / WITH CHECK, BYPASSRLS &amp; Index Tuning" data-vchannel="Microsoft Developer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Row-Level Security (RLS) Multi-Tenancy: USING / WITH CHECK, BYPASSRLS &amp; Index Tuning">🎬YT</a><a href="https://www.postgresql.org/docs/current/ddl-rowsecurity.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.9.4" data-name="auditing encryption compliance pgaudit pgcrypto kms dynamic pii masking">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Auditing, Encryption &amp; Compliance: pgaudit, pgcrypto, KMS &amp; Dynamic PII Masking</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Recording granular DDL/DML audit trails via pgaudit, envelope KMS storage encryption vs column pgcrypto, and anonymizing/masking production snapshots for staging environments.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=h3BJd77iC5c" data-vtitle="Auditing, Encryption &amp; Compliance: pgaudit, pgcrypto, KMS &amp; Dynamic PII Masking" data-vchannel="AWS Events" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Auditing, Encryption &amp; Compliance: pgaudit, pgcrypto, KMS &amp; Dynamic PII Masking">🎬YT</a><a href="https://www.postgresql.org/docs/current/pgcrypto.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.9.5" data-name="sql injection defense role connection caps extension supply chain hardening">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">SQL Injection Defense, Role Connection Caps &amp; Extension Supply-Chain Hardening</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enforcing protocol-level bind parameters over string interpolation, bounding per-role connection/statement_timeout quotas, and restricting trusted extensions in multi-tenant environments.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=pnYSSPQ6f1g" data-vtitle="SQL Injection Defense, Role Connection Caps &amp; Extension Supply-Chain Hardening" data-vchannel="Elsamag Data | SQL, Power BI, PMO &amp; Cyber" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: SQL Injection Defense, Role Connection Caps &amp; Extension Supply-Chain Hardening">🎬YT</a><a href="https://www.postgresql.org/docs/current/sql-prepare.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">12.10</span>
+      <h3>Observability, Performance Diagnostics &amp; Kernel Tuning</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">pg_stat_statements and pg_stat_io telemetry, wait-event and blocking-tree forensics, memory and optimizer tuning, Linux HugePages/io_uring I/O tuning, and pgbench/Prometheus profiling.</div>
+    <ol class="concepts">
+      <li data-cid="12.10.1" data-name="query telemetry pg stat statements pg stat io pg 16 total time cache hit ratio">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Query Telemetry: pg_stat_statements, pg_stat_io (PG 16+), Total Time &amp; Cache Hit Ratio</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Hunting top CPU/I/O regressions by total_exec_time, mean/stddev latency, and shared_blks_read in pg_stat_statements alongside backend I/O counters in pg_stat_io.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=U8UGTyJp-K4" data-vtitle="Query Telemetry: pg_stat_statements, pg_stat_io (PG 16+), Total Time &amp; Cache Hit Ratio" data-vchannel="pganalyze" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Query Telemetry: pg_stat_statements, pg_stat_io (PG 16+), Total Time &amp; Cache Hit Ratio">🎬YT</a><a href="https://www.postgresql.org/docs/current/pgstatstatements.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.10.2" data-name="wait event contention diagnostics pg stat activity lwlock io stalls blocking trees">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Wait-Event &amp; Contention Diagnostics: pg_stat_activity, LWLock/IO Stalls &amp; Blocking Trees</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Diagnosing real-time lock pileups and CPU/I/O saturation via pg_stat_activity wait_event_type/wait_event, pg_blocking_pids(), and long-running transaction detection.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=1wltZ6EEEGc" data-vtitle="Wait-Event &amp; Contention Diagnostics: pg_stat_activity, LWLock/IO Stalls &amp; Blocking Trees" data-vchannel="ZaheerZK" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Wait-Event &amp; Contention Diagnostics: pg_stat_activity, LWLock/IO Stalls &amp; Blocking Trees">🎬YT</a><a href="https://www.postgresql.org/docs/current/monitoring-stats.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.10.3" data-name="memory optimizer tuning shared buffers work mem maintenance work mem nvme costs">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Memory &amp; Optimizer Tuning: shared_buffers, work_mem, maintenance_work_mem &amp; NVMe Costs</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Sizing shared_buffers (25% RAM) alongside OS page cache, bounding per-sort/hash work_mem against connection multipliers, effective_cache_size, and NVMe random_page_cost=1.1.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=UMGaj8KJVmk" data-vtitle="Memory &amp; Optimizer Tuning: shared_buffers, work_mem, maintenance_work_mem &amp; NVMe Costs" data-vchannel="Postgres Conference" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Memory &amp; Optimizer Tuning: shared_buffers, work_mem, maintenance_work_mem &amp; NVMe Costs">🎬YT</a><a href="https://www.postgresql.org/docs/current/runtime-config-resource.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.10.4" data-name="linux kernel i o storage tuning hugepages vm dirty background bytes xfs async i o">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Linux Kernel, I/O &amp; Storage Tuning: HugePages, vm.dirty_background_bytes, XFS &amp; Async I/O</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating page-table TLB thrashing with Linux HugePages, smoothing checkpoint write spikes via vm.dirty_background_bytes, XFS/ext4 noatime mounts, and PG 18 Async I/O (io_uring).</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=pbgrioT2AjA" data-vtitle="Linux Kernel, I/O &amp; Storage Tuning: HugePages, vm.dirty_background_bytes, XFS &amp; Async I/O" data-vchannel="ItSlang" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Linux Kernel, I/O &amp; Storage Tuning: HugePages, vm.dirty_background_bytes, XFS &amp; Async I/O">🎬YT</a><a href="https://www.postgresql.org/docs/current/kernel-resources.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.10.5" data-name="continuous profiling benchmarking pgbench pganalyze prometheus postgres exporter">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Continuous Profiling &amp; Benchmarking: pgbench, pganalyze &amp; Prometheus postgres_exporter</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Running reproducible TPC-B/custom workload benchmarks with pgbench (-c -j -T), scraping Prometheus postgres_exporter metrics, and correlating OS perf flamegraphs to SQL plans.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=O0Xei_MRuYM" data-vtitle="Continuous Profiling &amp; Benchmarking: pgbench, pganalyze &amp; Prometheus postgres_exporter" data-vchannel="Tech on Target" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Continuous Profiling &amp; Benchmarking: pgbench, pganalyze &amp; Prometheus postgres_exporter">🎬YT</a><a href="https://www.postgresql.org/docs/current/pgbench.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">12.11</span>
+      <h3>Production Database Architecture &amp; Incident Runbooks</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">SKIP LOCKED job queues, high-write COPY/UNNEST ingestion, connection storm and idle-in-transaction triage, XID wraparound and inactive slot rescue, and data corruption/amcheck recovery.</div>
+    <ol class="concepts">
+      <li data-cid="12.11.1" data-name="job queues rate limiters in postgres for update skip locked advisory locks">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Job Queues &amp; Rate Limiters in Postgres: FOR UPDATE SKIP LOCKED &amp; Advisory Locks</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Building transactional multi-worker job queues without external brokers using FOR UPDATE SKIP LOCKED, heartbeat visibility leases, and distributed locks via pg_try_advisory_xact_lock.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=pPJIf8Vl2-o" data-vtitle="Job Queues &amp; Rate Limiters in Postgres: FOR UPDATE SKIP LOCKED &amp; Advisory Locks" data-vchannel="Codeposito" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Job Queues &amp; Rate Limiters in Postgres: FOR UPDATE SKIP LOCKED &amp; Advisory Locks">🎬YT</a><a href="https://www.postgresql.org/docs/current/sql-select.html#SQL-FOR-UPDATE-SHARE" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.11.2" data-name="high write ingestion time series patterns copy unnest batching unlogged tables">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">High-Write Ingestion &amp; Time-Series Patterns: COPY, UNNEST Batching &amp; Unlogged Tables</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Sustaining 100k+ rows/sec ingestion with binary COPY, multi-row UNNEST($1::text[], $2::int[]) batched prepared inserts, UNLOGGED staging tables, and partition drop retention.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=qobveEdq9sw" data-vtitle="High-Write Ingestion &amp; Time-Series Patterns: COPY, UNNEST Batching &amp; Unlogged Tables" data-vchannel="pganalyze" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: High-Write Ingestion &amp; Time-Series Patterns: COPY, UNNEST Batching &amp; Unlogged Tables">🎬YT</a><a href="https://www.postgresql.org/docs/current/populate.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.11.3" data-name="connection storm lock queue pileup idle in transaction triage runbook">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Connection Storm, Lock-Queue Pileup &amp; Idle-in-Transaction Triage Runbook</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Stopping cascading outages using idle_in_transaction_session_timeout, statement_timeout, PgBouncer pool queueing, and safely terminating blocking DDL/idle PIDs via pg_terminate_backend().</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=qFeiDfh3Dfw" data-vtitle="Connection Storm, Lock-Queue Pileup &amp; Idle-in-Transaction Triage Runbook" data-vchannel="The Insomniac Dev" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Connection Storm, Lock-Queue Pileup &amp; Idle-in-Transaction Triage Runbook">🎬YT</a><a href="https://www.postgresql.org/docs/current/runtime-config-connection.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.11.4" data-name="xid wraparound emergency inactive slot disk full autovacuum rescue runbook">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">XID Wraparound Emergency, Inactive Slot Disk-Full &amp; Autovacuum Rescue Runbook</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Monitoring age(relfrozenxid) before 2B XID read-only lockouts, dropping orphaned replication slots choking pg_wal, and unblocking stuck Autovacuum workers via cost_limit tuning.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=6byxVdMYsNU" data-vtitle="XID Wraparound Emergency, Inactive Slot Disk-Full &amp; Autovacuum Rescue Runbook" data-vchannel="Techtutorpro360" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: XID Wraparound Emergency, Inactive Slot Disk-Full &amp; Autovacuum Rescue Runbook">🎬YT</a><a href="https://www.postgresql.org/docs/current/routine-vacuuming.html#VACUUM-FOR-WRAPAROUND" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="12.11.5" data-name="data corruption checksums failover playbook pg checksums amcheck recovery">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Data Corruption, Checksums &amp; Failover Playbook: pg_checksums, amcheck &amp; Recovery</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enabling data_checksums to catch silent bit-rot, validating B-Tree/heap structural integrity online with amcheck, isolating corrupted pages, and executing safe primary failover.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=kNH94tmpUus" data-vtitle="Data Corruption, Checksums &amp; Failover Playbook: pg_checksums, amcheck &amp; Recovery" data-vchannel="PostgreSQL Development Conference" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Data Corruption, Checksums &amp; Failover Playbook: pg_checksums, amcheck &amp; Recovery">🎬YT</a><a href="https://www.postgresql.org/docs/current/amcheck.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
 </section>
 
-      <div class="sister-guides-card">
+          <div class="sister-guides-card">
     <div class="sister-title">🚀 Complete Engineering &amp; Cloud Masterclasses</div>
     <div class="sister-grid">
       <a class="sister-link" href="tech_aws.html">☁️ AWS Cloud</a>
@@ -1232,6 +1561,17 @@ window.SITE_SLUG = "cloud";
     const txt = document.getElementById('overall-pct');
     if (bar) bar.style.width = pct + '%';
     if (txt) txt.textContent = d + ' / ' + all.length;
+    document.querySelectorAll('.section.domain-section').forEach(sec => {
+      const items = sec.querySelectorAll('.concepts li[data-cid]');
+      if (!items.length) return;
+      let sDone = 0;
+      items.forEach(li => { if (doneSet.has(li.dataset.cid)) sDone++; });
+      const sPct = Math.round((sDone / items.length) * 100);
+      const pTxt = sec.querySelector('[data-pp-text]');
+      if (pTxt) pTxt.textContent = sDone + ' / ' + items.length;
+      const pFill = sec.querySelector('[data-pp-fill]');
+      if (pFill) pFill.style.width = sPct + '%';
+    });
   }
 
   document.querySelectorAll('.concepts li[data-cid]').forEach(li => {
