@@ -635,22 +635,22 @@ body {
   </div>
 
   <div class="hero">
-    <div class="edition">Distributed In-Memory Cluster Computing &middot; Masterclass 08 &middot; 6 Subsections &middot; 24 Concepts</div>
+    <div class="edition">Distributed In-Memory Cluster Computing &middot; Masterclass 08 &middot; 11 Subsections &middot; 55 Concepts</div>
     <h1>Apache Spark Big Data Processing Masterclass</h1>
-    <p class="subtitle">High-performance distributed cluster computing: Driver/Executor DAGs &amp; Spark Connect, RDD lineage &amp; shared variables, Catalyst &amp; Tungsten AQE, Join &amp; Shuffle tuning, PySpark Arrow, Parquet/Iceberg/Delta Lakehouses, Structured Streaming &amp; Spark UI diagnostics.</p>
+    <p class="subtitle">High-performance Apache Spark cluster computing: Driver/Executor DAGs &amp; Spark Connect, RDD lineage &amp; Kryo, Catalyst &amp; Tungsten AQE, Join/Skew/Memory tuning, PySpark Arrow &amp; pytest/Chispa, Parquet/ORC/S3A, Iceberg/Delta/Hudi lakehouses, Structured Streaming RocksDB, Gluten/Velox/Photon &amp; Volcano K8s, and Spot/OOM/Spark 4.0 runbooks.</p>
   </div>
 
   <div class="stats">
-    <div class="stat"><div class="n">6</div><div class="l">Subsections</div></div>
-    <div class="stat"><div class="n">24</div><div class="l">Concepts</div></div>
+    <div class="stat"><div class="n">11</div><div class="l">Subsections</div></div>
+    <div class="stat"><div class="n">55</div><div class="l">Concepts</div></div>
     <div class="stat"><div class="n">100%</div><div class="l">Curated</div></div>
-    <div class="stat"><div class="n">25+</div><div class="l">Verified Docs &amp; Labs</div></div>
+    <div class="stat"><div class="n">60+</div><div class="l">Verified Docs &amp; Labs</div></div>
   </div>
 
   <div class="overall-progress">
     <span class="lbl">Masterclass Progress</span>
     <div class="bar-track"><div class="bar-fill" id="overall-bar"></div></div>
-    <span class="pct" id="overall-pct">0 / 24</span>
+    <span class="pct" id="overall-pct">0 / 55</span>
   </div>
 
   <div class="controls">
@@ -660,7 +660,7 @@ body {
       <button class="filter-btn" data-filter="status" data-val="undone">Not Done</button>
       <button class="filter-btn status-bookmarked" data-filter="status" data-val="bookmarked">★ Bookmarked</button>
       <span class="sep"></span>
-      <div class="search"><input id="search-input" placeholder="Search 24 concepts…" type="search"/></div>
+      <div class="search"><input id="search-input" placeholder="Search 55 concepts…" type="search"/></div>
       <button class="icon-btn" id="random-btn" title="Random concept">🎲</button>
       <button class="icon-btn" id="theme-toggle" title="Toggle theme">🌓</button>
       <button class="icon-btn" onclick="window.print()" title="Print">🖨️</button>
@@ -675,17 +675,17 @@ body {
 <div class="info">
 <div class="label">Section 11 of 16</div>
 <h2>11. Apache Spark Big Data Engine</h2>
-<div class="meta">6 subsections · 24 concepts</div>
+<div class="meta">11 subsections · 55 concepts</div>
 </div>
 <div class="ppg">
-<div class="pct-text" data-pp-text="11">0 / 24</div>
+<div class="pct-text" data-pp-text="11">0 / 55</div>
 <div class="pp-track"><div class="pp-fill" data-pp-fill="11"></div></div>
 </div>
 </div>
 <div class="section-desc">
-    <div class="tagline">In-memory distributed cluster computing: Driver/Executor DAGs &amp; Spark Connect, RDD lineage, Catalyst &amp; Tungsten AQE, Join/Shuffle/Skew tuning, PySpark Arrow, Lakehouses &amp; Structured Streaming.</div>
-    <div class="row"><b>Core Focus:</b> Catalyst 4-phase optimization, Tungsten off-heap &amp; Whole-Stage Codegen, Adaptive Query Execution (AQE), Sort-Merge vs Broadcast Joins, Unified Memory spilling, Parquet/Iceberg/Delta &amp; RocksDB state stores.</div>
-    <div class="row"><b>Production Trade-offs:</b> Shuffle network I/O vs broadcast memory, Python UDF serialization tax vs Arrow @pandas_udf, small-file explosion vs coalesce/repartition cost, and streaming micro-batch latency vs RocksDB state overhead.</div>
+    <div class="tagline">End-to-end Apache Spark Big Data Engine: Driver/Executor DAGs &amp; Spark Connect gRPC, RDD lineage &amp; Kryo, Catalyst 4-phase &amp; Tungsten AQE, Broadcast/Sort-Merge/BNLJ Joins, salting &amp; two-stage skew fixes, Unified Memory &amp; disk spill forensics, PySpark Arrow UDFs &amp; pytest/Chispa, Parquet/ORC/S3A Magic Committers, Iceberg/Delta/Hudi &amp; Liquid Clustering, Structured Streaming RocksDB &amp; watermarks, Gluten/Velox/Photon &amp; Volcano K8s, and Spot decommissioning &amp; OOM/FetchFailed runbooks.</div>
+    <div class="row"><b>Core Focus:</b> Catalyst &amp; Tungsten Whole-Stage Codegen, Adaptive Query Execution (AQE), Broadcast vs Sort-Merge Joins, Unified Memory &amp; off-heap/Overhead sizing, Arrow @pandas_udf, Open Lakehouse ACID tables, and RocksDB watermarks.</div>
+    <div class="row"><b>Production Trade-offs:</b> Shuffle network I/O vs broadcast memory, Python UDF serialization vs Arrow/built-in SQL, CoW vs MoR lakehouse writes, small-file explosion vs coalesce/repartition, and JVM Tungsten vs native Velox/Photon acceleration.</div>
   </div>
   <div class="resources-section">
     <div class="head" onclick="this.parentElement.classList.toggle('open')">
@@ -707,16 +707,16 @@ body {
     <div class="subsection-head">
       <span class="subsection-tag">11.1</span>
       <h3>Spark Architecture, Cluster Topologies &amp; DAG Execution Engine</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">Distributed runtime internals: Driver/Executor coordination, Cluster Managers (Kubernetes, YARN, Standalone), DAG stage boundaries, and decoupled Spark Connect gRPC execution.</div>
+    <div class="subsection-desc">Distributed runtime internals: Driver/Executor coordination, Cluster Managers (Kubernetes, YARN), DAG stage boundaries, decoupled Spark Connect gRPC execution, and dynamic resource allocation.</div>
     <ol class="concepts">
       <li data-cid="11.1.1" data-name="spark cluster architecture driver program cluster managers k8s yarn executors">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
           <div class="cname">Spark Cluster Architecture: Driver Program, Cluster Managers (K8s, YARN) &amp; Executors</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How the Driver JVM runs SparkSession, DAGScheduler, and TaskScheduler while Cluster Managers (Kubernetes native scheduler, YARN ResourceManager, Standalone) provision isolated Executor JVMs with dynamic allocation and shuffle tracking.</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How the Driver JVM runs SparkSession, DAGScheduler, and TaskScheduler while Cluster Managers (Kubernetes, YARN, Standalone) provision isolated Executor JVMs with dynamic allocation.</div>
         </div>
         <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=c3RfF-Q2o0I" data-vtitle="Spark Cluster Architecture: Driver Program, Cluster Managers (K8s, YARN) &amp; Executors" data-vchannel="DataCeps" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Spark Cluster Architecture: Driver Program, Cluster Managers (K8s, YARN) &amp; Executors">🎬YT</a><a href="https://spark.apache.org/docs/latest/cluster-overview.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
@@ -725,7 +725,7 @@ body {
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
           <div class="cname">Execution Hierarchy: Applications, Jobs, Stages, Tasks &amp; Data Locality</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Mapping eager Actions to Jobs, splitting Jobs at wide shuffle dependencies into ShuffleMapStages and ResultStages, and scheduling parallel Tasks (one per partition) using PROCESS_LOCAL, NODE_LOCAL, and RACK_LOCAL locality preferences.</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Mapping eager Actions to Jobs, splitting Jobs at wide shuffle boundaries into ShuffleMapStages and ResultStages, and scheduling parallel partition Tasks with PROCESS_LOCAL/NODE_LOCAL/RACK_LOCAL locality.</div>
         </div>
         <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=PZGUFnd0So4" data-vtitle="Execution Hierarchy: Applications, Jobs, Stages, Tasks &amp; Data Locality" data-vchannel="Under the Hood Data" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Execution Hierarchy: Applications, Jobs, Stages, Tasks &amp; Data Locality">🎬YT</a><a href="https://spark.apache.org/docs/latest/job-scheduling.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
@@ -734,7 +734,7 @@ body {
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
           <div class="cname">Narrow vs Wide Dependencies &amp; Shuffle Mechanics (Sort Shuffle &amp; BypassMergeSort)</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why Narrow transformations (map, filter, union) pipeline in-memory within a single stage, whereas Wide dependencies (groupByKey, join, repartition) materialize map-side sorted .data and .index files across disk and network.</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why Narrow transformations pipeline in-memory within a single stage, whereas Wide dependencies (groupBy, join, repartition) materialize map-side sorted .data and .index files across disk and network.</div>
         </div>
         <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=JkirctZv6Nw" data-vtitle="Narrow vs Wide Dependencies &amp; Shuffle Mechanics (Sort Shuffle &amp; BypassMergeSort)" data-vchannel="Arun Yadav" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Narrow vs Wide Dependencies &amp; Shuffle Mechanics (Sort Shuffle &amp; BypassMergeSort)">🎬YT</a><a href="https://spark.apache.org/docs/latest/rdd-programming-guide.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
@@ -743,9 +743,18 @@ body {
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
           <div class="cname">Spark Connect (Client-Server gRPC) &amp; Decoupled Spark 4.0 Architecture</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Thin client-server gRPC architecture separating IDEs, notebooks, and microservices from the Spark Driver JVM using unresolved Catalyst logical plans, eliminating driver OOM coupling and enabling multi-language clients.</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Thin client-server gRPC architecture separating IDEs, notebooks, and microservices from the Spark Driver JVM using unresolved Catalyst plans, eliminating driver OOM coupling across languages.</div>
         </div>
         <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=QoKWzrHVbgo" data-vtitle="Spark Connect (Client-Server gRPC) &amp; Decoupled Spark 4.0 Architecture" data-vchannel="Apache Spark" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Spark Connect (Client-Server gRPC) &amp; Decoupled Spark 4.0 Architecture">🎬YT</a><a href="https://spark.apache.org/docs/latest/spark-connect-overview.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.1.5" data-name="dynamic resource allocation external shuffle service shuffle tracking on k8s">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Dynamic Resource Allocation, External Shuffle Service &amp; Shuffle Tracking on K8s</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Scaling executor counts elastically between stages via spark.dynamicAllocation.enabled while preserving map output via External Shuffle Service or Kubernetes shuffleTracking.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=T4BT-cdvEiE" data-vtitle="Dynamic Resource Allocation, External Shuffle Service &amp; Shuffle Tracking on K8s" data-vchannel="Databricks" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Dynamic Resource Allocation, External Shuffle Service &amp; Shuffle Tracking on K8s">🎬YT</a><a href="https://spark.apache.org/docs/latest/job-scheduling.html#dynamic-resource-allocation" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
@@ -753,34 +762,34 @@ body {
     <div class="subsection-head">
       <span class="subsection-tag">11.2</span>
       <h3>Resilient Distributed Datasets (RDDs), Lineage &amp; Shared Variables</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">Core immutable distributed collection primitives, lazy DAG pipelining, fault recovery via lineage or checkpointing, and cluster-wide Broadcast and Accumulator mechanics.</div>
+    <div class="subsection-desc">Core immutable distributed collection primitives, lazy DAG pipelining, fault recovery via lineage or checkpointing, Broadcast and Accumulator mechanics, and Kryo serialization.</div>
     <ol class="concepts">
       <li data-cid="11.2.1" data-name="rdd internals immutability partitioning compute deterministic lineage graphs">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
           <div class="cname">RDD Internals: Immutability, Partitioning, Compute() &amp; Deterministic Lineage Graphs</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Understanding the five core properties of an RDD (partitions, compute function, dependencies, optional Hash/RangePartitioner, and preferred locations) and how deterministic lineage guarantees lock-free parallel recovery.</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Understanding the five core properties of an RDD (partitions, compute function, dependencies, optional Hash/RangePartitioner, preferred locations) and lock-free parallel recovery.</div>
         </div>
         <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zGS6LFg4RLo" data-vtitle="RDD Internals: Immutability, Partitioning, Compute() &amp; Deterministic Lineage Graphs" data-vchannel="The Learning Pipeline" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: RDD Internals: Immutability, Partitioning, Compute() &amp; Deterministic Lineage Graphs">🎬YT</a><a href="https://spark.apache.org/docs/latest/rdd-programming-guide.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="11.2.2" data-name="lazy transformations vs eager actions pipelining reducebykey vs groupbykey collect traps">
+      <li data-cid="11.2.2" data-name="lazy transformations vs eager actions pipelining reducebykey vs groupbykey collect">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Lazy Transformations vs Eager Actions: Pipelining, reduceByKey vs groupByKey &amp; collect() Traps</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How lazy evaluation fuses chained maps/filters before execution, why map-side combining in reduceByKey/aggregateByKey avoids catastrophic shuffle bloat vs groupByKey, and why collect()/toPandas() crash the Driver.</div>
+          <div class="cname">Lazy Transformations vs Eager Actions: Pipelining, reduceByKey vs groupByKey &amp; collect()</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How lazy evaluation fuses chained maps/filters, why map-side combining in reduceByKey avoids shuffle bloat vs groupByKey, and why collect()/toPandas() crash the Driver.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=rKkqSeU_idY" data-vtitle="Lazy Transformations vs Eager Actions: Pipelining, reduceByKey vs groupByKey &amp; collect() Traps" data-vchannel="DE_With_Karim" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Lazy Transformations vs Eager Actions: Pipelining, reduceByKey vs groupByKey &amp; collect() Traps">🎬YT</a><a href="https://spark.apache.org/docs/latest/rdd-programming-guide.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=rKkqSeU_idY" data-vtitle="Lazy Transformations vs Eager Actions: Pipelining, reduceByKey vs groupByKey &amp; collect()" data-vchannel="DE_With_Karim" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Lazy Transformations vs Eager Actions: Pipelining, reduceByKey vs groupByKey &amp; collect()">🎬YT</a><a href="https://spark.apache.org/docs/latest/rdd-programming-guide.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
       <li data-cid="11.2.3" data-name="fault tolerance lineage graph recomputation vs reliable checkpointing hdfs s3">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
           <div class="cname">Fault Tolerance: Lineage Graph Recomputation vs Reliable Checkpointing (HDFS/S3)</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Recovering lost partitions by replaying narrow ancestor tasks vs truncating unbounded iterative or streaming lineage graphs onto durable storage via sparkContext.checkpoint() and localCheckpoint().</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Recovering lost partitions by replaying narrow ancestor tasks vs truncating unbounded iterative or streaming lineage graphs onto durable storage via checkpoint() and localCheckpoint().</div>
         </div>
         <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=iNv90A44fpA" data-vtitle="Fault Tolerance: Lineage Graph Recomputation vs Reliable Checkpointing (HDFS/S3)" data-vchannel="DataOrbitAI" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Fault Tolerance: Lineage Graph Recomputation vs Reliable Checkpointing (HDFS/S3)">🎬YT</a><a href="https://spark.apache.org/docs/latest/rdd-programming-guide.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
@@ -789,9 +798,18 @@ body {
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
           <div class="cname">Shared Variables: Broadcast Variables (TorrentBroadcast) &amp; Distributed Accumulators</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Distributing read-only lookup tables once per executor via BitTorrent-style peer-to-peer chunking instead of per-task closure serialization, and safely using write-only Accumulators despite speculative execution retries.</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Distributing read-only lookup tables once per executor via BitTorrent-style chunking instead of per-task closure serialization, and handling speculative retries on Accumulators.</div>
         </div>
         <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=JB98Loobc7k" data-vtitle="Shared Variables: Broadcast Variables (TorrentBroadcast) &amp; Distributed Accumulators" data-vchannel="Ease With Data" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Shared Variables: Broadcast Variables (TorrentBroadcast) &amp; Distributed Accumulators">🎬YT</a><a href="https://spark.apache.org/docs/latest/rdd-programming-guide.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.2.5" data-name="rdd persistence serialization storagelevels memory and disk kryo serializer">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">RDD Persistence &amp; Serialization: StorageLevels (MEMORY_AND_DISK) &amp; Kryo Serializer</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comparing MEMORY_ONLY, MEMORY_AND_DISK, and DISK_ONLY caching, calling unpersist() cleanly, and cutting memory/network footprint with KryoSerializer.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=5UMTnE_4v3Y" data-vtitle="RDD Persistence &amp; Serialization: StorageLevels (MEMORY_AND_DISK) &amp; Kryo Serializer" data-vchannel="Data Architect Studio" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: RDD Persistence &amp; Serialization: StorageLevels (MEMORY_AND_DISK) &amp; Kryo Serializer">🎬YT</a><a href="https://spark.apache.org/docs/latest/tuning.html#data-serialization" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
@@ -799,183 +817,494 @@ body {
     <div class="subsection-head">
       <span class="subsection-tag">11.3</span>
       <h3>DataFrames, Spark SQL, Catalyst Optimizer &amp; Tungsten Engine</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">Structured schema-aware processing, four-phase Catalyst query planning, Tungsten off-heap binary memory with Whole-Stage Codegen, and Spark 3.x+ Adaptive Query Execution.</div>
+    <div class="subsection-desc">Structured schema-aware processing, four-phase Catalyst query planning, Tungsten off-heap binary memory with Whole-Stage Codegen, Adaptive Query Execution (AQE), and Spark SQL analytics.</div>
     <ol class="concepts">
       <li data-cid="11.3.1" data-name="structured apis dataframes typed datasets encoders unified spark sql engine">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
           <div class="cname">Structured APIs: DataFrames, Typed Datasets, Encoders &amp; Unified Spark SQL Engine</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why untyped Row-based DataFrames and type-safe JVM Datasets compile into the identical Catalyst physical plan, leveraging compact binary Encoders to outperform raw Java/Python RDD serialization.</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why untyped Row-based DataFrames and type-safe JVM Datasets compile into the identical Catalyst physical plan, leveraging compact binary Encoders to outperform raw RDD serialization.</div>
         </div>
         <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=nTYcvfmDLDE" data-vtitle="Structured APIs: DataFrames, Typed Datasets, Encoders &amp; Unified Spark SQL Engine" data-vchannel="Azurelib Academy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Structured APIs: DataFrames, Typed Datasets, Encoders &amp; Unified Spark SQL Engine">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-programming-guide.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="11.3.2" data-name="catalyst optimizer analysis logical optimization physical planning cost based optimization">
+      <li data-cid="11.3.2" data-name="catalyst optimizer analysis logical optimization physical planning cbo">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Catalyst Optimizer: Analysis, Logical Optimization, Physical Planning &amp; Cost-Based Optimization</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Four-stage tree transformation pipeline: Catalog schema resolution, rule-based logical optimizations (Predicate Pushdown, Column Pruning, Constant Folding), and Cost-Based Optimizer (CBO) physical plan selection.</div>
+          <div class="cname">Catalyst Optimizer: Analysis, Logical Optimization, Physical Planning &amp; CBO</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Four-stage tree transformation pipeline: Catalog schema resolution, rule-based optimizations (Predicate Pushdown, Column Pruning, Constant Folding), and Cost-Based Optimizer (CBO) physical selection.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=1to11_o63F8" data-vtitle="Catalyst Optimizer: Analysis, Logical Optimization, Physical Planning &amp; Cost-Based Optimization" data-vchannel="SMAC Academy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Catalyst Optimizer: Analysis, Logical Optimization, Physical Planning &amp; Cost-Based Optimization">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-programming-guide.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=1to11_o63F8" data-vtitle="Catalyst Optimizer: Analysis, Logical Optimization, Physical Planning &amp; CBO" data-vchannel="SMAC Academy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Catalyst Optimizer: Analysis, Logical Optimization, Physical Planning &amp; CBO">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-programming-guide.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="11.3.3" data-name="tungsten execution engine off heap binary memory cache aware layout whole stage codegen">
+      <li data-cid="11.3.3" data-name="tungsten execution engine off heap binary memory cache aware layout codegen">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Tungsten Execution Engine: Off-Heap Binary Memory, Cache-Aware Layout &amp; Whole-Stage Codegen</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating JVM object overhead and GC pauses via sun.misc.Unsafe byte-packed InternalRow storage, L1/L2/L3 cache-friendly pointer sorting, and Janino runtime Java bytecode generation fusing operators into tight loops.</div>
+          <div class="cname">Tungsten Execution Engine: Off-Heap Binary Memory, Cache-Aware Layout &amp; Codegen</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating JVM object overhead and GC pauses via byte-packed InternalRow storage, L1/L2/L3 cache-friendly pointer sorting, and Whole-Stage Codegen fusing operators into tight loops.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=XourMIutDPc" data-vtitle="Tungsten Execution Engine: Off-Heap Binary Memory, Cache-Aware Layout &amp; Whole-Stage Codegen" data-vchannel="OneStop Insightful Tech Log" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Tungsten Execution Engine: Off-Heap Binary Memory, Cache-Aware Layout &amp; Whole-Stage Codegen">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-performance-tuning.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=XourMIutDPc" data-vtitle="Tungsten Execution Engine: Off-Heap Binary Memory, Cache-Aware Layout &amp; Codegen" data-vchannel="OneStop Insightful Tech Log" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Tungsten Execution Engine: Off-Heap Binary Memory, Cache-Aware Layout &amp; Codegen">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-performance-tuning.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="11.3.4" data-name="adaptive query execution aqe dynamic partition coalescing join switching skew mitigation">
+      <li data-cid="11.3.4" data-name="adaptive query execution aqe partition coalescing join switching skew mitigation">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Adaptive Query Execution (AQE): Dynamic Partition Coalescing, Join Switching &amp; Skew Mitigation</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Runtime plan re-optimization between shuffle stages using actual map output statistics: coalescing tiny post-shuffle partitions, converting Sort-Merge Joins into Broadcast Hash Joins, and splitting skewed partitions dynamically.</div>
+          <div class="cname">Adaptive Query Execution (AQE): Partition Coalescing, Join Switching &amp; Skew Mitigation</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Runtime plan re-optimization between shuffle stages using live map statistics: coalescing tiny partitions, switching Sort-Merge Joins to Broadcast Hash Joins, and splitting skewed partitions.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=164OKvwW8T8" data-vtitle="Adaptive Query Execution (AQE): Dynamic Partition Coalescing, Join Switching &amp; Skew Mitigation" data-vchannel="Ease With Data" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Adaptive Query Execution (AQE): Dynamic Partition Coalescing, Join Switching &amp; Skew Mitigation">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-performance-tuning.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=164OKvwW8T8" data-vtitle="Adaptive Query Execution (AQE): Partition Coalescing, Join Switching &amp; Skew Mitigation" data-vchannel="Ease With Data" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Adaptive Query Execution (AQE): Partition Coalescing, Join Switching &amp; Skew Mitigation">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-performance-tuning.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.3.5" data-name="spark sql advanced analytics window functions qualify higher order functions explain">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Spark SQL Advanced Analytics: Window Functions, QUALIFY, Higher-Order Functions &amp; EXPLAIN</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Partitioned ranking/rolling windows (ROWS/RANGE BETWEEN), filtering windows with QUALIFY, array transform()/filter() without explode(), and reading EXPLAIN FORMATTED plans.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=csa15sd21jo" data-vtitle="Spark SQL Advanced Analytics: Window Functions, QUALIFY, Higher-Order Functions &amp; EXPLAIN" data-vchannel="M Data Science" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Spark SQL Advanced Analytics: Window Functions, QUALIFY, Higher-Order Functions &amp; EXPLAIN">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-ref-syntax-qry-select-window.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
   <div class="subsection">
     <div class="subsection-head">
       <span class="subsection-tag">11.4</span>
-      <h3>Joins, Shuffle Tuning, Memory Management &amp; Skew Elimination</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <h3>Distributed Joins, Shuffle Tuning &amp; Data Skew Elimination</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">Physical distributed join algorithms, unified Execution/Storage memory pools and disk spilling, partition sizing, and diagnosing straggler data skew.</div>
+    <div class="subsection-desc">Physical distributed join algorithms, avoiding Broadcast Nested Loop traps, partition sizing and Push-Based Shuffle, key salting for skew, and two-stage salted aggregations.</div>
     <ol class="concepts">
-      <li data-cid="11.4.1" data-name="distributed join strategies broadcast hash join bhj shuffle hash shj sort merge join smj">
+      <li data-cid="11.4.1" data-name="distributed join strategies broadcast hash bhj shuffle hash shj sort merge smj">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Distributed Join Strategies: Broadcast Hash Join (BHJ), Shuffle Hash (SHJ) &amp; Sort-Merge Join (SMJ)</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Physical join execution mechanics: autoBroadcastJoinThreshold (10 MB default), why Sort-Merge Join scales to multi-terabyte tables via external merge sort, Shuffle Hash memory trade-offs, and Broadcast Nested Loop pitfalls.</div>
+          <div class="cname">Distributed Join Strategies: Broadcast Hash (BHJ), Shuffle Hash (SHJ) &amp; Sort-Merge (SMJ)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Physical join mechanics: autoBroadcastJoinThreshold (10 MB default), why Sort-Merge Join scales to multi-terabyte tables via external merge sort, and Shuffle Hash memory trade-offs.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=lkTvchqa_Ck" data-vtitle="Distributed Join Strategies: Broadcast Hash Join (BHJ), Shuffle Hash (SHJ) &amp; Sort-Merge Join (SMJ)" data-vchannel="Sumit Mittal" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Distributed Join Strategies: Broadcast Hash Join (BHJ), Shuffle Hash (SHJ) &amp; Sort-Merge Join (SMJ)">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-ref-syntax-qry-select-hints.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=lkTvchqa_Ck" data-vtitle="Distributed Join Strategies: Broadcast Hash (BHJ), Shuffle Hash (SHJ) &amp; Sort-Merge (SMJ)" data-vchannel="Sumit Mittal" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Distributed Join Strategies: Broadcast Hash (BHJ), Shuffle Hash (SHJ) &amp; Sort-Merge (SMJ)">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-ref-syntax-qry-select-hints.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="11.4.2" data-name="unified memory management execution vs storage pools off heap disk spilling">
+      <li data-cid="11.4.2" data-name="non equi cartesian traps broadcast nested loop join bnlj cross join explosion">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Unified Memory Management: Execution vs Storage Pools, Off-Heap &amp; Disk Spilling</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How Spark partitions JVM heap (spark.memory.fraction=0.6, storageFraction=0.5) with dynamic borrowing and eviction, MEMORY_AND_DISK vs MEMORY_ONLY_SER caching, and UnsafeExternalSorter disk spilling under pressure.</div>
+          <div class="cname">Non-Equi &amp; Cartesian Traps: Broadcast Nested Loop Join (BNLJ) &amp; Cross-Join Explosion</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why inequality/OR join predicates silently fall back to O(N*M) BroadcastNestedLoopJoin, triggering driver timeouts or executor OOMs, and rewriting range joins via bucketing or interval binning.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=McMQ7yMaL9Q" data-vtitle="Unified Memory Management: Execution vs Storage Pools, Off-Heap &amp; Disk Spilling" data-vchannel="Ease With Data" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Unified Memory Management: Execution vs Storage Pools, Off-Heap &amp; Disk Spilling">🎬YT</a><a href="https://spark.apache.org/docs/latest/tuning.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=FfMoKQM6oLY" data-vtitle="Non-Equi &amp; Cartesian Traps: Broadcast Nested Loop Join (BNLJ) &amp; Cross-Join Explosion" data-vchannel="Afaque Ahmad" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Non-Equi &amp; Cartesian Traps: Broadcast Nested Loop Join (BNLJ) &amp; Cross-Join Explosion">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-performance-tuning.html#join-strategy-hints-for-sql-queries" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="11.4.3" data-name="partition sizing shuffle tuning coalesce vs repartition small files push based shuffle">
+      <li data-cid="11.4.3" data-name="partition sizing shuffle tuning coalesce vs repartition push based shuffle">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Partition Sizing &amp; Shuffle Tuning: coalesce() vs repartition(), Small Files &amp; Push-Based Shuffle</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating the Small Files Problem with maxRecordsPerFile, metadata-only coalesce() vs full-shuffle repartition(), sizing shuffle partitions to 128 MB-200 MB targets, and Push-Based Shuffle (Magnet).</div>
+          <div class="cname">Partition Sizing &amp; Shuffle Tuning: coalesce() vs repartition() &amp; Push-Based Shuffle</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating Small Files with maxRecordsPerFile, metadata-only coalesce() vs full-shuffle repartition(), sizing shuffle partitions to 128-200 MB, and Push-Based Shuffle.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=PklT4Hm6u1w" data-vtitle="Partition Sizing &amp; Shuffle Tuning: coalesce() vs repartition(), Small Files &amp; Push-Based Shuffle" data-vchannel="Mastering Big Data Engineering" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Partition Sizing &amp; Shuffle Tuning: coalesce() vs repartition(), Small Files &amp; Push-Based Shuffle">🎬YT</a><a href="https://spark.apache.org/docs/latest/configuration.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=PklT4Hm6u1w" data-vtitle="Partition Sizing &amp; Shuffle Tuning: coalesce() vs repartition() &amp; Push-Based Shuffle" data-vchannel="Mastering Big Data Engineering" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Partition Sizing &amp; Shuffle Tuning: coalesce() vs repartition() &amp; Push-Based Shuffle">🎬YT</a><a href="https://spark.apache.org/docs/latest/configuration.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="11.4.4" data-name="diagnosing fixing data skew key salting null isolation aqe skew join optimization">
+      <li data-cid="11.4.4" data-name="diagnosing fixing data skew key salting null isolation aqe skew join">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Diagnosing &amp; Fixing Data Skew: Key Salting, Null Isolation &amp; AQE Skew Join Optimization</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Spotting 99%-stuck straggler tasks via p50 vs max task metrics in the Spark UI, applying deterministic N-way key salting with broadcast replication, isolating skewed NULL/sentinel keys, and tuning AQE skew thresholds.</div>
+          <div class="cname">Diagnosing &amp; Fixing Data Skew: Key Salting, Null Isolation &amp; AQE Skew Join</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Spotting 99%-stuck straggler tasks via p50 vs max task metrics in the Spark UI, applying deterministic N-way key salting with broadcast replication, and tuning AQE skew thresholds.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=rZGsc5y8AQk" data-vtitle="Diagnosing &amp; Fixing Data Skew: Key Salting, Null Isolation &amp; AQE Skew Join Optimization" data-vchannel="Afaque Ahmad" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Diagnosing &amp; Fixing Data Skew: Key Salting, Null Isolation &amp; AQE Skew Join Optimization">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-performance-tuning.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=rZGsc5y8AQk" data-vtitle="Diagnosing &amp; Fixing Data Skew: Key Salting, Null Isolation &amp; AQE Skew Join" data-vchannel="Afaque Ahmad" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Diagnosing &amp; Fixing Data Skew: Key Salting, Null Isolation &amp; AQE Skew Join">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-performance-tuning.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.4.5" data-name="skewed aggregations deduplication two stage salted aggregations dropduplicates">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Skewed Aggregations &amp; Deduplication: Two-Stage Salted Aggregations &amp; dropDuplicates</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Breaking single-partition bottlenecks on skewed groupBy/countDistinct keys via two-phase salted partial+final aggregation and understanding dropDuplicates() shuffle plans.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=2oaTQl1YzCw" data-vtitle="Skewed Aggregations &amp; Deduplication: Two-Stage Salted Aggregations &amp; dropDuplicates" data-vchannel="Ease With Data" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Skewed Aggregations &amp; Deduplication: Two-Stage Salted Aggregations &amp; dropDuplicates">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-performance-tuning.html#adaptive-query-execution" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
   <div class="subsection">
     <div class="subsection-head">
       <span class="subsection-tag">11.5</span>
-      <h3>PySpark Optimization, Columnar Storage &amp; Open Lakehouse Formats</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <h3>Memory Management, Spilling &amp; Cluster Sizing</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">Zero-copy Apache Arrow PySpark UDFs, Parquet/ORC columnar internals, ACID lakehouse table formats (Iceberg, Delta Lake, Hudi), and partition/bucket pruning.</div>
+    <div class="subsection-desc">Unified Execution vs Storage memory pools, executor heap/overhead/Python RSS anatomy, disk spill forensics, core-to-memory sizing and G1GC tuning, and multi-tenant scheduling pools.</div>
     <ol class="concepts">
-      <li data-cid="11.5.1" data-name="pyspark execution internals py4j bridge arrow vectorized udfs pandas api on spark">
+      <li data-cid="11.5.1" data-name="unified memory management execution vs storage pools spark memory fraction eviction">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">PySpark Execution Internals: Py4J Bridge, Arrow Vectorized UDFs &amp; Pandas API on Spark</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Understanding the JVM-to-Python socket serialization tax of standard Python UDFs, accelerating vectorized batch transfers 10x-100x with Apache Arrow (@pandas_udf), and scaling Pandas workloads via pyspark.pandas.</div>
+          <div class="cname">Unified Memory Management: Execution vs Storage Pools (spark.memory.fraction) &amp; Eviction</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How Spark divides JVM heap (spark.memory.fraction=0.6, storageFraction=0.5) with dynamic borrowing: execution evicts cached blocks under pressure, never vice versa.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=N_e9S8wbX28" data-vtitle="PySpark Execution Internals: Py4J Bridge, Arrow Vectorized UDFs &amp; Pandas API on Spark" data-vchannel="Databricks Events" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: PySpark Execution Internals: Py4J Bridge, Arrow Vectorized UDFs &amp; Pandas API on Spark">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-pyspark-pandas-with-arrow.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=McMQ7yMaL9Q" data-vtitle="Unified Memory Management: Execution vs Storage Pools (spark.memory.fraction) &amp; Eviction" data-vchannel="Ease With Data" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Unified Memory Management: Execution vs Storage Pools (spark.memory.fraction) &amp; Eviction">🎬YT</a><a href="https://spark.apache.org/docs/latest/tuning.html#memory-management-overview" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="11.5.2" data-name="columnar storage formats apache parquet orc row groups compression predicate pushdown">
+      <li data-cid="11.5.2" data-name="executor pod anatomy heap xmx memoryoverhead off heap python worker rss">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Columnar Storage Formats: Apache Parquet, ORC, Row Groups, Compression &amp; Predicate Pushdown</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Parquet physical hierarchy (Row Groups, Column Chunks, Pages), Dictionary/RLE/Bit-packing encodings, min/max Footer statistics for page skipping, and Zstandard vs Snappy compression trade-offs.</div>
+          <div class="cname">Executor Pod Anatomy: Heap (Xmx), MemoryOverhead, Off-Heap &amp; Python Worker RSS</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Budgeting container memory limits across JVM heap, spark.executor.memoryOverhead (10%+ for Netty/Direct buffers), Tungsten offHeap, and PySpark Python worker RSS to stop YARN/K8s OOMKills.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=BjssGRlSnfA" data-vtitle="Columnar Storage Formats: Apache Parquet, ORC, Row Groups, Compression &amp; Predicate Pushdown" data-vchannel="Learn Data with Mark" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Columnar Storage Formats: Apache Parquet, ORC, Row Groups, Compression &amp; Predicate Pushdown">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-data-sources-parquet.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=fyq2UzHX8y0" data-vtitle="Executor Pod Anatomy: Heap (Xmx), MemoryOverhead, Off-Heap &amp; Python Worker RSS" data-vchannel="Data Architect Studio" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Executor Pod Anatomy: Heap (Xmx), MemoryOverhead, Off-Heap &amp; Python Worker RSS">🎬YT</a><a href="https://spark.apache.org/docs/latest/configuration.html#memory-behavior" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="11.5.3" data-name="open lakehouse table formats apache iceberg delta lake apache hudi with spark">
+      <li data-cid="11.5.3" data-name="disk spilling forensics unsafeexternalsorter spill memory vs disk local nvme iops">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Open Lakehouse Table Formats: Apache Iceberg, Delta Lake &amp; Apache Hudi with Spark</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Bringing ACID transactions, Optimistic Concurrency Control (OCC), snapshot time travel, safe schema evolution, hidden partitioning, and Z-Ordering/Liquid Clustering directly onto S3/ADLS/GCS object stores.</div>
+          <div class="cname">Disk Spilling Forensics: UnsafeExternalSorter Spill Memory vs Disk &amp; Local NVMe IOPS</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Interpreting Spill (Memory) vs Spill (Disk) deserialization amplification in the Spark UI, diagnosing slow NVMe scratch disks, and sizing partitions to eliminate spills.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8B7Ol16SnOg" data-vtitle="Open Lakehouse Table Formats: Apache Iceberg, Delta Lake &amp; Apache Hudi with Spark" data-vchannel="SalesOptecs Academy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Open Lakehouse Table Formats: Apache Iceberg, Delta Lake &amp; Apache Hudi with Spark">🎬YT</a><a href="https://iceberg.apache.org/docs/latest/spark-getting-started/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=uiZUUSAQ-3Q" data-vtitle="Disk Spilling Forensics: UnsafeExternalSorter Spill Memory vs Disk &amp; Local NVMe IOPS" data-vchannel="Data Architect Studio" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Disk Spilling Forensics: UnsafeExternalSorter Spill Memory vs Disk &amp; Local NVMe IOPS">🎬YT</a><a href="https://spark.apache.org/docs/latest/configuration.html#shuffle-behavior" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="11.5.4" data-name="catalogs dynamic partition pruning dpp pre shuffled bucketing">
+      <li data-cid="11.5.4" data-name="executor sizing concurrency math fat vs thin executors 5 core rule g1gc tuning">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Catalogs, Dynamic Partition Pruning (DPP) &amp; Pre-Shuffled Bucketing</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How Dynamic Partition Pruning (DPP) pushes dimension-table broadcast filters down into fact-table partition scans, avoiding high-cardinality directory over-partitioning, and eliminating shuffles with bucketBy() joins.</div>
+          <div class="cname">Executor Sizing &amp; Concurrency Math: Fat vs Thin Executors, 5-Core Rule &amp; G1GC Tuning</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Balancing HDFS/S3 I/O concurrency and GC pause overhead by sizing 4-5 cores per executor, 16-32 GB heap, avoiding tiny 1-core executors, and tuning -XX:+UseG1GC.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=s8Z8Gex7VFw" data-vtitle="Catalogs, Dynamic Partition Pruning (DPP) &amp; Pre-Shuffled Bucketing" data-vchannel="Afaque Ahmad" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Catalogs, Dynamic Partition Pruning (DPP) &amp; Pre-Shuffled Bucketing">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-data-sources-hive-tables.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=mA96gUESVZc" data-vtitle="Executor Sizing &amp; Concurrency Math: Fat vs Thin Executors, 5-Core Rule &amp; G1GC Tuning" data-vchannel="Afaque Ahmad" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Executor Sizing &amp; Concurrency Math: Fat vs Thin Executors, 5-Core Rule &amp; G1GC Tuning">🎬YT</a><a href="https://spark.apache.org/docs/latest/running-on-kubernetes.html#executor-pod-garbage-collection" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.5.5" data-name="speculative execution fair vs fifo scheduler pools multi tenant governance">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Speculative Execution, Fair vs FIFO Scheduler Pools &amp; Multi-Tenant Governance</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Mitigating noisy-neighbor straggler nodes via spark.speculation (only on idempotent stages) and isolating concurrent notebook/API queries via FAIR scheduler pools.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=BLT6eHcT-e8" data-vtitle="Speculative Execution, Fair vs FIFO Scheduler Pools &amp; Multi-Tenant Governance" data-vchannel="supergloo" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Speculative Execution, Fair vs FIFO Scheduler Pools &amp; Multi-Tenant Governance">🎬YT</a><a href="https://spark.apache.org/docs/latest/job-scheduling.html#scheduling-within-an-application" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
   <div class="subsection">
     <div class="subsection-head">
       <span class="subsection-tag">11.6</span>
-      <h3>Structured Streaming, State Stores, Reliability &amp; Spark UI Diagnostics</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <h3>PySpark Optimization, Apache Arrow &amp; Testing Engineering</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">Incremental unbounded tables, event-time watermarks and RocksDB state stores, end-to-end exactly-once checkpoints, and production Spark UI / JVM GC troubleshooting.</div>
+    <div class="subsection-desc">Zero-copy Apache Arrow PySpark UDFs, stateful applyInPandasWithState processing, cluster Python dependency packaging, built-in SQL alternatives, and pytest/Chispa test suites.</div>
     <ol class="concepts">
-      <li data-cid="11.6.1" data-name="spark structured streaming unbounded tables micro batching continuous processing">
+      <li data-cid="11.6.1" data-name="pyspark execution internals py4j bridge arrow vectorized udfs pandas udf pandas api">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Spark Structured Streaming: Unbounded Tables, Micro-Batching &amp; Continuous Processing</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Modeling streams as append-only unbounded DataFrames, trigger modes (processingTime, availableNow backfill, Continuous sub-millisecond mode), and output modes (Append, Update, Complete).</div>
+          <div class="cname">PySpark Execution Internals: Py4J Bridge, Arrow Vectorized UDFs (@pandas_udf) &amp; Pandas API</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Understanding the JVM-to-Python socket serialization tax of row-by-row Python UDFs, accelerating batch transfers 10x-100x with Apache Arrow (@pandas_udf), and scaling via pyspark.pandas.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=qxKCqcxRawc" data-vtitle="Spark Structured Streaming: Unbounded Tables, Micro-Batching &amp; Continuous Processing" data-vchannel="Ease With Data" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Spark Structured Streaming: Unbounded Tables, Micro-Batching &amp; Continuous Processing">🎬YT</a><a href="https://spark.apache.org/docs/latest/structured-streaming-programming-guide.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=N_e9S8wbX28" data-vtitle="PySpark Execution Internals: Py4J Bridge, Arrow Vectorized UDFs (@pandas_udf) &amp; Pandas API" data-vchannel="Databricks Events" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: PySpark Execution Internals: Py4J Bridge, Arrow Vectorized UDFs (@pandas_udf) &amp; Pandas API">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-pyspark-pandas-with-arrow.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="11.6.2" data-name="event time processing watermarking windowing rocksdb stateful streaming">
+      <li data-cid="11.6.2" data-name="python udtfs custom stateful group processing applyinpandas applyinpandaswithstate">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Event-Time Processing, Watermarking, Windowing &amp; RocksDB Stateful Streaming</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Bound state memory on late-arriving out-of-order events with event-time watermarks (withWatermark), tumbling/sliding/session windows, stream-stream joins, and RocksDB StateStoreProvider for million-key state.</div>
+          <div class="cname">Python UDTFs &amp; Custom Stateful Group Processing (applyInPandas / applyInPandasWithState)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Vectorized grouped map transforms via applyInPandas, Python User-Defined Table Functions (UDTF), and arbitrary stateful streaming aggregations via applyInPandasWithState.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8DaIDXvBtKA" data-vtitle="Event-Time Processing, Watermarking, Windowing &amp; RocksDB Stateful Streaming" data-vchannel="Quantum Root" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Event-Time Processing, Watermarking, Windowing &amp; RocksDB Stateful Streaming">🎬YT</a><a href="https://spark.apache.org/docs/latest/structured-streaming-programming-guide.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=VPnlWSeVhr8" data-vtitle="Python UDTFs &amp; Custom Stateful Group Processing (applyInPandas / applyInPandasWithState)" data-vchannel="(PADS) Physics Aviation and Data Science" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Python UDTFs &amp; Custom Stateful Group Processing (applyInPandas / applyInPandasWithState)">🎬YT</a><a href="https://spark.apache.org/docs/latest/api/python/reference/pyspark.sql/api/pyspark.sql.GroupedData.applyInPandas.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="11.6.3" data-name="exactly once end to end streaming checkpointing write ahead logs idempotent sinks">
+      <li data-cid="11.6.3" data-name="pyspark dependency packaging conda venv tarballs pex docker images py files">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Exactly-Once End-to-End Streaming: Checkpointing, Write-Ahead Logs &amp; Idempotent Sinks</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Achieving end-to-end exactly-once semantics by pairing replayable sources (Kafka offsets), durable HDFS/S3 offset WAL + state snapshots in checkpointLocation, and idempotent/transactional sinks (Delta/Iceberg).</div>
+          <div class="cname">PySpark Dependency Packaging: Conda/venv Tarballs, PEX, Docker Images &amp; --py-files</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Shipping reproducible Python libraries cleanly across worker nodes via conda-pack/venv --archives, self-contained PEX binaries, custom Kubernetes Dockerfiles, and spark.pyspark.python.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ec70A9MXCao" data-vtitle="Exactly-Once End-to-End Streaming: Checkpointing, Write-Ahead Logs &amp; Idempotent Sinks" data-vchannel="VerifyFix" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Exactly-Once End-to-End Streaming: Checkpointing, Write-Ahead Logs &amp; Idempotent Sinks">🎬YT</a><a href="https://spark.apache.org/docs/latest/structured-streaming-kafka-integration.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=cdOZSPNvAmY" data-vtitle="PySpark Dependency Packaging: Conda/venv Tarballs, PEX, Docker Images &amp; --py-files" data-vchannel="Webxtutor vlog" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: PySpark Dependency Packaging: Conda/venv Tarballs, PEX, Docker Images &amp; --py-files">🎬YT</a><a href="https://spark.apache.org/docs/latest/submitting-applications.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="11.6.4" data-name="spark ui diagnostics history server jvm gc production troubleshooting">
+      <li data-cid="11.6.4" data-name="native sql expressions vs python udf traps avoiding driver topandas ooms">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Spark UI Diagnostics, History Server &amp; JVM/GC Production Troubleshooting</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Reading Spark UI DAG visualizations, SQL physical plan metrics (scan rows, shuffle read/write, memory/disk spill), tuning G1GC executor pauses, and diagnosing OOMKilled containers vs FetchFailedException.</div>
+          <div class="cname">Native SQL Expressions vs Python UDF Traps &amp; Avoiding Driver toPandas() OOMs</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Replacing slow Python UDFs with Catalyst-native pyspark.sql.functions (when, regexp_extract, transform) so Tungsten generates JVM bytecode, and using Arrow chunks instead of Driver OOM toPandas().</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=iOUi_KF-sQ0" data-vtitle="Spark UI Diagnostics, History Server &amp; JVM/GC Production Troubleshooting" data-vchannel="Data Architect Studio" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Spark UI Diagnostics, History Server &amp; JVM/GC Production Troubleshooting">🎬YT</a><a href="https://spark.apache.org/docs/latest/monitoring.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=WvKvm3VQ15A" data-vtitle="Native SQL Expressions vs Python UDF Traps &amp; Avoiding Driver toPandas() OOMs" data-vchannel="Minute to Know It" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Native SQL Expressions vs Python UDF Traps &amp; Avoiding Driver toPandas() OOMs">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-ref-functions-builtin.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.6.5" data-name="unit integration testing pyspark pytest assertdataframeequal chispa">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Unit &amp; Integration Testing PySpark: pytest, assertDataFrameEqual &amp; Chispa</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Building sub-second CI/CD PySpark test suites with session-scoped SparkSession fixtures, built-in assertDataFrameEqual / assertSchemaEqual (Spark 3.5+), and Chispa diff assertions.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=TbWcCyP2MgE" data-vtitle="Unit &amp; Integration Testing PySpark: pytest, assertDataFrameEqual &amp; Chispa" data-vchannel="Databricks" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Unit &amp; Integration Testing PySpark: pytest, assertDataFrameEqual &amp; Chispa">🎬YT</a><a href="https://spark.apache.org/docs/latest/api/python/getting_started/testing_pyspark.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">11.7</span>
+      <h3>Columnar Storage Formats &amp; Object-Store I/O Tuning</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Parquet Row Groups and Vectorized readers, ORC and Zstd/Snappy codecs, S3A Magic Committers, Dynamic Partition Pruning and bucketing, and columnar schema evolution.</div>
+    <ol class="concepts">
+      <li data-cid="11.7.1" data-name="columnar storage internals apache parquet row groups pages vectorized reader">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Columnar Storage Internals: Apache Parquet Row Groups, Pages &amp; Vectorized Reader</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Parquet physical hierarchy (Row Groups, Column Chunks, Pages), min/max Footer statistics for predicate pushdown skipping, and columnar batch decoding in Spark&#x27;s Vectorized reader.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=BjssGRlSnfA" data-vtitle="Columnar Storage Internals: Apache Parquet Row Groups, Pages &amp; Vectorized Reader" data-vchannel="Learn Data with Mark" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Columnar Storage Internals: Apache Parquet Row Groups, Pages &amp; Vectorized Reader">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-data-sources-parquet.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.7.2" data-name="apache orc compression codecs zstandard zstd snappy lz4 dictionary encoding">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Apache ORC &amp; Compression Codecs: Zstandard (Zstd), Snappy, LZ4 &amp; Dictionary Encoding</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comparing Parquet vs ORC (Stripe Bloom filters), RLE/Dictionary/Bit-packing encodings, and choosing Zstd (smaller storage, fast decompression) vs Snappy/LZ4 on cloud object stores.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=lQl_XSjv-1g" data-vtitle="Apache ORC &amp; Compression Codecs: Zstandard (Zstd), Snappy, LZ4 &amp; Dictionary Encoding" data-vchannel="Uplatz" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Apache ORC &amp; Compression Codecs: Zstandard (Zstd), Snappy, LZ4 &amp; Dictionary Encoding">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-data-sources-orc.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.7.3" data-name="cloud object store tuning s3a abfss gcs magic committers small files prevention">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Cloud Object-Store Tuning (S3A / ABFSS / GCS): Magic Committers &amp; Small Files Prevention</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Avoiding O(N) S3 rename bottlenecks with S3A Magic Committer (multipart staging without temp-dir copies), throttling listing overhead, and capping file sizes via maxRecordsPerFile.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=HNJn-rubBc8" data-vtitle="Cloud Object-Store Tuning (S3A / ABFSS / GCS): Magic Committers &amp; Small Files Prevention" data-vchannel="The AI Tool Vault" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud Object-Store Tuning (S3A / ABFSS / GCS): Magic Committers &amp; Small Files Prevention">🎬YT</a><a href="https://hadoop.apache.org/docs/stable/hadoop-aws/tools/hadoop-aws/committers.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.7.4" data-name="partitioning bucketing dynamic partition pruning dpp pre shuffled bucketby">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Partitioning &amp; Bucketing: Dynamic Partition Pruning (DPP) &amp; Pre-Shuffled bucketBy()</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How Dynamic Partition Pruning pushes dimension broadcast filters into fact scans, avoiding high-cardinality directory over-partitioning, and eliminating shuffles via bucketBy().</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=s8Z8Gex7VFw" data-vtitle="Partitioning &amp; Bucketing: Dynamic Partition Pruning (DPP) &amp; Pre-Shuffled bucketBy()" data-vchannel="Afaque Ahmad" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Partitioning &amp; Bucketing: Dynamic Partition Pruning (DPP) &amp; Pre-Shuffled bucketBy()">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-data-sources-hive-tables.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.7.5" data-name="schema evolution nested columnar data struct pruning mergeschema variant type">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Schema Evolution &amp; Nested Columnar Data: Struct Pruning, mergeSchema &amp; Variant Type</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Reading only requested nested struct subfields from Parquet, safely handling additive columns vs expensive global mergeSchema, and semi-structured JSON via Spark 4.0 VARIANT.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=X8UyyNxCwro" data-vtitle="Schema Evolution &amp; Nested Columnar Data: Struct Pruning, mergeSchema &amp; Variant Type" data-vchannel="Data Engineering with Subhadip" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Schema Evolution &amp; Nested Columnar Data: Struct Pruning, mergeSchema &amp; Variant Type">🎬YT</a><a href="https://spark.apache.org/docs/latest/sql-data-sources-parquet.html#schema-merging" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">11.8</span>
+      <h3>Open Lakehouse Formats: Iceberg, Delta Lake &amp; Hudi on Spark</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">ACID object-store transactions, Apache Iceberg hidden partitioning and compaction, Delta Lake MERGE and Deletion Vectors, Apache Hudi CoW vs MoR, and Z-Ordering/Liquid Clustering.</div>
+    <ol class="concepts">
+      <li data-cid="11.8.1" data-name="lakehouse architecture acid transactions optimistic concurrency snapshot time travel">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Lakehouse Architecture: ACID Transactions, Optimistic Concurrency &amp; Snapshot Time Travel</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Bringing database ACID guarantees, atomic commits, Optimistic Concurrency Control (OCC), and immutable snapshot time travel onto S3/ADLS/GCS object storage.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8B7Ol16SnOg" data-vtitle="Lakehouse Architecture: ACID Transactions, Optimistic Concurrency &amp; Snapshot Time Travel" data-vchannel="SalesOptecs Academy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Lakehouse Architecture: ACID Transactions, Optimistic Concurrency &amp; Snapshot Time Travel">🎬YT</a><a href="https://iceberg.apache.org/docs/latest/spark-getting-started/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.8.2" data-name="apache iceberg with spark hidden partitioning partition evolution compaction">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Apache Iceberg with Spark: Hidden Partitioning, Partition Evolution &amp; Compaction</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating derived partition columns with Iceberg transforms (days(ts), bucket(id)), evolving partition layouts zero-copy, and compacting files via rewrite_data_files.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=KPI3YsmNzzg" data-vtitle="Apache Iceberg with Spark: Hidden Partitioning, Partition Evolution &amp; Compaction" data-vchannel="Confluent Developer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Apache Iceberg with Spark: Hidden Partitioning, Partition Evolution &amp; Compaction">🎬YT</a><a href="https://iceberg.apache.org/docs/latest/spark-writes/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.8.3" data-name="delta lake with spark delta log transaction log merge into deletion vectors">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Delta Lake with Spark: _delta_log Transaction Log, MERGE INTO &amp; Deletion Vectors</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Managing CDC upserts with MERGE INTO, accelerating point deletes/updates without rewriting whole Parquet files via Deletion Vectors (Roaring bitmaps), and checkpointing _delta_log.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=6eW2UwuT3Bw" data-vtitle="Delta Lake with Spark: _delta_log Transaction Log, MERGE INTO &amp; Deletion Vectors" data-vchannel="Know With Radhey" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Delta Lake with Spark: _delta_log Transaction Log, MERGE INTO &amp; Deletion Vectors">🎬YT</a><a href="https://docs.delta.io/latest/delta-update.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.8.4" data-name="apache hudi with spark copy on write cow vs merge on read mor indexing">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Apache Hudi with Spark: Copy-on-Write (CoW) vs Merge-on-Read (MoR) &amp; Indexing</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Choosing CoW for read-optimized analytics vs MoR (base Parquet + Avro delta logs + async compaction) for low-latency streaming upserts using Bloom/Bucket/Record-level indexes.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=0PHM9TCRGNQ" data-vtitle="Apache Hudi with Spark: Copy-on-Write (CoW) vs Merge-on-Read (MoR) &amp; Indexing" data-vchannel="Soumil Shah" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Apache Hudi with Spark: Copy-on-Write (CoW) vs Merge-on-Read (MoR) &amp; Indexing">🎬YT</a><a href="https://hudi.apache.org/docs/table_types/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.8.5" data-name="physical data layout optimization z ordering liquid clustering vacuum cleanup">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Physical Data Layout Optimization: Z-Ordering, Liquid Clustering &amp; Vacuum Cleanup</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Co-locating multi-dimensional filter columns via Z-Ordering or incremental Hilbert-curve Liquid Clustering, and safely expiring old snapshots via VACUUM / expire_snapshots.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=VKCY9jN_heA" data-vtitle="Physical Data Layout Optimization: Z-Ordering, Liquid Clustering &amp; Vacuum Cleanup" data-vchannel="DATA ACE" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Physical Data Layout Optimization: Z-Ordering, Liquid Clustering &amp; Vacuum Cleanup">🎬YT</a><a href="https://docs.delta.io/latest/delta-clustering.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">11.9</span>
+      <h3>Spark Structured Streaming &amp; Stateful Stream Processing</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Incremental unbounded tables, triggers and output modes, event-time watermarks, RocksDB stateful operators, stream-stream joins, and exactly-once WAL/checkpoint pipelines.</div>
+    <ol class="concepts">
+      <li data-cid="11.9.1" data-name="spark structured streaming unbounded tables triggers availablenow output modes">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Spark Structured Streaming: Unbounded Tables, Triggers (availableNow) &amp; Output Modes</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Modeling streams as append-only unbounded DataFrames, trigger modes (processingTime, cost-saving availableNow incremental batch, Continuous mode), and Append/Update/Complete outputs.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=qxKCqcxRawc" data-vtitle="Spark Structured Streaming: Unbounded Tables, Triggers (availableNow) &amp; Output Modes" data-vchannel="Ease With Data" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Spark Structured Streaming: Unbounded Tables, Triggers (availableNow) &amp; Output Modes">🎬YT</a><a href="https://spark.apache.org/docs/latest/structured-streaming-programming-guide.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.9.2" data-name="event time processing watermarking withwatermark late data window aggregations">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Event-Time Processing: Watermarking (withWatermark), Late Data &amp; Window Aggregations</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Bounding state memory on late-arriving out-of-order events with event-time watermarks (withWatermark) across tumbling, sliding, and dynamic session windows.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=OetVYCJCDzE" data-vtitle="Event-Time Processing: Watermarking (withWatermark), Late Data &amp; Window Aggregations" data-vchannel="Professor Py: Data Foundations" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Event-Time Processing: Watermarking (withWatermark), Late Data &amp; Window Aggregations">🎬YT</a><a href="https://spark.apache.org/docs/latest/structured-streaming-programming-guide.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.9.3" data-name="stateful operators rocksdb statestoreprovider mapgroupswithstate changelog sync">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Stateful Operators &amp; RocksDB StateStoreProvider: mapGroupsWithState &amp; Changelog Sync</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Scaling million-key stateful streams off the JVM heap via RocksDBStateStoreProvider, changelog checkpointing to cut micro-batch latency, and custom session state via mapGroupsWithState.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8DaIDXvBtKA" data-vtitle="Stateful Operators &amp; RocksDB StateStoreProvider: mapGroupsWithState &amp; Changelog Sync" data-vchannel="Quantum Root" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Stateful Operators &amp; RocksDB StateStoreProvider: mapGroupsWithState &amp; Changelog Sync">🎬YT</a><a href="https://spark.apache.org/docs/latest/structured-streaming-programming-guide.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.9.4" data-name="stream stream joins stream static joins watermarked streaming deduplication">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Stream-Stream Joins, Stream-Static Joins &amp; Watermarked Streaming Deduplication</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Executing bounded-buffer stream-stream inner/outer joins using dual watermarks + time-range predicates, zero-state stream-static dimension joins, and dropDuplicatesWithinWatermark().</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=OWuVZ5QvuKM" data-vtitle="Stream-Stream Joins, Stream-Static Joins &amp; Watermarked Streaming Deduplication" data-vchannel="M Data Science" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Stream-Stream Joins, Stream-Static Joins &amp; Watermarked Streaming Deduplication">🎬YT</a><a href="https://spark.apache.org/docs/latest/structured-streaming-programming-guide.html#stream-stream-joins" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.9.5" data-name="exactly once end to end streaming kafka offsets wal checkpoints idempotent sinks">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Exactly-Once End-to-End Streaming: Kafka Offsets, WAL Checkpoints &amp; Idempotent Sinks</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Achieving end-to-end exactly-once guarantees by pairing replayable sources (Kafka offsets), durable HDFS/S3 offset WAL + state checkpoints, and transactional Delta/Iceberg/foreachBatch sinks.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ec70A9MXCao" data-vtitle="Exactly-Once End-to-End Streaming: Kafka Offsets, WAL Checkpoints &amp; Idempotent Sinks" data-vchannel="VerifyFix" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Exactly-Once End-to-End Streaming: Kafka Offsets, WAL Checkpoints &amp; Idempotent Sinks">🎬YT</a><a href="https://spark.apache.org/docs/latest/structured-streaming-kafka-integration.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">11.10</span>
+      <h3>Modern Acceleration, Kubernetes Operators &amp; Serverless Engines</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">C++/Rust native vectorized engines (Gluten/Velox/Photon/RAPIDS), Spark on Kubernetes with Volcano gang scheduling, cloud serverless Spark, unified catalogs, and distributed Ray/MLlib AI.</div>
+    <ol class="concepts">
+      <li data-cid="11.10.1" data-name="native vectorized engines databricks photon c apache gluten velox rapids gpu">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Native Vectorized Engines: Databricks Photon (C++), Apache Gluten + Velox &amp; RAPIDS GPU</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Bypassing JVM row-by-row overhead by offloading Catalyst physical plans onto SIMD C++/Rust vectorized engines (Velox via Apache Gluten, DataFusion Comet, Photon) or GPUs.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ukwjmiNsllg" data-vtitle="Native Vectorized Engines: Databricks Photon (C++), Apache Gluten + Velox &amp; RAPIDS GPU" data-vchannel="Backfill" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Native Vectorized Engines: Databricks Photon (C++), Apache Gluten + Velox &amp; RAPIDS GPU">🎬YT</a><a href="https://gluten.apache.org/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.10.2" data-name="spark on kubernetes spark operator crds pod templates nvme volcano gang scheduling">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Spark on Kubernetes: Spark Operator CRDs, Pod Templates, NVMe &amp; Volcano Gang Scheduling</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Deploying declarative SparkApplication CRDs, tuning custom driver/executor podTemplates with local NVMe scratch volumes, and preventing multi-tenant resource deadlocks via Volcano.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=w-YBh_WWDjI" data-vtitle="Spark on Kubernetes: Spark Operator CRDs, Pod Templates, NVMe &amp; Volcano Gang Scheduling" data-vchannel="Deep Dives on Apache Spark" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Spark on Kubernetes: Spark Operator CRDs, Pod Templates, NVMe &amp; Volcano Gang Scheduling">🎬YT</a><a href="https://spark.apache.org/docs/latest/running-on-kubernetes.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.10.3" data-name="cloud serverless managed spark aws glue emr serverless dataproc databricks">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Cloud Serverless &amp; Managed Spark: AWS Glue/EMR Serverless, Dataproc &amp; Databricks</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating cluster sizing and idle cold-start waste using pre-warmed serverless worker pools across AWS EMR Serverless, AWS Glue, GCP Dataproc Serverless, and Databricks Serverless.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=cNFLdD3pvVY" data-vtitle="Cloud Serverless &amp; Managed Spark: AWS Glue/EMR Serverless, Dataproc &amp; Databricks" data-vchannel="SOTT Academy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cloud Serverless &amp; Managed Spark: AWS Glue/EMR Serverless, Dataproc &amp; Databricks">🎬YT</a><a href="https://docs.aws.amazon.com/emr/latest/EMR-Serverless-UserGuide/emr-serverless.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.10.4" data-name="unified metastore governance unity catalog apache polaris iceberg rest acls">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Unified Metastore &amp; Governance: Unity Catalog, Apache Polaris (Iceberg REST) &amp; ACLs</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Replacing legacy Hive Metastore bottlenecks with open Iceberg REST catalogs (Apache Polaris, Unity Catalog) providing column lineage, fine-grained RBAC, and multi-engine interoperability.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=_VISUbnPIaU" data-vtitle="Unified Metastore &amp; Governance: Unity Catalog, Apache Polaris (Iceberg REST) &amp; ACLs" data-vchannel="Snowflake Developers" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Unified Metastore &amp; Governance: Unity Catalog, Apache Polaris (Iceberg REST) &amp; ACLs">🎬YT</a><a href="https://polaris.apache.org/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.10.5" data-name="distributed ml ai with spark spark mllib ray on spark raydp ai batch pipelines">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Distributed ML &amp; AI with Spark: Spark MLlib, Ray on Spark (RayDP) &amp; AI Batch Pipelines</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Scaling distributed feature pipelines and inference: Spark MLlib/TorchDistributor, bridging Spark DataFrames zero-copy into Ray clusters (RayDP) for distributed training and LLM chunking.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ELSrR1Geqg4" data-vtitle="Distributed ML &amp; AI with Spark: Spark MLlib, Ray on Spark (RayDP) &amp; AI Batch Pipelines" data-vchannel="Anyscale" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Distributed ML &amp; AI with Spark: Spark MLlib, Ray on Spark (RayDP) &amp; AI Batch Pipelines">🎬YT</a><a href="https://spark.apache.org/docs/latest/ml-guide.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">11.11</span>
+      <h3>Spark UI Forensics, FinOps &amp; Production Incident Runbooks</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Reading Spark UI DAGs and SQL plan metrics, History Server event-log flamegraphs, Spot/Preemptible graceful decommissioning, OOM/FetchFailedException runbooks, and Spark 4.0 production best practices.</div>
+    <ol class="concepts">
+      <li data-cid="11.11.1" data-name="spark ui forensics dag visualization sql physical plan metrics skew spill">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Spark UI Forensics: DAG Visualization, SQL Physical Plan Metrics, Skew &amp; Spill</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Pinpointing bottlenecks in the Spark UI: reading SQL physical plan operators, comparing p50 vs max task durations, inspecting GC Time (&gt;10% red flag), and tracking shuffle read/write.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=iOUi_KF-sQ0" data-vtitle="Spark UI Forensics: DAG Visualization, SQL Physical Plan Metrics, Skew &amp; Spill" data-vchannel="Data Architect Studio" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Spark UI Forensics: DAG Visualization, SQL Physical Plan Metrics, Skew &amp; Spill">🎬YT</a><a href="https://spark.apache.org/docs/latest/monitoring.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.11.2" data-name="spark history server event log tuning flame graphs executor thread dumps">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Spark History Server, Event Log Tuning &amp; Flame Graphs / Executor Thread Dumps</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Preventing bloated event logs from crashing the History Server via rolling event logs and compaction, analyzing executor flame graphs, and reading thread dumps on hung tasks.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=JoQ8m-kM_ZY" data-vtitle="Spark History Server, Event Log Tuning &amp; Flame Graphs / Executor Thread Dumps" data-vchannel="Databricks" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Spark History Server, Event Log Tuning &amp; Flame Graphs / Executor Thread Dumps">🎬YT</a><a href="https://spark.apache.org/docs/latest/monitoring.html#viewing-after-the-fact" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.11.3" data-name="spark finops spot preemptible resilience graceful decommissioning shuffle migration">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Spark FinOps &amp; Spot/Preemptible Resilience: Graceful Decommissioning &amp; Shuffle Migration</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Running Spark 70% cheaper on Spot/Preemptible nodes without stage retries by enabling spark.decommission.enabled so SIGTERM triggers proactive shuffle and RDD block migration.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=te9PaxKIabA" data-vtitle="Spark FinOps &amp; Spot/Preemptible Resilience: Graceful Decommissioning &amp; Shuffle Migration" data-vchannel="Databricks" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Spark FinOps &amp; Spot/Preemptible Resilience: Graceful Decommissioning &amp; Shuffle Migration">🎬YT</a><a href="https://spark.apache.org/docs/latest/running-on-kubernetes.html#executor-decommissioning" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.11.4" data-name="production incident runbook driver executor oomkilled fetchfailed metastore lag">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Production Incident Runbook: Driver/Executor OOMKilled, FetchFailed &amp; Metastore Lag</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Triaging live job failures: fixing Driver OOM (broadcast/collect/driver.maxResultSize), Executor OOM (overhead/skew), FetchFailedException (shuffle timeout/spot loss), and HMS partition storms.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=gG8ZFGHiDfw" data-vtitle="Production Incident Runbook: Driver/Executor OOMKilled, FetchFailed &amp; Metastore Lag" data-vchannel="tech_with_raja" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Production Incident Runbook: Driver/Executor OOMKilled, FetchFailed &amp; Metastore Lag">🎬YT</a><a href="https://spark.apache.org/docs/latest/configuration.html#networking" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="11.11.5" data-name="production pipeline architecture spark 4 0 playbook idempotent backfills slas">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Production Pipeline Architecture &amp; Spark 4.0 Playbook: Idempotent Backfills &amp; SLAs</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Designing idempotent date-partitioned Spark pipelines (replaceWhere / dynamic overwrite), Spark 4.0 features (ANSI SQL default, VARIANT, SQL Pipe syntax, Python UDTFs), and SLA alerting.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=7iqq_C6AXFI" data-vtitle="Production Pipeline Architecture &amp; Spark 4.0 Playbook: Idempotent Backfills &amp; SLAs" data-vchannel="Databricks" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Production Pipeline Architecture &amp; Spark 4.0 Playbook: Idempotent Backfills &amp; SLAs">🎬YT</a><a href="https://spark.apache.org/releases/spark-release-4-0-0.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
@@ -1064,6 +1393,17 @@ window.SITE_SLUG = "cloud";
     if (bar) bar.style.width = pct + '%';
     const txt = document.getElementById('overall-pct');
     if (txt) txt.textContent = done + ' / ' + total + ' (' + pct + '%)';
+    document.querySelectorAll('.section.domain-section').forEach(sec => {
+      const items = sec.querySelectorAll('li[data-cid]');
+      if (!items.length) return;
+      let sDone = 0;
+      items.forEach(li => { if (doneSet.has(li.getAttribute('data-cid'))) sDone++; });
+      const sPct = Math.round((sDone / items.length) * 100);
+      const pTxt = sec.querySelector('[data-pp-text]');
+      if (pTxt) pTxt.textContent = sDone + ' / ' + items.length;
+      const pFill = sec.querySelector('[data-pp-fill]');
+      if (pFill) pFill.style.width = sPct + '%';
+    });
   }
 
   document.querySelectorAll('li[data-cid]').forEach(li => {
@@ -1075,23 +1415,7 @@ window.SITE_SLUG = "cloud";
         if (doneSet.has(cid)) doneSet.delete(cid);
         else doneSet.add(cid);
         saveDone();
-        const themeBtn = document.getElementById('theme-toggle');
-  if (themeBtn) {
-    themeBtn.addEventListener('click', () => {
-      const navBtn = document.querySelector('[data-hub-theme]');
-      if (navBtn) { navBtn.click(); return; }
-      const themes = ['light', 'dark', 'black'];
-      const cur = document.documentElement.getAttribute('data-theme') || 'light';
-      const next = themes[(themes.indexOf(cur) + 1) % themes.length];
-      document.documentElement.classList.toggle('dark', next !== 'light');
-      document.documentElement.classList.toggle('light', next === 'light');
-      document.documentElement.classList.toggle('black', next === 'black');
-      document.documentElement.setAttribute('data-theme', next);
-      try { localStorage.setItem('learning_hub_theme', next); } catch (e) {}
-    });
-  }
-
-  updateProgress();
+        updateProgress();
       });
     }
     const star = li.querySelector('.bookmark-star');
@@ -1158,6 +1482,21 @@ window.SITE_SLUG = "cloud";
       pick.scrollIntoView({ behavior: 'smooth', block: 'center' });
       pick.style.outline = '3px solid var(--accent)';
       setTimeout(() => { pick.style.outline = ''; }, 2000);
+    });
+  }
+  const themeBtn = document.getElementById('theme-toggle');
+  if (themeBtn) {
+    themeBtn.addEventListener('click', () => {
+      const navBtn = document.querySelector('[data-hub-theme]');
+      if (navBtn) { navBtn.click(); return; }
+      const themes = ['light', 'dark', 'black'];
+      const cur = document.documentElement.getAttribute('data-theme') || 'light';
+      const next = themes[(themes.indexOf(cur) + 1) % themes.length];
+      document.documentElement.classList.toggle('dark', next !== 'light');
+      document.documentElement.classList.toggle('light', next === 'light');
+      document.documentElement.classList.toggle('black', next === 'black');
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('learning_hub_theme', next); } catch (e) {}
     });
   }
 
