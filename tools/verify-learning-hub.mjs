@@ -26,6 +26,7 @@ const pages = [
   "tech_spark.html",
   "tech_postgres.html",
   "tech_redis.html",
+  "tech_java.html",
   "tech_ml.html",
   "tech_data_science.html",
   "tech_data_eng.html",
