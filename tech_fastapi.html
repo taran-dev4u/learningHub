@@ -799,22 +799,22 @@ html.black, html[data-theme="black"] {
   </div>
 
   <div class="hero">
-    <div class="edition">Async Backend Engineering &middot; Masterclass 12 &middot; 6 Subsections &middot; 24 Concepts</div>
+    <div class="edition">Async Backend Engineering &middot; Masterclass 12 &middot; 11 Subsections &middot; 55 Concepts</div>
     <h1>Python & FastAPI Backend Engineering Masterclass</h1>
-    <p class="subtitle">Asynchronous Python &amp; FastAPI engineering: CPython GIL &amp; PEP 703, asyncio/uvloop event loops, ASGI &amp; Uvicorn workers, Depends() DI graphs, Pydantic v2 Rust core, Async SQLAlchemy 2.0 &amp; Alembic, OAuth2/JWT, Celery/ARQ, WebSockets/SSE, Pytest + Testcontainers, OpenTelemetry &amp; Dockerized uv builds.</p>
+    <p class="subtitle">Asynchronous Python &amp; FastAPI engineering: CPython GIL &amp; PEP 703, asyncio/uvloop, Starlette &amp; Uvicorn/Granian ASGI workers, Depends() DI &amp; OpenAPI 3.1, Pydantic v2 Rust core, Async SQLAlchemy 2.0 &amp; Alembic, OAuth2 JWKS &amp; Redis rate limiting, ARQ/Celery/FastStream, WebSockets/SSE/GraphQL/gRPC/MCP, Async Pytest + Testcontainers + Schemathesis, structlog/OTel/Prometheus/py-spy, and uv Docker/K8s/OOM runbooks.</p>
   </div>
 
   <div class="stats">
-    <div class="stat"><div class="n">6</div><div class="l">Subsections</div></div>
-    <div class="stat"><div class="n">24</div><div class="l">Concepts</div></div>
+    <div class="stat"><div class="n">11</div><div class="l">Subsections</div></div>
+    <div class="stat"><div class="n">55</div><div class="l">Concepts</div></div>
     <div class="stat"><div class="n">100%</div><div class="l">Curated</div></div>
-    <div class="stat"><div class="n">25+</div><div class="l">Verified Docs &amp; Labs</div></div>
+    <div class="stat"><div class="n">60+</div><div class="l">Verified Docs &amp; Labs</div></div>
   </div>
 
   <div class="overall-progress">
     <span class="lbl">Masterclass Progress</span>
     <div class="bar-track"><div class="bar-fill" id="overall-bar"></div></div>
-    <span class="pct" id="overall-pct">0 / 24</span>
+    <span class="pct" id="overall-pct">0 / 55</span>
   </div>
 
   <div class="controls">
@@ -824,7 +824,7 @@ html.black, html[data-theme="black"] {
       <button class="filter-btn" data-filter="status" data-val="undone">Not Done</button>
       <button class="filter-btn status-bookmarked" data-filter="status" data-val="bookmarked">★ Bookmarked</button>
       <span class="sep"></span>
-      <div class="search"><input id="search-input" placeholder="Search 24 concepts…" type="search"/></div>
+      <div class="search"><input id="search-input" placeholder="Search 55 concepts…" type="search"/></div>
       <button class="icon-btn" id="random-btn" title="Random concept">🎲</button>
       <button class="icon-btn" id="theme-toggle" title="Toggle theme">🌓</button>
       <button class="icon-btn" onclick="window.print()" title="Print">🖨️</button>
@@ -838,7 +838,7 @@ html.black, html[data-theme="black"] {
     <div class="focus-bar-left">
       <span class="focus-bar-pill">Domain 15 of 16</span>
       <span class="focus-bar-title">Python Backend Engineering with FastAPI</span>
-      <span class="focus-bar-stats">24 concepts &bull; 6 subsections</span>
+      <span class="focus-bar-stats">55 concepts &bull; 11 subsections</span>
     </div>
   </div>
   <div class="section-banner" style="background:linear-gradient(135deg, hsl(175, 85%, 45%), hsl(195, 75%, 35%))">
@@ -846,17 +846,17 @@ html.black, html[data-theme="black"] {
     <div class="info">
       <div class="label">Section 15 of 16</div>
       <h2>15. Python Backend Engineering with FastAPI</h2>
-      <div class="meta">6 subsections · 24 concepts</div>
+      <div class="meta">11 subsections · 55 concepts</div>
     </div>
     <div class="ppg">
-      <div class="pct-text" data-pp-text="15">0 / 24</div>
+      <div class="pct-text" data-pp-text="15">0 / 55</div>
       <div class="pp-track"><div class="pp-fill" data-pp-fill="15"></div></div>
     </div>
   </div>
   <div class="section-desc">
-    <div class="tagline">High-concurrency Python backend engineering: CPython GIL &amp; PEP 703, asyncio/uvloop internals, Starlette &amp; Uvicorn ASGI workers, FastAPI Depends() graphs, Pydantic v2 Rust validation, Async SQLAlchemy 2.0, Alembic migrations, OAuth2/JWT + Redis rate limiting, ARQ/Celery workers, OpenTelemetry &amp; Dockerized production tuning.</div>
-    <div class="row"><b>Core Focus:</b> Non-blocking event-loop concurrency, anyio thread offloading, pydantic-core schemas &amp; pydantic-settings, AsyncSession expire_on_commit &amp; selectinload N+1 fixes, async pytest + Testcontainers, and uv multi-stage containers.</div>
-    <div class="row"><b>Production Trade-offs:</b> Single-process asyncio I/O concurrency vs CPU-bound GIL offloading, FastAPI BackgroundTasks vs durable Redis/Celery queues, and BaseHTTPMiddleware simplicity vs pure ASGI streaming safety.</div>
+    <div class="tagline">End-to-end Python &amp; FastAPI Backend Engineering: CPython GIL &amp; PEP 703, asyncio/uvloop internals, Starlette &amp; Uvicorn/Granian ASGI workers, pure ASGI middleware &amp; lifespan pools, APIRouter/Depends() DAGs/OpenAPI 3.1/RFC 9457, Pydantic v2 Rust validation &amp; pydantic-settings, Async SQLAlchemy 2.0/asyncpg/SKIP LOCKED/Alembic, OAuth2 JWKS/RBAC/HMAC/Idempotency/Redis rate limiting, ARQ/Taskiq/Celery/FastStream/httpx, WebSockets/SSE/Strawberry GraphQL/gRPC/GenAI MCP, async pytest/Testcontainers/Schemathesis, structlog/OTel/Prometheus/py-spy/Memray, and uv Docker/K8s/event-loop/OOM runbooks.</div>
+    <div class="row"><b>Core Focus:</b> Non-blocking event-loop concurrency, pure ASGI streaming, pydantic-core schemas &amp; DTO boundaries, AsyncSession expire_on_commit &amp; selectinload N+1 fixes, OAuth2 JWKS &amp; Redis Lua rate limits, async pytest + Testcontainers, and uv multi-stage containers.</div>
+    <div class="row"><b>Production Trade-offs:</b> Single-process asyncio I/O concurrency vs CPU-bound GIL/process offloading, single-worker K8s pods vs Gunicorn managers, FastAPI BackgroundTasks vs durable ARQ/Celery queues, and BaseHTTPMiddleware simplicity vs pure ASGI streaming safety.</div>
   </div>
   <div class="resources-section">
     <div class="head" onclick="this.parentElement.classList.toggle('open')">
@@ -877,19 +877,19 @@ html.black, html[data-theme="black"] {
   <div class="subsection">
     <div class="subsection-head">
       <span class="subsection-tag">15.1</span>
-      <h3>Python Runtime, GIL, AsyncIO Event Loop &amp; Concurrency Internals</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <h3>Python Runtime Internals, GIL (PEP 703) &amp; Modern Tooling</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">CPython memory model &amp; reference counting, PEP 703 free-threaded GIL removal, asyncio event loop + uvloop mechanics, CPU offloading with thread/process executors, and modern static typing with uv.</div>
+    <div class="subsection-desc">CPython memory model &amp; reference counting, PEP 703 free-threaded GIL removal, asyncio event loop + uvloop mechanics, CPU offloading with thread/process executors, PEP 695 static typing, and Astral uv + Ruff workflows.</div>
     <ol class="concepts">
-      <li data-cid="15.1.1" data-name="cpython internals memory management reference counting global interpreter lock gil pep 703">
+      <li data-cid="15.1.1" data-name="cpython memory model reference counting cyclic gc gil free threaded python pep 703">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">CPython Internals, Memory Management, Reference Counting &amp; Global Interpreter Lock (GIL / PEP 703)</div>
+          <div class="cname">CPython Memory Model, Reference Counting, Cyclic GC &amp; GIL / Free-Threaded Python (PEP 703)</div>
           <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">PyObject refcounts, cyclic garbage collector generations, why the GIL serializes bytecode execution across OS threads, C-extension GIL release (NumPy/I/O), and Python 3.13+ free-threaded builds (PEP 703).</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zWPe_CUR4yU" data-vtitle="CPython Internals, Memory Management, Reference Counting &amp; Global Interpreter Lock (GIL / PEP 703)" data-vchannel="ArjanCodes" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: CPython Internals, Memory Management, Reference Counting &amp; Global Interpreter Lock (GIL / PEP 703)">🎬YT</a><a href="https://docs.python.org/3/glossary.html#term-global-interpreter-lock" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zWPe_CUR4yU" data-vtitle="CPython Memory Model, Reference Counting, Cyclic GC &amp; GIL / Free-Threaded Python (PEP 703)" data-vchannel="ArjanCodes" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: CPython Memory Model, Reference Counting, Cyclic GC &amp; GIL / Free-Threaded Python (PEP 703)">🎬YT</a><a href="https://docs.python.org/3/glossary.html#term-global-interpreter-lock" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
       <li data-cid="15.1.2" data-name="asyncio event loop internals coroutines tasks futures epoll kqueue uvloop">
         <div class="done-check" title="Mark as done"></div>
@@ -900,259 +900,588 @@ html.black, html[data-theme="black"] {
         </div>
         <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=hgp3d8RUnsg" data-vtitle="AsyncIO Event Loop Internals: Coroutines, Tasks, Futures, epoll/kqueue &amp; uvloop" data-vchannel="codeverra" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: AsyncIO Event Loop Internals: Coroutines, Tasks, Futures, epoll/kqueue &amp; uvloop">🎬YT</a><a href="https://docs.python.org/3/library/asyncio-eventloop.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="15.1.3" data-name="blocking event loops vs thread process executors anyio to thread multiprocessing taskgroups">
+      <li data-cid="15.1.3" data-name="blocking event loops vs executors anyio to thread multiprocessing taskgroup">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Blocking Event Loops vs Thread/Process Executors: anyio.to_thread, Multiprocessing &amp; TaskGroups</div>
+          <div class="cname">Blocking Event Loops vs Executors: anyio.to_thread, Multiprocessing &amp; TaskGroup</div>
           <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why synchronous I/O (requests, time.sleep) or CPU-bound loops stall every concurrent request on the event loop, offloading via anyio.to_thread / ProcessPoolExecutor, and structured cancellation with asyncio.TaskGroup.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=QlkXji08lno" data-vtitle="Blocking Event Loops vs Thread/Process Executors: anyio.to_thread, Multiprocessing &amp; TaskGroups" data-vchannel="Indently" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Blocking Event Loops vs Thread/Process Executors: anyio.to_thread, Multiprocessing &amp; TaskGroups">🎬YT</a><a href="https://anyio.readthedocs.io/en/stable/threads.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=QlkXji08lno" data-vtitle="Blocking Event Loops vs Executors: anyio.to_thread, Multiprocessing &amp; TaskGroup" data-vchannel="Indently" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Blocking Event Loops vs Executors: anyio.to_thread, Multiprocessing &amp; TaskGroup">🎬YT</a><a href="https://anyio.readthedocs.io/en/stable/threads.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="15.1.4" data-name="modern python typing packaging typevar paramspec generics ruff mypy pyright uv">
+      <li data-cid="15.1.4" data-name="modern python type system generics pep 695 protocols paramspec mypy pyright">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Modern Python Typing &amp; Packaging: TypeVar/ParamSpec, Generics, Ruff, Mypy/Pyright &amp; uv</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">PEP 695 type parameters, Annotated metadata, Protocol structural subtyping, ParamSpec decorator typing, static verification via mypy/pyright, and ultra-fast deterministic lockfiles &amp; workspaces with Astral uv and Ruff.</div>
+          <div class="cname">Modern Python Type System: Generics (PEP 695), Protocols, ParamSpec, Mypy &amp; Pyright</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">PEP 695 type parameters, Annotated metadata, Protocol structural subtyping, ParamSpec decorator typing, TypedDict/TypeGuard narrowing, and strict static checking with Pyright and Mypy.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=9GzaYW-4dp0" data-vtitle="Modern Python Typing &amp; Packaging: TypeVar/ParamSpec, Generics, Ruff, Mypy/Pyright &amp; uv" data-vchannel="Geekle Official" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Modern Python Typing &amp; Packaging: TypeVar/ParamSpec, Generics, Ruff, Mypy/Pyright &amp; uv">🎬YT</a><a href="https://docs.astral.sh/uv/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=HAH1fiDbGVc" data-vtitle="Modern Python Type System: Generics (PEP 695), Protocols, ParamSpec, Mypy &amp; Pyright" data-vchannel="silicon valley test engineer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Modern Python Type System: Generics (PEP 695), Protocols, ParamSpec, Mypy &amp; Pyright">🎬YT</a><a href="https://docs.python.org/3/library/typing.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.1.5" data-name="modern python packaging tooling pyproject toml uv workspaces ruff lockfiles">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Modern Python Packaging &amp; Tooling: pyproject.toml, uv Workspaces, Ruff &amp; Lockfiles</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Standardizing project metadata in pyproject.toml, deterministic cross-platform uv.lock resolution, monorepo uv workspaces, and millisecond linting/formatting with Ruff.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=9GzaYW-4dp0" data-vtitle="Modern Python Packaging &amp; Tooling: pyproject.toml, uv Workspaces, Ruff &amp; Lockfiles" data-vchannel="Geekle Official" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Modern Python Packaging &amp; Tooling: pyproject.toml, uv Workspaces, Ruff &amp; Lockfiles">🎬YT</a><a href="https://docs.astral.sh/uv/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
   <div class="subsection">
     <div class="subsection-head">
       <span class="subsection-tag">15.2</span>
-      <h3>ASGI Architecture, FastAPI Core, Routing &amp; Lifespan Management</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <h3>ASGI Protocol, Starlette &amp; Server Worker Topologies</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">WSGI vs ASGI protocol mechanics, Uvicorn/Gunicorn process topologies, OpenAPI 3.1 route generation, FastAPI dependency injection graphs, middleware pipelines, and lifespan context managers.</div>
+    <div class="subsection-desc">WSGI vs ASGI specification mechanics, Starlette routing and streaming primitives, Uvicorn/Granian/Gunicorn worker models, pure ASGI middleware vs BaseHTTPMiddleware traps, and lifespan resource cleanup.</div>
     <ol class="concepts">
-      <li data-cid="15.2.1" data-name="wsgi vs asgi protocol starlette uvicorn hypercorn gunicorn worker topologies">
+      <li data-cid="15.2.1" data-name="wsgi vs asgi protocol scope receive send channels http 2 lifespan spec">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">WSGI vs ASGI Protocol: Starlette, Uvicorn/Hypercorn &amp; Gunicorn Worker Topologies</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Synchronous WSGI callables vs async ASGI scope/receive/send message channels, Starlette toolkit foundations, HTTP/1.1 vs HTTP/2/WebSockets, and tuning Gunicorn + UvicornWorker counts in containers vs single-process K8s pods.</div>
+          <div class="cname">WSGI vs ASGI Protocol: Scope/Receive/Send Channels, HTTP/2 &amp; Lifespan Spec</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Synchronous WSGI callables vs async ASGI scope/receive/send message channels, full-duplex WebSocket &amp; HTTP/2 support, and standardized ASGI lifespan startup/shutdown events.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=oYrnTQAFH1Q" data-vtitle="WSGI vs ASGI Protocol: Starlette, Uvicorn/Hypercorn &amp; Gunicorn Worker Topologies" data-vchannel="mCoding" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: WSGI vs ASGI Protocol: Starlette, Uvicorn/Hypercorn &amp; Gunicorn Worker Topologies">🎬YT</a><a href="https://uvicorn.dev/deployment/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=oYrnTQAFH1Q" data-vtitle="WSGI vs ASGI Protocol: Scope/Receive/Send Channels, HTTP/2 &amp; Lifespan Spec" data-vchannel="mCoding" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: WSGI vs ASGI Protocol: Scope/Receive/Send Channels, HTTP/2 &amp; Lifespan Spec">🎬YT</a><a href="https://asgi.readthedocs.io/en/latest/specs/main.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="15.2.2" data-name="fastapi routing path query header extraction openapi 3 1 schema generation">
+      <li data-cid="15.2.2" data-name="starlette foundations routing trie request response streaming state">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">FastAPI Routing, Path/Query/Header Extraction &amp; OpenAPI 3.1 Schema Generation</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">APIRouter modularization, type-driven parameter parsing (Path, Query, Header, Cookie, Body, Form, UploadFile), status_code/response_model filtering, and automatic OpenAPI 3.1 JSON Schema + Swagger/ReDoc contracts.</div>
+          <div class="cname">Starlette Foundations: Routing Trie, Request/Response Streaming &amp; State</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How FastAPI inherits Starlette&#x27;s Radix/regex route matcher, Mount sub-applications, streaming Request.stream() chunked reads, and lightweight app.state / request.state storage.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=6uN6GxMwzVI" data-vtitle="FastAPI Routing, Path/Query/Header Extraction &amp; OpenAPI 3.1 Schema Generation" data-vchannel="Tisfoulla Academy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: FastAPI Routing, Path/Query/Header Extraction &amp; OpenAPI 3.1 Schema Generation">🎬YT</a><a href="https://fastapi.tiangolo.com/tutorial/path-params/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=bzSFq5wtA24" data-vtitle="Starlette Foundations: Routing Trie, Request/Response Streaming &amp; State" data-vchannel="Uplatz" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Starlette Foundations: Routing Trie, Request/Response Streaming &amp; State">🎬YT</a><a href="https://starlette.dev/routing/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="15.2.3" data-name="dependency injection depends graph yield dependencies sub dependency caching">
+      <li data-cid="15.2.3" data-name="production asgi servers uvicorn hypercorn granian rust gunicorn workers">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Dependency Injection (Depends) Graph, Yield Dependencies &amp; Sub-Dependency Caching</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Declarative DAG resolution for DB sessions, auth principals, and pagination, per-request sub-dependency caching (use_cache=True), yield teardown exception handling, and how FastAPI executes sync def vs async def dependencies.</div>
+          <div class="cname">Production ASGI Servers: Uvicorn, Hypercorn, Granian (Rust) &amp; Gunicorn Workers</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comparing Uvicorn (uvloop + httptools), Hypercorn (HTTP/2 &amp; HTTP/3), and Rust-powered Granian, plus tuning single-worker Kubernetes pods vs Gunicorn UvicornWorker process managers.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=bIOTbS7qOfY" data-vtitle="Dependency Injection (Depends) Graph, Yield Dependencies &amp; Sub-Dependency Caching" data-vchannel="AI Foundry Hub" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Dependency Injection (Depends) Graph, Yield Dependencies &amp; Sub-Dependency Caching">🎬YT</a><a href="https://fastapi.tiangolo.com/tutorial/dependencies/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=3KY-YbMMa3k" data-vtitle="Production ASGI Servers: Uvicorn, Hypercorn, Granian (Rust) &amp; Gunicorn Workers" data-vchannel="Ai Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Production ASGI Servers: Uvicorn, Hypercorn, Granian (Rust) &amp; Gunicorn Workers">🎬YT</a><a href="https://uvicorn.dev/deployment/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="15.2.4" data-name="asgi middleware stack lifespan context managers backgroundtasks streamingresponse">
+      <li data-cid="15.2.4" data-name="pure asgi middleware vs basehttpmiddleware buffering contextvar traps">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">ASGI Middleware Stack, Lifespan Context Managers, BackgroundTasks &amp; StreamingResponse</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Pure ASGI middleware vs BaseHTTPMiddleware streaming/body-buffering pitfalls, replacing @app.on_event with async lifespan context managers (app.state pools), in-process BackgroundTasks, and chunked StreamingResponse generators.</div>
+          <div class="cname">Pure ASGI Middleware vs BaseHTTPMiddleware Buffering &amp; ContextVar Traps</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why Starlette&#x27;s BaseHTTPMiddleware buffers response bodies, breaks streaming/SSE, and duplicates ContextVars, and writing zero-overhead pure ASGI __call__(scope, receive, send) middleware.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=NYY6JeqS5h0" data-vtitle="ASGI Middleware Stack, Lifespan Context Managers, BackgroundTasks &amp; StreamingResponse" data-vchannel="niklasdev" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: ASGI Middleware Stack, Lifespan Context Managers, BackgroundTasks &amp; StreamingResponse">🎬YT</a><a href="https://fastapi.tiangolo.com/advanced/events/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=2-exKF2Vszg" data-vtitle="Pure ASGI Middleware vs BaseHTTPMiddleware Buffering &amp; ContextVar Traps" data-vchannel="Eric Roby" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Pure ASGI Middleware vs BaseHTTPMiddleware Buffering &amp; ContextVar Traps">🎬YT</a><a href="https://starlette.dev/middleware/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.2.5" data-name="lifespan context managers app state graceful shutdown worker recycling">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Lifespan Context Managers (app.state), Graceful Shutdown &amp; Worker Recycling</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Replacing deprecated @app.on_event hooks with async lifespan context managers to initialize HTTP/DB pools cleanly, drain in-flight requests on SIGTERM, and configure max-requests jitter recycling.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=NYY6JeqS5h0" data-vtitle="Lifespan Context Managers (app.state), Graceful Shutdown &amp; Worker Recycling" data-vchannel="niklasdev" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Lifespan Context Managers (app.state), Graceful Shutdown &amp; Worker Recycling">🎬YT</a><a href="https://fastapi.tiangolo.com/advanced/events/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
   <div class="subsection">
     <div class="subsection-head">
       <span class="subsection-tag">15.3</span>
-      <h3>Pydantic v2 Validation, Serialization &amp; Domain Modeling</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <h3>FastAPI Core Routing, Dependency Injection &amp; OpenAPI 3.1</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">Rust-accelerated pydantic-core validation, strict mode &amp; discriminated unions, custom serialization with orjson, TypeAdapter hot paths, and 12-factor environment configuration.</div>
+    <div class="subsection-desc">APIRouter modularization and multipart streaming, declarative Depends() DAGs, yield teardown semantics, OpenAPI 3.1 schema contracts and SDK codegen, and RFC 9457 ProblemDetails error handlers.</div>
     <ol class="concepts">
-      <li data-cid="15.3.1" data-name="pydantic v2 rust core pydantic core basemodel validation performance internals">
+      <li data-cid="15.3.1" data-name="apirouter modularization parameter extraction path query header file upload streaming">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Pydantic v2 Rust Core (pydantic-core), BaseModel Validation &amp; Performance Internals</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How pydantic-core compiles schema trees in Rust for 5-50x faster validation over v1, model_validate vs model_validate_json single-pass parsing, ConfigDict immutability (frozen=True), and extra=&#x27;forbid&#x27; hardening.</div>
+          <div class="cname">APIRouter Modularization, Parameter Extraction (Path/Query/Header/File) &amp; Upload Streaming</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Structuring versioned APIRouter modules, Annotated parameter binding (Path, Query, Header, Cookie, Form), and memory-safe chunked UploadFile streaming to S3/disk.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=HvSGRRCc8DU" data-vtitle="Pydantic v2 Rust Core (pydantic-core), BaseModel Validation &amp; Performance Internals" data-vchannel="Fun with Learning Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Pydantic v2 Rust Core (pydantic-core), BaseModel Validation &amp; Performance Internals">🎬YT</a><a href="https://docs.pydantic.dev/latest/concepts/performance/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=6uN6GxMwzVI" data-vtitle="APIRouter Modularization, Parameter Extraction (Path/Query/Header/File) &amp; Upload Streaming" data-vchannel="Tisfoulla Academy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: APIRouter Modularization, Parameter Extraction (Path/Query/Header/File) &amp; Upload Streaming">🎬YT</a><a href="https://fastapi.tiangolo.com/tutorial/path-params/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="15.3.2" data-name="strict mode field validators model validators discriminated unions">
+      <li data-cid="15.3.2" data-name="dependency injection depends dag resolution scopes use cache optimization">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Strict Mode, Field Validators, Model Validators &amp; Discriminated Unions</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Preventing implicit type coercion bugs with strict=True, before/after/wrap @field_validator hooks, cross-field @model_validator invariants, and O(1) tagged Discriminated Unions for polymorphic API payloads.</div>
+          <div class="cname">Dependency Injection (Depends) DAG Resolution, Scopes &amp; use_cache Optimization</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Declarative dependency graph resolution for DB sessions, auth principals, and pagination, per-request sub-dependency caching (use_cache=True), and sync def threadpool vs async def execution.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=QM98ehowhsQ" data-vtitle="Strict Mode, Field Validators, Model Validators &amp; Discriminated Unions" data-vchannel="James Clare" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Strict Mode, Field Validators, Model Validators &amp; Discriminated Unions">🎬YT</a><a href="https://docs.pydantic.dev/latest/concepts/validators/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=bIOTbS7qOfY" data-vtitle="Dependency Injection (Depends) DAG Resolution, Scopes &amp; use_cache Optimization" data-vchannel="AI Foundry Hub" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Dependency Injection (Depends) DAG Resolution, Scopes &amp; use_cache Optimization">🎬YT</a><a href="https://fastapi.tiangolo.com/tutorial/dependencies/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="15.3.3" data-name="custom serialization aliases populate by name typeadapter zero copy json orjson">
+      <li data-cid="15.3.3" data-name="yield dependencies resource teardown exception propagation backgroundtasks">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Custom Serialization, Aliases (populate_by_name), TypeAdapter &amp; Zero-Copy JSON (orjson)</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Bridging snake_case Python models and camelCase JSON via validation_alias/serialization_alias, @computed_field, @field_serializer, validating arbitrary types via TypeAdapter, and ORJSONResponse fast path serialization.</div>
+          <div class="cname">Yield Dependencies, Resource Teardown, Exception Propagation &amp; BackgroundTasks</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Managing database/lock lifecycles in yield dependencies, understanding when teardown executes relative to response streaming and BackgroundTasks, and handling errors raised during yield cleanup.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=FowV9xtebIY" data-vtitle="Custom Serialization, Aliases (populate_by_name), TypeAdapter &amp; Zero-Copy JSON (orjson)" data-vchannel="Python Ninja" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Custom Serialization, Aliases (populate_by_name), TypeAdapter &amp; Zero-Copy JSON (orjson)">🎬YT</a><a href="https://docs.pydantic.dev/latest/concepts/serialization/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ESVwKQLldjg" data-vtitle="Yield Dependencies, Resource Teardown, Exception Propagation &amp; BackgroundTasks" data-vchannel="Part Time Larry" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Yield Dependencies, Resource Teardown, Exception Propagation &amp; BackgroundTasks">🎬YT</a><a href="https://fastapi.tiangolo.com/tutorial/dependencies/dependencies-with-yield/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="15.3.4" data-name="12 factor configuration with pydantic settings nested env parsing secretstr">
+      <li data-cid="15.3.4" data-name="openapi 3 1 schema generation response model filtering sdk codegen">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">12-Factor Configuration with pydantic-settings, Nested Env Parsing &amp; SecretStr</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Fail-fast startup validation using BaseSettings, env_nested_delimiter=&#x27;__&#x27; for structured configs, Docker/K8s secrets_dir loading, SecretStr masking in logs/tracebacks, and @lru_cache singleton settings injection.</div>
+          <div class="cname">OpenAPI 3.1 Schema Generation, response_model Filtering &amp; SDK Codegen</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enforcing strict output projection and PII stripping via response_model, documenting multi-status responses and examples, and generating typed TypeScript/Python clients from /openapi.json.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=FcWdzqCpj5c" data-vtitle="12-Factor Configuration with pydantic-settings, Nested Env Parsing &amp; SecretStr" data-vchannel="BugBytes" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: 12-Factor Configuration with pydantic-settings, Nested Env Parsing &amp; SecretStr">🎬YT</a><a href="https://docs.pydantic.dev/latest/concepts/pydantic_settings/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=2rFyt818xM8" data-vtitle="OpenAPI 3.1 Schema Generation, response_model Filtering &amp; SDK Codegen" data-vchannel="Coursesteach" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: OpenAPI 3.1 Schema Generation, response_model Filtering &amp; SDK Codegen">🎬YT</a><a href="https://fastapi.tiangolo.com/tutorial/response-model/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.3.5" data-name="global exception handlers rfc 9457 problemdetails custom response classes">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Global Exception Handlers, RFC 9457 ProblemDetails &amp; Custom Response Classes</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Translating domain exceptions into standardized RFC 9457 application/problem+json payloads via @app.exception_handler, overriding RequestValidationError, and mapping clean HTTP status codes.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=7MHDDOrDx-w" data-vtitle="Global Exception Handlers, RFC 9457 ProblemDetails &amp; Custom Response Classes" data-vchannel="ArjanCodes" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Global Exception Handlers, RFC 9457 ProblemDetails &amp; Custom Response Classes">🎬YT</a><a href="https://fastapi.tiangolo.com/tutorial/handling-errors/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
   <div class="subsection">
     <div class="subsection-head">
       <span class="subsection-tag">15.4</span>
-      <h3>Async SQLAlchemy 2.0, Database Engines &amp; Alembic Migrations</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <h3>Pydantic v2 Validation, Serialization &amp; Configuration</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">High-throughput asyncpg/psycopg3 drivers, SQLAlchemy 2.0 typed Mapped models &amp; AsyncSession lifecycle, eliminating N+1 queries and MissingGreenlet errors, and async Alembic migrations.</div>
+    <div class="subsection-desc">Rust-accelerated pydantic-core validation, strict mode &amp; discriminated unions, custom serialization with orjson and TypeAdapter, 12-factor pydantic-settings, and clean domain DTO boundaries.</div>
     <ol class="concepts">
-      <li data-cid="15.4.1" data-name="async database drivers asyncpg psycopg3 create async engine connection pool sizing">
+      <li data-cid="15.4.1" data-name="pydantic core rust internals model validate json configdict hardening">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Async Database Drivers (asyncpg / psycopg3), create_async_engine &amp; Connection Pool Sizing</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Binary wire-protocol speed of asyncpg vs psycopg3 async, configuring pool_size, max_overflow, pool_pre_ping, and pool_recycle, plus disabling SQLAlchemy pooling (NullPool) behind PgBouncer transaction pooling.</div>
+          <div class="cname">pydantic-core Rust Internals, model_validate_json &amp; ConfigDict Hardening</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How pydantic-core compiles schema trees in Rust for 5-50x faster validation, single-pass model_validate_json parsing without intermediate dicts, frozen=True immutability, and extra=&#x27;forbid&#x27; hardening.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=T0JXFhJ7pM0" data-vtitle="Async Database Drivers (asyncpg / psycopg3), create_async_engine &amp; Connection Pool Sizing" data-vchannel="BugBytes" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Async Database Drivers (asyncpg / psycopg3), create_async_engine &amp; Connection Pool Sizing">🎬YT</a><a href="https://docs.sqlalchemy.org/en/20/orm/extensions/asyncio.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=HvSGRRCc8DU" data-vtitle="pydantic-core Rust Internals, model_validate_json &amp; ConfigDict Hardening" data-vchannel="Fun with Learning Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: pydantic-core Rust Internals, model_validate_json &amp; ConfigDict Hardening">🎬YT</a><a href="https://docs.pydantic.dev/latest/concepts/performance/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="15.4.2" data-name="sqlalchemy 2 0 mapped declarations asyncsession unit of work expire on commit traps">
+      <li data-cid="15.4.2" data-name="strict mode field model validators before after wrap discriminated unions">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">SQLAlchemy 2.0 Mapped Declarations, AsyncSession Unit of Work &amp; expire_on_commit Traps</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Type-checked DeclarativeBase with Mapped[] and mapped_column(), async_sessionmaker lifecycle, why expire_on_commit=False is mandatory in async apps, and isolating explicit commit/rollback boundaries from read routes.</div>
+          <div class="cname">Strict Mode, Field/Model Validators (Before/After/Wrap) &amp; Discriminated Unions</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Preventing implicit type coercion bugs with strict=True, before/after/wrap @field_validator hooks, cross-field @model_validator invariants, and O(1) tagged Discriminated Unions for polymorphic payloads.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=XWtj4zLl_tg" data-vtitle="SQLAlchemy 2.0 Mapped Declarations, AsyncSession Unit of Work &amp; expire_on_commit Traps" data-vchannel="Ssali Jonathan" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: SQLAlchemy 2.0 Mapped Declarations, AsyncSession Unit of Work &amp; expire_on_commit Traps">🎬YT</a><a href="https://docs.sqlalchemy.org/en/20/orm/session_basics.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=QM98ehowhsQ" data-vtitle="Strict Mode, Field/Model Validators (Before/After/Wrap) &amp; Discriminated Unions" data-vchannel="James Clare" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Strict Mode, Field/Model Validators (Before/After/Wrap) &amp; Discriminated Unions">🎬YT</a><a href="https://docs.pydantic.dev/latest/concepts/validators/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="15.4.3" data-name="eliminating async n 1 queries selectinload joinedload missinggreenlet bulk core queries">
+      <li data-cid="15.4.3" data-name="custom serialization aliases computed field typeadapter orjsonresponse">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Eliminating Async N+1 Queries: selectinload, joinedload, MissingGreenlet &amp; Bulk Core Queries</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why implicit lazy loading raises MissingGreenlet in AsyncSession, enforcing lazy=&#x27;raise&#x27; safety nets, choosing selectinload (IN batching) vs joinedload (JOIN + unique()), and high-speed Core insert/update bulk statements.</div>
+          <div class="cname">Custom Serialization: Aliases, @computed_field, TypeAdapter &amp; ORJSONResponse</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Bridging snake_case Python models and camelCase JSON via validation_alias/serialization_alias, @computed_field, validating arbitrary types via TypeAdapter, and zero-copy ORJSONResponse serialization.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=RzkD8hIDbkk" data-vtitle="Eliminating Async N+1 Queries: selectinload, joinedload, MissingGreenlet &amp; Bulk Core Queries" data-vchannel="BugBytes" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Eliminating Async N+1 Queries: selectinload, joinedload, MissingGreenlet &amp; Bulk Core Queries">🎬YT</a><a href="https://docs.sqlalchemy.org/en/20/orm/queryguide/relationships.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=FowV9xtebIY" data-vtitle="Custom Serialization: Aliases, @computed_field, TypeAdapter &amp; ORJSONResponse" data-vchannel="Python Ninja" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Custom Serialization: Aliases, @computed_field, TypeAdapter &amp; ORJSONResponse">🎬YT</a><a href="https://docs.pydantic.dev/latest/concepts/serialization/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="15.4.4" data-name="alembic schema migrations async env py autogenerate diffs zero downtime rollouts">
+      <li data-cid="15.4.4" data-name="12 factor configuration with pydantic settings nested env secretstr masking">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Alembic Schema Migrations: Async env.py, Autogenerate Diffs &amp; Zero-Downtime Rollouts</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Configuring async_engine_from_config inside Alembic env.py, inspecting autogenerated DDL diffs (indexes, enums, server defaults), Alembic revision DAG merges, and expand-contract lock-safe production migrations.</div>
+          <div class="cname">12-Factor Configuration with pydantic-settings, Nested Env &amp; SecretStr Masking</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Fail-fast startup validation using BaseSettings, env_nested_delimiter=&#x27;__&#x27; for structured configs, Docker/K8s secrets_dir loading, SecretStr masking in logs/tracebacks, and @lru_cache singleton settings.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=e8NnDz8uT7o" data-vtitle="Alembic Schema Migrations: Async env.py, Autogenerate Diffs &amp; Zero-Downtime Rollouts" data-vchannel="Corey Schafer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Alembic Schema Migrations: Async env.py, Autogenerate Diffs &amp; Zero-Downtime Rollouts">🎬YT</a><a href="https://alembic.sqlalchemy.org/en/latest/cookbook.html#using-asyncio-with-alembic" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=FcWdzqCpj5c" data-vtitle="12-Factor Configuration with pydantic-settings, Nested Env &amp; SecretStr Masking" data-vchannel="BugBytes" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: 12-Factor Configuration with pydantic-settings, Nested Env &amp; SecretStr Masking">🎬YT</a><a href="https://docs.pydantic.dev/latest/concepts/pydantic_settings/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.4.5" data-name="domain driven dto boundaries input schemas patch models exclude unset generics">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Domain-Driven DTO Boundaries: Input Schemas, Patch Models (exclude_unset) &amp; Generics</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Decoupling API DTOs from ORM entities, implementing safe partial PATCH updates with model_dump(exclude_unset=True), and building reusable Generic[T] pagination envelopes.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=_-pjpclxWL8" data-vtitle="Domain-Driven DTO Boundaries: Input Schemas, Patch Models (exclude_unset) &amp; Generics" data-vchannel="BugBytes" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Domain-Driven DTO Boundaries: Input Schemas, Patch Models (exclude_unset) &amp; Generics">🎬YT</a><a href="https://fastapi.tiangolo.com/tutorial/body-updates/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
   <div class="subsection">
     <div class="subsection-head">
       <span class="subsection-tag">15.5</span>
-      <h3>Authentication, Security, Caching &amp; Background Job Queues</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <h3>Async SQLAlchemy 2.0, Postgres Drivers &amp; Schema Migrations</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">OAuth2/OIDC JWT validation and Argon2id hashing, RBAC and Redis sliding-window rate limiting, durable Celery/ARQ/Taskiq job queues, and real-time WebSockets &amp; SSE fanout.</div>
+    <div class="subsection-desc">High-throughput asyncpg/psycopg3 drivers, SQLAlchemy 2.0 typed Mapped models &amp; AsyncSession lifecycle, eliminating N+1 queries and MissingGreenlet errors, transaction isolation &amp; SKIP LOCKED, and async Alembic migrations.</div>
     <ol class="concepts">
-      <li data-cid="15.5.1" data-name="oauth2 password bearer flows asymmetric jwt verification rs256 jwks argon2id hashing">
+      <li data-cid="15.5.1" data-name="async drivers asyncpg vs psycopg3 create async engine pool sizing nullpool pgbouncer">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">OAuth2 Password/Bearer Flows, Asymmetric JWT Verification (RS256/JWKS) &amp; Argon2id Hashing</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">OAuth2PasswordBearer token extraction, password hashing with pwdlib/Argon2id (mitigating bcrypt 72-byte &amp; CPU limits), asymmetric RS256/EdDSA JWT validation via cached PyJWKClient JWKS, and refresh token rotation.</div>
+          <div class="cname">Async Drivers (asyncpg vs psycopg3), create_async_engine &amp; Pool Sizing (NullPool + PgBouncer)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Binary wire-protocol speed of asyncpg vs psycopg3 async, tuning pool_size, max_overflow, pool_pre_ping, and pool_recycle, plus disabling SQLAlchemy pooling (NullPool) behind PgBouncer transaction pooling.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=hf-vTiLMaXs" data-vtitle="OAuth2 Password/Bearer Flows, Asymmetric JWT Verification (RS256/JWKS) &amp; Argon2id Hashing" data-vchannel="AI Foundry Hub" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: OAuth2 Password/Bearer Flows, Asymmetric JWT Verification (RS256/JWKS) &amp; Argon2id Hashing">🎬YT</a><a href="https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=T0JXFhJ7pM0" data-vtitle="Async Drivers (asyncpg vs psycopg3), create_async_engine &amp; Pool Sizing (NullPool + PgBouncer)" data-vchannel="BugBytes" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Async Drivers (asyncpg vs psycopg3), create_async_engine &amp; Pool Sizing (NullPool + PgBouncer)">🎬YT</a><a href="https://docs.sqlalchemy.org/en/20/orm/extensions/asyncio.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="15.5.2" data-name="fine grained rbac dependencies api keys cors hardening rate limiting redis asyncio">
+      <li data-cid="15.5.2" data-name="sqlalchemy 2 0 mapped declarations asyncsession unit of work expire on commit">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Fine-Grained RBAC Dependencies, API Keys, CORS Hardening &amp; Rate Limiting (redis.asyncio)</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Composable role/scope Security() dependencies, SecurityScopes enforcement, strict CORSMiddleware origin allowlists, HMAC/SHA-256 hashed API keys, and distributed Redis Lua sliding-window rate limiters.</div>
+          <div class="cname">SQLAlchemy 2.0 Mapped[] Declarations, AsyncSession Unit of Work &amp; expire_on_commit</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Type-checked DeclarativeBase with Mapped[] and mapped_column(), async_sessionmaker lifecycle, why expire_on_commit=False is mandatory in async apps, and isolating commit/rollback boundaries from read routes.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=_k2M-LpxId8" data-vtitle="Fine-Grained RBAC Dependencies, API Keys, CORS Hardening &amp; Rate Limiting (redis.asyncio)" data-vchannel="Ssali Jonathan" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Fine-Grained RBAC Dependencies, API Keys, CORS Hardening &amp; Rate Limiting (redis.asyncio)">🎬YT</a><a href="https://fastapi.tiangolo.com/tutorial/cors/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=XWtj4zLl_tg" data-vtitle="SQLAlchemy 2.0 Mapped[] Declarations, AsyncSession Unit of Work &amp; expire_on_commit" data-vchannel="Ssali Jonathan" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: SQLAlchemy 2.0 Mapped[] Declarations, AsyncSession Unit of Work &amp; expire_on_commit">🎬YT</a><a href="https://docs.sqlalchemy.org/en/20/orm/session_basics.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="15.5.3" data-name="distributed task queues beyond backgroundtasks celery arq taskiq redis rabbitmq brokers">
+      <li data-cid="15.5.3" data-name="eliminating async n 1 queries lazy raise selectinload joinedload keyset pagination">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Distributed Task Queues Beyond BackgroundTasks: Celery, ARQ, Taskiq &amp; Redis/RabbitMQ Brokers</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why in-process BackgroundTasks lose jobs on pod restarts/OOMKills, delegating durable retries, dead-letter queues, and scheduled cron jobs to async-native ARQ/Taskiq or Celery workers with Redis/RabbitMQ brokers.</div>
+          <div class="cname">Eliminating Async N+1 Queries: lazy=&#x27;raise&#x27;, selectinload, joinedload &amp; Keyset Pagination</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why implicit lazy loading raises MissingGreenlet in AsyncSession, enforcing lazy=&#x27;raise&#x27; safety nets, choosing selectinload vs joinedload, and replacing slow OFFSET scans with keyset cursor pagination.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=eAHAKowv6hk" data-vtitle="Distributed Task Queues Beyond BackgroundTasks: Celery, ARQ, Taskiq &amp; Redis/RabbitMQ Brokers" data-vchannel="Ssali Jonathan" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Distributed Task Queues Beyond BackgroundTasks: Celery, ARQ, Taskiq &amp; Redis/RabbitMQ Brokers">🎬YT</a><a href="https://docs.celeryq.dev/en/stable/getting-started/first-steps-with-celery.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=RzkD8hIDbkk" data-vtitle="Eliminating Async N+1 Queries: lazy=&#x27;raise&#x27;, selectinload, joinedload &amp; Keyset Pagination" data-vchannel="BugBytes" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Eliminating Async N+1 Queries: lazy=&#x27;raise&#x27;, selectinload, joinedload &amp; Keyset Pagination">🎬YT</a><a href="https://docs.sqlalchemy.org/en/20/orm/queryguide/relationships.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="15.5.4" data-name="real time fastapi websockets connection managers pub sub fanout server sent events sse">
+      <li data-cid="15.5.4" data-name="transaction boundaries isolation levels for update skip locked bulk core queries">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Real-Time FastAPI: WebSockets Connection Managers, Pub/Sub Fanout &amp; Server-Sent Events (SSE)</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Handling stateful WebSocket lifecycles and WebSocketDisconnect cleanup, scaling multi-worker broadcast via Redis Pub/Sub channels, and lightweight HTTP/2 Server-Sent Events (SSE) for LLM token &amp; live telemetry streaming.</div>
+          <div class="cname">Transaction Boundaries, Isolation Levels, FOR UPDATE SKIP LOCKED &amp; Bulk Core Queries</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Configuring REPEATABLE READ / SERIALIZABLE isolation, nested SAVEPOINTs (begin_nested), race-free job claiming with with_for_update(skip_locked=True), and high-throughput Core insert/upsert batches.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=pnK1O_FCM9w" data-vtitle="Real-Time FastAPI: WebSockets Connection Managers, Pub/Sub Fanout &amp; Server-Sent Events (SSE)" data-vchannel="AI Foundry Hub" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Real-Time FastAPI: WebSockets Connection Managers, Pub/Sub Fanout &amp; Server-Sent Events (SSE)">🎬YT</a><a href="https://fastapi.tiangolo.com/advanced/websockets/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=0YrGM2y2-Zo" data-vtitle="Transaction Boundaries, Isolation Levels, FOR UPDATE SKIP LOCKED &amp; Bulk Core Queries" data-vchannel="PyCon US" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Transaction Boundaries, Isolation Levels, FOR UPDATE SKIP LOCKED &amp; Bulk Core Queries">🎬YT</a><a href="https://docs.sqlalchemy.org/en/20/orm/session_transaction.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.5.5" data-name="alembic async migrations env py autogenerate diffs zero downtime expand contract">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Alembic Async Migrations: env.py, Autogenerate Diffs &amp; Zero-Downtime Expand-Contract</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Configuring async_engine_from_config inside Alembic env.py, inspecting autogenerated DDL diffs (indexes, enums, server defaults), Alembic revision DAG merges, and expand-contract lock-safe migrations.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=e8NnDz8uT7o" data-vtitle="Alembic Async Migrations: env.py, Autogenerate Diffs &amp; Zero-Downtime Expand-Contract" data-vchannel="Corey Schafer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Alembic Async Migrations: env.py, Autogenerate Diffs &amp; Zero-Downtime Expand-Contract">🎬YT</a><a href="https://alembic.sqlalchemy.org/en/latest/cookbook.html#using-asyncio-with-alembic" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
   <div class="subsection">
     <div class="subsection-head">
       <span class="subsection-tag">15.6</span>
-      <h3>Testing, OpenTelemetry Observability, Dockerization &amp; Production Tuning</h3>
-      <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
+      <h3>Authentication, Authorization, Security &amp; API Hardening</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection-desc">Async pytest + httpx.AsyncClient suites, Testcontainers Postgres/Redis integration, structured logging &amp; OpenTelemetry distributed tracing, multi-stage uv Docker builds, and live py-spy profiling.</div>
+    <div class="subsection-desc">OAuth2/OIDC asymmetric JWT verification and Argon2id hashing, composable RBAC/ABAC Security() dependencies, HMAC webhooks &amp; idempotency keys, CORS/CSRF/SSRF hardening, and distributed Redis rate limiting.</div>
     <ol class="concepts">
-      <li data-cid="15.6.1" data-name="pytest async testing pyramid httpx asyncclient asgitransport overrides transactional rollbacks">
+      <li data-cid="15.6.1" data-name="oauth2 flows asymmetric jwt verification rs256 jwks argon2id hashing">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Pytest Async Testing Pyramid: httpx.AsyncClient, ASGITransport, Overrides &amp; Transactional Rollbacks</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Replacing sync TestClient with pytest-asyncio + httpx.AsyncClient(transport=ASGITransport(app)), isolating test state via app.dependency_overrides, and wrapping each test in a rolled-back savepoint transaction.</div>
+          <div class="cname">OAuth2 Flows, Asymmetric JWT Verification (RS256/JWKS) &amp; Argon2id Hashing</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">OAuth2PasswordBearer token extraction, password hashing with pwdlib/Argon2id (mitigating bcrypt 72-byte &amp; CPU limits), asymmetric RS256/EdDSA JWT validation via cached PyJWKClient JWKS, and refresh rotation.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=-AIPD0W36zI" data-vtitle="Pytest Async Testing Pyramid: httpx.AsyncClient, ASGITransport, Overrides &amp; Transactional Rollbacks" data-vchannel="TheCodeForge" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Pytest Async Testing Pyramid: httpx.AsyncClient, ASGITransport, Overrides &amp; Transactional Rollbacks">🎬YT</a><a href="https://fastapi.tiangolo.com/advanced/async-tests/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=hf-vTiLMaXs" data-vtitle="OAuth2 Flows, Asymmetric JWT Verification (RS256/JWKS) &amp; Argon2id Hashing" data-vchannel="AI Foundry Hub" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: OAuth2 Flows, Asymmetric JWT Verification (RS256/JWKS) &amp; Argon2id Hashing">🎬YT</a><a href="https://fastapi.tiangolo.com/tutorial/security/oauth2-jwt/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="15.6.2" data-name="integration testing with testcontainers polyfactory contract verification">
+      <li data-cid="15.6.2" data-name="composable rbac abac security dependencies scopes multi tenant contexts">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Integration Testing with Testcontainers, Polyfactory &amp; Contract Verification</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating SQLite-vs-PostgreSQL dialect drift with ephemeral Testcontainers Postgres/Redis containers, generating realistic Pydantic test data via Polyfactory, and validating OpenAPI schemas with Schemathesis.</div>
+          <div class="cname">Composable RBAC/ABAC Security() Dependencies, Scopes &amp; Multi-Tenant Contexts</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enforcing hierarchical OAuth2 SecurityScopes via Security(), binding tenant-scoped repository filters automatically in dependencies, and separating authentication from resource-level ABAC checks.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=SO7m7nod0ts" data-vtitle="Integration Testing with Testcontainers, Polyfactory &amp; Contract Verification" data-vchannel="Corey Schafer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Integration Testing with Testcontainers, Polyfactory &amp; Contract Verification">🎬YT</a><a href="https://testcontainers-python.readthedocs.io/en/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=_k2M-LpxId8" data-vtitle="Composable RBAC/ABAC Security() Dependencies, Scopes &amp; Multi-Tenant Contexts" data-vchannel="Ssali Jonathan" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Composable RBAC/ABAC Security() Dependencies, Scopes &amp; Multi-Tenant Contexts">🎬YT</a><a href="https://fastapi.tiangolo.com/advanced/security/oauth2-scopes/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="15.6.3" data-name="structured logging structlog correlation ids prometheus metrics opentelemetry tracing">
+      <li data-cid="15.6.3" data-name="api keys hmac webhook signature verification idempotency key middleware">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Structured Logging (structlog), Correlation IDs, Prometheus Metrics &amp; OpenTelemetry Tracing</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">ContextVar request/trace correlation IDs with structlog JSON processors, exporting RED latency/error metrics to Prometheus, and auto-instrumenting FastAPI + asyncpg + httpx spans via OpenTelemetry.</div>
+          <div class="cname">API Keys, HMAC Webhook Signature Verification &amp; Idempotency Key Middleware</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Constant-time hmac.compare_digest webhook validation with replay timestamp windows, SHA-256 hashed API keys, and atomic Redis-backed Idempotency-Key locks for safe POST retries.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=OEHq_zfTrrE" data-vtitle="Structured Logging (structlog), Correlation IDs, Prometheus Metrics &amp; OpenTelemetry Tracing" data-vchannel="Prograamer (A Programmer)" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Structured Logging (structlog), Correlation IDs, Prometheus Metrics &amp; OpenTelemetry Tracing">🎬YT</a><a href="https://opentelemetry-python-contrib.readthedocs.io/en/latest/instrumentation/fastapi/fastapi.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=d9dKSjyOQVY" data-vtitle="API Keys, HMAC Webhook Signature Verification &amp; Idempotency Key Middleware" data-vchannel="AI Build Along" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: API Keys, HMAC Webhook Signature Verification &amp; Idempotency Key Middleware">🎬YT</a><a href="https://fastapi.tiangolo.com/tutorial/header-params/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="15.6.4" data-name="multi stage docker builds with uv uvicorn workers graceful sigterm profiling py spy">
+      <li data-cid="15.6.4" data-name="edge hardening strict cors csrf cookie sessions security headers ssrf defenses">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Multi-Stage Docker Builds with uv, Uvicorn Workers, Graceful SIGTERM &amp; Profiling (py-spy)</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Building slim non-root Docker images with uv bytecode compilation, tuning --workers and --limit-concurrency, handling Kubernetes SIGTERM preStop draining, and zero-overhead flamegraph profiling via py-spy / Memray.</div>
+          <div class="cname">Edge Hardening: Strict CORS, CSRF/Cookie Sessions, Security Headers &amp; SSRF Defenses</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Configuring strict CORSMiddleware origin allowlists, HttpOnly/SameSite cookie auth with double-submit CSRF tokens, TrustedHostMiddleware, CSP/HSTS headers, and blocking private-IP SSRF redirects.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=A5I45e0CDbI" data-vtitle="Multi-Stage Docker Builds with uv, Uvicorn Workers, Graceful SIGTERM &amp; Profiling (py-spy)" data-vchannel="ArjanCodes" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multi-Stage Docker Builds with uv, Uvicorn Workers, Graceful SIGTERM &amp; Profiling (py-spy)">🎬YT</a><a href="https://fastapi.tiangolo.com/deployment/docker/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=-AM5QVkb0OM" data-vtitle="Edge Hardening: Strict CORS, CSRF/Cookie Sessions, Security Headers &amp; SSRF Defenses" data-vchannel="JVP Design" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Edge Hardening: Strict CORS, CSRF/Cookie Sessions, Security Headers &amp; SSRF Defenses">🎬YT</a><a href="https://fastapi.tiangolo.com/tutorial/cors/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.6.5" data-name="distributed rate limiting circuit breakers with redis asyncio lua scripts">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Distributed Rate Limiting &amp; Circuit Breakers with redis.asyncio Lua Scripts</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Replacing per-process slowapi memory counters with atomic Redis Lua sliding-window / token-bucket rate limiters keyed by user, tenant, or IP with standard Retry-After headers.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=cGzz0zoyUO0" data-vtitle="Distributed Rate Limiting &amp; Circuit Breakers with redis.asyncio Lua Scripts" data-vchannel="BugBytes" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Distributed Rate Limiting &amp; Circuit Breakers with redis.asyncio Lua Scripts">🎬YT</a><a href="https://redis.io/docs/latest/develop/clients/redis-py/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">15.7</span>
+      <h3>Caching, Distributed Task Queues &amp; Event-Driven Python</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Async Redis cache-aside &amp; stampede locking, ARQ/Taskiq vs Celery task queues, durable DLQs &amp; Transactional Outbox, FastStream/aiokafka event streaming, and resilient httpx.AsyncClient pooling.</div>
+    <ol class="concepts">
+      <li data-cid="15.7.1" data-name="async redis caching patterns cache aside singleflight stampede locks serialization">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Async Redis Caching Patterns: Cache-Aside, Singleflight Stampede Locks &amp; Serialization</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">High-speed redis.asyncio connection pools, cache-aside TTL jittering, preventing thundering-herd stampedes with singleflight Redis locks, and fast Msgpack/JSON payload compression.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8LDwAX3iH1Q" data-vtitle="Async Redis Caching Patterns: Cache-Aside, Singleflight Stampede Locks &amp; Serialization" data-vchannel="Nilesh Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Async Redis Caching Patterns: Cache-Aside, Singleflight Stampede Locks &amp; Serialization">🎬YT</a><a href="https://redis.io/docs/latest/develop/use/patterns/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.7.2" data-name="async task queues arq taskiq vs celery architecture brokers concurrency">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Async Task Queues: ARQ &amp; Taskiq vs Celery Architecture, Brokers &amp; Concurrency</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why in-process BackgroundTasks lose jobs on pod restarts/OOMKills, comparing async-native ARQ and Taskiq (FastAPI Depends integration) against Celery prefork/gevent workers on Redis and RabbitMQ.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=eAHAKowv6hk" data-vtitle="Async Task Queues: ARQ &amp; Taskiq vs Celery Architecture, Brokers &amp; Concurrency" data-vchannel="Ssali Jonathan" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Async Task Queues: ARQ &amp; Taskiq vs Celery Architecture, Brokers &amp; Concurrency">🎬YT</a><a href="https://docs.celeryq.dev/en/stable/getting-started/first-steps-with-celery.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.7.3" data-name="durable messaging retries dead letter queues cron schedules transactional outbox">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Durable Messaging: Retries, Dead-Letter Queues, Cron Schedules &amp; Transactional Outbox</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Configuring exponential backoff retries with jitter, isolating poison pills in Dead-Letter Queues (DLQs), distributed cron scheduling, and atomic Postgres Outbox publishing.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=2DAjpfS6e6U" data-vtitle="Durable Messaging: Retries, Dead-Letter Queues, Cron Schedules &amp; Transactional Outbox" data-vchannel="SereneTech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Durable Messaging: Retries, Dead-Letter Queues, Cron Schedules &amp; Transactional Outbox">🎬YT</a><a href="https://arq-docs.helpmanual.io/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.7.4" data-name="kafka event streaming in python aiokafka faststream consumer groups backpressure">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Kafka &amp; Event Streaming in Python: aiokafka / FastStream Consumer Groups &amp; Backpressure</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Embedding declarative Pydantic-typed Kafka/RabbitMQ consumers inside FastAPI via FastStream or aiokafka, manual offset commits, and bounded asyncio.Semaphore concurrency.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=K4jjF8uWUmg" data-vtitle="Kafka &amp; Event Streaming in Python: aiokafka / FastStream Consumer Groups &amp; Backpressure" data-vchannel="fromgiovanni" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Kafka &amp; Event Streaming in Python: aiokafka / FastStream Consumer Groups &amp; Backpressure">🎬YT</a><a href="https://faststream.ag2.ai/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.7.5" data-name="outbound resilience httpx asyncclient connection pooling timeouts tenacity retries">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Outbound Resilience: httpx.AsyncClient Connection Pooling, Timeouts &amp; Tenacity Retries</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Sharing a single lifespan-managed httpx.AsyncClient across requests to reuse TLS connections, enforcing explicit connect/read/pool timeouts, and wrapping idempotent calls in Tenacity jittered retries.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=mrtsk9B9_Ho" data-vtitle="Outbound Resilience: httpx.AsyncClient Connection Pooling, Timeouts &amp; Tenacity Retries" data-vchannel="NeuralNine" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Outbound Resilience: httpx.AsyncClient Connection Pooling, Timeouts &amp; Tenacity Retries">🎬YT</a><a href="https://www.python-httpx.org/async/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">15.8</span>
+      <h3>Real-Time APIs, Streaming, GraphQL, gRPC &amp; AI Backends</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Stateful WebSockets with Redis Pub/Sub fanout, Server-Sent Events (SSE) for LLM/telemetry streams, Strawberry GraphQL DataLoaders, async gRPC Python services, and production GenAI/MCP backends.</div>
+    <ol class="concepts">
+      <li data-cid="15.8.1" data-name="stateful websockets in fastapi connection managers heartbeats redis pub sub fanout">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Stateful WebSockets in FastAPI: Connection Managers, Heartbeats &amp; Redis Pub/Sub Fanout</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Managing WebSocket lifecycles and WebSocketDisconnect cleanup, ping/pong keepalive heartbeats, and broadcasting messages horizontally across multi-worker pods using Redis Pub/Sub channels.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=IE7RgbiQF64" data-vtitle="Stateful WebSockets in FastAPI: Connection Managers, Heartbeats &amp; Redis Pub/Sub Fanout" data-vchannel="Sigilipelli Mastery Path" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Stateful WebSockets in FastAPI: Connection Managers, Heartbeats &amp; Redis Pub/Sub Fanout">🎬YT</a><a href="https://fastapi.tiangolo.com/advanced/websockets/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.8.2" data-name="server sent events sse chunked streaming for llm tokens live telemetry">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Server-Sent Events (SSE) &amp; Chunked Streaming for LLM Tokens &amp; Live Telemetry</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Unidirectional HTTP/2 text/event-stream delivery via StreamingResponse/sse-starlette, handling client disconnect cancellation (request.is_disconnected()), and flushing real-time LLM token chunks.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=pnK1O_FCM9w" data-vtitle="Server-Sent Events (SSE) &amp; Chunked Streaming for LLM Tokens &amp; Live Telemetry" data-vchannel="AI Foundry Hub" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Server-Sent Events (SSE) &amp; Chunked Streaming for LLM Tokens &amp; Live Telemetry">🎬YT</a><a href="https://fastapi.tiangolo.com/advanced/custom-response/#streamingresponse" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.8.3" data-name="modern graphql with strawberry fastapi typed schemas dataloaders subscriptions">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Modern GraphQL with Strawberry + FastAPI: Typed Schemas, DataLoaders &amp; Subscriptions</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Building code-first GraphQL APIs in FastAPI using Strawberry Python dataclasses, eliminating N+1 resolver explosions via async DataLoader batching, and GraphQL WebSocket subscriptions.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=uSGR6FviCiY" data-vtitle="Modern GraphQL with Strawberry + FastAPI: Typed Schemas, DataLoaders &amp; Subscriptions" data-vchannel="BugBytes" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Modern GraphQL with Strawberry + FastAPI: Typed Schemas, DataLoaders &amp; Subscriptions">🎬YT</a><a href="https://strawberry.rocks/docs/integrations/fastapi" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.8.4" data-name="high performance grpc python grpc aio protobuf contracts fastapi gateways">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">High-Performance gRPC Python (grpc.aio), Protobuf Contracts &amp; FastAPI Gateways</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Defining Protobuf v3 contracts, running non-blocking grpc.aio async servers and channel pools, propagating deadlines/metadata, and bridging REST/HTTP clients through a FastAPI gateway.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=WB37L7PjI5k" data-vtitle="High-Performance gRPC Python (grpc.aio), Protobuf Contracts &amp; FastAPI Gateways" data-vchannel="MissCoding" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: High-Performance gRPC Python (grpc.aio), Protobuf Contracts &amp; FastAPI Gateways">🎬YT</a><a href="https://grpc.io/docs/languages/python/basics/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.8.5" data-name="genai llm fastapi patterns async client pools guardrails mcp servers streaming">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">GenAI / LLM FastAPI Patterns: Async Client Pools, Guardrails, MCP Servers &amp; Streaming</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Orchestrating parallel async OpenAI/Anthropic/vLLM calls with bounded semaphores, structured JSON tool outputs, streaming SSE responses, and mounting Model Context Protocol (MCP) servers.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=cy6EAp4iNN4" data-vtitle="GenAI / LLM FastAPI Patterns: Async Client Pools, Guardrails, MCP Servers &amp; Streaming" data-vchannel="Tech With Tim" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: GenAI / LLM FastAPI Patterns: Async Client Pools, Guardrails, MCP Servers &amp; Streaming">🎬YT</a><a href="https://modelcontextprotocol.io/docs/develop/build-server" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">15.9</span>
+      <h3>Testing Engineering: Async Pytest, Testcontainers &amp; Contracts</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Async pytest + httpx.AsyncClient suites, isolated savepoint transaction rollbacks, Testcontainers Postgres/Redis integration, deterministic respx/Polyfactory/Hypothesis testing, and Schemathesis OpenAPI fuzzing.</div>
+    <ol class="concepts">
+      <li data-cid="15.9.1" data-name="async testing pyramid pytest asyncio httpx asyncclient asgitransport overrides">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Async Testing Pyramid: pytest-asyncio, httpx.AsyncClient(ASGITransport) &amp; Overrides</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Replacing sync TestClient (which hides unawaited coroutines and event-loop conflicts) with pytest-asyncio + httpx.AsyncClient(transport=ASGITransport(app)) and clean app.dependency_overrides.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=-AIPD0W36zI" data-vtitle="Async Testing Pyramid: pytest-asyncio, httpx.AsyncClient(ASGITransport) &amp; Overrides" data-vchannel="TheCodeForge" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Async Testing Pyramid: pytest-asyncio, httpx.AsyncClient(ASGITransport) &amp; Overrides">🎬YT</a><a href="https://fastapi.tiangolo.com/advanced/async-tests/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.9.2" data-name="isolated database tests savepoint rollbacks async sessionmaker fixtures parallel xdist">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Isolated Database Tests: Savepoint Rollbacks, async_sessionmaker Fixtures &amp; Parallel xdist</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Wrapping each async test in an outer connection transaction with nested SAVEPOINT rollbacks, configuring loop_scope=&#x27;session&#x27; fixtures cleanly, and scaling suites with pytest-xdist worker schemas.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=4Oi-gl0qjKM" data-vtitle="Isolated Database Tests: Savepoint Rollbacks, async_sessionmaker Fixtures &amp; Parallel xdist" data-vchannel="Elite Dev News" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Isolated Database Tests: Savepoint Rollbacks, async_sessionmaker Fixtures &amp; Parallel xdist">🎬YT</a><a href="https://pytest-asyncio.readthedocs.io/en/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.9.3" data-name="real infrastructure testing with testcontainers postgresql redis kafka">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Real Infrastructure Testing with Testcontainers (PostgreSQL, Redis, Kafka)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating SQLite-vs-PostgreSQL dialect drift (JSONB, ARRAY, SKIP LOCKED) using ephemeral Testcontainers Postgres/Redis/Kafka containers started once per pytest session.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=SO7m7nod0ts" data-vtitle="Real Infrastructure Testing with Testcontainers (PostgreSQL, Redis, Kafka)" data-vchannel="Corey Schafer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Real Infrastructure Testing with Testcontainers (PostgreSQL, Redis, Kafka)">🎬YT</a><a href="https://testcontainers-python.readthedocs.io/en/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.9.4" data-name="deterministic http mocking respx polyfactory hypothesis property testing">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Deterministic HTTP Mocking (respx), Polyfactory &amp; Hypothesis Property Testing</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Intercepting outbound httpx calls deterministically with respx to simulate 429s/timeouts, generating rich Pydantic fixtures via Polyfactory, and uncovering edge-case validation bugs with Hypothesis.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=b3tidEMinC0" data-vtitle="Deterministic HTTP Mocking (respx), Polyfactory &amp; Hypothesis Property Testing" data-vchannel="Dimitris Kougioumtzis" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Deterministic HTTP Mocking (respx), Polyfactory &amp; Hypothesis Property Testing">🎬YT</a><a href="https://lundberg.github.io/respx/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.9.5" data-name="openapi contract regression testing with schemathesis coverage ci gates">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">OpenAPI Contract &amp; Regression Testing with Schemathesis, Coverage &amp; CI Gates</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Automatically fuzzing every FastAPI endpoint against its /openapi.json contract via Schemathesis to catch 500s, schema drift, and status-code violations in CI.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=7vi3UYU3Np8" data-vtitle="OpenAPI Contract &amp; Regression Testing with Schemathesis, Coverage &amp; CI Gates" data-vchannel="BugBytes" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: OpenAPI Contract &amp; Regression Testing with Schemathesis, Coverage &amp; CI Gates">🎬YT</a><a href="https://schemathesis.readthedocs.io/en/stable/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">15.10</span>
+      <h3>Observability: Structured Logging, Metrics, OTel &amp; Profiling</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Structured JSON logging with structlog &amp; ContextVar correlation, OpenTelemetry distributed tracing, Prometheus RED metrics &amp; cardinality discipline, Kubernetes health probes, and py-spy/memray profiling.</div>
+    <ol class="concepts">
+      <li data-cid="15.10.1" data-name="structured json logging structlog contextvar request ids pii redaction">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Structured JSON Logging (structlog), ContextVar Request IDs &amp; PII Redaction</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Replacing stdlib print/text logs with structlog JSON processors, propagating request_id and trace_id via async-safe contextvars, and scrubbing passwords/tokens before log emission.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=i-En7kzM_Ps" data-vtitle="Structured JSON Logging (structlog), ContextVar Request IDs &amp; PII Redaction" data-vchannel="Analytics Vidhya" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Structured JSON Logging (structlog), ContextVar Request IDs &amp; PII Redaction">🎬YT</a><a href="https://www.structlog.org/en/stable/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.10.2" data-name="opentelemetry python auto instrumenting fastapi asyncpg httpx w3c trace propagation">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">OpenTelemetry Python: Auto-Instrumenting FastAPI, asyncpg, httpx &amp; W3C Trace Propagation</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Exporting end-to-end distributed spans across FastAPI routes, SQLAlchemy/asyncpg queries, Redis, and outbound httpx calls with W3C traceparent propagation to Jaeger/Tempo.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=OEHq_zfTrrE" data-vtitle="OpenTelemetry Python: Auto-Instrumenting FastAPI, asyncpg, httpx &amp; W3C Trace Propagation" data-vchannel="Prograamer (A Programmer)" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: OpenTelemetry Python: Auto-Instrumenting FastAPI, asyncpg, httpx &amp; W3C Trace Propagation">🎬YT</a><a href="https://opentelemetry-python-contrib.readthedocs.io/en/latest/instrumentation/fastapi/fastapi.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.10.3" data-name="prometheus red metrics histogram buckets label cardinality discipline">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Prometheus RED Metrics, Histogram Buckets &amp; Label Cardinality Discipline</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Instrumenting Request rate, Error rate, and Duration histograms (prometheus-fastapi-instrumentator), avoiding high-cardinality user_id/raw-path labels, and exposing multiprocess metrics safely.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=WWzl53ObYvo" data-vtitle="Prometheus RED Metrics, Histogram Buckets &amp; Label Cardinality Discipline" data-vchannel="Adam Gardner" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Prometheus RED Metrics, Histogram Buckets &amp; Label Cardinality Discipline">🎬YT</a><a href="https://prometheus.github.io/client_python/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.10.4" data-name="kubernetes health probes healthz liveness vs readyz readiness dependency checks">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Kubernetes Health Probes (/healthz Liveness vs /readyz Readiness) &amp; Dependency Checks</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Keeping /healthz strictly lightweight so transient DB blips do not trigger cascading pod restarts, while /readyz checks Postgres/Redis pool readiness for LoadBalancer traffic routing.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=fqfieWP1jY4" data-vtitle="Kubernetes Health Probes (/healthz Liveness vs /readyz Readiness) &amp; Dependency Checks" data-vchannel="Anton Putra" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Kubernetes Health Probes (/healthz Liveness vs /readyz Readiness) &amp; Dependency Checks">🎬YT</a><a href="https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.10.5" data-name="continuous live profiling py spy flamegraphs memray leak hunting event loop lag">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Continuous &amp; Live Profiling: py-spy Flamegraphs, Memray Leak Hunting &amp; Event-Loop Lag</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Attaching zero-instrumentation sampling profiler py-spy to live production FastAPI PIDs, generating SVG flamegraphs, tracking native/Python allocations with Bloomberg Memray, and measuring event-loop lag.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Ap5NF8-Q3sY" data-vtitle="Continuous &amp; Live Profiling: py-spy Flamegraphs, Memray Leak Hunting &amp; Event-Loop Lag" data-vchannel="KeyholeForge" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Continuous &amp; Live Profiling: py-spy Flamegraphs, Memray Leak Hunting &amp; Event-Loop Lag">🎬YT</a><a href="https://bloomberg.github.io/memray/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">15.11</span>
+      <h3>Containers, Kubernetes Deployment &amp; Production Incident Runbooks</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Multi-stage uv Docker builds, Kubernetes single-worker pods &amp; HPA/preStop draining, clean hexagonal FastAPI architecture, blocking event-loop &amp; MissingGreenlet triage, and memory leak / OOMKill 137 runbooks.</div>
+    <ol class="concepts">
+      <li data-cid="15.11.1" data-name="multi stage distroless slim docker builds with uv bytecode compilation non root users">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Multi-Stage Distroless/Slim Docker Builds with uv Bytecode Compilation &amp; Non-Root Users</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Building minimal multi-stage images with uv sync --frozen --no-dev --compile-bytecode, stripping build toolchains, dropping root privileges (USER appuser), and pinning reproducible base digests.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=A5I45e0CDbI" data-vtitle="Multi-Stage Distroless/Slim Docker Builds with uv Bytecode Compilation &amp; Non-Root Users" data-vchannel="ArjanCodes" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multi-Stage Distroless/Slim Docker Builds with uv Bytecode Compilation &amp; Non-Root Users">🎬YT</a><a href="https://fastapi.tiangolo.com/deployment/docker/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.11.2" data-name="kubernetes fastapi tuning single worker pods vs gunicorn hpa prestop draining">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Kubernetes FastAPI Tuning: Single-Worker Pods vs Gunicorn, HPA &amp; preStop Draining</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Choosing 1-process-per-pod Uvicorn containers for deterministic K8s HPA scaling and clean Prometheus metrics, setting preStop sleep hooks to drain ALB/Ingress endpoints, and tuning CPU/RAM limits.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=I5XLyuG7nNc" data-vtitle="Kubernetes FastAPI Tuning: Single-Worker Pods vs Gunicorn, HPA &amp; preStop Draining" data-vchannel="Timnology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Kubernetes FastAPI Tuning: Single-Worker Pods vs Gunicorn, HPA &amp; preStop Draining">🎬YT</a><a href="https://fastapi.tiangolo.com/deployment/server-workers/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.11.3" data-name="clean hexagonal fastapi architecture routers services repositories modular monoliths">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Clean / Hexagonal FastAPI Architecture: Routers, Services, Repositories &amp; Modular Monoliths</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Organizing large FastAPI codebases by domain bounded contexts (routers -&gt; services -&gt; repositories -&gt; models), avoiding circular imports, and injecting abstract ports via Depends().</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=H9Blu0kWdZE" data-vtitle="Clean / Hexagonal FastAPI Architecture: Routers, Services, Repositories &amp; Modular Monoliths" data-vchannel="Eric Roby" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Clean / Hexagonal FastAPI Architecture: Routers, Services, Repositories &amp; Modular Monoliths">🎬YT</a><a href="https://fastapi.tiangolo.com/tutorial/bigger-applications/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.11.4" data-name="event loop blockage missinggreenlet connection pool exhaustion triage">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Event-Loop Blockage, MissingGreenlet &amp; Connection Pool Exhaustion Triage</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enabling PYTHONASYNCIODEBUG slow-callback detection, diagnosing sync def vs async def threadpool starvation (anyio CapacityLimiter), fixing MissingGreenlet lazy-load crashes, and TimeoutError pool leaks.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Ill8NYbU_wI" data-vtitle="Event-Loop Blockage, MissingGreenlet &amp; Connection Pool Exhaustion Triage" data-vchannel="The Production Engineer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Event-Loop Blockage, MissingGreenlet &amp; Connection Pool Exhaustion Triage">🎬YT</a><a href="https://docs.python.org/3/library/asyncio-dev.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="15.11.5" data-name="memory leak rss malloc arena max oomkill 137 latency spike runbooks">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Memory Leak (RSS / MALLOC_ARENA_MAX), OOMKill 137 &amp; Latency Spike Runbooks</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Debugging unbounded in-memory caches, unclosed async generators, and glibc arena fragmentation (MALLOC_ARENA_MAX=2 / jemalloc), and executing live Docker/Kubernetes OOMKill 137 recovery.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Ca4D33jO3o0" data-vtitle="Memory Leak (RSS / MALLOC_ARENA_MAX), OOMKill 137 &amp; Latency Spike Runbooks" data-vchannel="Subhobrata Mukherjee" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Memory Leak (RSS / MALLOC_ARENA_MAX), OOMKill 137 &amp; Latency Spike Runbooks">🎬YT</a><a href="https://docs.astral.sh/uv/guides/integration/docker/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
     </ol>
   </div>
 </section>
 
-    <div class="sister-guides-card">
+        <div class="sister-guides-card">
     <div class="sister-title">🚀 Complete Engineering &amp; Cloud Masterclasses</div>
     <div class="sister-grid">
       <a class="sister-link" href="tech_aws.html">☁️ AWS Cloud</a>
@@ -1232,6 +1561,17 @@ window.SITE_SLUG = "cloud";
     const txt = document.getElementById('overall-pct');
     if (bar) bar.style.width = pct + '%';
     if (txt) txt.textContent = d + ' / ' + all.length;
+    document.querySelectorAll('.section.domain-section').forEach(sec => {
+      const items = sec.querySelectorAll('.concepts li[data-cid]');
+      if (!items.length) return;
+      let sDone = 0;
+      items.forEach(li => { if (doneSet.has(li.dataset.cid)) sDone++; });
+      const sPct = Math.round((sDone / items.length) * 100);
+      const pTxt = sec.querySelector('[data-pp-text]');
+      if (pTxt) pTxt.textContent = sDone + ' / ' + items.length;
+      const pFill = sec.querySelector('[data-pp-fill]');
+      if (pFill) pFill.style.width = sPct + '%';
+    });
   }
 
   document.querySelectorAll('.concepts li[data-cid]').forEach(li => {
