@@ -790,7 +790,7 @@ html.black, html[data-theme="black"] {
 
 </style>
 </head>
-<body>
+<body data-site="cloud">
 <div class="wrap">
   <div class="tech-breadcrumb">
     <a href="all_tech.html" class="tech-bc-home">← All-in-One Tech Portal</a>
@@ -799,22 +799,22 @@ html.black, html[data-theme="black"] {
   </div>
 
   <div class="hero">
-    <div class="edition">API Architecture · Masterclass 12 · 6 Subsections · 24 Concepts</div>
+    <div class="edition">API Architecture &middot; Masterclass 13 &middot; 11 Subsections &middot; 55 Concepts</div>
     <h1>Production API Design & Architecture Masterclass</h1>
-    <p class="subtitle">Enterprise API contracts: idempotent endpoint design, gRPC protobuf serialization, GraphQL schema federation, token bucket throttling, and OAuth2/OIDC security.</p>
+    <p class="subtitle">Enterprise API engineering: REST/HTTP/2-3 QUIC, GraphQL Federation &amp; gRPC Protobuf, WebSockets/SSE/HMAC Webhooks/AsyncAPI, OpenAPI 3.1/Spectral/Buf/Pact, keyset pagination &amp; ETag/CDN caching, Redis Lua rate limiting, load shedding, Idempotency-Key &amp; RFC 9457, OAuth 2.1/DPoP/JWKS/Zanzibar/OPA/OWASP Top 10, Kong/Gateway API/Istio Ambient, OpenTelemetry/k6, SDK codegen/metering/MCP, and Strangler Fig/retry-storm runbooks.</p>
   </div>
 
   <div class="stats">
-    <div class="stat"><div class="n">6</div><div class="l">Subsections</div></div>
-    <div class="stat"><div class="n">24</div><div class="l">Concepts</div></div>
+    <div class="stat"><div class="n">11</div><div class="l">Subsections</div></div>
+    <div class="stat"><div class="n">55</div><div class="l">Concepts</div></div>
     <div class="stat"><div class="n">100%</div><div class="l">Curated</div></div>
-    <div class="stat"><div class="n">25+</div><div class="l">Verified Docs &amp; Labs</div></div>
+    <div class="stat"><div class="n">60+</div><div class="l">Verified Docs &amp; Labs</div></div>
   </div>
 
   <div class="overall-progress">
     <span class="lbl">Masterclass Progress</span>
     <div class="bar-track"><div class="bar-fill" id="overall-bar"></div></div>
-    <span class="pct" id="overall-pct">0 / 24</span>
+    <span class="pct" id="overall-pct">0 / 55</span>
   </div>
 
   <div class="controls">
@@ -824,7 +824,7 @@ html.black, html[data-theme="black"] {
       <button class="filter-btn" data-filter="status" data-val="undone">Not Done</button>
       <button class="filter-btn status-bookmarked" data-filter="status" data-val="bookmarked">★ Bookmarked</button>
       <span class="sep"></span>
-      <div class="search"><input id="search-input" placeholder="Search 24 concepts…" type="search"/></div>
+      <div class="search"><input id="search-input" placeholder="Search 55 concepts…" type="search"/></div>
       <button class="icon-btn" id="random-btn" title="Random concept">🎲</button>
       <button class="icon-btn" id="theme-toggle" title="Toggle theme">🌓</button>
       <button class="icon-btn" onclick="window.print()" title="Print">🖨️</button>
@@ -838,13 +838,7 @@ html.black, html[data-theme="black"] {
     <div class="focus-bar-left">
       <span class="focus-bar-pill">Domain 16 of 16</span>
       <span class="focus-bar-title">Production API Design & Architecture</span>
-      <span class="focus-bar-stats">24 concepts &bull; 6 subsections</span>
-    </div>
-    <div class="focus-bar-right">
-      <button type="button" class="focus-btn" onclick="navigateDomain(-1)">← Prev Domain</button>
-      <button type="button" class="focus-btn view-all-btn" onclick="switchDomain('all')">🌐 View All (16)</button>
-      <button type="button" class="focus-btn" onclick="navigateDomain(1)">Next Domain →</button>
-      
+      <span class="focus-bar-stats">55 concepts &bull; 11 subsections</span>
     </div>
   </div>
   <div class="section-banner" style="background:linear-gradient(135deg, hsl(285, 85%, 45%), hsl(305, 75%, 35%))">
@@ -852,311 +846,641 @@ html.black, html[data-theme="black"] {
     <div class="info">
       <div class="label">Section 16 of 16</div>
       <h2>16. Production API Design &amp; Architecture</h2>
-      <div class="meta">6 subsections · 24 concepts</div>
+      <div class="meta">11 subsections · 55 concepts</div>
     </div>
     <div class="ppg">
-      <div class="pct-text" data-pp-text="16">0 / 24</div>
+      <div class="pct-text" data-pp-text="16">0 / 55</div>
       <div class="pp-track"><div class="pp-fill" data-pp-fill="16"></div></div>
     </div>
   </div>
   <div class="section-desc">
-    <div class="tagline">Distributed contract engineering, protocol trade-offs, cryptographically secure tokens, and rate limiting.</div>
-    <div class="row"><b>Core Focus:</b> REST vs GraphQL vs gRPC, HTTP/2 multiplexing, JWT claims &amp; revocation, and sliding window rate limiting.</div>
-    <div class="row"><b>Production Trade-offs:</b> GraphQL client query flexibility vs backend N+1 complexity, gRPC binary efficiency vs browser REST accessibility.</div>
+    <div class="tagline">End-to-end Production API Design &amp; Architecture: REST/ROA, HTTP/2-3 QUIC multiplexing, GraphQL DataLoaders &amp; Apollo Federation vs BFF, gRPC Protobuf streaming, WebSockets/SSE/HMAC Webhooks/AsyncAPI 3.0, OpenAPI 3.1/Spectral/Buf/Stripe versioning/Pact, keyset pagination, ETag/CDN caching, Redis Lua rate limiting, adaptive load shedding, Idempotency-Key locks, circuit breakers/RFC 9457, OAuth 2.1/DPoP/JWKS/Zanzibar/OPA/OWASP API Top 10, Kong/Gateway API/Istio Ambient, OpenTelemetry/SLOs/Prism/k6, SDK codegen/Stripe metering/MCP, and Strangler Fig/retry-storm runbooks.</div>
+    <div class="row"><b>Core Focus:</b> Contract-first OpenAPI/Protobuf governance, stable keyset pagination &amp; ETag caching, distributed Redis rate limiting &amp; idempotency, OAuth 2.1 + JWKS + BOLA/SSRF defenses, Gateway API &amp; OTel tracing, and zero-downtime migrations.</div>
+    <div class="row"><b>Production Trade-offs:</b> REST cacheability &amp; simplicity vs GraphQL client flexibility vs gRPC binary throughput, BFF aggregation vs Federated subgraphs, and strict edge rate limiting vs adaptive concurrency load shedding.</div>
   </div>
   <div class="resources-section">
     <div class="head" onclick="this.parentElement.classList.toggle('open')">
       <h4>📚 Learn this domain</h4>
-      <div><span class="count">5 curated resources</span><span class="chevron">▶</span></div>
+      <div><span class="count">6 curated resources</span><span class="chevron">▶</span></div>
     </div>
     <div class="resources-body">
       <div class="res-grid">
-        <a class="res-link" href="https://www.youtube.com/watch?v=DQ57zYedMdQ" target="_blank" rel="noopener"><span class="res-icon">🎥</span><span class="res-title">API Design in System Design Interviews (Hello Interview)</span><span class="res-source">Hello Interview</span></a>
-        <a class="res-link" href="https://www.youtube.com/watch?v=MIJFyUPG4Z4" target="_blank" rel="noopener"><span class="res-icon">🎥</span><span class="res-title">Design a Distributed Rate Limiter (Hello Interview)</span><span class="res-source">Hello Interview</span></a>
         <a class="res-link" href="https://github.com/microsoft/api-guidelines" target="_blank" rel="noopener"><span class="res-icon">📋</span><span class="res-title">Microsoft REST API Guidelines</span><span class="res-source">Microsoft</span></a>
-        <a class="res-link" href="https://grpc.io/docs/what-is-grpc/core-concepts/" target="_blank" rel="noopener"><span class="res-icon">🚀</span><span class="res-title">gRPC Core Concepts and Architecture</span><span class="res-source">CNCF</span></a>
-        <a class="res-link" href="https://owasp.org/www-project-api-security/" target="_blank" rel="noopener"><span class="res-icon">🔐</span><span class="res-title">OWASP API Security Top 10</span><span class="res-source">OWASP</span></a>
+        <a class="res-link" href="https://google.aip.dev/general" target="_blank" rel="noopener"><span class="res-icon">📐</span><span class="res-title">Google API Improvement Proposals (AIPs)</span><span class="res-source">Google</span></a>
+        <a class="res-link" href="https://spec.openapis.org/oas/v3.1.0" target="_blank" rel="noopener"><span class="res-icon">📜</span><span class="res-title">OpenAPI 3.1 Specification</span><span class="res-source">OpenAPI</span></a>
+        <a class="res-link" href="https://grpc.io/docs/what-is-grpc/core-concepts/" target="_blank" rel="noopener"><span class="res-icon">🚀</span><span class="res-title">gRPC Core Concepts &amp; Architecture</span><span class="res-source">CNCF</span></a>
+        <a class="res-link" href="https://owasp.org/API-Security/editions/2023/en/0x11-t10/" target="_blank" rel="noopener"><span class="res-icon">🔐</span><span class="res-title">OWASP API Security Top 10 (2023)</span><span class="res-source">OWASP</span></a>
+        <a class="res-link" href="https://stoplight.io/open-source/spectral" target="_blank" rel="noopener"><span class="res-icon">🔍</span><span class="res-title">Spectral OpenAPI / AsyncAPI Linter</span><span class="res-source">Stoplight</span></a>
       </div>
     </div>
   </div>
   <div class="subsection">
-<div class="subsection-head">
-<span class="subsection-tag">16.1</span>
-<h3>API Architectural Paradigms, Protocols &amp; Wire Formats</h3>
-<span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
-</div>
-<div class="subsection-desc">Foundational transport protocols, architectural styles, and wire formats from REST to gRPC and full-duplex streaming.</div>
-<ol class="concepts">
-<li data-cid="16.1.1" data-name="rest resource oriented architecture roa">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">REST &amp; Resource-Oriented Architecture (ROA)</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Richardson Maturity Model (Level 0 to Level 3 HATEOAS), HTTP verb semantics (safe vs idempotent: GET, POST, PUT, PATCH, DELETE, HEAD, OPTIONS), standard status code taxonomies (200, 201, 204, 304, 400, 401, 403, 404, 409, 422, 429, 500, 502, 503), noun-based URI path hierarchies, and content negotiation via Accept and Content-Type.</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="Traversy Media" data-vdur="" data-vtitle="REST &amp; Resource-Oriented Architecture (ROA)" href="https://www.youtube.com/watch?v=-mN3VyJuCjM" rel="noopener" target="_blank" title="Watch walkthrough: REST &amp; Resource-Oriented Architecture (ROA)">🎬YT</a><a href="https://github.com/microsoft/api-guidelines" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-<li data-cid="16.1.2" data-name="graphql schemas execution apollo federation">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">GraphQL Schemas, Execution &amp; Apollo Federation</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Schema Definition Language (SDL), Queries, Mutations, Subscriptions, AST parsing and execution resolvers, the N+1 problem and DataLoader batching/memoization, Schema Stitching vs Apollo Federation (subgraphs, router, @key, @shareable), and query depth/cost analysis for security.</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="Fireship" data-vdur="" data-vtitle="GraphQL Schemas, Execution &amp; Apollo Federation" href="https://www.youtube.com/watch?v=yWzKJPw_VzM" rel="noopener" target="_blank" title="Watch walkthrough: GraphQL Schemas, Execution &amp; Apollo Federation">🎬YT</a><a href="https://graphql.org/learn/" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-<li data-cid="16.1.3" data-name="grpc protocol buffers protobuf v3">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">gRPC &amp; Protocol Buffers (Protobuf v3)</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">HTTP/2 multiplexed framing, binary wire encoding (varints, zigzag, length-delimited), proto3 interface definition, communication patterns (Unary, Server Streaming, Client Streaming, Bidirectional Streaming), gRPC-Web bridging, deadlines/cancellations, and metadata interceptors.</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="Hussein Nasser" data-vdur="" data-vtitle="gRPC &amp; Protocol Buffers (Protobuf v3)" href="https://www.youtube.com/watch?v=wcY7bvyE4q4" rel="noopener" target="_blank" title="Watch walkthrough: gRPC &amp; Protocol Buffers (Protobuf v3)">🎬YT</a><a href="https://grpc.io/docs/what-is-grpc/core-concepts/" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-<li data-cid="16.1.4" data-name="real time streaming apis websockets sse webhooks">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">Real-Time &amp; Streaming APIs: WebSockets, SSE &amp; Webhooks</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">WebSockets full-duplex persistent TCP frames (ws://, wss://), Server-Sent Events (SSE) unidirectional HTTP streaming (text/event-stream), Webhook outbound delivery patterns (HMAC-SHA256 signature verification, idempotency, exponential backoff retries, and dead-letter queues), and long polling fallback mechanics.</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="Fireship" data-vdur="" data-vtitle="Real-Time &amp; Streaming APIs: WebSockets, SSE &amp; Webhooks" href="https://www.youtube.com/watch?v=1BfCnjr_Vjg" rel="noopener" target="_blank" title="Watch walkthrough: Real-Time &amp; Streaming APIs: WebSockets, SSE &amp; Webhooks">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-</ol>
-</div>
-<div class="subsection">
-<div class="subsection-head">
-<span class="subsection-tag">16.2</span>
-<h3>API Specifications, Schema Governance &amp; Evolution</h3>
-<span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
-</div>
-<div class="subsection-desc">Machine-readable contract definitions, schema validation engines, versioning hygiene, and consumer-driven contract testing.</div>
-<ol class="concepts">
-<li data-cid="16.2.1" data-name="openapi specification oas 3 0 3 1 swagger ecosystem">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">OpenAPI Specification (OAS 3.0 &amp; 3.1) &amp; Swagger Ecosystem</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Contract-first design, YAML/JSON schemas, paths, operations, request bodies, reusable components, discriminators, automated client/server SDK code generation (OpenAPI Generator), and interactive documentation (Swagger UI, Redoc, Stoplight).</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="OpenAPI Specification (OAS 3.0 &amp; 3.1) &amp; Swagger Ecosystem" href="https://www.youtube.com/watch?v=mViFmjcDOoA" rel="noopener" target="_blank" title="Watch walkthrough: OpenAPI Specification (OAS 3.0 &amp; 3.1) &amp; Swagger Ecosystem">🎬YT</a><a href="https://spec.openapis.org/oas/v3.1.0" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-<li data-cid="16.2.2" data-name="asyncapi event driven message contracts">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">AsyncAPI &amp; Event-Driven Message Contracts</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Machine-readable specifications for asynchronous event architectures (Kafka topics, RabbitMQ queues, MQTT channels, WebSocket messages), channels, operations (send/receive), payload schemas, and protocol bindings.</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="IBM Technology" data-vdur="" data-vtitle="AsyncAPI &amp; Event-Driven Message Contracts" href="https://www.youtube.com/watch?v=A_fp7RaG5UY" rel="noopener" target="_blank" title="Watch walkthrough: AsyncAPI &amp; Event-Driven Message Contracts">🎬YT</a><a href="https://www.asyncapi.com/docs/concepts" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-<li data-cid="16.2.3" data-name="json schema validation consumer driven contract testing pact">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">JSON Schema Validation &amp; Consumer-Driven Contract Testing (Pact)</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Draft 2020-12 / Draft-07 schema validation engines (ajv, pydantic), consumer-driven contract testing with Pact, broker verification, preventing breaking schema regressions, and CI/CD contract validation gates.</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="Continuous Delivery" data-vdur="" data-vtitle="JSON Schema Validation &amp; Consumer-Driven Contract Testing (Pact)" href="https://www.youtube.com/watch?v=o3ViNZpTaKE" rel="noopener" target="_blank" title="Watch walkthrough: JSON Schema Validation &amp; Consumer-Driven Contract Testing (Pact)">🎬YT</a><a href="https://json-schema.org/learn/getting-started-step-by-step" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-<li data-cid="16.2.4" data-name="api versioning strategies schema evolution">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">API Versioning Strategies &amp; Schema Evolution</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">URI path versioning (/v1/), custom header versioning (Accept: application/vnd.company.v1+json), query parameter versioning, backward and forward compatibility rules (Additive Changes, Deprecation workflows via Sunset and Deprecation RFC headers, breaking change policies).</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="ByteByteGo" data-vdur="" data-vtitle="API Versioning Strategies &amp; Schema Evolution" href="https://www.youtube.com/watch?v=vsb4ZkUytrU" rel="noopener" target="_blank" title="Watch walkthrough: API Versioning Strategies &amp; Schema Evolution">🎬YT</a><a href="https://restfulapi.net/versioning/" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-</ol>
-</div>
-<div class="subsection">
-<div class="subsection-head">
-<span class="subsection-tag">16.3</span>
-<h3>Data Handling, Querying &amp; Transport Optimization</h3>
-<span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
-</div>
-<div class="subsection-desc">Scalable dataset traversal, conditional caching, compound filtering, and high-efficiency binary transport.</div>
-<ol class="concepts">
-<li data-cid="16.3.1" data-name="pagination patterns offset limit vs keyset cursor based">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">Pagination Patterns: Offset-Limit vs Keyset (Cursor-Based)</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Performance degradation of SQL OFFSET on large datasets, keyset/cursor pagination using indexed sort keys (created_at, id), encoding opaque cursors (Base64), RFC 5988 Link navigation headers, and infinite scrolling data contracts.</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="Hussein Nasser" data-vdur="" data-vtitle="Pagination Patterns: Offset-Limit vs Keyset (Cursor-Based)" href="https://www.youtube.com/watch?v=WUICbOOtAic" rel="noopener" target="_blank" title="Watch walkthrough: Pagination Patterns: Offset-Limit vs Keyset (Cursor-Based)">🎬YT</a><a href="https://jsonapi.org/format/#fetching-pagination" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-<li data-cid="16.3.2" data-name="advanced filtering multi field sorting sparse fieldsets">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">Advanced Filtering, Multi-Field Sorting &amp; Sparse Fieldsets</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">JSON:API style compound filtering (?filter[status]=active&amp;filter[price_gte]=100), dynamic multi-column ordering (?sort=-created_at,price), sparse fieldsets (?fields=id,title,author), and GraphQL field selection comparison.</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="Web Dev Simplified" data-vdur="" data-vtitle="Advanced Filtering, Multi-Field Sorting &amp; Sparse Fieldsets" href="https://www.youtube.com/watch?v=eR3mYCNEIbU" rel="noopener" target="_blank" title="Watch walkthrough: Advanced Filtering, Multi-Field Sorting &amp; Sparse Fieldsets">🎬YT</a><a href="https://jsonapi.org/format/#fetching-filtering" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-<li data-cid="16.3.3" data-name="http caching conditional requests cdn edge validation">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">HTTP Caching, Conditional Requests &amp; CDN Edge Validation</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Cache-Control directives (max-age, s-maxage, no-cache, no-store, must-revalidate, stale-while-revalidate), validator headers (Strong ETag vs Weak W/..., Last-Modified), conditional requests (If-None-Match -&gt; 304 Not Modified, If-Match optimistic concurrency), and CDN edge caching.</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="Computerphile" data-vdur="" data-vtitle="HTTP Caching, Conditional Requests &amp; CDN Edge Validation" href="https://www.youtube.com/watch?v=za182ut2vgQ" rel="noopener" target="_blank" title="Watch walkthrough: HTTP Caching, Conditional Requests &amp; CDN Edge Validation">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-<li data-cid="16.3.4" data-name="payload compression streaming binary encodings">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">Payload Compression, Streaming &amp; Binary Encodings</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">HTTP payload compression algorithms (Gzip, Brotli br), Content-Encoding vs Transfer-Encoding: chunked, newline-delimited JSON (NDJSON) streaming for large tabular exports, and binary payload serialization (MessagePack, CBOR, Avro).</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="Computerphile" data-vdur="" data-vtitle="Payload Compression, Streaming &amp; Binary Encodings" href="https://www.youtube.com/watch?v=vNQqe6PGCH4" rel="noopener" target="_blank" title="Watch walkthrough: Payload Compression, Streaming &amp; Binary Encodings">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Encoding" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-</ol>
-</div>
-<div class="subsection">
-<div class="subsection-head">
-<span class="subsection-tag">16.4</span>
-<h3>API Resilience, Traffic Management &amp; Fault Tolerance</h3>
-<span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
-</div>
-<div class="subsection-desc">Mitigating thundering herds, preventing duplicate billing, handling cascading downstream outages, and standardized error envelopes.</div>
-<ol class="concepts">
-<li data-cid="16.4.1" data-name="rate limiting throttling algorithms">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">Rate Limiting &amp; Throttling Algorithms</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Token Bucket, Leaky Bucket, Fixed Window Counter, Sliding Window Log, Sliding Window Counter; distributed atomic token enforcement with Redis Lua scripts; HTTP 429 Too Many Requests response standards (Retry-After, RateLimit-Limit, RateLimit-Remaining, RateLimit-Reset).</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="Hello Interview" data-vdur="" data-vtitle="Rate Limiting &amp; Throttling Algorithms" href="https://www.youtube.com/watch?v=MIJFyUPG4Z4" rel="noopener" target="_blank" title="Watch walkthrough: Rate Limiting &amp; Throttling Algorithms">🎬YT</a><a href="https://cloud.google.com/architecture/rate-limiting-strategies-techniques" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-<li data-cid="16.4.2" data-name="idempotency mechanisms duplicate request prevention">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">Idempotency Mechanisms &amp; Duplicate Request Prevention</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enterprise idempotency keys (Idempotency-Key / X-Idempotency-Key headers), distributed atomic deduplication locks (Redis, DynamoDB conditional writes), caching and replaying execution responses for retried mutating operations (payments, order processing).</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="Hello Interview" data-vdur="" data-vtitle="Idempotency Mechanisms &amp; Duplicate Request Prevention" href="https://www.youtube.com/watch?v=DQ57zYedMdQ" rel="noopener" target="_blank" title="Watch walkthrough: Idempotency Mechanisms &amp; Duplicate Request Prevention">🎬YT</a><a href="https://stripe.com/docs/api/idempotent_requests" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-<li data-cid="16.4.3" data-name="circuit breakers exponential backoff timeout budgets">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">Circuit Breakers, Exponential Backoff &amp; Timeout Budgets</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Distributed circuit breaker finite state machines (Closed, Open, Half-Open), failure threshold triggers, recovery probes, exponential backoff with full jitter formulas, deadline propagation across microservice call graphs, and graceful degradation fallbacks.</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="ByteByteGo" data-vdur="" data-vtitle="Circuit Breakers, Exponential Backoff &amp; Timeout Budgets" href="https://www.youtube.com/watch?v=ADHcBxEXvFA" rel="noopener" target="_blank" title="Watch walkthrough: Circuit Breakers, Exponential Backoff &amp; Timeout Budgets">🎬YT</a><a href="https://martinfowler.com/bliki/CircuitBreaker.html" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-<li data-cid="16.4.4" data-name="rfc 7807 rfc 9457 problem details standardized errors">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">RFC 7807 / RFC 9457 Problem Details &amp; Standardized Errors</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Structured machine-readable error representations (application/problem+json), standard fields (type, title, status, detail, instance, invalid_params), correlation/request trace IDs, suppressing internal stack traces, and developer-friendly error taxonomies.</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="IBM Technology" data-vdur="" data-vtitle="RFC 7807 / RFC 9457 Problem Details &amp; Standardized Errors" href="https://www.youtube.com/watch?v=5vC-IZFkwkg" rel="noopener" target="_blank" title="Watch walkthrough: RFC 7807 / RFC 9457 Problem Details &amp; Standardized Errors">🎬YT</a><a href="https://datatracker.ietf.org/doc/html/rfc7807" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-</ol>
-</div>
-<div class="subsection">
-<div class="subsection-head">
-<span class="subsection-tag">16.5</span>
-<h3>API Security, Identity Federation &amp; OWASP API Top 10</h3>
-<span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
-</div>
-<div class="subsection-desc">Cryptographic authentication, zero-trust mTLS, delegated authorization tokens, and vulnerability defense against the OWASP API Top 10.</div>
-<ol class="concepts">
-<li data-cid="16.5.1" data-name="api authentication mechanics api keys bearer tokens mtls">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">API Authentication Mechanics: API Keys, Bearer Tokens &amp; mTLS</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">API Key rotation and hashing (never raw in URLs), HTTP Bearer Authorization headers, Mutual TLS (mTLS) zero-trust bidirectional certificate validation for service-to-service communication, and client certificate thumbprint binding.</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="Hussein Nasser" data-vdur="" data-vtitle="API Authentication Mechanics: API Keys, Bearer Tokens &amp; mTLS" href="https://www.youtube.com/watch?v=7Q17ubqLfaM" rel="noopener" target="_blank" title="Watch walkthrough: API Authentication Mechanics: API Keys, Bearer Tokens &amp; mTLS">🎬YT</a><a href="https://owasp.org/www-project-api-security/" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-<li data-cid="16.5.2" data-name="oauth 2 0 framework openid connect oidc">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">OAuth 2.0 Framework &amp; OpenID Connect (OIDC)</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Authorization Code Grant with Proof Key for Code Exchange (PKCE) for public clients/SPAs, Client Credentials grant for machine-to-machine, Refresh Token rotation strategies, JSON Web Tokens (JWT: Header, Payload, Signature), asymmetric signing (RS256, ES256), and JWKS (.well-known/jwks.json) key verification.</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="ByteByteGo" data-vdur="" data-vtitle="OAuth 2.0 Framework &amp; OpenID Connect (OIDC)" href="https://www.youtube.com/watch?v=CPbvxxslDTU" rel="noopener" target="_blank" title="Watch walkthrough: OAuth 2.0 Framework &amp; OpenID Connect (OIDC)">🎬YT</a><a href="https://oauth.net/2/" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-<li data-cid="16.5.3" data-name="fine grained authorization rbac abac policy as code">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">Fine-Grained Authorization: RBAC, ABAC &amp; Policy as Code</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Role-Based Access Control (RBAC), Attribute-Based Access Control (ABAC) evaluating user/resource/environment attributes, OAuth scopes vs JWT claims, and Policy-as-Code engines (Open Policy Agent OPA / Rego, AWS Cedar, Zanzibar relationship-based access control ReBAC).</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="IBM Technology" data-vdur="" data-vtitle="Fine-Grained Authorization: RBAC, ABAC &amp; Policy as Code" href="https://www.youtube.com/watch?v=rvZ35YW4t5k" rel="noopener" target="_blank" title="Watch walkthrough: Fine-Grained Authorization: RBAC, ABAC &amp; Policy as Code">🎬YT</a><a href="https://www.openpolicyagent.org/docs/latest/" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-<li data-cid="16.5.4" data-name="owasp api security top 10 vulnerabilities defense in depth">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">OWASP API Security Top 10 Vulnerabilities &amp; Defense in Depth</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Broken Object Level Authorization (BOLA/IDOR) mitigations, Broken Function Level Authorization (BFLA), Unrestricted Resource Consumption, Mass Assignment / Object Property Level Authorization, Server-Side Request Forgery (SSRF) in webhook dispatchers, CORS policy (Access-Control-Allow-Origin, preflight OPTIONS), and input sanitization.</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="freeCodeCamp.org" data-vdur="" data-vtitle="OWASP API Security Top 10 Vulnerabilities &amp; Defense in Depth" href="https://www.youtube.com/watch?v=YYe0FdfdgDU" rel="noopener" target="_blank" title="Watch walkthrough: OWASP API Security Top 10 Vulnerabilities &amp; Defense in Depth">🎬YT</a><a href="https://owasp.org/API-Security/editions/2023/en/0x11-t10/" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-</ol>
-</div>
-<div class="subsection">
-<div class="subsection-head">
-<span class="subsection-tag">16.6</span>
-<h3>API Gateway Architecture, Service Mesh &amp; Observability</h3>
-<span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
-</div>
-<div class="subsection-desc">Edge routing topologies, east-west microservice traffic management, OpenTelemetry distributed tracing, and developer self-service.</div>
-<ol class="concepts">
-<li data-cid="16.6.1" data-name="api gateway architectural patterns topologies">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">API Gateway Architectural Patterns &amp; Topologies</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Edge gateway vs internal microgateway, reverse proxy routing, SSL/TLS termination, protocol translation (REST-to-gRPC, JSON-to-Kafka), request transformation, and top modern gateways (Kong Gateway, Apache APISIX, Traefik, AWS API Gateway, Envoy Proxy).</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="ByteByteGo" data-vdur="" data-vtitle="API Gateway Architectural Patterns &amp; Topologies" href="https://www.youtube.com/watch?v=6ULyxuHKxg8" rel="noopener" target="_blank" title="Watch walkthrough: API Gateway Architectural Patterns &amp; Topologies">🎬YT</a><a href="https://docs.konghq.com/gateway/latest/" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-<li data-cid="16.6.2" data-name="service mesh microservice east west traffic">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">Service Mesh &amp; Microservice East-West Traffic</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Envoy data plane sidecars, Istio / Linkerd control planes, mTLS automatic encryption, traffic management (canary deployments, percentage traffic splitting, fault injection), and circuit breaking at the infrastructure mesh layer.</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="IBM Technology" data-vdur="" data-vtitle="Service Mesh &amp; Microservice East-West Traffic" href="https://www.youtube.com/watch?v=16fgzklcF7Y" rel="noopener" target="_blank" title="Watch walkthrough: Service Mesh &amp; Microservice East-West Traffic">🎬YT</a><a href="https://istio.io/latest/about/service-mesh/" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-<li data-cid="16.6.3" data-name="distributed tracing metrics observability opentelemetry">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">Distributed Tracing, Metrics &amp; Observability (OpenTelemetry)</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">W3C Trace Context standards (traceparent, tracestate), OpenTelemetry (OTel) instrumentation, distributed trace context propagation across HTTP/gRPC boundaries, Jaeger and Zipkin visualization, and API Golden Signals (Latency, Traffic, Errors, Saturation).</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="ByteByteGo" data-vdur="" data-vtitle="Distributed Tracing, Metrics &amp; Observability (OpenTelemetry)" href="https://www.youtube.com/watch?v=lbrZ25eKUoI" rel="noopener" target="_blank" title="Watch walkthrough: Distributed Tracing, Metrics &amp; Observability (OpenTelemetry)">🎬YT</a><a href="https://opentelemetry.io/docs/concepts/what-is-opentelemetry/" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-<li data-cid="16.6.4" data-name="api developer experience dx mocking governance">
-<div class="done-check" title="Mark as done"></div>
-<div class="bookmark-star" title="Bookmark">☆</div>
-<div>
-<div class="cname">API Developer Experience (DX), Mocking &amp; Governance</div>
-<div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Developer self-service onboarding portals, interactive API documentation, sandbox environments and mock servers (Prism, Mockoon), API monetization and quota tiers, SDK maintenance automation, and enterprise schema linters (Spectral).</div>
-</div>
-<div class="res-links"><a class="video" data-start="0" data-vchannel="Continuous Delivery" data-vdur="" data-vtitle="API Developer Experience (DX), Mocking &amp; Governance" href="https://www.youtube.com/watch?v=_gQaygjm_hg" rel="noopener" target="_blank" title="Watch walkthrough: API Developer Experience (DX), Mocking &amp; Governance">🎬YT</a><a href="https://stoplight.io/open-source/spectral" rel="noopener" target="_blank" title="Official Reference">🌐Doc</a></div>
-</li>
-</ol>
-</div>
+    <div class="subsection-head">
+      <span class="subsection-tag">16.1</span>
+      <h3>API Architectural Paradigms, Protocols &amp; Transport Layers</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Foundational transport protocols and API paradigms from REST/ROA and HTTP/2-3 multiplexing to GraphQL DataLoaders, gRPC Protobuf binary framing, and Apollo Federation vs BFF.</div>
+    <ol class="concepts">
+      <li data-cid="16.1.1" data-name="rest resource oriented architecture roa richardson l0 l3 verbs status codes">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">REST &amp; Resource-Oriented Architecture (ROA): Richardson L0-L3, Verbs &amp; Status Codes</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Richardson Maturity Model (L0 to L3 HATEOAS), HTTP safe vs idempotent verb semantics (GET, POST, PUT, PATCH, DELETE), status taxonomies (200/201/204/304/400/401/403/404/409/422/429/503), and content negotiation.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=-mN3VyJuCjM" data-vtitle="REST &amp; Resource-Oriented Architecture (ROA): Richardson L0-L3, Verbs &amp; Status Codes" data-vchannel="ByteByteGo" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: REST &amp; Resource-Oriented Architecture (ROA): Richardson L0-L3, Verbs &amp; Status Codes">🎬YT</a><a href="https://github.com/microsoft/api-guidelines" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.1.2" data-name="http 1 1 vs http 2 multiplexing vs http 3 quic hol blocking connection reuse">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">HTTP/1.1 vs HTTP/2 Multiplexing vs HTTP/3 (QUIC): HOL Blocking &amp; Connection Reuse</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">TCP head-of-line blocking vs HTTP/2 HPACK header compression and single-connection stream multiplexing vs HTTP/3 UDP/QUIC 0-RTT handshakes and independent packet loss recovery.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=UMwQjFzTQXw" data-vtitle="HTTP/1.1 vs HTTP/2 Multiplexing vs HTTP/3 (QUIC): HOL Blocking &amp; Connection Reuse" data-vchannel="ByteByteGo" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: HTTP/1.1 vs HTTP/2 Multiplexing vs HTTP/3 (QUIC): HOL Blocking &amp; Connection Reuse">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Evolution_of_HTTP" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.1.3" data-name="graphql architecture sdl resolvers dataloader n 1 batching query cost">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">GraphQL Architecture: SDL, Resolvers, DataLoader N+1 Batching &amp; Query Cost</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Schema Definition Language (SDL), Queries/Mutations/Subscriptions, AST execution resolvers, preventing cascading DB queries with DataLoader batching/memoization, and query complexity limits.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=yWzKJPw_VzM" data-vtitle="GraphQL Architecture: SDL, Resolvers, DataLoader N+1 Batching &amp; Query Cost" data-vchannel="ByteByteGo" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: GraphQL Architecture: SDL, Resolvers, DataLoader N+1 Batching &amp; Query Cost">🎬YT</a><a href="https://graphql.org/learn/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.1.4" data-name="grpc protocol buffers protobuf v3 varints 4 streaming modes deadlines">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">gRPC &amp; Protocol Buffers (Protobuf v3): Varints, 4 Streaming Modes &amp; Deadlines</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">HTTP/2 multiplexed framing, binary wire encoding (varints, zigzag, tag-wire types), Unary and Server/Client/Bidirectional streaming, gRPC-Web bridging, deadlines, and metadata interceptors.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=wcY7bvyE4q4" data-vtitle="gRPC &amp; Protocol Buffers (Protobuf v3): Varints, 4 Streaming Modes &amp; Deadlines" data-vchannel="Java Techie" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: gRPC &amp; Protocol Buffers (Protobuf v3): Varints, 4 Streaming Modes &amp; Deadlines">🎬YT</a><a href="https://grpc.io/docs/what-is-grpc/core-concepts/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.1.5" data-name="graphql federation apollo router subgraphs vs bff trpc patterns">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">GraphQL Federation (Apollo Router / Subgraphs) vs BFF &amp; tRPC Patterns</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Composing domain subgraphs via Apollo Federation (@key, @shareable, query plans) vs dedicated Backend-for-Frontend (BFF) aggregation layers and end-to-end typed tRPC contracts.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=SSo-z16wEnc" data-vtitle="GraphQL Federation (Apollo Router / Subgraphs) vs BFF &amp; tRPC Patterns" data-vchannel="Going Headless with John" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: GraphQL Federation (Apollo Router / Subgraphs) vs BFF &amp; tRPC Patterns">🎬YT</a><a href="https://www.apollographql.com/docs/graphos/schema-design/federated-schemas/federation" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">16.2</span>
+      <h3>Real-Time, Streaming &amp; Event-Driven API Patterns</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Full-duplex WebSockets, HTTP Server-Sent Events (SSE), HMAC-signed outbound webhooks with DLQs, 202 Accepted async job workflows, and AsyncAPI 3.0 event contracts.</div>
+    <ol class="concepts">
+      <li data-cid="16.2.1" data-name="websockets ws wss full duplex frames heartbeats horizontal fanout">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">WebSockets (ws:// / wss://): Full-Duplex Frames, Heartbeats &amp; Horizontal Fanout</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">HTTP Upgrade handshakes, persistent bidirectional TCP frames, ping/pong keepalive liveness, slow-consumer backpressure, and scaling stateful sockets across pods via Redis Pub/Sub.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=1BfCnjr_Vjg" data-vtitle="WebSockets (ws:// / wss://): Full-Duplex Frames, Heartbeats &amp; Horizontal Fanout" data-vchannel="Fireship" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: WebSockets (ws:// / wss://): Full-Duplex Frames, Heartbeats &amp; Horizontal Fanout">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.2.2" data-name="server sent events sse unidirectional http streaming last event id llm tokens">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Server-Sent Events (SSE): Unidirectional HTTP Streaming, Last-Event-ID &amp; LLM Tokens</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Streaming text/event-stream frames natively over HTTP/2, automatic browser reconnection via Last-Event-ID cursors, proxy buffering traps (X-Accel-Buffering: no), and real-time LLM token streams.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=3Ud6Ds2abO8" data-vtitle="Server-Sent Events (SSE): Unidirectional HTTP Streaming, Last-Event-ID &amp; LLM Tokens" data-vchannel="TechPrep" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Server-Sent Events (SSE): Unidirectional HTTP Streaming, Last-Event-ID &amp; LLM Tokens">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.2.3" data-name="outbound webhooks engineering hmac sha256 signing replay windows dlqs">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Outbound Webhooks Engineering: HMAC-SHA256 Signing, Replay Windows &amp; DLQs</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Standard Webhooks signing (HMAC-SHA256 with constant-time compare and 5-minute timestamp tolerance), delivery idempotency IDs, exponential backoff retries, circuit breakers, and dead-letter queues.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=k2KkUzcdYtw" data-vtitle="Outbound Webhooks Engineering: HMAC-SHA256 Signing, Replay Windows &amp; DLQs" data-vchannel="LeepCast" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Outbound Webhooks Engineering: HMAC-SHA256 Signing, Replay Windows &amp; DLQs">🎬YT</a><a href="https://standardwebhooks.com/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.2.4" data-name="long running asynchronous apis http 202 accepted polling job state machines">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Long-Running Asynchronous APIs: HTTP 202 Accepted, Polling &amp; Job State Machines</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Returning HTTP 202 Accepted with Location/Retry-After headers for multi-second workflows, idempotent operation status endpoints (PENDING/RUNNING/SUCCEEDED/FAILED), and callback completion hooks.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=wEaeALcVj5c" data-vtitle="Long-Running Asynchronous APIs: HTTP 202 Accepted, Polling &amp; Job State Machines" data-vchannel="Tapan kumar Barik" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Long-Running Asynchronous APIs: HTTP 202 Accepted, Polling &amp; Job State Machines">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/architecture/patterns/async-request-reply" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.2.5" data-name="asyncapi 3 0 event driven contracts kafka amqp mqtt cloudevents">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">AsyncAPI 3.0 &amp; Event-Driven Contracts: Kafka, AMQP, MQTT &amp; CloudEvents</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Machine-readable specifications for asynchronous channels and message bindings (Kafka, RabbitMQ, WebSockets), CloudEvents metadata envelopes, and decoupling event producers from consumers.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=A_fp7RaG5UY" data-vtitle="AsyncAPI 3.0 &amp; Event-Driven Contracts: Kafka, AMQP, MQTT &amp; CloudEvents" data-vchannel="Devoxx" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: AsyncAPI 3.0 &amp; Event-Driven Contracts: Kafka, AMQP, MQTT &amp; CloudEvents">🎬YT</a><a href="https://www.asyncapi.com/docs/concepts" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">16.3</span>
+      <h3>API Specifications, Schema Governance &amp; Versioning Lifecycle</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Contract-first OpenAPI 3.1 and JSON Schema, automated Spectral/Buf linting, URI vs header vs date-based versioning, additive schema evolution with Sunset headers, and Pact/Schemathesis verification.</div>
+    <ol class="concepts">
+      <li data-cid="16.3.1" data-name="contract first openapi 3 1 oas json schema draft 2020 12">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Contract-First OpenAPI 3.1 (OAS) &amp; JSON Schema Draft 2020-12</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Designing YAML/JSON contracts before code, reusable $ref components, polymorphic oneOf/discriminator schemas, and automated client/server scaffolding with Swagger UI, Scalar, and Redoc.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=mViFmjcDOoA" data-vtitle="Contract-First OpenAPI 3.1 (OAS) &amp; JSON Schema Draft 2020-12" data-vchannel="Tutorials Pedia" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Contract-First OpenAPI 3.1 (OAS) &amp; JSON Schema Draft 2020-12">🎬YT</a><a href="https://spec.openapis.org/oas/v3.1.0" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.3.2" data-name="api style guides automated linting spectral redocly buf cli protobuf">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">API Style Guides &amp; Automated Linting: Spectral, Redocly &amp; Buf CLI (Protobuf)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enforcing consistent naming, pagination, error schemas, and security rules in CI via Spectral/Redocly rulesets, and blocking breaking Protobuf field/wire-type changes with Buf CLI.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=EOqZBvzQ27A" data-vtitle="API Style Guides &amp; Automated Linting: Spectral, Redocly &amp; Buf CLI (Protobuf)" data-vchannel="Code &amp; Learn" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: API Style Guides &amp; Automated Linting: Spectral, Redocly &amp; Buf CLI (Protobuf)">🎬YT</a><a href="https://buf.build/docs/breaking/overview/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.3.3" data-name="api versioning strategies uri path vs media type vs date based stripe version">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">API Versioning Strategies: URI Path vs Media-Type vs Date-Based (Stripe-Version)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comparing /v1/ path routing, Accept vendor media types (application/vnd.org.v2+json), and Stripe-style pinned release dates with backwards-compatible request/response transformer gates.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=LnPDUuaOUIE" data-vtitle="API Versioning Strategies: URI Path vs Media-Type vs Date-Based (Stripe-Version)" data-vchannel="Dot Net Tutorials" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: API Versioning Strategies: URI Path vs Media-Type vs Date-Based (Stripe-Version)">🎬YT</a><a href="https://docs.stripe.com/api/versioning" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.3.4" data-name="backward compatible schema evolution additive rules expand contract sunset headers">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Backward-Compatible Schema Evolution: Additive Rules, Expand-Contract &amp; Sunset Headers</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Making non-breaking additive changes (optional fields, tolerant readers), running multi-phase Expand-Contract field renames, and signaling retirements with RFC 8594 Sunset and Deprecation headers.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=vsb4ZkUytrU" data-vtitle="Backward-Compatible Schema Evolution: Additive Rules, Expand-Contract &amp; Sunset Headers" data-vchannel="Erik Wilde" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Backward-Compatible Schema Evolution: Additive Rules, Expand-Contract &amp; Sunset Headers">🎬YT</a><a href="https://datatracker.ietf.org/doc/html/rfc8594" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.3.5" data-name="consumer driven contract testing pact openapi diffing property fuzzing">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Consumer-Driven Contract Testing (Pact), OpenAPI Diffing &amp; Property Fuzzing</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Catching provider/consumer contract drift prior to deployment via Pact Broker verification matrices, JSON Schema validation, and OpenAPI diffing in pull-request CI gates.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=o3ViNZpTaKE" data-vtitle="Consumer-Driven Contract Testing (Pact), OpenAPI Diffing &amp; Property Fuzzing" data-vchannel="NeuralNine" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Consumer-Driven Contract Testing (Pact), OpenAPI Diffing &amp; Property Fuzzing">🎬YT</a><a href="https://docs.pact.io/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">16.4</span>
+      <h3>Data Modeling, Pagination, Filtering &amp; Transport Optimization</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Keyset cursor pagination vs offset traps, JSON:API compound filtering and sparse fieldsets, HTTP ETag/If-Match concurrency caching, edge CDN invalidation, and Brotli/NDJSON/CBOR wire optimization.</div>
+    <ol class="concepts">
+      <li data-cid="16.4.1" data-name="pagination topologies offset limit pitfalls vs keyset cursor based rfc 8288 link">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Pagination Topologies: Offset-Limit Pitfalls vs Keyset Cursor-Based (RFC 8288 Link)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why SQL OFFSET degrades linearly and drifts under concurrent inserts, implementing stable keyset/seek cursors over indexed tuples (created_at, id), Base64 opaque tokens, and Link headers.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=WUICbOOtAic" data-vtitle="Pagination Topologies: Offset-Limit Pitfalls vs Keyset Cursor-Based (RFC 8288 Link)" data-vchannel="Ambient Coder" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Pagination Topologies: Offset-Limit Pitfalls vs Keyset Cursor-Based (RFC 8288 Link)">🎬YT</a><a href="https://jsonapi.org/format/#fetching-pagination" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.4.2" data-name="compound filtering multi field sorting sparse fieldsets batch endpoints">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Compound Filtering, Multi-Field Sorting, Sparse Fieldsets &amp; Batch Endpoints</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Structured query grammars (?filter[status]=active&amp;sort=-created_at&amp;fields=id,title), preventing arbitrary unindexed SQL scans via allowlisted sort/filter ASTs, and transactional batch endpoints.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=eR3mYCNEIbU" data-vtitle="Compound Filtering, Multi-Field Sorting, Sparse Fieldsets &amp; Batch Endpoints" data-vchannel="Milan Jovanović" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Compound Filtering, Multi-Field Sorting, Sparse Fieldsets &amp; Batch Endpoints">🎬YT</a><a href="https://jsonapi.org/format/#fetching-filtering" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.4.3" data-name="http caching conditional requests cache control etag if match concurrency">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">HTTP Caching &amp; Conditional Requests: Cache-Control, ETag &amp; If-Match Concurrency</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Directives (max-age, s-maxage, private, no-cache vs no-store, Vary), 304 Not Modified bandwidth savings via If-None-Match, and preventing lost updates with If-Match optimistic locking (412).</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=za182ut2vgQ" data-vtitle="HTTP Caching &amp; Conditional Requests: Cache-Control, ETag &amp; If-Match Concurrency" data-vchannel="learn._engineering" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: HTTP Caching &amp; Conditional Requests: Cache-Control, ETag &amp; If-Match Concurrency">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.4.4" data-name="edge cdn caching invalidation surrogate keys stale while revalidate cache poisoning">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Edge CDN Caching &amp; Invalidation: Surrogate Keys, stale-while-revalidate &amp; Cache Poisoning</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Serving millisecond API reads from CDN edges with Surrogate-Key tag purging, non-blocking stale-while-revalidate refreshes, and avoiding Vary / Authorization header cache-poisoning leaks.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=vQvzvg12OjM" data-vtitle="Edge CDN Caching &amp; Invalidation: Surrogate Keys, stale-while-revalidate &amp; Cache Poisoning" data-vchannel="The Dev Whiteboard" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Edge CDN Caching &amp; Invalidation: Surrogate Keys, stale-while-revalidate &amp; Cache Poisoning">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Cache-Control" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.4.5" data-name="payload compression gzip br zstd chunked ndjson binary encodings">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Payload Compression (gzip / br / zstd), Chunked NDJSON &amp; Binary Encodings</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Negotiating Content-Encoding (Brotli/Zstd/Gzip) while guarding against BREACH side-channels, streaming large tabular exports as NDJSON, and compact binary encodings (MessagePack, CBOR, Avro).</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=vNQqe6PGCH4" data-vtitle="Payload Compression (gzip / br / zstd), Chunked NDJSON &amp; Binary Encodings" data-vchannel="aloneguid" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Payload Compression (gzip / br / zstd), Chunked NDJSON &amp; Binary Encodings">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Encoding" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">16.5</span>
+      <h3>API Resilience, Rate Limiting &amp; Fault Tolerance</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Distributed Redis Lua rate-limiting algorithms, adaptive concurrency load shedding, atomic Idempotency-Key deduplication, circuit breakers with jittered retries, and RFC 9457 ProblemDetails.</div>
+    <ol class="concepts">
+      <li data-cid="16.5.1" data-name="rate limiting algorithms token bucket leaky bucket sliding window redis lua">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Rate Limiting Algorithms: Token Bucket, Leaky Bucket, Sliding Window &amp; Redis Lua</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comparing Token Bucket burstiness, Leaky Bucket smoothing, Fixed Window boundary spikes, and Sliding Window Counters, enforced atomically across API nodes via Redis Lua scripts.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=MIJFyUPG4Z4" data-vtitle="Rate Limiting Algorithms: Token Bucket, Leaky Bucket, Sliding Window &amp; Redis Lua" data-vchannel="Hello Interview" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Rate Limiting Algorithms: Token Bucket, Leaky Bucket, Sliding Window &amp; Redis Lua">🎬YT</a><a href="https://cloud.google.com/architecture/rate-limiting-strategies-techniques" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.5.2" data-name="adaptive concurrency limits load shedding lifo codel http 429 headers">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Adaptive Concurrency Limits, Load Shedding (LIFO/CoDel) &amp; HTTP 429 Headers</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Protecting saturated backends via Little&#x27;s Law concurrency limits (AIMD/Vegas), shedding excess requests fast at the edge with LIFO queues and standardized 429 Retry-After / RateLimit-* headers.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=JAWgpC-NaW8" data-vtitle="Adaptive Concurrency Limits, Load Shedding (LIFO/CoDel) &amp; HTTP 429 Headers" data-vchannel="Tech Primers" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Adaptive Concurrency Limits, Load Shedding (LIFO/CoDel) &amp; HTTP 429 Headers">🎬YT</a><a href="https://aws.amazon.com/builders-library/using-load-shedding-to-avoid-overload/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.5.3" data-name="idempotency engineering idempotency key atomic locks request fingerprinting">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Idempotency Engineering: Idempotency-Key Atomic Locks &amp; Request Fingerprinting</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Preventing duplicate charges/orders using Idempotency-Key headers, payload SHA-256 mismatch detection (422), atomic in-flight locks (409), and cached response replay.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=DQ57zYedMdQ" data-vtitle="Idempotency Engineering: Idempotency-Key Atomic Locks &amp; Request Fingerprinting" data-vchannel="Hello Interview" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Idempotency Engineering: Idempotency-Key Atomic Locks &amp; Request Fingerprinting">🎬YT</a><a href="https://docs.stripe.com/api/idempotent_requests" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.5.4" data-name="circuit breakers bulkheads jittered exponential backoff retry storms">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Circuit Breakers, Bulkheads, Jittered Exponential Backoff &amp; Retry Storms</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Isolating failing dependencies with Closed/Open/Half-Open state machines, thread/semaphore bulkheads, full-jitter exponential backoff, and capping retry budgets to stop cascading storms.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ADHcBxEXvFA" data-vtitle="Circuit Breakers, Bulkheads, Jittered Exponential Backoff &amp; Retry Storms" data-vchannel="Defog Tech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Circuit Breakers, Bulkheads, Jittered Exponential Backoff &amp; Retry Storms">🎬YT</a><a href="https://martinfowler.com/bliki/CircuitBreaker.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.5.5" data-name="end to end timeout budgets deadline propagation rfc 9457 problemdetails">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">End-to-End Timeout Budgets, Deadline Propagation &amp; RFC 9457 ProblemDetails</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Subtracting elapsed hop time across RPC deadlines (grpc-timeout) to stop zombie work, and emitting standardized RFC 9457 application/problem+json error payloads without stack-trace leaks.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=5vC-IZFkwkg" data-vtitle="End-to-End Timeout Budgets, Deadline Propagation &amp; RFC 9457 ProblemDetails" data-vchannel="Bruce Hartpence - Learning Networks" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: End-to-End Timeout Budgets, Deadline Propagation &amp; RFC 9457 ProblemDetails">🎬YT</a><a href="https://datatracker.ietf.org/doc/html/rfc9457" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">16.6</span>
+      <h3>API Authentication, Identity Federation &amp; Authorization</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">API key prefixing, mTLS and DPoP sender-constrained tokens, OAuth 2.1 + PKCE and BFF sessions, JWT asymmetric JWKS rotation, ReBAC/Zanzibar authorization, and OPA/Cedar policy-as-code.</div>
+    <ol class="concepts">
+      <li data-cid="16.6.1" data-name="credential mechanics prefixed hashed api keys mtls dpop sender constrained tokens">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Credential Mechanics: Prefixed/Hashed API Keys, mTLS &amp; DPoP Sender-Constrained Tokens</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Prefixing and SHA-256 hashing API keys (never raw in query strings), Mutual TLS (mTLS) bidirectional certificate verification, and OAuth 2.0 DPoP proof-of-possession binding against token theft.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=7Q17ubqLfaM" data-vtitle="Credential Mechanics: Prefixed/Hashed API Keys, mTLS &amp; DPoP Sender-Constrained Tokens" data-vchannel="Web Dev Simplified" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Credential Mechanics: Prefixed/Hashed API Keys, mTLS &amp; DPoP Sender-Constrained Tokens">🎬YT</a><a href="https://owasp.org/www-project-api-security/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.6.2" data-name="oauth 2 1 openid connect oidc auth code pkce client credentials bff">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">OAuth 2.1 &amp; OpenID Connect (OIDC): Auth Code + PKCE, Client Credentials &amp; BFF</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Authorization Code + PKCE for SPAs/mobile, Client Credentials for M2M services, Refresh Token rotation with reuse detection, and keeping tokens out of browser JS via Backend-for-Frontend (BFF) cookies.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=CPbvxxslDTU" data-vtitle="OAuth 2.1 &amp; OpenID Connect (OIDC): Auth Code + PKCE, Client Credentials &amp; BFF" data-vchannel="InterSystems Learning Services" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: OAuth 2.1 &amp; OpenID Connect (OIDC): Auth Code + PKCE, Client Credentials &amp; BFF">🎬YT</a><a href="https://oauth.net/2.1/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.6.3" data-name="jwt engineering rs256 es256 eddsa signatures jwks key rotation revocation">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">JWT Engineering: RS256/ES256/EdDSA Signatures, JWKS Key Rotation &amp; Revocation</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Validating alg/kid/iss/aud/exp claims strictly (blocking alg=none confusion), caching .well-known/jwks.json with kid-miss refresh, short-TTL access tokens, and Redis revocation deny-lists.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=XynEZo2Tg8A" data-vtitle="JWT Engineering: RS256/ES256/EdDSA Signatures, JWKS Key Rotation &amp; Revocation" data-vchannel="TechDecode 360" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: JWT Engineering: RS256/ES256/EdDSA Signatures, JWKS Key Rotation &amp; Revocation">🎬YT</a><a href="https://datatracker.ietf.org/doc/html/rfc7517" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.6.4" data-name="authorization models scopes rbac abac rebac zanzibar openfga spicedb">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Authorization Models: Scopes, RBAC, ABAC &amp; ReBAC (Zanzibar / OpenFGA / SpiceDB)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Mapping OAuth scopes and coarse RBAC roles vs contextual ABAC predicates vs Google Zanzibar relationship graphs (OpenFGA / SpiceDB) for nested folder, org, and document permissions.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=rvZ35YW4t5k" data-vtitle="Authorization Models: Scopes, RBAC, ABAC &amp; ReBAC (Zanzibar / OpenFGA / SpiceDB)" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Authorization Models: Scopes, RBAC, ABAC &amp; ReBAC (Zanzibar / OpenFGA / SpiceDB)">🎬YT</a><a href="https://openfga.dev/docs/concepts" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.6.5" data-name="policy as code at the edge open policy agent opa rego cedar envoy ext authz">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Policy-as-Code at the Edge: Open Policy Agent (OPA / Rego), Cedar &amp; Envoy ext_authz</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Decoupling authorization logic from application handlers using Envoy ext_authz sidecars calling local OPA/Rego or AWS Cedar policy bundles with sub-millisecond in-memory evaluation.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=M7IwpC9WpIg" data-vtitle="Policy-as-Code at the Edge: Open Policy Agent (OPA / Rego), Cedar &amp; Envoy ext_authz" data-vchannel="Vincent Stevenson" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Policy-as-Code at the Edge: Open Policy Agent (OPA / Rego), Cedar &amp; Envoy ext_authz">🎬YT</a><a href="https://www.openpolicyagent.org/docs/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">16.7</span>
+      <h3>OWASP API Security Top 10 &amp; Zero-Trust Threat Mitigation</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Defending against BOLA/IDOR, BFLA, BOPLA mass assignment, GraphQL/regex resource exhaustion, SSRF/CORS/CSRF attacks, and shadow-API inventory &amp; PII redaction.</div>
+    <ol class="concepts">
+      <li data-cid="16.7.1" data-name="broken object level authorization bola idor broken function level auth bfla">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Broken Object Level Authorization (BOLA / IDOR) &amp; Broken Function Level Auth (BFLA)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enforcing tenant/owner-scoped database queries on every object lookup (stopping sequential ID enumeration), UUIDv4/opaque IDs, and separating admin/privileged endpoints with explicit BFLA guards.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=YYe0FdfdgDU" data-vtitle="Broken Object Level Authorization (BOLA / IDOR) &amp; Broken Function Level Auth (BFLA)" data-vchannel="freeCodeCamp.org" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Broken Object Level Authorization (BOLA / IDOR) &amp; Broken Function Level Auth (BFLA)">🎬YT</a><a href="https://owasp.org/API-Security/editions/2023/en/0xa1-broken-object-level-authorization/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.7.2" data-name="broken object property level authorization bopla mass assignment dto projection">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Broken Object Property Level Authorization (BOPLA): Mass Assignment &amp; DTO Projection</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Blocking unallowed field writes (is_admin, role, balance) with strict input DTO allowlists and preventing sensitive PII/internal-field leaks via explicit output response schemas.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ebRNkX0nwxY" data-vtitle="Broken Object Property Level Authorization (BOPLA): Mass Assignment &amp; DTO Projection" data-vchannel="CyberLearn Visual" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Broken Object Property Level Authorization (BOPLA): Mass Assignment &amp; DTO Projection">🎬YT</a><a href="https://owasp.org/API-Security/editions/2023/en/0xa3-broken-object-property-level-authorization/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.7.3" data-name="unrestricted resource consumption graphql depth cost limits payload caps redos">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Unrestricted Resource Consumption: GraphQL Depth/Cost Limits, Payload Caps &amp; ReDoS</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Preventing denial-of-wallet and DoS attacks via request body size caps, GraphQL persisted queries + depth/alias/cost limits, pagination max_page_size bounds, and linear-time regex engines.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=_XB11QaOp_g" data-vtitle="Unrestricted Resource Consumption: GraphQL Depth/Cost Limits, Payload Caps &amp; ReDoS" data-vchannel="Ostorlab Academy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Unrestricted Resource Consumption: GraphQL Depth/Cost Limits, Payload Caps &amp; ReDoS">🎬YT</a><a href="https://owasp.org/API-Security/editions/2023/en/0xa4-unrestricted-resource-consumption/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.7.4" data-name="ssrf in webhooks url fetchers strict cors csrf protections">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">SSRF in Webhooks &amp; URL Fetchers, Strict CORS &amp; CSRF Protections</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Validating outbound webhook/avatar URLs against DNS-rebind and private CIDR ranges (169.254.169.254, RFC 1918), enforcing exact CORS origin allowlists, and SameSite/anti-CSRF tokens.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Zyt7lUO3mY8" data-vtitle="SSRF in Webhooks &amp; URL Fetchers, Strict CORS &amp; CSRF Protections" data-vchannel="Loi Liang Yang" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: SSRF in Webhooks &amp; URL Fetchers, Strict CORS &amp; CSRF Protections">🎬YT</a><a href="https://owasp.org/API-Security/editions/2023/en/0xa7-server-side-request-forgery/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.7.5" data-name="shadow api discovery waf bot mitigation pii redaction secret leakage">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Shadow-API Discovery, WAF/Bot Mitigation, PII Redaction &amp; Secret Leakage</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating undocumented zombie/beta routes via automated API inventory discovery, layering WAF + bot/credential-stuffing defenses, and scrubbing tokens/PII from logs and error payloads.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=eTicinhBot8" data-vtitle="Shadow-API Discovery, WAF/Bot Mitigation, PII Redaction &amp; Secret Leakage" data-vchannel="AWS Events" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Shadow-API Discovery, WAF/Bot Mitigation, PII Redaction &amp; Secret Leakage">🎬YT</a><a href="https://owasp.org/API-Security/editions/2023/en/0x11-t10/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">16.8</span>
+      <h3>API Gateways, Ingress Controllers &amp; Service Mesh Architecture</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Edge vs internal gateways (Kong, APISIX, Envoy), Kubernetes Gateway API HTTPRoute/GRPCRoute, REST-to-gRPC transcoding, Istio Ambient/sidecar mTLS, and multi-region active-active routing.</div>
+    <ol class="concepts">
+      <li data-cid="16.8.1" data-name="api gateway topologies edge vs internal microgateway kong apisix envoy aws apigw">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">API Gateway Topologies: Edge vs Internal Microgateway (Kong, APISIX, Envoy, AWS APIGW)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Centralizing TLS termination, auth offloading, rate limiting, and routing without creating a monolith gateway bottleneck; comparing Kong, Apache APISIX, Envoy Gateway, Traefik, and AWS API Gateway.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=6ULyxuHKxg8" data-vtitle="API Gateway Topologies: Edge vs Internal Microgateway (Kong, APISIX, Envoy, AWS APIGW)" data-vchannel="ByteByteGo" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: API Gateway Topologies: Edge vs Internal Microgateway (Kong, APISIX, Envoy, AWS APIGW)">🎬YT</a><a href="https://docs.konghq.com/gateway/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.8.2" data-name="kubernetes ingress vs gateway api httproute grpcroute envoy filter chains">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Kubernetes Ingress vs Gateway API (HTTPRoute / GRPCRoute) &amp; Envoy Filter Chains</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Moving beyond annotation-heavy Ingress to role-oriented Gateway API (GatewayClass, Gateway, HTTPRoute, GRPCRoute) for weighted traffic splitting, header matching, and cross-namespace policy attachment.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=GhIrz-V9X6k" data-vtitle="Kubernetes Ingress vs Gateway API (HTTPRoute / GRPCRoute) &amp; Envoy Filter Chains" data-vchannel="That DevOps Guy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Kubernetes Ingress vs Gateway API (HTTPRoute / GRPCRoute) &amp; Envoy Filter Chains">🎬YT</a><a href="https://gateway-api.sigs.k8s.io/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.8.3" data-name="protocol translation request shaping rest to grpc transcoding claim check">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Protocol Translation &amp; Request Shaping: REST-to-gRPC Transcoding &amp; Claim-Check</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Exposing internal Protobuf gRPC microservices as external REST/JSON endpoints via Envoy gRPC-JSON transcoder filters, header sanitization, and S3 Claim-Check pointers for oversized payloads.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=NtkTMmKberk" data-vtitle="Protocol Translation &amp; Request Shaping: REST-to-gRPC Transcoding &amp; Claim-Check" data-vchannel="solo.io" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Protocol Translation &amp; Request Shaping: REST-to-gRPC Transcoding &amp; Claim-Check">🎬YT</a><a href="https://www.envoyproxy.io/docs/envoy/latest/configuration/http/http_filters/grpc_json_transcoder_filter" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.8.4" data-name="service mesh east west governance istio ambient vs sidecars spiffe mtls canaries">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Service Mesh East-West Governance: Istio Ambient vs Sidecars, SPIFFE mTLS &amp; Canaries</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Automating zero-trust SPIFFE/SPIRE mTLS, retries, fault injection, and L7 canary routing across internal APIs using Istio/Linkerd sidecars or ztunnel/waypoint Ambient Mesh.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=16fgzklcF7Y" data-vtitle="Service Mesh East-West Governance: Istio Ambient vs Sidecars, SPIFFE mTLS &amp; Canaries" data-vchannel="TechWorld with Nana" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Service Mesh East-West Governance: Istio Ambient vs Sidecars, SPIFFE mTLS &amp; Canaries">🎬YT</a><a href="https://istio.io/latest/about/service-mesh/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.8.5" data-name="multi region active active api routing anycast geodns failover draining">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Multi-Region Active-Active API Routing: Anycast, GeoDNS &amp; Failover Draining</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Routing callers to nearest healthy edges via Anycast/latency-based DNS, deep health checks vs shallow liveness probes, gray-failure detection, and graceful region evacuation without thundering herds.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=R0HWKmt_S6g" data-vtitle="Multi-Region Active-Active API Routing: Anycast, GeoDNS &amp; Failover Draining" data-vchannel="Master AWS with Yan" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multi-Region Active-Active API Routing: Anycast, GeoDNS &amp; Failover Draining">🎬YT</a><a href="https://aws.amazon.com/builders-library/avoiding-fallback-in-distributed-systems/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">16.9</span>
+      <h3>API Observability, Telemetry, Testing &amp; Release Safety</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">OpenTelemetry W3C distributed tracing, API Golden Signals &amp; SLO burn alerts, high-cardinality metric hygiene, Prism/WireMock contract sandboxes, and k6 tail-latency load &amp; chaos testing.</div>
+    <ol class="concepts">
+      <li data-cid="16.9.1" data-name="distributed tracing across apis opentelemetry w3c traceparent baggage">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Distributed Tracing Across APIs: OpenTelemetry, W3C traceparent &amp; Baggage</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Propagating W3C traceparent and tracestate headers seamlessly across REST, GraphQL, gRPC, and Kafka boundaries to reconstruct full request waterfall timelines in Jaeger/Tempo.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=lbrZ25eKUoI" data-vtitle="Distributed Tracing Across APIs: OpenTelemetry, W3C traceparent &amp; Baggage" data-vchannel="raksrahul" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Distributed Tracing Across APIs: OpenTelemetry, W3C traceparent &amp; Baggage">🎬YT</a><a href="https://opentelemetry.io/docs/concepts/what-is-opentelemetry/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.9.2" data-name="api golden signals slos p95 p99 percentiles error budgets burn alerts">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">API Golden Signals &amp; SLOs: p95/p99 Percentiles, Error Budgets &amp; Burn Alerts</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Tracking Latency, Traffic, Errors, and Saturation; why averages lie compared to p95/p99 histograms; defining availability/latency SLOs and multi-window error-budget burn-rate alerts.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=-U9E1PhrM3o" data-vtitle="API Golden Signals &amp; SLOs: p95/p99 Percentiles, Error Budgets &amp; Burn Alerts" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: API Golden Signals &amp; SLOs: p95/p99 Percentiles, Error Budgets &amp; Burn Alerts">🎬YT</a><a href="https://sre.google/sre-book/monitoring-distributed-systems/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.9.3" data-name="structured api audit logging correlation ids high cardinality metric traps">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Structured API Audit Logging, Correlation IDs &amp; High-Cardinality Metric Traps</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Emitting JSON access/audit logs with X-Request-ID and trace_id correlation while keeping raw path IDs, user IDs, and UUIDs out of Prometheus metric labels (HTTP route templates only).</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=hLvwoow3XTk" data-vtitle="Structured API Audit Logging, Correlation IDs &amp; High-Cardinality Metric Traps" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Structured API Audit Logging, Correlation IDs &amp; High-Cardinality Metric Traps">🎬YT</a><a href="https://opentelemetry.io/docs/specs/semconv/http/http-spans/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.9.4" data-name="mock servers sandbox environments prism wiremock deterministic fault injection">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Mock Servers &amp; Sandbox Environments: Prism, WireMock &amp; Deterministic Fault Injection</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Unblocking frontend/partner teams via OpenAPI-driven Prism mock servers, deterministic WireMock stubs for 429/503/timeout testing, and isolated Stripe-style test-mode sandboxes.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=aH0W3mQyOOA" data-vtitle="Mock Servers &amp; Sandbox Environments: Prism, WireMock &amp; Deterministic Fault Injection" data-vchannel="Erik Wilde" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Mock Servers &amp; Sandbox Environments: Prism, WireMock &amp; Deterministic Fault Injection">🎬YT</a><a href="https://wiremock.org/docs/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.9.5" data-name="load chaos testing for apis k6 tail latency benchmarking canary gates">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Load &amp; Chaos Testing for APIs: k6, Tail-Latency Benchmarking &amp; Canary Gates</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Avoiding coordinated omission in k6 constant-arrival-rate load tests, measuring p99 degradation under dependency latency injection, and automating canary rollback gates.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ghuo8m7AXEM" data-vtitle="Load &amp; Chaos Testing for APIs: k6, Tail-Latency Benchmarking &amp; Canary Gates" data-vchannel="Alex Hyett" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Load &amp; Chaos Testing for APIs: k6, Tail-Latency Benchmarking &amp; Canary Gates">🎬YT</a><a href="https://grafana.com/docs/k6/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">16.10</span>
+      <h3>API Developer Experience (DX), Portals &amp; Monetization</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Self-service developer portals and Time-to-First-Call, idiomatic multi-language SDK codegen, Stripe usage-based metering and quotas, multi-tenant fair queuing, and AI/MCP agentic APIs.</div>
+    <ol class="concepts">
+      <li data-cid="16.10.1" data-name="self service developer portals interactive docs time to first call ttfc">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Self-Service Developer Portals, Interactive Docs &amp; Time-to-First-Call (TTFC)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Optimizing developer onboarding with instant copy-paste curl/SDK snippets, interactive Scalar/Swagger/Redoc consoles, self-serve key provisioning, and sub-5-minute Time-to-First-Call.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=_gQaygjm_hg" data-vtitle="Self-Service Developer Portals, Interactive Docs &amp; Time-to-First-Call (TTFC)" data-vchannel="ByteByteGo" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Self-Service Developer Portals, Interactive Docs &amp; Time-to-First-Call (TTFC)">🎬YT</a><a href="https://swagger.io/docs/specification/v3_0/about/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.10.2" data-name="multi language sdk engineering stainless speakeasy retries pagination iterators">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Multi-Language SDK Engineering: Stainless, Speakeasy, Retries &amp; Pagination Iterators</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Generating idiomatic TypeScript, Python, Go, and Java SDKs from OpenAPI specs with built-in auto-pagination iterators, idempotency keys, typed error classes, and exponential retries.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=l8pU-ixfw2A" data-vtitle="Multi-Language SDK Engineering: Stainless, Speakeasy, Retries &amp; Pagination Iterators" data-vchannel="Stainless" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multi-Language SDK Engineering: Stainless, Speakeasy, Retries &amp; Pagination Iterators">🎬YT</a><a href="https://openapi-generator.tech/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.10.3" data-name="api monetization metering quota tiers usage based billing entitlements">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">API Monetization, Metering &amp; Quota Tiers: Usage-Based Billing &amp; Entitlements</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Aggregating high-volume API usage events asynchronously (idempotent meter events to Stripe/Lago), caching plan entitlements at the gateway edge, and soft vs hard quota cutoffs.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=o_6aujJ5WbM" data-vtitle="API Monetization, Metering &amp; Quota Tiers: Usage-Based Billing &amp; Entitlements" data-vchannel="Stripe Developers" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: API Monetization, Metering &amp; Quota Tiers: Usage-Based Billing &amp; Entitlements">🎬YT</a><a href="https://docs.stripe.com/billing/subscriptions/usage-based" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.10.4" data-name="multi tenant api isolation noisy neighbor fair queuing per tenant shards">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Multi-Tenant API Isolation: Noisy-Neighbor Fair Queuing &amp; Per-Tenant Shards</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Preventing single-tenant traffic bursts from starving shared pools via weighted fair queuing, shuffle sharding, per-tenant rate limits, and custom vanity CNAME domains.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=G4e8lRUAUlY" data-vtitle="Multi-Tenant API Isolation: Noisy-Neighbor Fair Queuing &amp; Per-Tenant Shards" data-vchannel="Kalpajyoti Handique" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multi-Tenant API Isolation: Noisy-Neighbor Fair Queuing &amp; Per-Tenant Shards">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/architecture/guide/multitenant/considerations/tenancy-models" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.10.5" data-name="ai native agentic apis model context protocol mcp tool schemas agent auth">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">AI-Native &amp; Agentic APIs: Model Context Protocol (MCP), Tool Schemas &amp; Agent Auth</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Designing deterministic tool-calling API schemas, exposing resources/tools cleanly via Model Context Protocol (MCP), machine-readable llms.txt docs, and scoped OAuth delegation for AI agents.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=eur8dUO9mvE" data-vtitle="AI-Native &amp; Agentic APIs: Model Context Protocol (MCP), Tool Schemas &amp; Agent Auth" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: AI-Native &amp; Agentic APIs: Model Context Protocol (MCP), Tool Schemas &amp; Agent Auth">🎬YT</a><a href="https://modelcontextprotocol.io/docs/learn/architecture" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">16.11</span>
+      <h3>Production API Migrations, Legacy Modernization &amp; Incident Runbooks</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Strangler Fig monolith decomposition, shadow-traffic zero-downtime migrations, retry storm &amp; pool exhaustion runbooks, JWKS/CORS/TLS outage triage, and Staff API architecture checklists.</div>
+    <ol class="concepts">
+      <li data-cid="16.11.1" data-name="strangler fig pattern decomposing monolith endpoints behind an edge proxy">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Strangler Fig Pattern: Decomposing Monolith Endpoints Behind an Edge Proxy</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Incrementally routing individual API paths from legacy monoliths to new microservices behind an API gateway without breaking client URLs, auth cookies, or transactional invariants.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=gwu3lVUvIqQ" data-vtitle="Strangler Fig Pattern: Decomposing Monolith Endpoints Behind an Edge Proxy" data-vchannel="Java Guides" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Strangler Fig Pattern: Decomposing Monolith Endpoints Behind an Edge Proxy">🎬YT</a><a href="https://learn.microsoft.com/en-us/azure/architecture/patterns/strangler-fig" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.11.2" data-name="zero downtime api migrations shadow traffic mirroring dual read verification">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Zero-Downtime API Migrations: Shadow Traffic Mirroring &amp; Dual-Read Verification</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Validating new API backends under real production payloads via asynchronous dark-traffic mirroring, automated response diffing, progressive canary weights, and safe old-version sunsetting.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=wm-fQncnWxY" data-vtitle="Zero-Downtime API Migrations: Shadow Traffic Mirroring &amp; Dual-Read Verification" data-vchannel="Past The Diagram" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Zero-Downtime API Migrations: Shadow Traffic Mirroring &amp; Dual-Read Verification">🎬YT</a><a href="https://martinfowler.com/bliki/ParallelChange.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.11.3" data-name="retry storms cascading 503s connection pool exhaustion incident runbooks">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Retry Storms, Cascading 503s &amp; Connection Pool Exhaustion Incident Runbooks</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Mitigating metastable retry amplification loops where every layer retries 3x (3^N storm), shedding non-critical traffic, disabling retries temporarily, and clearing leaked upstream sockets.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=l5ppBYwQ72o" data-vtitle="Retry Storms, Cascading 503s &amp; Connection Pool Exhaustion Incident Runbooks" data-vchannel="Programming Tutorials" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Retry Storms, Cascading 503s &amp; Connection Pool Exhaustion Incident Runbooks">🎬YT</a><a href="https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.11.4" data-name="clock skew jwks rotation outages cors preflight failures tls handshake triage">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Clock Skew, JWKS Rotation Outages, CORS Preflight Failures &amp; TLS Handshake Triage</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Diagnosing sudden 401 storms from missing JWKS cache-miss fallback or NTP clock drift, debugging OPTIONS CORS preflight blocks/missing Vary: Origin, and fixing expired intermediate TLS chains.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=rI_Rj8aCelg" data-vtitle="Clock Skew, JWKS Rotation Outages, CORS Preflight Failures &amp; TLS Handshake Triage" data-vchannel="How To Solve Pro" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Clock Skew, JWKS Rotation Outages, CORS Preflight Failures &amp; TLS Handshake Triage">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="16.11.5" data-name="staff api architecture review checklist latency security governance cost">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Staff API Architecture Review Checklist: Latency, Security, Governance &amp; Cost</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">End-to-end production sign-off: idempotency, cursor pagination, explicit timeouts, RFC 9457 errors, BOLA/rate-limit enforcement, OpenAPI linting, OTel spans, and backward compatibility.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Ch_IBiQvZ-c" data-vtitle="Staff API Architecture Review Checklist: Latency, Security, Governance &amp; Cost" data-vchannel="ByteMonk" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Staff API Architecture Review Checklist: Latency, Security, Governance &amp; Cost">🎬YT</a><a href="https://google.aip.dev/general" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
 </section>
-  <div class="sister-guides-card">
+      <div class="sister-guides-card">
     <div class="sister-title">🚀 Complete Engineering &amp; Cloud Masterclasses</div>
     <div class="sister-grid">
       <a class="sister-link" href="tech_aws.html">☁️ AWS Cloud</a>
@@ -1207,6 +1531,8 @@ window.SITE_SLUG = "cloud";
 
   const themeBtn = document.getElementById('theme-toggle');
   if (themeBtn) themeBtn.addEventListener('click', () => {
+    const navBtn = document.querySelector('[data-hub-theme]');
+    if (navBtn) { navBtn.click(); return; }
     let cur = localStorage.getItem(KEY_THEME) || 'dark';
     let next = cur === 'light' ? 'dark' : (cur === 'dark' ? 'black' : 'light');
     localStorage.setItem(KEY_THEME, next);
@@ -1234,6 +1560,17 @@ window.SITE_SLUG = "cloud";
     const txt = document.getElementById('overall-pct');
     if (bar) bar.style.width = pct + '%';
     if (txt) txt.textContent = d + ' / ' + all.length;
+    document.querySelectorAll('.section.domain-section').forEach(sec => {
+      const items = sec.querySelectorAll('.concepts li[data-cid]');
+      if (!items.length) return;
+      let sDone = 0;
+      items.forEach(li => { if (doneSet.has(li.dataset.cid)) sDone++; });
+      const sPct = Math.round((sDone / items.length) * 100);
+      const pTxt = sec.querySelector('[data-pp-text]');
+      if (pTxt) pTxt.textContent = sDone + ' / ' + items.length;
+      const pFill = sec.querySelector('[data-pp-fill]');
+      if (pFill) pFill.style.width = sPct + '%';
+    });
   }
 
   document.querySelectorAll('.concepts li[data-cid]').forEach(li => {
