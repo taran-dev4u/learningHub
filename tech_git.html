@@ -790,7 +790,7 @@ html.black, html[data-theme="black"] {
 
 </style>
 </head>
-<body>
+<body data-site="cloud">
 <div class="wrap">
   <div class="tech-breadcrumb">
     <a href="all_tech.html" class="tech-bc-home">← All-in-One Tech Portal</a>
@@ -799,43 +799,22 @@ html.black, html[data-theme="black"] {
   </div>
 
   <div class="hero">
-    <div class="edition">DevOps Architecture · Masterclass 03 · 6 Subsections · 28 Concepts</div>
+    <div class="edition">DevOps &amp; Version Control &middot; Masterclass 02 &middot; 11 Subsections &middot; 55 Concepts</div>
     <h1>Git & GitHub Architecture Masterclass</h1>
-    <p class="subtitle">Deep-dive into the Git DAG object model, index mechanics, interactive rebasing, cherry-picking, reflog disaster recovery, and enterprise GitHub workflows.</p>
+    <p class="subtitle">Deep-dive into Git &amp; GitHub architecture: object DB (blobs/trees/commits), Three Trees &amp; diffs, zdiff3/rerere merges, interactive rebase &amp; filter-repo, reflog/bisect forensics, worktrees/sparse-checkout/packfiles, hooks/SSH signing/LFS, refspecs/bundles, Merge Queues/Rulesets/CODEOWNERS, GitHub Actions OIDC/ARC/security, and emergency recovery runbooks.</p>
   </div>
 
-<div style="display:flex;gap:8px">
-      <a href="ConvertedDocs/Git/beej_guide_to_git.html" target="_blank" style="padding:6px 14px;font-size:12.5px;font-weight:700;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none">Read Offline Edition ↗</a>
-      <a href="https://beej.us/guide/bggit/html/split/index.html" target="_blank" rel="noopener noreferrer" style="padding:6px 14px;font-size:12.5px;font-weight:600;background:var(--surface-2);color:var(--text);border:1px solid var(--border);border-radius:6px;text-decoration:none">Original Web ↗</a>
-    </div>
-  </div>
-
-  <!-- Beej's Guide Recommended Reading Banner -->
-  <div class="beej-banner" style="background:var(--surface);border:1px solid var(--border);border-left:4px solid #f97316;border-radius:10px;padding:14px 18px;margin:20px 0 24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;box-shadow:var(--shadow)">
-    <div style="display:flex;align-items:center;gap:12px">
-      <span style="font-size:24px">📖</span>
-      <div>
-        <div style="font-weight:700;font-size:14px;color:var(--text)">Primary Recommended Reading: Beej's Guide to Git (Unabridged)</div>
-        <div style="font-size:12px;color:var(--muted)">Read Brian "Beej" Hall's legendary practical walkthrough covering staging, fast-forward merges, reflog resurrection, and worktrees.</div>
-      </div>
-    </div>
-    <div style="display:flex;gap:8px">
-      <a href="Git_Tutorial/index.html" target="_blank" style="padding:6px 14px;font-size:12.5px;font-weight:700;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none">Read Offline Edition ↗</a>
-      <a href="https://beej.us/guide/bggit/html/split/index.html" target="_blank" rel="noopener noreferrer" style="padding:6px 14px;font-size:12.5px;font-weight:600;background:var(--surface-2);color:var(--text);border:1px solid var(--border);border-radius:6px;text-decoration:none">Original Web ↗</a>
-    </div>
-  </div>
-
-  <div class="stats">
-    <div class="stat"><div class="n">6</div><div class="l">Subsections</div></div>
-    <div class="stat"><div class="n">28</div><div class="l">Concepts</div></div>
+<div class="stats">
+    <div class="stat"><div class="n">11</div><div class="l">Subsections</div></div>
+    <div class="stat"><div class="n">55</div><div class="l">Concepts</div></div>
     <div class="stat"><div class="n">100%</div><div class="l">Curated</div></div>
-    <div class="stat"><div class="n">15+</div><div class="l">Verified Docs &amp; Labs</div></div>
+    <div class="stat"><div class="n">60+</div><div class="l">Verified Docs &amp; Labs</div></div>
   </div>
 
   <div class="overall-progress">
     <span class="lbl">Masterclass Progress</span>
     <div class="bar-track"><div class="bar-fill" id="overall-bar"></div></div>
-    <span class="pct" id="overall-pct">0 / 28</span>
+    <span class="pct" id="overall-pct">0 / 55</span>
   </div>
 
   <div class="controls">
@@ -845,7 +824,7 @@ html.black, html[data-theme="black"] {
       <button class="filter-btn" data-filter="status" data-val="undone">Not Done</button>
       <button class="filter-btn status-bookmarked" data-filter="status" data-val="bookmarked">★ Bookmarked</button>
       <span class="sep"></span>
-      <div class="search"><input id="search-input" placeholder="Search 28 concepts…" type="search"/></div>
+      <div class="search"><input id="search-input" placeholder="Search 55 concepts…" type="search"/></div>
       <button class="icon-btn" id="random-btn" title="Random concept">🎲</button>
       <button class="icon-btn" id="theme-toggle" title="Toggle theme">🌓</button>
       <button class="icon-btn" onclick="window.print()" title="Print">🖨️</button>
@@ -854,56 +833,63 @@ html.black, html[data-theme="black"] {
   </div>
 
   <section class="section domain-section" data-domain="git" id="section-5" style="--section-color:hsl(12, 80%, 50%)">
-  <div id="git"></div>
-  <div class="domain-focus-bar">
-    <div class="focus-bar-left">
-      <span class="focus-bar-pill">Domain 5 of 16</span>
-      <span class="focus-bar-title">Git &amp; GitHub Architecture</span>
-      <span class="focus-bar-stats">28 concepts &bull; 6 subsections</span>
-    </div>
-    <div class="focus-bar-right">
-      <button class="focus-btn" onclick="navigateDomain(-1)" type="button">← Prev Domain</button>
-      <button class="focus-btn view-all-btn" onclick="switchDomain('all')" type="button">🌐 View All (16)</button>
-      <button class="focus-btn" onclick="navigateDomain(1)" type="button">Next Domain →</button>
-      <a class="focus-btn" href="Git_Tutorial/index.html" style="background:var(--accent);color:#fff">📘 Git Tutorial (38 Ch) ↗</a>
-      <a class="focus-btn masterclass-btn" href="all_tech.html#section-5">Tech Portal View ↗</a>
-    </div>
+<div id="git"></div>
+<div class="domain-focus-bar">
+<div class="focus-bar-left">
+<span class="focus-bar-pill">Domain 5 of 16</span>
+<span class="focus-bar-title">Git &amp; GitHub Architecture</span>
+<span class="focus-bar-stats">55 concepts &bull; 11 subsections</span>
+</div>
+</div>
+<div class="section-banner" style="background:linear-gradient(135deg, hsl(12, 85%, 45%), hsl(32, 75%, 35%))">
+<div class="num">5</div>
+<div class="info">
+<div class="label">Section 5 of 16</div>
+<h2>5. Git &amp; GitHub Architecture</h2>
+<div class="meta">11 subsections · 55 concepts</div>
+</div>
+<div class="ppg">
+<div class="pct-text" data-pp-text="5">0 / 55</div>
+<div class="pp-track"><div class="pp-fill" data-pp-fill="5"></div></div>
+</div>
+</div>
+<div class="section-desc">
+    <div class="tagline">End-to-end Git Internals &amp; GitHub Engineering: object DB (blobs/trees/commits/tags), Three Trees &amp; diff algorithms, zdiff3 &amp; rerere conflict engineering, interactive rebase &amp; git filter-repo, reflog/reset/revert/bisect/pickaxe, worktrees/submodules/sparse-checkout/packfiles, hooks/SSH commit signing/Git LFS/.gitattributes, refspecs/bundles, Merge Queues/Rulesets/CODEOWNERS, GitHub Actions OIDC/ARC/security hardening, and emergency recovery runbooks.</div>
+    <div class="row"><b>Core Focus:</b> Content-addressable DAG internals, safe history rewriting (--force-with-lease), reflog/bisect disaster recovery, monorepo partial clones &amp; worktrees, GitHub Rulesets &amp; OIDC Actions, and supply-chain SLSA/secret scanning.</div>
+    <div class="row"><b>Production Trade-offs:</b> Linear rebase history vs merge-commit provenance, Git submodules vs monorepo sparse-checkout, Git LFS pointers vs external artifact stores, and hosted vs ARC Kubernetes self-hosted runners.</div>
   </div>
-
-  <div class="section-banner" style="background:linear-gradient(135deg, hsl(12, 85%, 45%), hsl(32, 75%, 35%))">
-    <div class="num">5</div>
-    <div class="info">
-      <div class="label">Section 5 of 16</div>
-      <h2>5. Git &amp; GitHub Architecture</h2>
-      <div class="meta">6 subsections &middot; 28 concepts</div>
+  <div class="resources-section">
+    <div class="head" onclick="this.parentElement.classList.toggle('open')">
+      <h4>📚 Learn this domain</h4>
+      <div><span class="count">6 curated resources</span><span class="chevron">▶</span></div>
     </div>
-    <div class="ppg">
-      <div class="pct-text" data-pp-text="5">0 / 28</div>
-      <div class="pp-track"><div class="pp-bar" data-pp-bar="5"></div></div>
-    </div>
-  </div>
-
-  <div class="sec-desc">
-    <p><strong>Core Focus:</strong> Git DAG object model (blobs, trees, commits), 3 trees, staging, branching models, interactive rebase, cherry-pick, merge conflicts, reflog disaster recovery, worktrees, and Beej's guide to scary Git errors.</p>
-    <p><strong>Track Key:</strong> Object DB, Branching, Rebasing, Emergency Survival &amp; Advanced Workflows</p>
-  </div>
-
-    <div class="subsection">
-      <div class="subsection-head">
-        <span class="subsection-tag">5.1</span>
-        <h3>Git Architecture, Object Storage &amp; Internal Mechanics</h3>
-        <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    <div class="resources-body">
+      <div class="res-grid">
+        <a class="res-link" href="Git_Tutorial/index.html" target="_blank" rel="noopener"><span class="res-icon">📘</span><span class="res-title">Beej's Quick Guide to Git (38-Ch Offline Tutorial)</span><span class="res-source">Learning Hub</span></a>
+        <a class="res-link" href="https://git-scm.com/book/en/v2" target="_blank" rel="noopener"><span class="res-icon">📖</span><span class="res-title">Pro Git Book (2nd Edition, Official)</span><span class="res-source">Git SCM</span></a>
+        <a class="res-link" href="https://docs.github.com/en/actions" target="_blank" rel="noopener"><span class="res-icon">⚙️</span><span class="res-title">GitHub Actions &amp; Security Documentation</span><span class="res-source">GitHub Docs</span></a>
+        <a class="res-link" href="https://ohshitgit.com/" target="_blank" rel="noopener"><span class="res-icon">🛟</span><span class="res-title">Oh Shit, Git!?! — Emergency Recovery Guide</span><span class="res-source">Oh Shit, Git</span></a>
+        <a class="res-link" href="https://learngitbranching.js.org/" target="_blank" rel="noopener"><span class="res-icon">🌿</span><span class="res-title">Learn Git Branching (Interactive Visual Sandbox)</span><span class="res-source">Interactive</span></a>
+        <a class="res-link" href="https://github.com/newren/git-filter-repo" target="_blank" rel="noopener"><span class="res-icon">🧹</span><span class="res-title">git-filter-repo History Rewriting Tool</span><span class="res-source">GitHub</span></a>
       </div>
-      <div class="subsection-desc">Masterclass lessons covering Git Architecture, Object Storage &amp; Internal Mechanics architecture, operational mechanisms, and failure modes.</div>
-      <ol class="concepts">
-      <li data-cid="5.1.1" data-name="git object model blobs trees commits annotated tags in gitobjects">
+    </div>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">5.1</span>
+      <h3>Git Architecture, Object Storage &amp; Internal Mechanics</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Content-addressable object DB (blobs, trees, commits, tags), the three trees (.git/index), Myers/Histogram diff algorithms, git add -p hunk staging, and .gitignore precedence.</div>
+    <ol class="concepts">
+      <li data-cid="5.1.1" data-name="git object model blobs trees commits annotated tags in git objects">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
           <div class="cname">Git Object Model: Blobs, Trees, Commits &amp; Annotated Tags in .git/objects</div>
           <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Content-addressable key-value store, SHA-1/SHA-256 cryptographic hashing, immutable zlib blob compression, tree directory snapshots, and commit DAG parent pointers.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=9PGvN6k7xxE" data-vtitle="Git Object Model: Blobs, Trees, Commits &amp; Annotated Tags in .git/objects" data-vchannel="Computerphile" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Git Object Model: Blobs, Trees, Commits &amp; Annotated Tags in .git/objects">🎬YT</a><a href="Git_Tutorial/index.html#the-git-log-and-head" target="_blank" rel="noopener" title="Reference Guide: Git Object Model: Blobs, Trees, Commits &amp; Annotated Tags in .git/objects">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=1eHwkyOmb-4" data-vtitle="Git Object Model: Blobs, Trees, Commits &amp; Annotated Tags in .git/objects" data-vchannel="CodeLucky" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Git Object Model: Blobs, Trees, Commits &amp; Annotated Tags in .git/objects">🎬YT</a><a href="Git_Tutorial/index.html#the-git-log-and-head" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
       </li>
       <li data-cid="5.1.2" data-name="the three trees working directory staging area index git repository">
         <div class="done-check" title="Mark as done"></div>
@@ -912,296 +898,589 @@ html.black, html[data-theme="black"] {
           <div class="cname">The Three Trees: Working Directory, Staging Area (Index) &amp; Git Repository</div>
           <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">The tripartite architecture: untracked and modified files on disk, binary index staging area (.git/index), and committed object snapshots in HEAD.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=HVsySz-h9r4" data-vtitle="The Three Trees: Working Directory, Staging Area (Index) &amp; Git Repository" data-vchannel="freeCodeCamp.org" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: The Three Trees: Working Directory, Staging Area (Index) &amp; Git Repository">🎬YT</a><a href="Git_Tutorial/index.html#git-basics" target="_blank" rel="noopener" title="Reference Guide: The Three Trees: Working Directory, Staging Area (Index) &amp; Git Repository">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=HVsySz-h9r4" data-vtitle="The Three Trees: Working Directory, Staging Area (Index) &amp; Git Repository" data-vchannel="Corey Schafer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: The Three Trees: Working Directory, Staging Area (Index) &amp; Git Repository">🎬YT</a><a href="Git_Tutorial/index.html#git-basics" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
       </li>
-      <li data-cid="5.1.3" data-name="git diff internals working vs staging vs commit comparisons">
+      <li data-cid="5.1.3" data-name="git diff internals myers vs histogram algorithms tree comparisons">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Git Diff Internals: Working vs Staging vs Commit Comparisons</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Computing unified diffs with Myers and Histogram algorithms; comparing working tree to stage (git diff), stage to HEAD (git diff --staged), and branch comparisons (git diff A..B).</div>
+          <div class="cname">Git Diff Internals: Myers vs Histogram Algorithms &amp; Tree Comparisons</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Computing unified diffs with Myers and Histogram algorithms; comparing working tree to stage (git diff), stage to HEAD (git diff --staged), and branch ranges (git diff A..B).</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=kv89q222ehk" data-vtitle="Git Diff Internals: Working vs Staging vs Commit Comparisons" data-vchannel="Corey Schafer" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Git Diff Internals: Working vs Staging vs Commit Comparisons">🎬YT</a><a href="Git_Tutorial/index.html#diff" target="_blank" rel="noopener" title="Reference Guide: Git Diff Internals: Working vs Staging vs Commit Comparisons">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=kv89q222ehk" data-vtitle="Git Diff Internals: Myers vs Histogram Algorithms &amp; Tree Comparisons" data-vchannel="Sachin Walia" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Git Diff Internals: Myers vs Histogram Algorithms &amp; Tree Comparisons">🎬YT</a><a href="Git_Tutorial/index.html#diff" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
       </li>
-      <li data-cid="5.1.4" data-name="atomic commits git add -p patch staging commit hygiene">
+      <li data-cid="5.1.4" data-name="atomic commits git add p patch staging conventional commit hygiene">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Atomic Commits, git add -p Patch Staging &amp; Commit Hygiene</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Single-responsibility commits, interactive hunk-by-hunk staging with git add -p and s (split), and crafting conventional commit messages (feat, fix, chore, refactor).</div>
+          <div class="cname">Atomic Commits, git add -p Patch Staging &amp; Conventional Commit Hygiene</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Single-responsibility commits, interactive hunk-by-hunk staging with git add -p and s (split), amending local commits (--amend), and conventional commit messages.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=TpPjsOqT4TA" data-vtitle="Atomic Commits, git add -p Patch Staging &amp; Commit Hygiene" data-vchannel="Fireship" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Atomic Commits, git add -p Patch Staging &amp; Commit Hygiene">🎬YT</a><a href="Git_Tutorial/index.html#patch-mode-applying-partial-changes" target="_blank" rel="noopener" title="Reference Guide: Atomic Commits, git add -p Patch Staging &amp; Commit Hygiene">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=kVkgIUFLr6Q" data-vtitle="Atomic Commits, git add -p Patch Staging &amp; Conventional Commit Hygiene" data-vchannel="Automation eLearn" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Atomic Commits, git add -p Patch Staging &amp; Conventional Commit Hygiene">🎬YT</a><a href="Git_Tutorial/index.html#patch-mode-applying-partial-changes" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
       </li>
-      <li data-cid="5.1.5" data-name="file states short status flags gitignore pattern syntax">
+      <li data-cid="5.1.5" data-name="file states short status flags gitignore precedence git clean">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">File States, Short Status Flags &amp; .gitignore Pattern Syntax</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Untracked, unmodified, modified, and staged lifecycle; rapid diagnostics with git status -s; .gitignore globbing rules, negation patterns (!), and cleaning untracked files (git clean -fd).</div>
+          <div class="cname">File States, Short Status Flags, .gitignore Precedence &amp; git clean</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Untracked, unmodified, modified, and staged lifecycle; rapid diagnostics with git status -s; .gitignore globbing rules, negation (!), and purging untracked files via git clean -fd.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ErJyWO8TGoM" data-vtitle="File States, Short Status Flags &amp; .gitignore Pattern Syntax" data-vchannel="Traversy Media" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: File States, Short Status Flags &amp; .gitignore Pattern Syntax">🎬YT</a><a href="Git_Tutorial/index.html#file-states" target="_blank" rel="noopener" title="Reference Guide: File States, Short Status Flags &amp; .gitignore Pattern Syntax">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ErJyWO8TGoM" data-vtitle="File States, Short Status Flags, .gitignore Precedence &amp; git clean" data-vchannel="codebasics" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: File States, Short Status Flags, .gitignore Precedence &amp; git clean">🎬YT</a><a href="Git_Tutorial/index.html#ignoring-files-with-.gitignore" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
       </li>
-      </ol>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">5.2</span>
+      <h3>Branching Internals, Merging &amp; Conflict Engineering</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection">
-      <div class="subsection-head">
-        <span class="subsection-tag">5.2</span>
-        <h3>Branching Strategies, Merging &amp; Interactive Rebasing</h3>
-        <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
-      </div>
-      <div class="subsection-desc">Masterclass lessons covering Branching Strategies, Merging &amp; Interactive Rebasing architecture, operational mechanisms, and failure modes.</div>
-      <ol class="concepts">
-      <li data-cid="5.2.1" data-name="branching workflows trunk-based development vs gitflow">
+    <div class="subsection-desc">Lightweight 41-byte branch pointers, Trunk-Based vs GitFlow, fast-forward vs 3-way ort merges, zdiff3 conflict markers, git rerere resolution caching, and git switch/restore ergonomics.</div>
+    <ol class="concepts">
+      <li data-cid="5.2.1" data-name="branch pointers workflows git refs heads trunk based development vs gitflow">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Branching Workflows: Trunk-Based Development vs GitFlow</div>
+          <div class="cname">Branch Pointers &amp; Workflows: .git/refs/heads/, Trunk-Based Development vs GitFlow</div>
           <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Fast-moving short-lived feature branches in trunk-based CI/CD vs release-branching in GitFlow; branch pointers as 41-byte ref files in .git/refs/heads/.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=e2IbNHi4uCI" data-vtitle="Branching Workflows: Trunk-Based Development vs GitFlow" data-vchannel="freeCodeCamp.org" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Branching Workflows: Trunk-Based Development vs GitFlow">🎬YT</a><a href="Git_Tutorial/index.html#branches-and-fast-forward-merges" target="_blank" rel="noopener" title="Reference Guide: Branching Workflows: Trunk-Based Development vs GitFlow">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=e2IbNHi4uCI" data-vtitle="Branch Pointers &amp; Workflows: .git/refs/heads/, Trunk-Based Development vs GitFlow" data-vchannel="freeCodeCamp.org" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Branch Pointers &amp; Workflows: .git/refs/heads/, Trunk-Based Development vs GitFlow">🎬YT</a><a href="Git_Tutorial/index.html#branches-and-fast-forward-merges" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
       </li>
-      <li data-cid="5.2.2" data-name="merge mechanics fast-forward merges vs true 3-way merge commits">
+      <li data-cid="5.2.2" data-name="merge mechanics fast forward merges vs true 3 way merge commits ort">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Merge Mechanics: Fast-Forward Merges vs True 3-Way Merge Commits</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Fast-forward pointer updates without new commits, 3-way merges identifying common merge bases, --no-ff merge commits, and recursive vs ort merge strategies.</div>
+          <div class="cname">Merge Mechanics: Fast-Forward Merges vs True 3-Way Merge Commits (ort)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Fast-forward pointer updates without new commits, 3-way merges identifying common merge bases, --no-ff merge commits, --squash merges, and recursive vs ort strategies.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=W5ek8Y3UUs4" data-vtitle="Merge Mechanics: Fast-Forward Merges vs True 3-Way Merge Commits" data-vchannel="The Net Ninja" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Merge Mechanics: Fast-Forward Merges vs True 3-Way Merge Commits">🎬YT</a><a href="Git_Tutorial/index.html#merge" target="_blank" rel="noopener" title="Reference Guide: Merge Mechanics: Fast-Forward Merges vs True 3-Way Merge Commits">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=W5ek8Y3UUs4" data-vtitle="Merge Mechanics: Fast-Forward Merges vs True 3-Way Merge Commits (ort)" data-vchannel="Cloud With Raj" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Merge Mechanics: Fast-Forward Merges vs True 3-Way Merge Commits (ort)">🎬YT</a><a href="Git_Tutorial/index.html#merge" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
       </li>
-      <li data-cid="5.2.3" data-name="merge conflict anatomy conflict markers resolution workflows">
+      <li data-cid="5.2.3" data-name="merge conflict anatomy diff3 zdiff3 markers resolution git mergetool">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Merge Conflict Anatomy, Conflict Markers &amp; Resolution Workflows</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Dissecting conflict markers (&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD, =======, &gt;&gt;&gt;&gt;&gt;&gt;&gt;), resolving overlapping line changes, using git status during conflict states, and git merge --abort.</div>
+          <div class="cname">Merge Conflict Anatomy, diff3/zdiff3 Markers &amp; Resolution (git mergetool)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Dissecting conflict markers (&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD, |||||||, =======, &gt;&gt;&gt;&gt;&gt;&gt;&gt;), enabling merge.conflictStyle=zdiff3 to inspect common ancestors, and visual resolution via git mergetool.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=JtIX3HJKwfo" data-vtitle="Merge Conflict Anatomy, Conflict Markers &amp; Resolution Workflows" data-vchannel="freeCodeCamp.org" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Merge Conflict Anatomy, Conflict Markers &amp; Resolution Workflows">🎬YT</a><a href="Git_Tutorial/index.html#merge" target="_blank" rel="noopener" title="Reference Guide: Merge Conflict Anatomy, Conflict Markers &amp; Resolution Workflows">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=JtIX3HJKwfo" data-vtitle="Merge Conflict Anatomy, diff3/zdiff3 Markers &amp; Resolution (git mergetool)" data-vchannel="The Coding Train" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Merge Conflict Anatomy, diff3/zdiff3 Markers &amp; Resolution (git mergetool)">🎬YT</a><a href="Git_Tutorial/index.html#mergetool" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
       </li>
-      <li data-cid="5.2.4" data-name="interactive rebasing git rebase -i pick squash reword fixup">
+      <li data-cid="5.2.4" data-name="git rerere reuse recorded resolution octopus merges merge base forensics">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Interactive Rebasing (git rebase -i): Pick, Squash, Reword &amp; Fixup</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Rewriting local commit histories, squashing fix commits, rewording commit messages, dropping unwanted commits, and handling rebase pauses (git rebase --continue / --abort).</div>
+          <div class="cname">git rerere (Reuse Recorded Resolution), Octopus Merges &amp; Merge Base Forensics</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Caching repeated conflict resolutions automatically across long-lived branches/rebases with rerere.enabled=true, and computing common ancestors via git merge-base.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=T470Rwop11Q" data-vtitle="Interactive Rebasing (git rebase -i): Pick, Squash, Reword &amp; Fixup" data-vchannel="Fireship" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Interactive Rebasing (git rebase -i): Pick, Squash, Reword &amp; Fixup">🎬YT</a><a href="Git_Tutorial/index.html#rebase" target="_blank" rel="noopener" title="Reference Guide: Interactive Rebasing (git rebase -i): Pick, Squash, Reword &amp; Fixup">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=7LOq4anMt0Y" data-vtitle="git rerere (Reuse Recorded Resolution), Octopus Merges &amp; Merge Base Forensics" data-vchannel="The Modern SDE" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: git rerere (Reuse Recorded Resolution), Octopus Merges &amp; Merge Base Forensics">🎬YT</a><a href="https://git-scm.com/docs/git-rerere" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="5.2.5" data-name="merge vs rebase trade-offs safe force pushing --force-with-lease">
+      <li data-cid="5.2.5" data-name="modern git ergonomics git switch git restore vs overloaded checkout">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Merge vs Rebase Trade-Offs &amp; Safe Force Pushing (--force-with-lease)</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Linear commit history vs preserved historical context; golden rule of rebasing on public branches; preventing collaborator overwrites with git push --force-with-lease.</div>
+          <div class="cname">Modern Git Ergonomics: git switch &amp; git restore vs Overloaded Checkout</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Disentangling overloaded git checkout: using git switch for branch creation/navigation (-c) and git restore for discarding working-tree or --staged changes safely.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=0chZFIZLR_0" data-vtitle="Merge vs Rebase Trade-Offs &amp; Safe Force Pushing (--force-with-lease)" data-vchannel="freeCodeCamp.org" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Merge vs Rebase Trade-Offs &amp; Safe Force Pushing (--force-with-lease)">🎬YT</a><a href="Git_Tutorial/index.html#rebase" target="_blank" rel="noopener" title="Reference Guide: Merge vs Rebase Trade-Offs &amp; Safe Force Pushing (--force-with-lease)">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=TpPjsOqT4TA" data-vtitle="Modern Git Ergonomics: git switch &amp; git restore vs Overloaded Checkout" data-vchannel="CodeLucky" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Modern Git Ergonomics: git switch &amp; git restore vs Overloaded Checkout">🎬YT</a><a href="https://git-scm.com/docs/git-switch" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      </ol>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">5.3</span>
+      <h3>History Rewriting, Interactive Rebasing &amp; Patch Workflows</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection">
-      <div class="subsection-head">
-        <span class="subsection-tag">5.3</span>
-        <h3>Disaster Recovery, History Manipulation &amp; Undos</h3>
-        <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
-      </div>
-      <div class="subsection-desc">Masterclass lessons covering Disaster Recovery, History Manipulation &amp; Undos architecture, operational mechanisms, and failure modes.</div>
-      <ol class="concepts">
-      <li data-cid="5.3.1" data-name="git reflog recovering lost commits deleted branches broken rebases">
+    <div class="subsection-desc">Linear rebasing and conflict replay, interactive rebase squash/fixup/autosquash, stacked PRs with --update-refs and --force-with-lease, cherry-pick/format-patch, and git filter-repo history surgery.</div>
+    <ol class="concepts">
+      <li data-cid="5.3.1" data-name="linear rebasing git rebase upstream replay onto branch transplanting">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Linear Rebasing (git rebase), Upstream Replay &amp; --onto Branch Transplanting</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Replaying local commit diffs atop a moving upstream base, stepping through per-commit conflicts (--continue / --skip / --abort), and transplanting sub-branches via git rebase --onto.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=DkWDHzmMvyg" data-vtitle="Linear Rebasing (git rebase), Upstream Replay &amp; --onto Branch Transplanting" data-vchannel="Philomatics" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Linear Rebasing (git rebase), Upstream Replay &amp; --onto Branch Transplanting">🎬YT</a><a href="Git_Tutorial/index.html#rebase" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
+      </li>
+      <li data-cid="5.3.2" data-name="interactive rebasing git rebase i pick squash fixup reword autosquash">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Interactive Rebasing (git rebase -i): Pick, Squash, Fixup, Reword &amp; Autosquash</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Curating clean local commit histories by squashing noise, reordering commits, editing snapshots, and pairing git commit --fixup with rebase.autoSquash.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=IzrRqLO982Y" data-vtitle="Interactive Rebasing (git rebase -i): Pick, Squash, Fixup, Reword &amp; Autosquash" data-vchannel="GitTree" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Interactive Rebasing (git rebase -i): Pick, Squash, Fixup, Reword &amp; Autosquash">🎬YT</a><a href="https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="5.3.3" data-name="merge vs rebase trade offs stacked prs update refs force with lease">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Merge vs Rebase Trade-Offs, Stacked PRs (--update-refs) &amp; --force-with-lease</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Linear commit history vs preserved merge topology; updating stacked feature branches automatically with --update-refs; preventing teammate overwrites via --force-with-lease.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=0chZFIZLR_0" data-vtitle="Merge vs Rebase Trade-Offs, Stacked PRs (--update-refs) &amp; --force-with-lease" data-vchannel="ByteByteGo" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Merge vs Rebase Trade-Offs, Stacked PRs (--update-refs) &amp; --force-with-lease">🎬YT</a><a href="Git_Tutorial/index.html#collaboration-across-branches" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
+      </li>
+      <li data-cid="5.3.4" data-name="git cherry pick range splicing a b git format patch git am workflows">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">git cherry-pick, Range Splicing (A..B) &amp; git format-patch / git am Workflows</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Backporting hotfix commits across release branches with cherry-pick -x, exporting/applying mbox patch series via format-patch and git am for mailing-list workflows.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=DK63bv78Lg8" data-vtitle="git cherry-pick, Range Splicing (A..B) &amp; git format-patch / git am Workflows" data-vchannel="Steven Lee" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: git cherry-pick, Range Splicing (A..B) &amp; git format-patch / git am Workflows">🎬YT</a><a href="https://git-scm.com/docs/git-cherry-pick" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="5.3.5" data-name="deep history surgery git filter repo purging secrets splitting monorepos">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Deep History Surgery: git filter-repo (Purging Secrets &amp; Splitting Monorepos)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Replacing slow deprecated filter-branch with git filter-repo to scrub leaked credentials/large blobs across all commits or extract a subdirectory into a standalone repo.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=liCAFV8Rmbs" data-vtitle="Deep History Surgery: git filter-repo (Purging Secrets &amp; Splitting Monorepos)" data-vchannel="Ryan Orsinger" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Deep History Surgery: git filter-repo (Purging Secrets &amp; Splitting Monorepos)">🎬YT</a><a href="https://github.com/newren/git-filter-repo" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">5.4</span>
+      <h3>Disaster Recovery, Undo Mechanics &amp; Forensics</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Local .git/logs reflog resurrection, reset --soft/--mixed/--hard mechanics, public inverse reverts, binary regression hunting with git bisect, and blame/pickaxe archaeology.</div>
+    <ol class="concepts">
+      <li data-cid="5.4.1" data-name="git reflog recovering lost commits deleted branches broken rebases">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
           <div class="cname">Git Reflog: Recovering Lost Commits, Deleted Branches &amp; Broken Rebases</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">The local reference log tracking every HEAD movement (.git/logs/HEAD), finding orphaned commit hashes, and restoring deleted branches using git branch &lt;name&gt; HEAD@{n}.</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">The local reference log tracking every HEAD and branch movement (.git/logs/), locating orphaned commits after hard resets or bad rebases, and restoring via git branch &lt;name&gt; HEAD@{n}.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=fyhYSl-ACPc" data-vtitle="Git Reflog: Recovering Lost Commits, Deleted Branches &amp; Broken Rebases" data-vchannel="Fireship" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Git Reflog: Recovering Lost Commits, Deleted Branches &amp; Broken Rebases">🎬YT</a><a href="Git_Tutorial/index.html#the-reference-log-reflog" target="_blank" rel="noopener" title="Reference Guide: Git Reflog: Recovering Lost Commits, Deleted Branches &amp; Broken Rebases">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=fyhYSl-ACPc" data-vtitle="Git Reflog: Recovering Lost Commits, Deleted Branches &amp; Broken Rebases" data-vchannel="CodeLucky" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Git Reflog: Recovering Lost Commits, Deleted Branches &amp; Broken Rebases">🎬YT</a><a href="Git_Tutorial/index.html#the-reference-log-reflog" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
       </li>
-      <li data-cid="5.3.2" data-name="git reset modes --soft --mixed --hard demystified">
+      <li data-cid="5.4.2" data-name="git reset modes soft mixed hard demystified">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
           <div class="cname">Git Reset Modes: --soft, --mixed &amp; --hard Demystified</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Moving HEAD pointer: --soft (keeps changes staged in index), --mixed (resets index, keeps changes in working tree), and --hard (discards both index and working tree modifications).</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Moving branch pointers and HEAD: --soft (keeps changes staged), --mixed (resets index, keeps working tree), and --hard (discards both index and working tree modifications).</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=s1idhUiCk38" data-vtitle="Git Reset Modes: --soft, --mixed &amp; --hard Demystified" data-vchannel="Corey Schafer" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Git Reset Modes: --soft, --mixed &amp; --hard Demystified">🎬YT</a><a href="Git_Tutorial/index.html#reset" target="_blank" rel="noopener" title="Reference Guide: Git Reset Modes: --soft, --mixed &amp; --hard Demystified">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=s1idhUiCk38" data-vtitle="Git Reset Modes: --soft, --mixed &amp; --hard Demystified" data-vchannel="GitKraken" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Git Reset Modes: --soft, --mixed &amp; --hard Demystified">🎬YT</a><a href="Git_Tutorial/index.html#reset" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
       </li>
-      <li data-cid="5.3.3" data-name="git revert safe public undos via inverse commits">
+      <li data-cid="5.4.3" data-name="git revert safe public undos merge commit parent selection m 1">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Git Revert: Safe Public Undos via Inverse Commits</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Generating new commits that invert previous commit diffs without rewriting history; reverting single commits, merge commits with -m 1, and ranges of commits.</div>
+          <div class="cname">Git Revert: Safe Public Undos &amp; Merge Commit Parent Selection (-m 1)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Generating new inverse commits without rewriting shared history; safely reverting merge commits with -m 1 mainline selection and reverting multi-commit ranges cleanly.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ofEZoRhJn-s" data-vtitle="Git Revert: Safe Public Undos via Inverse Commits" data-vchannel="The Net Ninja" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Git Revert: Safe Public Undos via Inverse Commits">🎬YT</a><a href="Git_Tutorial/index.html#revert" target="_blank" rel="noopener" title="Reference Guide: Git Revert: Safe Public Undos via Inverse Commits">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ofEZoRhJn-s" data-vtitle="Git Revert: Safe Public Undos &amp; Merge Commit Parent Selection (-m 1)" data-vchannel="Learn Agentic AI" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Git Revert: Safe Public Undos &amp; Merge Commit Parent Selection (-m 1)">🎬YT</a><a href="Git_Tutorial/index.html#revert" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
       </li>
-      <li data-cid="5.3.4" data-name="modern git ergonomics git restore git switch vs overloaded checkout">
+      <li data-cid="5.4.4" data-name="git bisect binary searching history automated regression hunting">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Modern Git Ergonomics: git restore &amp; git switch vs Overloaded Checkout</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Disentangling overloaded git checkout: using git switch for branch navigation and creation (-c), and git restore for discarding uncommitted changes (--staged vs working copy).</div>
+          <div class="cname">Git Bisect: Binary Searching History &amp; Automated Regression Hunting</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Pinpointing the exact commit introducing a bug in O(log N) steps using git bisect start/good/bad, skipping unbuildable commits, and automating with git bisect run &lt;test-cmd&gt;.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=TpPjsOqT4TA" data-vtitle="Modern Git Ergonomics: git restore &amp; git switch vs Overloaded Checkout" data-vchannel="Fireship" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Modern Git Ergonomics: git restore &amp; git switch vs Overloaded Checkout">🎬YT</a><a href="Git_Tutorial/index.html#file-states" target="_blank" rel="noopener" title="Reference Guide: Modern Git Ergonomics: git restore &amp; git switch vs Overloaded Checkout">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=rPQVgCgFEqg" data-vtitle="Git Bisect: Binary Searching History &amp; Automated Regression Hunting" data-vchannel="Bebo &amp; Lulu - Nursery Rhymes" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Git Bisect: Binary Searching History &amp; Automated Regression Hunting">🎬YT</a><a href="https://git-scm.com/docs/git-bisect" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="5.3.5" data-name="git bisect binary searching history to pinpoint regressions">
+      <li data-cid="5.4.5" data-name="archaeology attribution git blame l git blame ignore revs pickaxe s g">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Git Bisect: Binary Searching History to Pinpoint Regressions</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Identifying the exact commit introducing a bug in O(log N) steps; git bisect start, git bisect bad, git bisect good, and automated binary searching with git bisect run &lt;script&gt;.</div>
+          <div class="cname">Archaeology &amp; Attribution: git blame -L, .git-blame-ignore-revs &amp; Pickaxe (-S/-G)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Line-by-line attribution with git blame -L, hiding bulk formatting commits via blame.ignoreRevsFile, and searching when code/strings appeared or vanished via git log -S / -G.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=rPQVgCgFEqg" data-vtitle="Git Bisect: Binary Searching History to Pinpoint Regressions" data-vchannel="Fireship" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Git Bisect: Binary Searching History to Pinpoint Regressions">🎬YT</a><a href="Git_Tutorial/index.html#appendix-other-references" target="_blank" rel="noopener" title="Reference Guide: Git Bisect: Binary Searching History to Pinpoint Regressions">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zbrvZPKEbDU" data-vtitle="Archaeology &amp; Attribution: git blame -L, .git-blame-ignore-revs &amp; Pickaxe (-S/-G)" data-vchannel="TechnOrchid" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Archaeology &amp; Attribution: git blame -L, .git-blame-ignore-revs &amp; Pickaxe (-S/-G)">🎬YT</a><a href="Git_Tutorial/index.html#whos-to-blame-for-this-code" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
       </li>
-      </ol>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">5.5</span>
+      <h3>Stashing, Worktrees, Submodules &amp; Monorepo Scaling</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection">
-      <div class="subsection-head">
-        <span class="subsection-tag">5.4</span>
-        <h3>Productivity Workflows, Stashing &amp; Power Tools</h3>
-        <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
-      </div>
-      <div class="subsection-desc">Masterclass lessons covering Productivity Workflows, Stashing &amp; Power Tools architecture, operational mechanisms, and failure modes.</div>
-      <ol class="concepts">
-      <li data-cid="5.4.1" data-name="git stash mechanics stashing staged untracked branching stashes">
+    <div class="subsection-desc">Git stash internals, parallel multi-branch git worktrees, submodules vs subtrees, sparse-checkout &amp; partial clones for massive monorepos, and packfiles / git maintenance.</div>
+    <ol class="concepts">
+      <li data-cid="5.5.1" data-name="git stash mechanics untracked u patch p apply vs pop stash branch">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Git Stash Mechanics: Stashing Staged, Untracked &amp; Branching Stashes</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Temporarily shelving uncommitted work with git stash push -m &#x27;msg&#x27;, applying vs popping, inspecting with git stash show -p, stashing untracked files (-u), and git stash branch.</div>
+          <div class="cname">Git Stash Mechanics: Untracked (-u), Patch (-p), Apply vs Pop &amp; Stash Branch</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Shelving dirty worktrees with git stash push -m, including untracked files (-u), staging selective hunks (-p), inspecting diffs (stash show -p), and promoting conflicts to a branch.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=KLEDKgMmbBI" data-vtitle="Git Stash Mechanics: Stashing Staged, Untracked &amp; Branching Stashes" data-vchannel="Corey Schafer" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Git Stash Mechanics: Stashing Staged, Untracked &amp; Branching Stashes">🎬YT</a><a href="Git_Tutorial/index.html#stash" target="_blank" rel="noopener" title="Reference Guide: Git Stash Mechanics: Stashing Staged, Untracked &amp; Branching Stashes">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=KLEDKgMmbBI" data-vtitle="Git Stash Mechanics: Untracked (-u), Patch (-p), Apply vs Pop &amp; Stash Branch" data-vchannel="Corey Schafer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Git Stash Mechanics: Untracked (-u), Patch (-p), Apply vs Pop &amp; Stash Branch">🎬YT</a><a href="Git_Tutorial/index.html#stash" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
       </li>
-      <li data-cid="5.4.2" data-name="git cherry-pick git worktrees for isolated multi-branch working">
+      <li data-cid="5.5.2" data-name="git worktrees git worktree parallel multi branch checkouts shared db">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Git Cherry-Pick &amp; Git Worktrees for Isolated Multi-Branch Working</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Splicing specific commits across divergent branches; utilizing git worktree add to check out and build multiple branches simultaneously in linked separate directories.</div>
+          <div class="cname">Git Worktrees (git worktree): Parallel Multi-Branch Checkouts &amp; Shared DB</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Checking out multiple branches simultaneously into separate directories sharing one .git object store so long builds, reviews, and AI coding agents never clash.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=efVKPUr9D1A" data-vtitle="Git Cherry-Pick &amp; Git Worktrees for Isolated Multi-Branch Working" data-vchannel="Fireship" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Git Cherry-Pick &amp; Git Worktrees for Isolated Multi-Branch Working">🎬YT</a><a href="Git_Tutorial/index.html#worktrees" target="_blank" rel="noopener" title="Reference Guide: Git Cherry-Pick &amp; Git Worktrees for Isolated Multi-Branch Working">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=efVKPUr9D1A" data-vtitle="Git Worktrees (git worktree): Parallel Multi-Branch Checkouts &amp; Shared DB" data-vchannel="KodeKloud" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Git Worktrees (git worktree): Parallel Multi-Branch Checkouts &amp; Shared DB">🎬YT</a><a href="Git_Tutorial/index.html#worktrees" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
       </li>
-      <li data-cid="5.4.3" data-name="git submodules subtrees for multi-repository dependency management">
+      <li data-cid="5.5.3" data-name="git submodules vs git subtrees for multi repository dependencies">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Git Submodules &amp; Subtrees for Multi-Repository Dependency Management</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Embedding foreign Git repositories as submodules at pinned commit hashes; .gitmodules configuration, git submodule update --init --recursive, and git subtree comparisons.</div>
+          <div class="cname">Git Submodules vs Git Subtrees for Multi-Repository Dependencies</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Pinning external Git repositories at exact commit SHAs via .gitmodules, recursive init/updates, detached submodule pitfalls, and contrasting with merged git subtree histories.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=gSlXo2iLBro" data-vtitle="Git Submodules &amp; Subtrees for Multi-Repository Dependency Management" data-vchannel="freeCodeCamp.org" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Git Submodules &amp; Subtrees for Multi-Repository Dependency Management">🎬YT</a><a href="Git_Tutorial/index.html#submodules" target="_blank" rel="noopener" title="Reference Guide: Git Submodules &amp; Subtrees for Multi-Repository Dependency Management">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=gSlXo2iLBro" data-vtitle="Git Submodules vs Git Subtrees for Multi-Repository Dependencies" data-vchannel="Redhwan Nacef" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Git Submodules vs Git Subtrees for Multi-Repository Dependencies">🎬YT</a><a href="Git_Tutorial/index.html#submodules" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
       </li>
-      <li data-cid="5.4.4" data-name="configuration architecture global vs local scopes power aliases">
+      <li data-cid="5.5.4" data-name="scaling massive monorepos shallow partial clones filter sparse checkout">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Configuration Architecture, Global vs Local Scopes &amp; Power Aliases</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Hierarchical configuration files (system, global ~/.gitconfig, local .git/config); setting core editors, credential helpers, line endings, and custom productivity aliases.</div>
+          <div class="cname">Scaling Massive Monorepos: Shallow, Partial Clones (--filter) &amp; Sparse Checkout</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Slashing clone times and disk footprint via --depth=1 shallow clones, blobless partial clones (--filter=blob:none), and cone-mode git sparse-checkout.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8wFhYlsf8Z4" data-vtitle="Configuration Architecture, Global vs Local Scopes &amp; Power Aliases" data-vchannel="Corey Schafer" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Configuration Architecture, Global vs Local Scopes &amp; Power Aliases">🎬YT</a><a href="Git_Tutorial/index.html#configuration" target="_blank" rel="noopener" title="Reference Guide: Configuration Architecture, Global vs Local Scopes &amp; Power Aliases">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=rOcdQcHMYIA" data-vtitle="Scaling Massive Monorepos: Shallow, Partial Clones (--filter) &amp; Sparse Checkout" data-vchannel="MasterTechTopics" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Scaling Massive Monorepos: Shallow, Partial Clones (--filter) &amp; Sparse Checkout">🎬YT</a><a href="https://git-scm.com/docs/git-sparse-checkout" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="5.4.5" data-name="git blame commit attribution ignoring whitespace noise">
+      <li data-cid="5.5.5" data-name="packfiles pack idx delta compression commit graph git maintenance">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Git Blame, Commit Attribution &amp; Ignoring Whitespace Noise</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Line-by-line file attribution with git blame -L, tracing origin commits, ignoring whitespace and formatting churn with .git-blame-ignore-revs, and git log -S pickaxe search.</div>
+          <div class="cname">Packfiles (.pack/.idx), Delta Compression, commit-graph &amp; git maintenance</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How Git repacks loose objects into delta-compressed packfiles, speeds up git log with serialized commit-graph files and bitmap indices, and automates background git maintenance.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zbrvZPKEbDU" data-vtitle="Git Blame, Commit Attribution &amp; Ignoring Whitespace Noise" data-vchannel="The Net Ninja" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Git Blame, Commit Attribution &amp; Ignoring Whitespace Noise">🎬YT</a><a href="Git_Tutorial/index.html#whos-to-blame-for-this-code" target="_blank" rel="noopener" title="Reference Guide: Git Blame, Commit Attribution &amp; Ignoring Whitespace Noise">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=yjfMXTDcOlU" data-vtitle="Packfiles (.pack/.idx), Delta Compression, commit-graph &amp; git maintenance" data-vchannel="Alok Singh" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Packfiles (.pack/.idx), Delta Compression, commit-graph &amp; git maintenance">🎬YT</a><a href="https://git-scm.com/docs/git-maintenance" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      </ol>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">5.6</span>
+      <h3>Git Configuration, Hooks, Signing &amp; Storage Extensions</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection">
-      <div class="subsection-head">
-        <span class="subsection-tag">5.5</span>
-        <h3>GitHub Enterprise Collaboration &amp; CI/CD Actions</h3>
-        <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
-      </div>
-      <div class="subsection-desc">Masterclass lessons covering GitHub Enterprise Collaboration &amp; CI/CD Actions architecture, operational mechanisms, and failure modes.</div>
-      <ol class="concepts">
-      <li data-cid="5.5.1" data-name="remotes architecture origin upstream remote-tracking branches">
+    <div class="subsection-desc">Hierarchical config &amp; includeIf identities, client/server Git hooks &amp; pre-commit, SSH/GPG commit signing, Git LFS binary pointers, and .gitattributes line endings &amp; custom drivers.</div>
+    <ol class="concepts">
+      <li data-cid="5.6.1" data-name="hierarchical config system global local conditional includeif aliases">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Remotes Architecture: Origin, Upstream &amp; Remote-Tracking Branches</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Managing distributed remotes (git remote add), anatomy of origin/main remote-tracking references, git fetch vs git pull --rebase, and upstream tracking flags (-u).</div>
+          <div class="cname">Hierarchical Config (system/global/local), Conditional includeIf &amp; Aliases</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Layering /etc/gitconfig, ~/.gitconfig, and .git/config; switching work vs personal author emails automatically with [includeIf &quot;gitdir:...&quot;], and crafting ergonomic aliases.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Gg4bLk8cGNo" data-vtitle="Remotes Architecture: Origin, Upstream &amp; Remote-Tracking Branches" data-vchannel="freeCodeCamp.org" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Remotes Architecture: Origin, Upstream &amp; Remote-Tracking Branches">🎬YT</a><a href="Git_Tutorial/index.html#remotes-repos-in-other-places" target="_blank" rel="noopener" title="Reference Guide: Remotes Architecture: Origin, Upstream &amp; Remote-Tracking Branches">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8wFhYlsf8Z4" data-vtitle="Hierarchical Config (system/global/local), Conditional includeIf &amp; Aliases" data-vchannel="Corey Schafer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Hierarchical Config (system/global/local), Conditional includeIf &amp; Aliases">🎬YT</a><a href="Git_Tutorial/index.html#configuration" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
       </li>
-      <li data-cid="5.5.2" data-name="enterprise pull requests branch protection rules checks codeowners">
+      <li data-cid="5.6.2" data-name="client server git hooks git hooks pre commit framework core hookspath">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Enterprise Pull Requests: Branch Protection Rules, Checks &amp; CODEOWNERS</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Modern pull request lifecycle, linear commit history enforcement, mandatory status checks, review approvals, code owner routing via .github/CODEOWNERS, and auto-merge.</div>
+          <div class="cname">Client &amp; Server Git Hooks (.git/hooks/, pre-commit Framework &amp; core.hooksPath)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Automating linters, commit-msg validation, and secret checks via pre-commit / Husky, sharing team hooks via core.hooksPath, and enforcing policy with server-side pre-receive hooks.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8lGpZkjnkt4" data-vtitle="Enterprise Pull Requests: Branch Protection Rules, Checks &amp; CODEOWNERS" data-vchannel="freeCodeCamp.org" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Enterprise Pull Requests: Branch Protection Rules, Checks &amp; CODEOWNERS">🎬YT</a><a href="Git_Tutorial/index.html#github-forking-and-pull-requests" target="_blank" rel="noopener" title="Reference Guide: Enterprise Pull Requests: Branch Protection Rules, Checks &amp; CODEOWNERS">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ObksvAZyWdo" data-vtitle="Client &amp; Server Git Hooks (.git/hooks/, pre-commit Framework &amp; core.hooksPath)" data-vchannel="GitGuardian" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Client &amp; Server Git Hooks (.git/hooks/, pre-commit Framework &amp; core.hooksPath)">🎬YT</a><a href="https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="5.5.3" data-name="github actions core workflows jobs steps matrix builds runners">
+      <li data-cid="5.6.3" data-name="cryptographic commit tag signing ssh keys gpg format ssh vs gpg">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">GitHub Actions Core: Workflows, Jobs, Steps, Matrix Builds &amp; Runners</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Declarative YAML workflow topologies triggered on push/PR events; runner isolation, parallel matrix builds across OS/Python versions, and conditional job execution dependencies.</div>
+          <div class="cname">Cryptographic Commit &amp; Tag Signing: SSH Keys (gpg.format=ssh) vs GPG</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Signing commits and annotated tags to prevent author spoofing; modern zero-GPG setup using Ed25519 SSH keys (gpg.format=ssh) and GitHub Verified badges.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=R8_veQiYBjI" data-vtitle="GitHub Actions Core: Workflows, Jobs, Steps, Matrix Builds &amp; Runners" data-vchannel="freeCodeCamp.org" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: GitHub Actions Core: Workflows, Jobs, Steps, Matrix Builds &amp; Runners">🎬YT</a><a href="https://docs.github.com/en/actions" target="_blank" rel="noopener" title="Reference Guide: GitHub Actions Core: Workflows, Jobs, Steps, Matrix Builds &amp; Runners">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=q6khJ3YMZ-w" data-vtitle="Cryptographic Commit &amp; Tag Signing: SSH Keys (gpg.format=ssh) vs GPG" data-vchannel="The Modern SDE" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Cryptographic Commit &amp; Tag Signing: SSH Keys (gpg.format=ssh) vs GPG">🎬YT</a><a href="https://docs.github.com/en/authentication/managing-commit-signature-verification/about-commit-signature-verification" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="5.5.4" data-name="cicd secrets security environment gates dependency caching">
+      <li data-cid="5.6.4" data-name="binary asset management git lfs large file storage pointers locking">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">CI/CD Secrets Security, Environment Gates &amp; Dependency Caching</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Managing repository and environment secrets, OpenID Connect (OIDC) keyless cloud authentication (AWS/Azure/GCP), and build acceleration via actions/cache.</div>
+          <div class="cname">Binary Asset Management: Git LFS (Large File Storage) Pointers &amp; Locking</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Keeping multi-megabyte models, videos, and binaries out of .git history via clean/smudge LFS pointer files, file locking for unmergeable assets, and migrating legacy blobs.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=mFFXuXjVgkU" data-vtitle="CI/CD Secrets Security, Environment Gates &amp; Dependency Caching" data-vchannel="freeCodeCamp.org" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: CI/CD Secrets Security, Environment Gates &amp; Dependency Caching">🎬YT</a><a href="https://docs.github.com/en/actions/using-workflows/caching-dependencies-to-speed-up-workflows" target="_blank" rel="noopener" title="Reference Guide: CI/CD Secrets Security, Environment Gates &amp; Dependency Caching">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=jXsvFfksvd0" data-vtitle="Binary Asset Management: Git LFS (Large File Storage) Pointers &amp; Locking" data-vchannel="GitKraken" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Binary Asset Management: Git LFS (Large File Storage) Pointers &amp; Locking">🎬YT</a><a href="https://git-lfs.com/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      </ol>
+      <li data-cid="5.6.5" data-name="line endings core autocrlf gitattributes custom merge diff drivers">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Line Endings (core.autocrlf), .gitattributes &amp; Custom Merge/Diff Drivers</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating CRLF vs LF churn across Windows/macOS/Linux with * text=auto eol=lf in .gitattributes, marking binary/vendored files, and configuring custom lockfile merge drivers.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=33erU578-oA" data-vtitle="Line Endings (core.autocrlf), .gitattributes &amp; Custom Merge/Diff Drivers" data-vchannel="vlogommentary" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Line Endings (core.autocrlf), .gitattributes &amp; Custom Merge/Diff Drivers">🎬YT</a><a href="https://git-scm.com/docs/gitattributes" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">5.7</span>
+      <h3>Remotes, Refspecs, Transport Protocols &amp; Fork Syncing</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
     </div>
-    <div class="subsection">
-      <div class="subsection-head">
-        <span class="subsection-tag">5.6</span>
-        <h3>Emergency Survival: Demystifying Scary Git Errors</h3>
-        <span style="font-size:11px;color:var(--text-faint);">4 concepts</span>
-      </div>
-      <div class="subsection-desc">Masterclass lessons covering Emergency Survival: Demystifying Scary Git Errors architecture, operational mechanisms, and failure modes.</div>
-      <ol class="concepts">
-      <li data-cid="5.6.1" data-name="error survival rejected non-fast-forward fetch first">
+    <div class="subsection-desc">Remote-tracking refs &amp; custom refspecs, fetch vs pull --rebase/--ff-only, fork upstream syncing, SSH Ed25519 vs HTTPS credentials, and air-gapped git bundle / mirror backups.</div>
+    <ol class="concepts">
+      <li data-cid="5.7.1" data-name="remotes refspecs origin upstream custom fetch push refspec mapping">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Error Survival: [rejected] non-fast-forward (fetch first)</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why Git rejects pushes when the remote branch has new commits; why blind force pushing is dangerous; resolving smoothly with git pull --rebase and pushing cleanly.</div>
+          <div class="cname">Remotes &amp; Refspecs: origin, upstream &amp; Custom Fetch/Push Refspec Mapping</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Anatomy of refs/remotes/origin/* tracking refs, reading/writing refspecs (+refs/heads/*:refs/remotes/origin/*), and fetching GitHub PR refs directly (refs/pull/*/head).</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=6O13IuACCxE" data-vtitle="Error Survival: [rejected] non-fast-forward (fetch first)" data-vchannel="Corey Schafer" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Error Survival: [rejected] non-fast-forward (fetch first)">🎬YT</a><a href="Git_Tutorial/index.html#appendix-errors-and-scary-messages" target="_blank" rel="noopener" title="Reference Guide: Error Survival: [rejected] non-fast-forward (fetch first)">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Gg4bLk8cGNo" data-vtitle="Remotes &amp; Refspecs: origin, upstream &amp; Custom Fetch/Push Refspec Mapping" data-vchannel="David Mahler" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Remotes &amp; Refspecs: origin, upstream &amp; Custom Fetch/Push Refspec Mapping">🎬YT</a><a href="Git_Tutorial/index.html#remotes-repos-in-other-places" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
       </li>
-      <li data-cid="5.6.2" data-name="error survival you are in detached head state">
+      <li data-cid="5.7.2" data-name="git fetch vs git pull ff only rebase prune tracking branches">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
-          <div class="cname">Error Survival: You are in &#x27;detached HEAD&#x27; state</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">What a detached HEAD actually means (HEAD points directly to a commit hash rather than a named branch); how to inspect code safely, save experiments to a new branch, and get back to main.</div>
+          <div class="cname">git fetch vs git pull (--ff-only / --rebase), --prune &amp; Tracking Branches</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why git fetch is always safe while git pull merges implicitly; configuring pull.rebase=true / --ff-only and fetch.prune=true to prevent accidental merge bubbles and stale remote branches.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=C9BcYYMhTOo" data-vtitle="Error Survival: You are in &#x27;detached HEAD&#x27; state" data-vchannel="Fireship" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Error Survival: You are in &#x27;detached HEAD&#x27; state">🎬YT</a><a href="Git_Tutorial/index.html#the-git-log-and-head" target="_blank" rel="noopener" title="Reference Guide: Error Survival: You are in &#x27;detached HEAD&#x27; state">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=T13gDBXarj0" data-vtitle="git fetch vs git pull (--ff-only / --rebase), --prune &amp; Tracking Branches" data-vchannel="The Modern Coder" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: git fetch vs git pull (--ff-only / --rebase), --prune &amp; Tracking Branches">🎬YT</a><a href="https://git-scm.com/docs/git-pull" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
       </li>
-      <li data-cid="5.6.3" data-name="error survival fatal refusing to merge unrelated histories">
+      <li data-cid="5.7.3" data-name="fork open source collaboration upstream syncing pr branches tags">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Fork &amp; Open-Source Collaboration: Upstream Syncing, PR Branches &amp; Tags</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Maintaining clean fork workflows: adding upstream remotes, syncing main without dirtying local branches, pushing feature branches (-u), and explicit tag pushing.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=nT8KGYVurIU" data-vtitle="Fork &amp; Open-Source Collaboration: Upstream Syncing, PR Branches &amp; Tags" data-vchannel="TheCodex" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Fork &amp; Open-Source Collaboration: Upstream Syncing, PR Branches &amp; Tags">🎬YT</a><a href="https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="5.7.4" data-name="git transport protocols ssh ed25519 keys ssh agent https credential helpers">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Git Transport Protocols: SSH Ed25519 Keys, ssh-agent &amp; HTTPS Credential Helpers</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Smart HTTP/2 vs SSH multiplexing, generating Ed25519 keys with ssh-agent, configuring ~/.ssh/config for multi-account GitHub identities, and Git Credential Manager (GCM).</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=6U53fsMiPm0" data-vtitle="Git Transport Protocols: SSH Ed25519 Keys, ssh-agent &amp; HTTPS Credential Helpers" data-vchannel="The Common Coder" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Git Transport Protocols: SSH Ed25519 Keys, ssh-agent &amp; HTTPS Credential Helpers">🎬YT</a><a href="https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="5.7.5" data-name="git bundle air gapped transfers mirror backups bare repositories">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">git bundle Air-Gapped Transfers, --mirror Backups &amp; Bare Repositories</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Packaging full or incremental branch histories into a single portable .bundle file for offline transfers, and maintaining exact server backups via git clone --mirror.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Ws19tnTvONk" data-vtitle="git bundle Air-Gapped Transfers, --mirror Backups &amp; Bare Repositories" data-vchannel="CodeLucky" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: git bundle Air-Gapped Transfers, --mirror Backups &amp; Bare Repositories">🎬YT</a><a href="https://git-scm.com/docs/git-bundle" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">5.8</span>
+      <h3>GitHub Collaboration, Code Review &amp; Repository Governance</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Enterprise pull requests and merge queues, branch protection rulesets, CODEOWNERS and Dependabot automation, SemVer releases/tags/GHCR, and org teams / GitHub Apps / fine-grained PATs.</div>
+    <ol class="concepts">
+      <li data-cid="5.8.1" data-name="enterprise pull requests draft prs suggested changes merge queues">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Enterprise Pull Requests: Draft PRs, Suggested Changes &amp; Merge Queues</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Accelerating busy repositories with GitHub Merge Queues (speculative parallel CI batches preventing semantic merge breakages), draft PRs, and single-click suggested edits.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=XEZMgohmtts" data-vtitle="Enterprise Pull Requests: Draft PRs, Suggested Changes &amp; Merge Queues" data-vchannel="GitHub" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Enterprise Pull Requests: Draft PRs, Suggested Changes &amp; Merge Queues">🎬YT</a><a href="https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="5.8.2" data-name="repository rulesets branch protection linear history auto merge">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Repository Rulesets, Branch Protection, Linear History &amp; Auto-Merge</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Enforcing org-wide Rulesets across branch/tag patterns: required status checks, dismissal of stale approvals, linear history (no merge commits), and auto-merge gates.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8lGpZkjnkt4" data-vtitle="Repository Rulesets, Branch Protection, Linear History &amp; Auto-Merge" data-vchannel="Fireship" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Repository Rulesets, Branch Protection, Linear History &amp; Auto-Merge">🎬YT</a><a href="https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="5.8.3" data-name="code ownership automation github codeowners templates dependabot">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Code Ownership &amp; Automation: .github/CODEOWNERS, Templates &amp; Dependabot</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Routing security-sensitive paths (/infra/, /auth/) to required team reviewers via CODEOWNERS, standardizing PR checklists, and automating grouped Dependabot version PRs.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=HWRzJKO7C0o" data-vtitle="Code Ownership &amp; Automation: .github/CODEOWNERS, Templates &amp; Dependabot" data-vchannel="Swiftful Thinking" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Code Ownership &amp; Automation: .github/CODEOWNERS, Templates &amp; Dependabot">🎬YT</a><a href="https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="5.8.4" data-name="github releases annotated semver tags changelogs packages ghcr">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">GitHub Releases, Annotated SemVer Tags, Changelogs &amp; Packages (GHCR)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Creating signed annotated SemVer tags (git tag -s v1.4.0), auto-generating contributor release notes, and publishing container/package artifacts to ghcr.io.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=4wPjo5C-v8Y" data-vtitle="GitHub Releases, Annotated SemVer Tags, Changelogs &amp; Packages (GHCR)" data-vchannel="GitKraken" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: GitHub Releases, Annotated SemVer Tags, Changelogs &amp; Packages (GHCR)">🎬YT</a><a href="https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="5.8.5" data-name="org access control github apps vs fine grained pats deploy keys audit logs">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Org Access Control: GitHub Apps vs Fine-Grained PATs, Deploy Keys &amp; Audit Logs</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Replacing broad classic PATs with scoped, short-lived GitHub App installation tokens, repo-locked read/write Deploy Keys, team RBAC, and streaming org audit logs.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=xtXnIV20XQw" data-vtitle="Org Access Control: GitHub Apps vs Fine-Grained PATs, Deploy Keys &amp; Audit Logs" data-vchannel="Rob Bos" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Org Access Control: GitHub Apps vs Fine-Grained PATs, Deploy Keys &amp; Audit Logs">🎬YT</a><a href="https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">5.9</span>
+      <h3>GitHub Actions Architecture, Workflows &amp; Cloud Runners</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Workflow events/jobs/expressions, matrix &amp; concurrency cancellation, reusable workflow_call &amp; SHA pinning, secretless OIDC cloud auth + caching, and ARC self-hosted Kubernetes runners.</div>
+    <ol class="concepts">
+      <li data-cid="5.9.1" data-name="github actions core events jobs steps needs dag context expressions">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">GitHub Actions Core: Events, Jobs, Steps, Needs DAG &amp; Context Expressions</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Declarative YAML workflow topologies triggered by push/pull_request/workflow_dispatch, job dependency DAGs (needs:), github/secrets/needs contexts, and GITHUB_OUTPUT.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=R8_veQiYBjI" data-vtitle="GitHub Actions Core: Events, Jobs, Steps, Needs DAG &amp; Context Expressions" data-vchannel="TechWorld with Nana" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: GitHub Actions Core: Events, Jobs, Steps, Needs DAG &amp; Context Expressions">🎬YT</a><a href="https://docs.github.com/en/actions" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="5.9.2" data-name="matrix builds concurrency cancellation cancel in progress path filters">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Matrix Builds, Concurrency Cancellation (cancel-in-progress) &amp; Path Filters</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Testing across OS/runtime matrices with fail-fast controls, killing superseded PR CI runs via concurrency groups, and skipping unrelated builds using paths/paths-ignore.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=SmhMfe8x0aI" data-vtitle="Matrix Builds, Concurrency Cancellation (cancel-in-progress) &amp; Path Filters" data-vchannel="Stack Sprints" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Matrix Builds, Concurrency Cancellation (cancel-in-progress) &amp; Path Filters">🎬YT</a><a href="https://docs.github.com/en/actions/writing-workflows/choosing-what-your-workflow-does/running-variations-of-jobs-in-a-workflow" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="5.9.3" data-name="reusable workflows workflow call composite actions mandatory sha pinning">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Reusable Workflows (workflow_call), Composite Actions &amp; Mandatory SHA Pinning</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Centralizing golden CI templates via workflow_call and composite actions, and pinning third-party actions to immutable 40-char commit SHAs against tag-hijacking attacks.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zc19mR3O4a4" data-vtitle="Reusable Workflows (workflow_call), Composite Actions &amp; Mandatory SHA Pinning" data-vchannel="CoderDave" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Reusable Workflows (workflow_call), Composite Actions &amp; Mandatory SHA Pinning">🎬YT</a><a href="https://docs.github.com/en/actions/sharing-automations/reusing-workflows" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="5.9.4" data-name="secretless cloud auth via oidc id token write environments caching">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Secretless Cloud Auth via OIDC (id-token: write), Environments &amp; Caching</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating static cloud IAM keys by exchanging ephemeral GitHub OIDC JWTs for short-lived AWS/GCP/Azure credentials, environment approval gates, and actions/cache.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=mFFXuXjVgkU" data-vtitle="Secretless Cloud Auth via OIDC (id-token: write), Environments &amp; Caching" data-vchannel="DevOps Journey" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Secretless Cloud Auth via OIDC (id-token: write), Environments &amp; Caching">🎬YT</a><a href="https://docs.github.com/en/actions/security-for-github-actions/security-hardening-your-deployments/about-security-hardening-with-openid-connect" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="5.9.5" data-name="hosted vs self hosted runners arc kubernetes scale sets artifacts">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Hosted vs Self-Hosted Runners (ARC Kubernetes Scale Sets) &amp; Artifacts</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Running ephemeral auto-scaling container runners inside private VPCs via Actions Runner Controller (ARC) on Kubernetes, avoiding persistent runner poisoning, and artifact retention.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=_F5ocPrv6io" data-vtitle="Hosted vs Self-Hosted Runners (ARC Kubernetes Scale Sets) &amp; Artifacts" data-vchannel="glich.stream" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Hosted vs Self-Hosted Runners (ARC Kubernetes Scale Sets) &amp; Artifacts">🎬YT</a><a href="https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners-with-actions-runner-controller/about-actions-runner-controller" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">5.10</span>
+      <h3>Git Security, Supply Chain &amp; Compliance Engineering</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Secret scanning &amp; push protection, hardening GitHub Actions against pull_request_target &amp; injection, SLSA artifact attestations &amp; SBOMs, git fsck integrity forensics, and fast-export migrations.</div>
+    <ol class="concepts">
+      <li data-cid="5.10.1" data-name="secret scanning push protection blocking credential leaks pre push">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Secret Scanning &amp; Push Protection: Blocking Credential Leaks Pre-Push</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Stopping AWS/Stripe/GitHub tokens at git push time before secrets ever enter remote history, custom regex secret patterns, and automated secret-revocation alerts.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=vMhDkt5JNN0" data-vtitle="Secret Scanning &amp; Push Protection: Blocking Credential Leaks Pre-Push" data-vchannel="GitHub" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Secret Scanning &amp; Push Protection: Blocking Credential Leaks Pre-Push">🎬YT</a><a href="https://docs.github.com/en/code-security/secret-scanning/introduction/about-push-protection" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="5.10.2" data-name="hardening github actions pull request target traps least privilege injection">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Hardening GitHub Actions: pull_request_target Traps, Least Privilege &amp; Injection</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why checking out untrusted fork PRs inside pull_request_target leaks secrets, enforcing explicit permissions: read-all, and blocking untrusted github.event expression shell script injection.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=qu37BYFrHug" data-vtitle="Hardening GitHub Actions: pull_request_target Traps, Least Privilege &amp; Injection" data-vchannel="Pipeline Security Lab" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Hardening GitHub Actions: pull_request_target Traps, Least Privilege &amp; Injection">🎬YT</a><a href="https://docs.github.com/en/actions/security-for-github-actions/security-guides/security-hardening-for-github-actions" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="5.10.3" data-name="supply chain attestations slsa provenance sboms dependency review">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Supply Chain Attestations: SLSA Provenance, SBOMs &amp; Dependency Review</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Generating cryptographically signed Sigstore SLSA build provenance attestations (actions/attest-build-provenance), SPDX/CycloneDX SBOMs, and blocking vulnerable PR dependencies.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=kWtUfHtEFdU" data-vtitle="Supply Chain Attestations: SLSA Provenance, SBOMs &amp; Dependency Review" data-vchannel="Pipeline Security Lab" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Supply Chain Attestations: SLSA Provenance, SBOMs &amp; Dependency Review">🎬YT</a><a href="https://docs.github.com/en/actions/security-for-github-actions/using-artifact-attestations/using-artifact-attestations-to-establish-provenance-for-builds" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="5.10.4" data-name="git integrity forensics git fsck dangling blobs garbage collection">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Git Integrity Forensics: git fsck, Dangling Blobs &amp; Garbage Collection</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Verifying SHA object connectivity and checksums with git fsck --full, inspecting unreachable dangling blobs/commits (--lost-found), and pruning expired objects via git gc.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ZFGP2iC1DC8" data-vtitle="Git Integrity Forensics: git fsck, Dangling Blobs &amp; Garbage Collection" data-vchannel="Bruhtus Null" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Git Integrity Forensics: git fsck, Dangling Blobs &amp; Garbage Collection">🎬YT</a><a href="https://git-scm.com/docs/git-fsck" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="5.10.5" data-name="enterprise migration compliance git fast export fast import auditability">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Enterprise Migration &amp; Compliance: git fast-export / fast-import &amp; Auditability</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Migrating SVN/Mercurial/monorepos cleanly with git fast-export/fast-import streams, rewriting author mailmaps, and preserving signed audit trails for SOC2/ISO compliance.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8pSqeBeTzrk" data-vtitle="Enterprise Migration &amp; Compliance: git fast-export / fast-import &amp; Auditability" data-vchannel="The Modern SDE" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Enterprise Migration &amp; Compliance: git fast-export / fast-import &amp; Auditability">🎬YT</a><a href="https://git-scm.com/docs/git-fast-export" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">5.11</span>
+      <h3>Emergency Survival: Scary Git Errors &amp; Incident Runbooks</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Fixing non-fast-forward rejections, rescuing detached HEAD experiments, resolving unrelated histories, escaping Vim/runaway rebases, and recovering from reset --hard, corrupted indices, or bloated repos.</div>
+    <ol class="concepts">
+      <li data-cid="5.11.1" data-name="error survival rejected non fast forward fetch first divergent branches">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Error Survival: [rejected] non-fast-forward (fetch first) &amp; Divergent Branches</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why Git rejects pushes when remote history advanced, why blind --force destroys teammate commits, and resolving cleanly via git pull --rebase or fetch + merge.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=6O13IuACCxE" data-vtitle="Error Survival: [rejected] non-fast-forward (fetch first) &amp; Divergent Branches" data-vchannel="Tech Pulse Labs" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Error Survival: [rejected] non-fast-forward (fetch first) &amp; Divergent Branches">🎬YT</a><a href="Git_Tutorial/index.html#appendix-errors-and-scary-messages" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
+      </li>
+      <li data-cid="5.11.2" data-name="error survival you are in detached head state saving orphaned commits">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Error Survival: You are in &#x27;detached HEAD&#x27; state &amp; Saving Orphaned Commits</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Understanding why HEAD points directly to a commit hash instead of a branch ref, saving experimental commits via git switch -c rescue-branch, and returning safely to main.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=C9BcYYMhTOo" data-vtitle="Error Survival: You are in &#x27;detached HEAD&#x27; state &amp; Saving Orphaned Commits" data-vchannel="Cloud Explainers" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Error Survival: You are in &#x27;detached HEAD&#x27; state &amp; Saving Orphaned Commits">🎬YT</a><a href="Git_Tutorial/index.html#the-git-log-and-head" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
+      </li>
+      <li data-cid="5.11.3" data-name="error survival fatal refusing to merge unrelated histories">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
           <div class="cname">Error Survival: fatal: refusing to merge unrelated histories</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Diagnosing why this occurs when combining independently initialized Git repositories; utilizing --allow-unrelated-histories safely and stitching root commit histories.</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Diagnosing disjoint root-commit DAGs when combining separately initialized repos (e.g., GitHub README init + local repo) and stitching safely with --allow-unrelated-histories.</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=9PGvN6k7xxE" data-vtitle="Error Survival: fatal: refusing to merge unrelated histories" data-vchannel="Computerphile" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Error Survival: fatal: refusing to merge unrelated histories">🎬YT</a><a href="Git_Tutorial/index.html#appendix-errors-and-scary-messages" target="_blank" rel="noopener" title="Reference Guide: Error Survival: fatal: refusing to merge unrelated histories">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=9PGvN6k7xxE" data-vtitle="Error Survival: fatal: refusing to merge unrelated histories" data-vchannel="An Ordinary Chinese Dad" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Error Survival: fatal: refusing to merge unrelated histories">🎬YT</a><a href="Git_Tutorial/index.html#appendix-errors-and-scary-messages" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
       </li>
-      <li data-cid="5.6.4" data-name="emergency exit escaping vimnano aborting hazardous git operations">
+      <li data-cid="5.11.4" data-name="emergency exit escaping vim nano aborting hazardous git operations">
         <div class="done-check" title="Mark as done"></div>
         <div class="bookmark-star" title="Bookmark">☆</div>
         <div>
           <div class="cname">Emergency Exit: Escaping Vim/Nano &amp; Aborting Hazardous Git Operations</div>
-          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Beej&#x27;s essential guide to escaping the default terminal editor when trapped in a commit message (:wq, :q!, ZZ); safely aborting runaway merges (git merge --abort) and rebases (git rebase --abort).</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Beej&#x27;s survival guide to exiting default terminal editors during commit/rebase edits (:wq, :q!, Ctrl+X) and safely aborting broken merges (merge --abort) or rebases (rebase --abort).</div>
         </div>
-        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ggSyF1SVFr4" data-vtitle="Emergency Exit: Escaping Vim/Nano &amp; Aborting Hazardous Git Operations" data-vchannel="Fireship" data-start="00:00" data-vdur="20:00" target="_blank" rel="noopener" title="Watch walkthrough: Emergency Exit: Escaping Vim/Nano &amp; Aborting Hazardous Git Operations">🎬YT</a><a href="Git_Tutorial/index.html#editor-get-out" target="_blank" rel="noopener" title="Reference Guide: Emergency Exit: Escaping Vim/Nano &amp; Aborting Hazardous Git Operations">🌐Doc</a></div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ggSyF1SVFr4" data-vtitle="Emergency Exit: Escaping Vim/Nano &amp; Aborting Hazardous Git Operations" data-vchannel="tutoriaLinux" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Emergency Exit: Escaping Vim/Nano &amp; Aborting Hazardous Git Operations">🎬YT</a><a href="Git_Tutorial/index.html#editor-get-out" target="_blank" rel="noopener" title="Beej's Guide Reference">📖Beej's Guide</a></div>
       </li>
-      </ol>
-    </div>
+      <li data-cid="5.11.5" data-name="production git runbooks reset hard recovery corrupted git index bloat shrinking">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Production Git Runbooks: Reset --hard Recovery, Corrupted .git/index &amp; Bloat Shrinking</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Rescuing staged files after accidental reset --hard via fsck --unreachable blobs, rebuilding a corrupted .git/index cleanly, and shrinking bloated repos with git-sizer + filter-repo + gc.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=wKYhttIktbw" data-vtitle="Production Git Runbooks: Reset --hard Recovery, Corrupted .git/index &amp; Bloat Shrinking" data-vchannel="vlogize" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Production Git Runbooks: Reset --hard Recovery, Corrupted .git/index &amp; Bloat Shrinking">🎬YT</a><a href="https://git-scm.com/docs/git-gc" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
 </section>
-  <div class="sister-guides-card">
+          <div class="sister-guides-card">
     <div class="sister-title">🚀 Complete Engineering &amp; Cloud Masterclasses</div>
     <div class="sister-grid">
       <a class="sister-link" href="tech_aws.html">☁️ AWS Cloud</a>
@@ -1252,6 +1531,8 @@ window.SITE_SLUG = "cloud";
 
   const themeBtn = document.getElementById('theme-toggle');
   if (themeBtn) themeBtn.addEventListener('click', () => {
+    const navBtn = document.querySelector('[data-hub-theme]');
+    if (navBtn) { navBtn.click(); return; }
     let cur = localStorage.getItem(KEY_THEME) || 'dark';
     let next = cur === 'light' ? 'dark' : (cur === 'dark' ? 'black' : 'light');
     localStorage.setItem(KEY_THEME, next);
@@ -1279,6 +1560,17 @@ window.SITE_SLUG = "cloud";
     const txt = document.getElementById('overall-pct');
     if (bar) bar.style.width = pct + '%';
     if (txt) txt.textContent = d + ' / ' + all.length;
+    document.querySelectorAll('.section.domain-section').forEach(sec => {
+      const items = sec.querySelectorAll('.concepts li[data-cid]');
+      if (!items.length) return;
+      let sDone = 0;
+      items.forEach(li => { if (doneSet.has(li.dataset.cid)) sDone++; });
+      const sPct = Math.round((sDone / items.length) * 100);
+      const pTxt = sec.querySelector('[data-pp-text]');
+      if (pTxt) pTxt.textContent = sDone + ' / ' + items.length;
+      const pFill = sec.querySelector('[data-pp-fill]');
+      if (pFill) pFill.style.width = sPct + '%';
+    });
   }
 
   document.querySelectorAll('.concepts li[data-cid]').forEach(li => {
