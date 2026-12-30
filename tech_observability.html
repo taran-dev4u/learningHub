@@ -1,0 +1,1685 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Observability, OpenTelemetry &amp; SRE Engineering Masterclass | Taran's Learning Hub</title>
+<link rel="stylesheet" href="assets/learning-hub-shared.css">
+<script src="assets/learning-hub-shared.js"></script>
+<style>
+
+
+/* All-in-One Tech Portal Design System */
+:root {
+  --bg: #f7f8fb;
+  --surface: #ffffff;
+  --surface-2: #eef2f7;
+  --surface-3: #e4eaf2;
+  --text: #172033;
+  --muted: #5b6578;
+  --faint: #7a8599;
+  --border: #dbe2ec;
+  --navy: #172554;
+  --navy-2: #1e3a8a;
+  --blue: #2563eb;
+  --amber: #f59e0b;
+  --green: #0f9f6e;
+  --red: #dc4c64;
+  --violet: #7c3aed;
+  --shadow: 0 4px 16px rgba(23, 32, 51, 0.06);
+  --shadow-lift: 0 12px 32px rgba(23, 32, 51, 0.12);
+  --bg-elev: var(--surface-2);
+  --bg-card: var(--surface);
+  --bg-row-alt: var(--surface-2);
+  --text-dim: var(--muted);
+  --text-faint: var(--faint);
+  --border-strong: var(--border);
+  --accent: var(--blue);
+  --accent-dim: rgba(37, 99, 235, 0.1);
+  --link: var(--blue);
+  --quote-bg: rgba(37, 99, 235, 0.05);
+  --done: var(--green);
+  --done-bg: rgba(15, 159, 110, 0.12);
+  --shadow-card: var(--shadow);
+  --shadow-banner: 0 4px 14px rgba(0,0,0,0.08);
+}
+html.dark, html[data-theme="dark"] {
+  --bg: #0b1120;
+  --surface: #151f32;
+  --surface-2: #1e293b;
+  --surface-3: #27354a;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --faint: #64748b;
+  --border: #1e293b;
+  --navy: #1e293b;
+  --navy-2: #243552;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  --shadow-lift: 0 12px 32px rgba(0, 0, 0, 0.5);
+  --bg-elev: #151f32;
+  --bg-card: #151f32;
+  --bg-row-alt: #1a263d;
+  --text-dim: #94a3b8;
+  --text-faint: #64748b;
+  --border-strong: #334155;
+  --accent: #38bdf8;
+  --accent-dim: rgba(56, 189, 248, 0.15);
+  --link: #38bdf8;
+  --quote-bg: rgba(56, 189, 248, 0.08);
+  --done: #10b981;
+  --done-bg: rgba(16, 185, 129, 0.15);
+}
+html.black, html[data-theme="black"] {
+  --bg: #000000;
+  --surface: #0a0a0a;
+  --surface-2: #141414;
+  --surface-3: #1f1f1f;
+  --text: #ffffff;
+  --muted: #888888;
+  --faint: #555555;
+  --border: #222222;
+  --navy: #0e0e0e;
+  --navy-2: #181818;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.7);
+  --shadow-lift: 0 12px 32px rgba(0, 0, 0, 0.9);
+  --bg-elev: #0e0e0e;
+  --bg-card: #0a0a0a;
+  --bg-row-alt: #121212;
+  --text-dim: #888888;
+  --text-faint: #555555;
+  --border-strong: #2c2c2c;
+  --accent: #60a5fa;
+  --accent-dim: rgba(96, 165, 250, 0.18);
+  --link: #60a5fa;
+  --quote-bg: rgba(96, 165, 250, 0.08);
+  --done: #22c55e;
+  --done-bg: rgba(34, 197, 94, 0.15);
+}
+.wrap { max-width: 1440px; margin: 0 auto; padding: 20px 20px 80px; }
+.tech-breadcrumb {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 13px; font-weight: 700;
+  margin: 0 0 16px; padding: 6px 12px;
+  background: var(--surface-2); border: 1px solid var(--border);
+  border-radius: 8px; width: fit-content;
+}
+.tech-bc-home { color: var(--accent); text-decoration: none; }
+.tech-bc-home:hover { text-decoration: underline; }
+.tech-bc-sep { color: var(--faint); }
+.tech-bc-curr { color: var(--text); }
+.domain-deck-section { margin: 24px 0 28px; }
+.domain-deck-head {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 12px; margin-bottom: 14px;
+}
+.domain-deck-head h2 {
+  font-size: 20px; margin: 0; font-weight: 800; letter-spacing: -0.01em; color: var(--text);
+}
+.domain-deck-subtitle {
+  font-size: 13px; color: var(--muted); margin: 2px 0 0;
+}
+.domain-deck {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 14px;
+}
+.domain-card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; padding: 16px; display: flex; flex-direction: column;
+  box-shadow: var(--shadow); transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  position: relative; cursor: pointer;
+}
+.domain-card:hover {
+  transform: translateY(-2px); border-color: var(--accent); box-shadow: var(--shadow-lift);
+}
+.domain-card.active-deck-card {
+  border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent), var(--shadow-lift);
+}
+.domain-card-head { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+.domain-card-icon {
+  font-size: 24px; line-height: 1; flex-shrink: 0;
+  background: var(--surface-2); padding: 8px; border-radius: 10px; border: 1px solid var(--border);
+}
+.domain-card-meta { flex: 1; min-width: 0; }
+.domain-card-idx {
+  font-size: 10.5px; font-weight: 800; color: var(--accent);
+  text-transform: uppercase; letter-spacing: 0.08em;
+}
+.domain-card-title {
+  font-size: 15.5px; font-weight: 800; margin: 2px 0 0; color: var(--text); line-height: 1.3;
+}
+.domain-card-desc {
+  font-size: 12px; color: var(--muted); line-height: 1.5; margin: 0 0 12px; flex: 1;
+}
+.domain-card-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.d-chip {
+  font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+  background: var(--surface-2); border: 1px solid var(--border); color: var(--text-dim);
+}
+.d-chip.masterclass-badge {
+  background: rgba(37, 99, 235, 0.12); border-color: var(--accent); color: var(--accent);
+}
+.domain-card-actions { display: flex; gap: 8px; align-items: center; margin-top: auto; }
+.d-act-btn {
+  flex: 1; min-height: 32px; padding: 5px 10px; border-radius: 7px;
+  border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
+  font-size: 12px; font-weight: 700; cursor: pointer; display: inline-flex;
+  align-items: center; justify-content: center; gap: 4px; transition: all 0.15s ease;
+}
+.d-act-btn:hover { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+.d-act-link {
+  min-height: 32px; padding: 5px 11px; border-radius: 7px; border: 1px solid var(--accent);
+  background: var(--accent); color: #ffffff; font-size: 12px; font-weight: 800;
+  text-decoration: none; display: inline-flex; align-items: center; justify-content: center;
+  gap: 4px; transition: all 0.15s ease; white-space: nowrap;
+}
+.d-act-link:hover { opacity: 0.9; transform: translateY(-1px); }
+.domain-nav-bar {
+  position: sticky; top: 53px; z-index: 60; background: var(--surface);
+  border-bottom: 1px solid var(--border); border-top: 1px solid var(--border);
+  padding: 8px 12px; margin: 0 -20px 22px; backdrop-filter: blur(12px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.domain-nav-scroll {
+  display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
+  -webkit-overflow-scrolling: touch; max-width: 1440px; margin: 0 auto; padding: 0 8px;
+}
+.domain-nav-scroll::-webkit-scrollbar { display: none; }
+.d-nav-pill {
+  display: inline-flex; align-items: center; gap: 5px; min-height: 32px;
+  padding: 4px 12px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--surface-2); color: var(--muted); font-size: 12px;
+  font-weight: 700; cursor: pointer; white-space: nowrap; transition: all 0.15s ease;
+}
+.d-nav-pill:hover { border-color: var(--accent); color: var(--text); transform: translateY(-1px); }
+.d-nav-pill.active {
+  background: var(--accent); border-color: var(--accent); color: #ffffff;
+  box-shadow: 0 2px 10px rgba(37, 99, 235, 0.35);
+}
+.domain-focus-bar {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 12px; padding: 12px 18px; margin-bottom: 16px;
+  background: var(--surface); border: 1px solid var(--accent);
+  border-radius: 10px; box-shadow: var(--shadow);
+}
+.focus-bar-left { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.focus-bar-pill {
+  font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em;
+  padding: 3px 8px; border-radius: 6px; background: var(--accent-dim);
+  color: var(--accent); border: 1px solid var(--accent);
+}
+.focus-bar-title { font-size: 15px; font-weight: 800; color: var(--text); }
+.focus-bar-stats { font-size: 12px; color: var(--muted); font-weight: 600; }
+.focus-bar-right { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.focus-btn {
+  min-height: 30px; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border);
+  background: var(--surface-2); color: var(--text); font-size: 12px; font-weight: 700;
+  cursor: pointer; transition: all 0.15s ease;
+}
+.focus-btn:hover { background: var(--border); color: var(--text); }
+.focus-btn.view-all-btn {
+  background: var(--accent-dim); border-color: var(--accent); color: var(--accent);
+}
+.focus-btn.view-all-btn:hover { background: var(--accent); color: #ffffff; }
+.focus-btn.masterclass-btn {
+  background: var(--accent); border-color: var(--accent); color: #ffffff;
+  text-decoration: none; display: inline-flex; align-items: center; gap: 4px;
+}
+.section.hidden-domain { display: none !important; }
+.sister-guides-card {
+  margin: 40px 0 20px; padding: 20px 24px;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; box-shadow: var(--shadow);
+}
+.sister-title { font-size: 15px; font-weight: 800; color: var(--text); margin-bottom: 12px; }
+.sister-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+.sister-link {
+  display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px;
+  border-radius: 8px; background: var(--surface-2); border: 1px solid var(--border);
+  color: var(--text); text-decoration: none; font-size: 12.5px; font-weight: 700;
+  transition: all 0.15s ease;
+}
+.sister-link:hover { border-color: var(--accent); background: var(--accent-dim); transform: translateY(-1px); }
+.sister-link.active-hub { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+@media (max-width: 768px) {
+  .hero h1 { font-size: 26px; }
+  .domain-nav-bar { margin: 0 -12px 18px; }
+  .domain-focus-bar { flex-direction: column; align-items: flex-start; }
+}
+
+:root {
+  --bg: #0f1115; --bg-elev: #161922; --bg-card: #1c2030; --bg-row-alt: #1a1d2a;
+  --text: #e6e8ee; --text-dim: #9aa0b0; --text-faint: #6b7080;
+  --border: #2a2f42; --border-strong: #3a3f55;
+  --accent: #0786a3; --accent-dim: rgba(7,134,163,0.15);
+  --link: #38bdf8;
+  --quote-bg: rgba(7,134,163,0.06);
+  --done: #00b894; --done-bg: rgba(0,184,148,0.12);
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.2);
+  --shadow-banner: 0 4px 14px rgba(0,0,0,0.25);
+}
+html.light {
+  --bg: #fafbfc; --bg-elev: #ffffff; --bg-card: #ffffff; --bg-row-alt: #f8f9fb;
+  --text: #1a1d24; --text-dim: #5a6072; --text-faint: #8b91a3;
+  --border: #e4e7ee; --border-strong: #d0d4de;
+  --accent: #0284c7; --accent-dim: rgba(2,132,199,0.1);
+  --link: #0369a1;
+  --quote-bg: rgba(2,132,199,0.05);
+  --done: #00a884; --done-bg: rgba(0,168,132,0.12);
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.04);
+  --shadow-banner: 0 4px 14px rgba(0,0,0,0.08);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; line-height: 1.55;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--bg); color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.2s, color 0.2s;
+}
+.wrap { max-width: 1240px; margin: 0 auto; padding: 24px 20px 80px; }
+.hero { text-align: center; padding: 16px 0 24px; border-bottom: 1px solid var(--border); margin-bottom: 20px; }
+.hero h1 { font-size: 32px; margin: 6px 0 4px; letter-spacing: -0.02em; }
+.hero .subtitle { color: var(--text-dim); margin: 0; font-size: 14px; }
+.hero .edition {
+  display: inline-block; color: var(--accent); font-weight: 700; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 0.12em;
+  background: var(--accent-dim); padding: 4px 10px; border-radius: 4px;
+}
+.stats { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-top: 20px; }
+.stat {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 10px; padding: 8px 14px; min-width: 80px;
+  box-shadow: var(--shadow-card);
+}
+.stat .n { font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.stat .l { font-size: 10px; color: var(--text-faint); text-transform: uppercase; letter-spacing: 0.1em; margin-top: 2px; }
+
+.overall-progress {
+  background: var(--bg-elev); border: 1px solid var(--border);
+  border-radius: 10px; padding: 14px 20px; margin: 18px 0 18px;
+  display: flex; align-items: center; gap: 16px;
+}
+.overall-progress .lbl { font-size: 12px; color: var(--text-faint); text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; }
+.overall-progress .bar-track {
+  flex: 1; height: 10px; background: var(--bg-card);
+  border-radius: 5px; overflow: hidden; border: 1px solid var(--border);
+}
+.overall-progress .bar-fill {
+  height: 100%; background: linear-gradient(90deg, var(--done), var(--accent));
+  transition: width 0.3s ease; width: 0%;
+}
+.overall-progress .pct { font-weight: 700; font-variant-numeric: tabular-nums; font-size: 14px; min-width: 80px; text-align: right; }
+
+.controls {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--bg); backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 0; margin: 0 0 20px;
+}
+.controls-row {
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  background: var(--bg-elev); border: 1px solid var(--border);
+  border-radius: 10px; padding: 10px 14px;
+}
+.controls-row .label {
+  font-size: 10px; color: var(--text-faint);
+  text-transform: uppercase; letter-spacing: 0.08em;
+  font-weight: 700; margin-right: 2px;
+}
+.search { flex: 1; min-width: 180px; }
+.search input {
+  width: 100%; padding: 6px 11px; font-size: 13px;
+  background: var(--bg-card); border: 1px solid var(--border); color: var(--text);
+  border-radius: 5px;
+}
+.search input:focus { outline: none; border-color: var(--accent); }
+.icon-btn {
+  padding: 5px 9px; font-size: 14px;
+  background: var(--bg-card); border: 1px solid var(--border);
+  color: var(--text-dim); border-radius: 5px; cursor: pointer;
+  transition: all 0.12s;
+}
+.icon-btn:hover { background: var(--accent); color: white; border-color: var(--accent); }
+.filter-btn {
+  padding: 5px 10px; font-size: 11px; font-weight: 700;
+  background: var(--bg-card); border: 1px solid var(--border);
+  color: var(--text-dim); border-radius: 5px; cursor: pointer;
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  transition: all 0.12s; letter-spacing: 0.02em;
+}
+.filter-btn:hover { background: var(--bg); color: var(--text); }
+.filter-btn.active { background: var(--accent); color: white; border-color: var(--accent); }
+.filter-btn.status-bookmarked.active { background: #ffa94d; border-color: #ffa94d; }
+.filter-btn.status-done.active { background: var(--done); border-color: var(--done); }
+.sep { width: 1px; height: 20px; background: var(--border); margin: 0 2px; }
+
+.toc {
+  background: var(--bg-elev); border: 1px solid var(--border);
+  border-radius: 12px; padding: 16px 22px; margin-bottom: 28px;
+}
+.toc h2 {
+  font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em;
+  color: var(--text-faint); margin: 0 0 12px; font-weight: 700;
+}
+.toc-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 3px 12px;
+}
+.toc a {
+  display: flex; align-items: center; gap: 10px;
+  padding: 6px 8px; border-radius: 6px; color: var(--text);
+  text-decoration: none; font-size: 12.5px;
+  transition: background 0.12s;
+}
+.toc a:hover { background: var(--bg-card); }
+.toc .roman {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 10px; color: var(--text-faint); min-width: 28px;
+}
+.toc .name { flex: 1; }
+.toc .cnt {
+  font-size: 9.5px; color: var(--text-faint);
+  font-variant-numeric: tabular-nums;
+  background: var(--bg-card); padding: 1px 6px; border-radius: 3px;
+}
+
+.section { margin: 48px 0 0; }
+.section-banner {
+  border-radius: 12px; padding: 18px 24px; color: white;
+  display: flex; align-items: center; gap: 16px;
+  box-shadow: var(--shadow-banner);
+}
+.section-banner .num {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 22px; font-weight: 700; opacity: 0.95;
+  min-width: 56px; text-align: center;
+  padding: 6px 10px; background: rgba(255,255,255,0.18);
+  border-radius: 7px;
+}
+.section-banner .info { flex: 1; min-width: 0; }
+.section-banner .label {
+  font-size: 10px; text-transform: uppercase; letter-spacing: 0.14em;
+  opacity: 0.85; margin-bottom: 1px;
+}
+.section-banner h2 { margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
+.section-banner .meta { font-size: 11.5px; opacity: 0.9; margin-top: 3px; }
+.section-banner .ppg { min-width: 140px; text-align: right; }
+.section-banner .ppg .pct-text { font-size: 13px; font-weight: 700; margin-bottom: 4px; font-variant-numeric: tabular-nums; }
+.section-banner .ppg .pp-track { height: 6px; background: rgba(255,255,255,0.25); border-radius: 3px; overflow: hidden; }
+.section-banner .ppg .pp-fill { height: 100%; background: white; border-radius: 3px; width: 0%; transition: width 0.3s; }
+
+.section-desc {
+  background: var(--quote-bg);
+  border-left: 4px solid var(--section-color, var(--accent));
+  border-radius: 0 8px 8px 0;
+  padding: 12px 18px; margin: 14px 0 6px 24px; font-size: 13.5px;
+}
+.section-desc .tagline { font-size: 14.5px; font-weight: 700; color: var(--text); margin: 0 0 6px; }
+.section-desc .row { margin: 4px 0; color: var(--text-dim); }
+.section-desc .row b { color: var(--text); }
+
+.subsection {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-left: 4px solid var(--section-color, var(--accent));
+  border-radius: 10px; margin: 16px 0 0 24px; padding: 14px 18px 16px;
+  box-shadow: var(--shadow-card);
+}
+.subsection-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 6px; flex-wrap: wrap; }
+.subsection-tag {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 10px; background: var(--bg-elev); border: 1px solid var(--border);
+  color: var(--text-dim); padding: 2px 7px; border-radius: 4px;
+  font-weight: 700; letter-spacing: 0.04em;
+}
+.subsection h3 { margin: 0; font-size: 14.5px; font-weight: 700; flex: 1; min-width: 0; color: var(--text); }
+.subsection-desc {
+  font-size: 12.5px; color: var(--text-dim); margin: 4px 0 8px;
+  padding: 7px 11px; background: var(--bg-elev); border-radius: 6px; line-height: 1.5;
+}
+
+.concepts {
+  list-style: none; padding: 0; margin: 8px 0 0;
+  border-radius: 8px; overflow: hidden;
+  border: 1px solid var(--border);
+}
+.concepts li {
+  display: grid;
+  grid-template-columns: 28px 22px 1fr auto;
+  gap: 10px; align-items: center;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-elev);
+  transition: background 0.12s;
+}
+.concepts li:last-child { border-bottom: none; }
+.concepts li:nth-child(even) { background: var(--bg-row-alt); }
+.concepts li:hover { background: var(--accent-dim); }
+.concepts li.hidden { display: none; }
+.concepts li.done { background: var(--done-bg); }
+.concepts li.done .cname { color: var(--text-dim); text-decoration: line-through; }
+.done-check {
+  width: 22px; height: 22px; cursor: pointer;
+  border: 2px solid var(--border-strong); border-radius: 5px;
+  background: var(--bg-card);
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.15s; flex-shrink: 0;
+}
+.done-check:hover { border-color: var(--done); }
+.done-check.checked { background: var(--done); border-color: var(--done); color: white; }
+.done-check.checked::after { content: '✓'; font-weight: 700; font-size: 14px; }
+.bookmark-star {
+  cursor: pointer; font-size: 16px; color: var(--border-strong);
+  user-select: none; transition: color 0.15s, transform 0.15s; flex-shrink: 0;
+}
+.bookmark-star:hover { color: #ffa94d; transform: scale(1.15); }
+.bookmark-star.active { color: #ffa94d; }
+.cname { color: var(--text); font-size: 13.5px; font-weight: 600; }
+.cname b { color: var(--accent); }
+.res-links { display: flex; gap: 4px; flex-shrink: 0; flex-wrap: wrap; }
+.res-links a {
+  font-size: 10.5px; padding: 3px 7px; border-radius: 4px;
+  background: var(--bg-card); border: 1px solid var(--border);
+  color: var(--text-dim); text-decoration: none;
+  white-space: nowrap; font-weight: 600;
+  transition: all 0.12s;
+}
+.res-links a:hover { background: var(--accent); color: white; border-color: var(--accent); }
+.res-links a.video:hover { background: #ff0000; border-color: #ff0000; }
+
+.resources-section {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 10px; padding: 12px 16px; margin: 10px 0 8px 24px;
+}
+.resources-section .head {
+  display: flex; align-items: center; justify-content: space-between;
+  cursor: pointer; user-select: none;
+}
+.resources-section .head h4 {
+  margin: 0; font-size: 11.5px; color: var(--text-faint);
+  text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700;
+}
+.resources-section .head .count {
+  font-size: 10.5px; color: var(--text-faint);
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+}
+.resources-section .head .chevron {
+  color: var(--text-faint); font-size: 11px; margin-left: 8px;
+  transition: transform 0.18s; display: inline-block;
+}
+.resources-section.open .chevron { transform: rotate(90deg); }
+.resources-body { display: none; margin-top: 10px; }
+.resources-section.open .resources-body { display: block; }
+.res-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 5px 8px;
+}
+.res-link {
+  display: flex; align-items: center; gap: 8px;
+  padding: 6px 10px; border-radius: 6px;
+  background: var(--bg-elev); border: 1px solid var(--border);
+  text-decoration: none; color: var(--text);
+  font-size: 12.5px; transition: all 0.12s;
+}
+.res-link:hover { background: var(--accent); color: white; border-color: var(--accent); }
+.res-link:hover .res-source { color: rgba(255,255,255,0.8); }
+.res-icon { font-size: 13px; flex-shrink: 0; }
+.res-title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.res-source { font-size: 9.5px; color: var(--text-faint); margin-left: auto; padding-left: 6px; white-space: nowrap; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+
+.top {
+  position: fixed; bottom: 20px; right: 20px;
+  background: var(--accent); color: white;
+  padding: 10px 14px; border-radius: 8px;
+  text-decoration: none; font-size: 13px; font-weight: 600;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.2); z-index: 100;
+}
+
+@media (max-width: 900px) {
+  .wrap { padding: 16px 12px 80px; }
+  .subsection, .section-desc, .resources-section { margin-left: 0; }
+  .section-banner { flex-direction: column; align-items: flex-start; }
+  .section-banner .ppg { min-width: 100%; text-align: left; }
+  .hero h1 { font-size: 24px; }
+  .concepts li { grid-template-columns: 24px 20px 1fr; gap: 6px; padding: 6px 8px; }
+  .concepts li .res-links { display: none; }
+}
+@media print {
+  body { background: white; color: black; }
+  .controls, .top, .filter-btn, .icon-btn { display: none !important; }
+  .resources-section .resources-body { display: block !important; }
+  .section { page-break-inside: avoid; }
+  a { color: black; text-decoration: underline; }
+}
+
+
+/* All-in-One Tech Portal Design System */
+:root {
+  --bg: #f7f8fb;
+  --surface: #ffffff;
+  --surface-2: #eef2f7;
+  --surface-3: #e4eaf2;
+  --text: #172033;
+  --muted: #5b6578;
+  --faint: #7a8599;
+  --border: #dbe2ec;
+  --navy: #172554;
+  --navy-2: #1e3a8a;
+  --blue: #2563eb;
+  --amber: #f59e0b;
+  --green: #0f9f6e;
+  --red: #dc4c64;
+  --violet: #7c3aed;
+  --shadow: 0 4px 16px rgba(23, 32, 51, 0.06);
+  --shadow-lift: 0 12px 32px rgba(23, 32, 51, 0.12);
+  --bg-elev: var(--surface-2);
+  --bg-card: var(--surface);
+  --bg-row-alt: var(--surface-2);
+  --text-dim: var(--muted);
+  --text-faint: var(--faint);
+  --border-strong: var(--border);
+  --accent: var(--blue);
+  --accent-dim: rgba(37, 99, 235, 0.1);
+  --link: var(--blue);
+  --quote-bg: rgba(37, 99, 235, 0.05);
+  --done: var(--green);
+  --done-bg: rgba(15, 159, 110, 0.12);
+  --shadow-card: var(--shadow);
+  --shadow-banner: 0 4px 14px rgba(0,0,0,0.08);
+}
+html.dark, html[data-theme="dark"] {
+  --bg: #0b1120;
+  --surface: #151f32;
+  --surface-2: #1e293b;
+  --surface-3: #27354a;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --faint: #64748b;
+  --border: #1e293b;
+  --navy: #1e293b;
+  --navy-2: #243552;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  --shadow-lift: 0 12px 32px rgba(0, 0, 0, 0.5);
+  --bg-elev: #151f32;
+  --bg-card: #151f32;
+  --bg-row-alt: #1a263d;
+  --text-dim: #94a3b8;
+  --text-faint: #64748b;
+  --border-strong: #334155;
+  --accent: #38bdf8;
+  --accent-dim: rgba(56, 189, 248, 0.15);
+  --link: #38bdf8;
+  --quote-bg: rgba(56, 189, 248, 0.08);
+  --done: #10b981;
+  --done-bg: rgba(16, 185, 129, 0.15);
+}
+html.black, html[data-theme="black"] {
+  --bg: #000000;
+  --surface: #0a0a0a;
+  --surface-2: #141414;
+  --surface-3: #1f1f1f;
+  --text: #ffffff;
+  --muted: #888888;
+  --faint: #555555;
+  --border: #222222;
+  --navy: #0e0e0e;
+  --navy-2: #181818;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.7);
+  --shadow-lift: 0 12px 32px rgba(0, 0, 0, 0.9);
+  --bg-elev: #0e0e0e;
+  --bg-card: #0a0a0a;
+  --bg-row-alt: #121212;
+  --text-dim: #888888;
+  --text-faint: #555555;
+  --border-strong: #2c2c2c;
+  --accent: #60a5fa;
+  --accent-dim: rgba(96, 165, 250, 0.18);
+  --link: #60a5fa;
+  --quote-bg: rgba(96, 165, 250, 0.08);
+  --done: #22c55e;
+  --done-bg: rgba(34, 197, 94, 0.15);
+}
+.wrap { max-width: 1440px; margin: 0 auto; padding: 20px 20px 80px; }
+.tech-breadcrumb {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 13px; font-weight: 700;
+  margin: 0 0 16px; padding: 6px 12px;
+  background: var(--surface-2); border: 1px solid var(--border);
+  border-radius: 8px; width: fit-content;
+}
+.tech-bc-home { color: var(--accent); text-decoration: none; }
+.tech-bc-home:hover { text-decoration: underline; }
+.tech-bc-sep { color: var(--faint); }
+.tech-bc-curr { color: var(--text); }
+.domain-deck-section { margin: 24px 0 28px; }
+.domain-deck-head {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 12px; margin-bottom: 14px;
+}
+.domain-deck-head h2 {
+  font-size: 20px; margin: 0; font-weight: 800; letter-spacing: -0.01em; color: var(--text);
+}
+.domain-deck-subtitle {
+  font-size: 13px; color: var(--muted); margin: 2px 0 0;
+}
+.domain-deck {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 14px;
+}
+.domain-card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; padding: 16px; display: flex; flex-direction: column;
+  box-shadow: var(--shadow); transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  position: relative; cursor: pointer;
+}
+.domain-card:hover {
+  transform: translateY(-2px); border-color: var(--accent); box-shadow: var(--shadow-lift);
+}
+.domain-card.active-deck-card {
+  border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent), var(--shadow-lift);
+}
+.domain-card-head { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+.domain-card-icon {
+  font-size: 24px; line-height: 1; flex-shrink: 0;
+  background: var(--surface-2); padding: 8px; border-radius: 10px; border: 1px solid var(--border);
+}
+.domain-card-meta { flex: 1; min-width: 0; }
+.domain-card-idx {
+  font-size: 10.5px; font-weight: 800; color: var(--accent);
+  text-transform: uppercase; letter-spacing: 0.08em;
+}
+.domain-card-title {
+  font-size: 15.5px; font-weight: 800; margin: 2px 0 0; color: var(--text); line-height: 1.3;
+}
+.domain-card-desc {
+  font-size: 12px; color: var(--muted); line-height: 1.5; margin: 0 0 12px; flex: 1;
+}
+.domain-card-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.d-chip {
+  font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+  background: var(--surface-2); border: 1px solid var(--border); color: var(--text-dim);
+}
+.d-chip.masterclass-badge {
+  background: rgba(37, 99, 235, 0.12); border-color: var(--accent); color: var(--accent);
+}
+.domain-card-actions { display: flex; gap: 8px; align-items: center; margin-top: auto; }
+.d-act-btn {
+  flex: 1; min-height: 32px; padding: 5px 10px; border-radius: 7px;
+  border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
+  font-size: 12px; font-weight: 700; cursor: pointer; display: inline-flex;
+  align-items: center; justify-content: center; gap: 4px; transition: all 0.15s ease;
+}
+.d-act-btn:hover { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+.d-act-link {
+  min-height: 32px; padding: 5px 11px; border-radius: 7px; border: 1px solid var(--accent);
+  background: var(--accent); color: #ffffff; font-size: 12px; font-weight: 800;
+  text-decoration: none; display: inline-flex; align-items: center; justify-content: center;
+  gap: 4px; transition: all 0.15s ease; white-space: nowrap;
+}
+.d-act-link:hover { opacity: 0.9; transform: translateY(-1px); }
+.domain-nav-bar {
+  position: sticky; top: 53px; z-index: 60; background: var(--surface);
+  border-bottom: 1px solid var(--border); border-top: 1px solid var(--border);
+  padding: 8px 12px; margin: 0 -20px 22px; backdrop-filter: blur(12px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.domain-nav-scroll {
+  display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
+  -webkit-overflow-scrolling: touch; max-width: 1440px; margin: 0 auto; padding: 0 8px;
+}
+.domain-nav-scroll::-webkit-scrollbar { display: none; }
+.d-nav-pill {
+  display: inline-flex; align-items: center; gap: 5px; min-height: 32px;
+  padding: 4px 12px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--surface-2); color: var(--muted); font-size: 12px;
+  font-weight: 700; cursor: pointer; white-space: nowrap; transition: all 0.15s ease;
+}
+.d-nav-pill:hover { border-color: var(--accent); color: var(--text); transform: translateY(-1px); }
+.d-nav-pill.active {
+  background: var(--accent); border-color: var(--accent); color: #ffffff;
+  box-shadow: 0 2px 10px rgba(37, 99, 235, 0.35);
+}
+.domain-focus-bar {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 12px; padding: 12px 18px; margin-bottom: 16px;
+  background: var(--surface); border: 1px solid var(--accent);
+  border-radius: 10px; box-shadow: var(--shadow);
+}
+.focus-bar-left { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.focus-bar-pill {
+  font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em;
+  padding: 3px 8px; border-radius: 6px; background: var(--accent-dim);
+  color: var(--accent); border: 1px solid var(--accent);
+}
+.focus-bar-title { font-size: 15px; font-weight: 800; color: var(--text); }
+.focus-bar-stats { font-size: 12px; color: var(--muted); font-weight: 600; }
+.focus-bar-right { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.focus-btn {
+  min-height: 30px; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border);
+  background: var(--surface-2); color: var(--text); font-size: 12px; font-weight: 700;
+  cursor: pointer; transition: all 0.15s ease;
+}
+.focus-btn:hover { background: var(--border); color: var(--text); }
+.focus-btn.view-all-btn {
+  background: var(--accent-dim); border-color: var(--accent); color: var(--accent);
+}
+.focus-btn.view-all-btn:hover { background: var(--accent); color: #ffffff; }
+.focus-btn.masterclass-btn {
+  background: var(--accent); border-color: var(--accent); color: #ffffff;
+  text-decoration: none; display: inline-flex; align-items: center; gap: 4px;
+}
+.section.hidden-domain { display: none !important; }
+.sister-guides-card {
+  margin: 40px 0 20px; padding: 20px 24px;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; box-shadow: var(--shadow);
+}
+.sister-title { font-size: 15px; font-weight: 800; color: var(--text); margin-bottom: 12px; }
+.sister-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+.sister-link {
+  display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px;
+  border-radius: 8px; background: var(--surface-2); border: 1px solid var(--border);
+  color: var(--text); text-decoration: none; font-size: 12.5px; font-weight: 700;
+  transition: all 0.15s ease;
+}
+.sister-link:hover { border-color: var(--accent); background: var(--accent-dim); transform: translateY(-1px); }
+.sister-link.active-hub { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+@media (max-width: 768px) {
+  .hero h1 { font-size: 26px; }
+  .domain-nav-bar { margin: 0 -12px 18px; }
+  .domain-focus-bar { flex-direction: column; align-items: flex-start; }
+}
+
+</style>
+</head>
+<body data-site="cloud">
+<div class="wrap">
+  <div class="tech-breadcrumb">
+    <a href="all_tech.html" class="tech-bc-home">← All-in-One Tech Portal</a>
+    <span class="tech-bc-sep">/</span>
+    <span class="tech-bc-curr">Observability, OpenTelemetry &amp; SRE Engineering Masterclass</span>
+  </div>
+
+  <div class="hero">
+    <div class="edition">Reliability &amp; Telemetry &middot; Masterclass 14 &middot; 11 Subsections &middot; 55 Concepts</div>
+    <h1>Observability, OpenTelemetry &amp; SRE Engineering Masterclass</h1>
+    <p class="subtitle">Production reliability &amp; telemetry engineering: wide events &amp; semantic conventions, OpenTelemetry Collectors (OTTL, tail sampling, eBPF Beyla), Prometheus TSDB/PromQL/Mimir, Fluent Bit/Vector/Loki/ClickHouse logs, Tempo TraceQL &amp; RUM, Pyroscope/Parca/perf/Hubble continuous profiling, Alertmanager/Blackbox, SLIs/SLOs/MWMBR burn alerts, Chaos Mesh/GameDays, ICS incident command/postmortems/FinOps, and p99/gray-failure triage runbooks.</p>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">11</div><div class="l">Subsections</div></div>
+    <div class="stat"><div class="n">55</div><div class="l">Concepts</div></div>
+    <div class="stat"><div class="n">100%</div><div class="l">Curated</div></div>
+    <div class="stat"><div class="n">60+</div><div class="l">Verified Docs &amp; Labs</div></div>
+  </div>
+
+  <div class="overall-progress">
+    <span class="lbl">Masterclass Progress</span>
+    <div class="bar-track"><div class="bar-fill" id="overall-bar"></div></div>
+    <span class="pct" id="overall-pct">0 / 55</span>
+  </div>
+
+  <div class="controls">
+    <div class="controls-row">
+      <span class="label">Filter:</span>
+      <button class="filter-btn status-done" data-filter="status" data-val="done">Done</button>
+      <button class="filter-btn" data-filter="status" data-val="undone">Not Done</button>
+      <button class="filter-btn status-bookmarked" data-filter="status" data-val="bookmarked">★ Bookmarked</button>
+      <span class="sep"></span>
+      <div class="search"><input id="search-input" placeholder="Search 55 concepts…" type="search"/></div>
+      <button class="icon-btn" id="random-btn" title="Random concept">🎲</button>
+      <button class="icon-btn" id="theme-toggle" title="Toggle theme">🌓</button>
+      <button class="icon-btn" onclick="window.print()" title="Print">🖨️</button>
+      <button class="filter-btn" id="clear-filters">Clear</button>
+    </div>
+  </div>
+
+  <section class="section domain-section" data-domain="observability" id="section-17" style="--section-color:hsl(160, 80%, 42%)">
+<div id="observability"></div>
+<div class="domain-focus-bar">
+<div class="focus-bar-left">
+<span class="focus-bar-pill">Domain 17 of 17</span>
+<span class="focus-bar-title">Observability, OpenTelemetry &amp; SRE Engineering</span>
+<span class="focus-bar-stats">55 concepts &bull; 11 subsections</span>
+</div>
+</div>
+<div class="section-banner" style="background:linear-gradient(135deg, hsl(160, 82%, 38%), hsl(185, 75%, 30%))">
+<div class="num">17</div>
+<div class="info">
+<div class="label">Section 17 of 17</div>
+<h2>17. Observability, OpenTelemetry &amp; SRE Engineering</h2>
+<div class="meta">11 subsections · 55 concepts</div>
+</div>
+<div class="ppg">
+<div class="pct-text" data-pp-text="17">0 / 55</div>
+<div class="pp-track"><div class="pp-fill" data-pp-fill="17"></div></div>
+</div>
+</div>
+<div class="section-desc">
+    <div class="tagline">End-to-end Observability &amp; SRE Engineering: wide events &amp; semantic conventions, OpenTelemetry Collectors (OTTL, PII redaction, tail-based sampling, Beyla eBPF), Prometheus TSDB/PromQL/Mimir/Thanos &amp; cardinality hygiene, Fluent Bit/Vector/Loki/ClickHouse log pipelines, Grafana Tempo TraceQL &amp; RUM traces, Pyroscope/Parca/perf/async-profiler/Cilium Hubble profiling, Alertmanager/Blackbox/Grafonnet, SLIs/SLOs/MWMBR burn-rate alerts/Sloth, Chaos Mesh/tc netem/GameDays, ICS incident command/blameless postmortems/FinOps, and Little's Law/gray-failure/p99 triage runbooks.</div>
+    <div class="row"><b>Core Focus:</b> Cross-signal metric-log-trace correlation via W3C traceparent and exemplars, resilient OTel Collector pipelines, PromQL &amp; cardinality discipline, error-budget MWMBR alerting, continuous eBPF profiling, and mitigation-first incident response.</div>
+    <div class="row"><b>Production Trade-offs:</b> Head vs stateful tail-based sampling cost, Loki label-only object storage vs OpenSearch/ClickHouse full-text analytics, 99.99% reliability cost vs feature velocity, and agent sidecars vs zero-code eBPF telemetry.</div>
+  </div>
+  <div class="resources-section">
+    <div class="head" onclick="this.parentElement.classList.toggle('open')">
+      <h4>📚 Learn this domain</h4>
+      <div><span class="count">6 curated resources</span><span class="chevron">▶</span></div>
+    </div>
+    <div class="resources-body">
+      <div class="res-grid">
+        <a class="res-link" href="https://opentelemetry.io/docs/" target="_blank" rel="noopener"><span class="res-icon">🔭</span><span class="res-title">OpenTelemetry Official Documentation</span><span class="res-source">CNCF OTel</span></a>
+        <a class="res-link" href="https://sre.google/books/" target="_blank" rel="noopener"><span class="res-icon">📘</span><span class="res-title">Google SRE Book &amp; Workbook (Free)</span><span class="res-source">Google SRE</span></a>
+        <a class="res-link" href="https://prometheus.io/docs/prometheus/latest/querying/basics/" target="_blank" rel="noopener"><span class="res-icon">🔥</span><span class="res-title">Prometheus &amp; PromQL Official Reference</span><span class="res-source">Prometheus</span></a>
+        <a class="res-link" href="https://grafana.com/docs/loki/latest/" target="_blank" rel="noopener"><span class="res-icon">🪵</span><span class="res-title">Grafana Loki, Tempo &amp; Pyroscope Docs</span><span class="res-source">Grafana</span></a>
+        <a class="res-link" href="https://www.brendangregg.com/usemethod.html" target="_blank" rel="noopener"><span class="res-icon">⚡</span><span class="res-title">Brendan Gregg's USE Method &amp; Flamegraphs</span><span class="res-source">Systems Perf</span></a>
+        <a class="res-link" href="https://principlesofchaos.org/" target="_blank" rel="noopener"><span class="res-icon">🧪</span><span class="res-title">Principles of Chaos Engineering</span><span class="res-source">Chaos</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">17.1</span>
+      <h3>Observability Foundations, Telemetry Pillars &amp; Semantic Conventions</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Monitoring known-unknowns vs high-cardinality observability, the four telemetry signals (metrics, logs, traces, profiles), Golden Signals/RED/USE frameworks, OTel Semantic Conventions, and exemplars.</div>
+    <ol class="concepts">
+      <li data-cid="17.1.1" data-name="monitoring vs observability unknown unknowns high cardinality debugging wide events">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Monitoring vs Observability: Unknown-Unknowns, High-Cardinality Debugging &amp; Wide Events</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why pre-aggregated threshold dashboards fail on novel distributed failures, and using arbitrarily high-cardinality wide events (user_id, tenant_id, build_sha) to slice live anomalies.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ACHr-qwHS8Y" data-vtitle="Monitoring vs Observability: Unknown-Unknowns, High-Cardinality Debugging &amp; Wide Events" data-vchannel="NDC Conferences" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Monitoring vs Observability: Unknown-Unknowns, High-Cardinality Debugging &amp; Wide Events">🎬YT</a><a href="https://opentelemetry.io/docs/concepts/observability-primer/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.1.2" data-name="the four telemetry pillars metrics logs distributed traces continuous profiling">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">The Four Telemetry Pillars: Metrics, Logs, Distributed Traces &amp; Continuous Profiling</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Understanding signal trade-offs: cheap time-series metrics for alerting, structured logs for forensic context, distributed spans for cross-service waterfalls, and profiles for CPU/RAM line attribution.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zhP9kDG3B-I" data-vtitle="The Four Telemetry Pillars: Metrics, Logs, Distributed Traces &amp; Continuous Profiling" data-vchannel="International PHP Conference" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: The Four Telemetry Pillars: Metrics, Logs, Distributed Traces &amp; Continuous Profiling">🎬YT</a><a href="https://opentelemetry.io/docs/concepts/signals/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.1.3" data-name="signal methodologies four golden signals red method services use method resources">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Signal Methodologies: Four Golden Signals, RED Method (Services) &amp; USE Method (Resources)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Applying Google SRE&#x27;s Latency/Traffic/Errors/Saturation, Tom Wilkie&#x27;s Request-Rate/Errors/Duration for stateless APIs, and Brendan Gregg&#x27;s Utilization/Saturation/Errors for hardware/OS bottlenecks.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=-U9E1PhrM3o" data-vtitle="Signal Methodologies: Four Golden Signals, RED Method (Services) &amp; USE Method (Resources)" data-vchannel="IBM Technology" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Signal Methodologies: Four Golden Signals, RED Method (Services) &amp; USE Method (Resources)">🎬YT</a><a href="https://sre.google/sre-book/monitoring-distributed-systems/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.1.4" data-name="opentelemetry semantic conventions resource attributes service k8s http">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">OpenTelemetry Semantic Conventions &amp; Resource Attributes (service.*, k8s.*, http.*)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Standardizing telemetry schemas across polyglot teams (service.name, deployment.environment.name, k8s.pod.uid, http.request.method) so dashboards and alerts work identically everywhere.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=iMgDfpw8z7Q" data-vtitle="OpenTelemetry Semantic Conventions &amp; Resource Attributes (service.*, k8s.*, http.*)" data-vchannel="Oddly Yogi" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: OpenTelemetry Semantic Conventions &amp; Resource Attributes (service.*, k8s.*, http.*)">🎬YT</a><a href="https://opentelemetry.io/docs/specs/semconv/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.1.5" data-name="exemplars cross signal correlation bridging metrics logs trace id traces">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Exemplars &amp; Cross-Signal Correlation: Bridging Metrics, Logs (trace_id) &amp; Traces</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Attaching trace_id exemplars directly onto Prometheus histogram buckets and injecting trace/span IDs into JSON logs for 1-click jumps from a p99 spike to the exact failing trace and log lines.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=qVITI34ZFuk" data-vtitle="Exemplars &amp; Cross-Signal Correlation: Bridging Metrics, Logs (trace_id) &amp; Traces" data-vchannel="Grafana" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Exemplars &amp; Cross-Signal Correlation: Bridging Metrics, Logs (trace_id) &amp; Traces">🎬YT</a><a href="https://grafana.com/docs/grafana/latest/fundamentals/exemplars/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">17.2</span>
+      <h3>OpenTelemetry Architecture, SDKs &amp; Collector Pipelines</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Vendor-neutral OTLP protocols and W3C propagation, Collector Agent vs Gateway topologies, memory_limiter and OTTL PII redaction, Kubernetes/eBPF zero-code instrumentation, and tail-based sampling.</div>
+    <ol class="concepts">
+      <li data-cid="17.2.1" data-name="opentelemetry architecture otlp grpc http api vs sdk w3c propagation">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">OpenTelemetry Architecture: OTLP (gRPC/HTTP), API vs SDK &amp; W3C Propagation</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Decoupling library instrumentation API from vendor-neutral SDK exporters via OTLP protobuf over gRPC/HTTP, and propagating traceparent/tracestate/baggage headers across async boundaries.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=gviWKCXwyvY" data-vtitle="OpenTelemetry Architecture: OTLP (gRPC/HTTP), API vs SDK &amp; W3C Propagation" data-vchannel="Lightstep is now ServiceNow Cloud Observability" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: OpenTelemetry Architecture: OTLP (gRPC/HTTP), API vs SDK &amp; W3C Propagation">🎬YT</a><a href="https://opentelemetry.io/docs/specs/otel/protocol/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.2.2" data-name="otel collector topologies agent daemonset vs gateway deployment receivers exporters">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">OTel Collector Topologies: Agent DaemonSet vs Gateway Deployment, Receivers &amp; Exporters</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Building multi-tier telemetry pipelines with node-local DaemonSet agents feeding stateful Gateway collectors, wiring receivers -&gt; processors -&gt; exporters and connectors without vendor lock-in.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=_CJrFW_yjRo" data-vtitle="OTel Collector Topologies: Agent DaemonSet vs Gateway Deployment, Receivers &amp; Exporters" data-vchannel="Adam Gardner" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: OTel Collector Topologies: Agent DaemonSet vs Gateway Deployment, Receivers &amp; Exporters">🎬YT</a><a href="https://opentelemetry.io/docs/collector/architecture/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.2.3" data-name="collector resilience governance memory limiter batch ottl pii redaction">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Collector Resilience &amp; Governance: memory_limiter, batch, OTTL &amp; PII Redaction</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Preventing Collector OOM crashes under traffic spikes via memory_limiter backpressure + batching, and stripping credit cards/tokens/emails in-flight using OTTL transform/redaction processors.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=RVHCqqRrSaw" data-vtitle="Collector Resilience &amp; Governance: memory_limiter, batch, OTTL &amp; PII Redaction" data-vchannel="Adam Gardner" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Collector Resilience &amp; Governance: memory_limiter, batch, OTTL &amp; PII Redaction">🎬YT</a><a href="https://opentelemetry.io/docs/collector/configuration/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.2.4" data-name="zero code auto instrumentation vs manual spans k8s otel operator ebpf beyla">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Zero-Code Auto-Instrumentation vs Manual Spans: K8s OTel Operator &amp; eBPF (Beyla)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Injecting language agents declaratively via Kubernetes OpenTelemetry Operator annotations and capturing HTTP/gRPC/SQL spans from opaque binaries using zero-code eBPF tools like Grafana Beyla.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=QGQivIsVi20" data-vtitle="Zero-Code Auto-Instrumentation vs Manual Spans: K8s OTel Operator &amp; eBPF (Beyla)" data-vchannel="Vikas Jha" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Zero-Code Auto-Instrumentation vs Manual Spans: K8s OTel Operator &amp; eBPF (Beyla)">🎬YT</a><a href="https://opentelemetry.io/docs/platforms/kubernetes/operator/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.2.5" data-name="head sampling vs tail based sampling keeping 100 of errors slow outliers">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Head Sampling vs Tail-Based Sampling: Keeping 100% of Errors &amp; Slow Outliers</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why head sampling drops 99% of rare failures at trace start, and routing trace-ID-consistent streams to stateful tail_sampling collectors to retain 100% of 5xx errors and p99 latency outliers.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=l4PeclHKl7I" data-vtitle="Head Sampling vs Tail-Based Sampling: Keeping 100% of Errors &amp; Slow Outliers" data-vchannel="CNCF [Cloud Native Computing Foundation]" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Head Sampling vs Tail-Based Sampling: Keeping 100% of Errors &amp; Slow Outliers">🎬YT</a><a href="https://opentelemetry.io/docs/concepts/sampling/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">17.3</span>
+      <h3>Prometheus Metrics Internals, TSDB &amp; PromQL Mastery</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Pull scraping and TSDB WAL/block compaction, Counter/Gauge/Histogram/Native Exponential Histograms, PromQL rate/irate/histogram_quantile mastery, Thanos/Mimir horizontal scale, and cardinality control.</div>
+    <ol class="concepts">
+      <li data-cid="17.3.1" data-name="prometheus architecture pull scraping service discovery tsdb blocks wal compaction">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Prometheus Architecture: Pull Scraping, Service Discovery, TSDB Blocks, WAL &amp; Compaction</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How Prometheus discovers targets dynamically, appends samples to a 2-hour head block + WAL on disk, XOR-compresses floats, and compacts immutable chunks cleanly without heavy write locks.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=h4Sl21AKiDg" data-vtitle="Prometheus Architecture: Pull Scraping, Service Discovery, TSDB Blocks, WAL &amp; Compaction" data-vchannel="TechWorld with Nana" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Prometheus Architecture: Pull Scraping, Service Discovery, TSDB Blocks, WAL &amp; Compaction">🎬YT</a><a href="https://prometheus.io/docs/prometheus/latest/storage/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.3.2" data-name="metric types counter gauge classic histogram summary native exponential histograms">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Metric Types: Counter, Gauge, Classic Histogram, Summary &amp; Native Exponential Histograms</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Choosing monotonic Counters vs point-in-time Gauges, why client-side Summaries cannot aggregate across pods, and adopting zero-bucket-tuning Native Exponential Histograms.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=fhx0ehppMGM" data-vtitle="Metric Types: Counter, Gauge, Classic Histogram, Summary &amp; Native Exponential Histograms" data-vchannel="Prometheus Monitoring with Julius | PromLabs" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Metric Types: Counter, Gauge, Classic Histogram, Summary &amp; Native Exponential Histograms">🎬YT</a><a href="https://prometheus.io/docs/concepts/metric_types/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.3.3" data-name="promql deep dive rate vs irate increase aggregations histogram quantile">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">PromQL Deep Dive: rate() vs irate(), increase(), Aggregations &amp; histogram_quantile()</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Understanding counter reset handling, avoiding irate() pitfalls on long scrape intervals, aggregating across pods before histogram_quantile(), and writing subqueries without missing spikes.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=7uy_yovtyqw" data-vtitle="PromQL Deep Dive: rate() vs irate(), increase(), Aggregations &amp; histogram_quantile()" data-vchannel="Prometheus Monitoring with Julius | PromLabs" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: PromQL Deep Dive: rate() vs irate(), increase(), Aggregations &amp; histogram_quantile()">🎬YT</a><a href="https://prometheus.io/docs/prometheus/latest/querying/basics/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.3.4" data-name="scaling prometheus recording rules federation thanos cortex grafana mimir">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Scaling Prometheus: Recording Rules, Federation, Thanos, Cortex &amp; Grafana Mimir</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Pre-computing expensive PromQL expressions via recording rules, decoupling long-term object storage via Thanos Sidecar/Store Gateway, and multi-tenant HA ingestion via Grafana Mimir.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Z5OJzRogAS4" data-vtitle="Scaling Prometheus: Recording Rules, Federation, Thanos, Cortex &amp; Grafana Mimir" data-vchannel="CNCF [Cloud Native Computing Foundation]" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Scaling Prometheus: Recording Rules, Federation, Thanos, Cortex &amp; Grafana Mimir">🎬YT</a><a href="https://grafana.com/docs/mimir/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.3.5" data-name="high cardinality explosions label hygiene metric relabel configs tsdb budgeting">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">High-Cardinality Explosions: Label Hygiene, metric_relabel_configs &amp; TSDB Budgeting</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Preventing TSDB OOMs caused by unbounded user_id/UUID/raw-URL labels, dropping noisy metrics at scrape time with metric_relabel_configs, and monitoring active series churn.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ilyNu6RmkU4" data-vtitle="High-Cardinality Explosions: Label Hygiene, metric_relabel_configs &amp; TSDB Budgeting" data-vchannel="Cloud Explainers" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: High-Cardinality Explosions: Label Hygiene, metric_relabel_configs &amp; TSDB Budgeting">🎬YT</a><a href="https://prometheus.io/docs/practices/naming/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">17.4</span>
+      <h3>Structured Logging Pipelines &amp; Log Aggregation (Loki / ClickHouse)</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Canonical wide-event JSON log lines, Fluent Bit vs Vector DaemonSet shippers, Grafana Loki label-only object storage &amp; LogQL, ClickHouse vs OpenSearch tradeoffs, and dynamic log sampling &amp; PII governance.</div>
+    <ol class="concepts">
+      <li data-cid="17.4.1" data-name="structured json logging canonical log lines wide events severity correlation ids">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Structured JSON Logging: Canonical Log Lines (Wide Events), Severity &amp; Correlation IDs</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Replacing noisy multi-line stack prints with single canonical per-request JSON log lines packing latency, user/tenant, status, DB time, and trace_id for instant machine querying.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=9XJtEzmzG3g" data-vtitle="Structured JSON Logging: Canonical Log Lines (Wide Events), Severity &amp; Correlation IDs" data-vchannel="Arpit Bhayani" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Structured JSON Logging: Canonical Log Lines (Wide Events), Severity &amp; Correlation IDs">🎬YT</a><a href="https://opentelemetry.io/docs/specs/otel/logs/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.4.2" data-name="log shippers routing fluent bit vector otel collector filelog pipelines">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Log Shippers &amp; Routing: Fluent Bit, Vector &amp; OTel Collector Filelog Pipelines</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Collecting container stdout/stderr (/var/log/pods) and systemd journald reliably with lightweight C/Rust agents (Fluent Bit, Vector), CRI log parsing, and multi-line exception stitching.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=B2IS-XS-cc0" data-vtitle="Log Shippers &amp; Routing: Fluent Bit, Vector &amp; OTel Collector Filelog Pipelines" data-vchannel="TechWorld with Nana" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Log Shippers &amp; Routing: Fluent Bit, Vector &amp; OTel Collector Filelog Pipelines">🎬YT</a><a href="https://docs.fluentbit.io/manual/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.4.3" data-name="grafana loki architecture label only indexing object storage chunks logql">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Grafana Loki Architecture: Label-Only Indexing, Object Storage Chunks &amp; LogQL</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Slashing log storage costs 10x by indexing only low-cardinality stream labels (app, namespace, env) rather than full text, compressing chunks to S3/GCS, and extracting metrics via LogQL.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=57dQwcmqkpQ" data-vtitle="Grafana Loki Architecture: Label-Only Indexing, Object Storage Chunks &amp; LogQL" data-vchannel="Grafana" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Grafana Loki Architecture: Label-Only Indexing, Object Storage Chunks &amp; LogQL">🎬YT</a><a href="https://grafana.com/docs/loki/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.4.4" data-name="elasticsearch opensearch vs clickhouse for logs inverted indices compression">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Elasticsearch / OpenSearch vs ClickHouse for Logs: Inverted Indices &amp; Compression</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comparing full-text inverted index flexibility in OpenSearch against columnar ZSTD compression and blazing analytical aggregations in ClickHouse for petabyte log lakes.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Pt8u8cG9Clk" data-vtitle="Elasticsearch / OpenSearch vs ClickHouse for Logs: Inverted Indices &amp; Compression" data-vchannel="DoubleCloud" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Elasticsearch / OpenSearch vs ClickHouse for Logs: Inverted Indices &amp; Compression">🎬YT</a><a href="https://clickhouse.com/use-cases/observability" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.4.5" data-name="log governance dynamic sampling pii secret scrubbing tiered retention">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Log Governance: Dynamic Sampling, PII/Secret Scrubbing &amp; Tiered Retention</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Dropping repetitive 200 OK healthcheck logs at the edge while preserving 100% of warnings/errors, scrubbing JWTs/SSNs before ingestion, and automating S3 lifecycle retention.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Nd3RFjcO8ro" data-vtitle="Log Governance: Dynamic Sampling, PII/Secret Scrubbing &amp; Tiered Retention" data-vchannel="CSE Roadmap" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Log Governance: Dynamic Sampling, PII/Secret Scrubbing &amp; Tiered Retention">🎬YT</a><a href="https://vector.dev/docs/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">17.5</span>
+      <h3>Distributed Tracing, Service Maps &amp; Backend Stores</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Span trees, async Span Links and critical-path waterfalls, context propagation across Kafka/gRPC/threads, Grafana Tempo TraceQL vs Jaeger v2, span-metrics service graphs, and browser RUM tracing.</div>
+    <ol class="concepts">
+      <li data-cid="17.5.1" data-name="trace span anatomy parent child trees span links kafka async critical path">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Trace &amp; Span Anatomy: Parent-Child Trees, Span Links (Kafka/Async) &amp; Critical Path</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Distinguishing synchronous parent-child spans from fan-out/batch Kafka Span Links, recording span events, and identifying the critical path actually blocking end-user latency.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=mDQqRM9R7gM" data-vtitle="Trace &amp; Span Anatomy: Parent-Child Trees, Span Links (Kafka/Async) &amp; Critical Path" data-vchannel="Hands On Course Demo" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Trace &amp; Span Anatomy: Parent-Child Trees, Span Links (Kafka/Async) &amp; Critical Path">🎬YT</a><a href="https://opentelemetry.io/docs/concepts/signals/traces/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.5.2" data-name="context propagation across boundaries http grpc kafka headers threadpools">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Context Propagation Across Boundaries: HTTP, gRPC, Kafka Headers &amp; ThreadPools</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Fixing broken/orphaned traces by injecting/extracting W3C traceparent across Kafka message headers, gRPC metadata, Python ContextVars, and Java Virtual Threads / executors.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=lnfKAexAC_E" data-vtitle="Context Propagation Across Boundaries: HTTP, gRPC, Kafka Headers &amp; ThreadPools" data-vchannel="DevOps Hint" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Context Propagation Across Boundaries: HTTP, gRPC, Kafka Headers &amp; ThreadPools">🎬YT</a><a href="https://opentelemetry.io/docs/concepts/context-propagation/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.5.3" data-name="tracing backends grafana tempo object store traceql jaeger v2 cloud trace">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Tracing Backends: Grafana Tempo (Object-Store TraceQL), Jaeger v2 &amp; Cloud Trace</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Running zero-index S3-backed Grafana Tempo with TraceQL structural trace queries vs OpenTelemetry-native Jaeger v2 vs managed AWS X-Ray / Google Cloud Trace.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=hG478tNTojk" data-vtitle="Tracing Backends: Grafana Tempo (Object-Store TraceQL), Jaeger v2 &amp; Cloud Trace" data-vchannel="Exit Zero" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Tracing Backends: Grafana Tempo (Object-Store TraceQL), Jaeger v2 &amp; Cloud Trace">🎬YT</a><a href="https://grafana.com/docs/tempo/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.5.4" data-name="span metrics connectors service dependency graphs red metrics from traces">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Span Metrics Connectors &amp; Service Dependency Graphs: RED Metrics from Traces</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Generating Prometheus RED latency histograms and live microservice dependency edge maps automatically inside the OTel Collector or Tempo without duplicate app metric instrumentation.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=YfUSFnqiM74" data-vtitle="Span Metrics Connectors &amp; Service Dependency Graphs: RED Metrics from Traces" data-vchannel="APM-DT" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Span Metrics Connectors &amp; Service Dependency Graphs: RED Metrics from Traces">🎬YT</a><a href="https://grafana.com/docs/tempo/latest/metrics-from-traces/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.5.5" data-name="real user monitoring rum to backend traces browser otel core web vitals">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Real User Monitoring (RUM) to Backend Traces: Browser OTel &amp; Core Web Vitals</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Connecting browser page loads, Core Web Vitals (LCP/INP/CLS), and fetch/XHR spans directly to backend API traces for true client-to-database end-to-end visibility.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=l2_wsvv-Rhs" data-vtitle="Real User Monitoring (RUM) to Backend Traces: Browser OTel &amp; Core Web Vitals" data-vchannel="CNCF [Cloud Native Computing Foundation]" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Real User Monitoring (RUM) to Backend Traces: Browser OTel &amp; Core Web Vitals">🎬YT</a><a href="https://opentelemetry.io/docs/languages/js/getting-started/browser/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">17.6</span>
+      <h3>Continuous Profiling, Kernel eBPF &amp; Deep Runtime Telemetry</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Always-on &lt;1% overhead continuous profiling and differential flamegraphs, Pyroscope and Parca eBPF engines, perf/JFR/pprof/py-spy profilers, Cilium Hubble eBPF flows, and off-CPU/memory leak analysis.</div>
+    <ol class="concepts">
+      <li data-cid="17.6.1" data-name="continuous profiling architecture 1 sampling overhead differential flamegraphs">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Continuous Profiling Architecture: &lt;1% Sampling Overhead &amp; Differential Flamegraphs</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Capturing stack frames continuously in production at 19–99 Hz and comparing pre/post-deploy differential flamegraphs to catch CPU and allocation regressions immediately.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=dqArGJLohC0" data-vtitle="Continuous Profiling Architecture: &lt;1% Sampling Overhead &amp; Differential Flamegraphs" data-vchannel="Ruby Central" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Continuous Profiling Architecture: &lt;1% Sampling Overhead &amp; Differential Flamegraphs">🎬YT</a><a href="https://grafana.com/docs/pyroscope/latest/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.6.2" data-name="profiling engines grafana pyroscope parca ebpf opentelemetry profiling">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Profiling Engines: Grafana Pyroscope, Parca (eBPF) &amp; OpenTelemetry Profiling</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Deploying kernel-wide eBPF profilers (Parca / Pyroscope eBPF) alongside language-level runtime profilers and linking CPU profiles directly to OpenTelemetry trace spans.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=n5__cqrqxLE" data-vtitle="Profiling Engines: Grafana Pyroscope, Parca (eBPF) &amp; OpenTelemetry Profiling" data-vchannel="Grafana" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Profiling Engines: Grafana Pyroscope, Parca (eBPF) &amp; OpenTelemetry Profiling">🎬YT</a><a href="https://www.parca.dev/docs/overview" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.6.3" data-name="runtime profilers linux perf jvm jfr async profiler go pprof python py spy">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Runtime Profilers: Linux perf, JVM JFR/async-profiler, Go pprof &amp; Python py-spy</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Mastering ecosystem-specific low-overhead profilers: async-profiler safepoint-bias-free JVM flamegraphs, Go net/http/pprof heap/goroutine dumps, and Python py-spy / Memray.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=u7-S-Hn-7Do" data-vtitle="Runtime Profilers: Linux perf, JVM JFR/async-profiler, Go pprof &amp; Python py-spy" data-vchannel="Devoxx UK" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Runtime Profilers: Linux perf, JVM JFR/async-profiler, Go pprof &amp; Python py-spy">🎬YT</a><a href="https://www.brendangregg.com/flamegraphs.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.6.4" data-name="ebpf observability kernel tracepoints kprobes cilium hubble zero overhead flows">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">eBPF Observability: Kernel Tracepoints, kprobes, Cilium Hubble &amp; Zero-Overhead Flows</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Observing DNS failures, TCP retransmits, HTTP L7 status codes, and dropped NetworkPolicy packets directly in kernel space via eBPF and Cilium Hubble without app sidecars.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8WCbGSCyDSo" data-vtitle="eBPF Observability: Kernel Tracepoints, kprobes, Cilium Hubble &amp; Zero-Overhead Flows" data-vchannel="CNCF [Cloud Native Computing Foundation]" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: eBPF Observability: Kernel Tracepoints, kprobes, Cilium Hubble &amp; Zero-Overhead Flows">🎬YT</a><a href="https://ebpf.io/what-is-ebpf/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.6.5" data-name="memory leak lock contention tail latency with allocation off cpu flamegraphs">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Memory Leak, Lock Contention &amp; Tail Latency with Allocation &amp; Off-CPU Flamegraphs</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why on-CPU flamegraphs miss mutex waits, epoll sleeps, and disk stalls, and diagnosing hidden blocking with off-CPU wake-up stacks and allocation-rate flamegraphs.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=As8Jdq9Gpwg" data-vtitle="Memory Leak, Lock Contention &amp; Tail Latency with Allocation &amp; Off-CPU Flamegraphs" data-vchannel="HuseyinCodes" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Memory Leak, Lock Contention &amp; Tail Latency with Allocation &amp; Off-CPU Flamegraphs">🎬YT</a><a href="https://www.brendangregg.com/offcpuanalysis.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">17.7</span>
+      <h3>Grafana Visualization, Dashboards-as-Code &amp; Alerting Engineering</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Hierarchy-driven RED/USE dashboards and latency heatmaps, GitOps Grafonnet/Terraform provisioning, Alertmanager HA routing/inhibition, symptom-based alerting hygiene, and Blackbox synthetic probes.</div>
+    <ol class="concepts">
+      <li data-cid="17.7.1" data-name="actionable dashboard design fleet service pod hierarchy latency heatmaps">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Actionable Dashboard Design: Fleet -&gt; Service -&gt; Pod Hierarchy &amp; Latency Heatmaps</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Designing incident-ready Grafana dashboards around USE/RED rows, logarithmic latency heatmaps revealing bimodal slow paths, and variable-driven drilldowns.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=8bVj5NuLhlA" data-vtitle="Actionable Dashboard Design: Fleet -&gt; Service -&gt; Pod Hierarchy &amp; Latency Heatmaps" data-vchannel="Gheware DevOps AI" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Actionable Dashboard Design: Fleet -&gt; Service -&gt; Pod Hierarchy &amp; Latency Heatmaps">🎬YT</a><a href="https://grafana.com/docs/grafana/latest/dashboards/build-dashboards/best-practices/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.7.2" data-name="dashboards as code grafonnet terraform gitops provisioning data links">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Dashboards-as-Code: Grafonnet, Terraform, GitOps Provisioning &amp; Data Links</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating click-ops dashboard drift by versioning Grafana dashboards and datasources in Git via Terraform/Grafana Operator/Grafonnet with cross-panel Trace/Log data links.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=u8FlE3KYztY" data-vtitle="Dashboards-as-Code: Grafonnet, Terraform, GitOps Provisioning &amp; Data Links" data-vchannel="Azure Terraformer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Dashboards-as-Code: Grafonnet, Terraform, GitOps Provisioning &amp; Data Links">🎬YT</a><a href="https://grafana.com/docs/grafana/latest/administration/provisioning/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.7.3" data-name="alertmanager internals routing trees grouping inhibition silences ha mesh">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Alertmanager Internals: Routing Trees, Grouping, Inhibition, Silences &amp; HA Mesh</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Preventing pager storms during cluster outages via Alertmanager group_by aggregation, inhibit_rules (suppress pod alerts when node is down), maintenance silences, and HA gossip.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=82oGWgDjr_M" data-vtitle="Alertmanager Internals: Routing Trees, Grouping, Inhibition, Silences &amp; HA Mesh" data-vchannel="Network Technician" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Alertmanager Internals: Routing Trees, Grouping, Inhibition, Silences &amp; HA Mesh">🎬YT</a><a href="https://prometheus.io/docs/alerting/latest/alertmanager/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.7.4" data-name="symptom based vs cause based alerting eliminating alert fatigue flapping">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Symptom-Based vs Cause-Based Alerting: Eliminating Alert Fatigue &amp; Flapping</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Paging humans strictly on actionable user-impacting symptoms (5xx burn, SLO drop) while demoting CPU/disk causes to dashboards/tickets, and tuning `for:` windows against flapping.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=u6RmMZ6cOJE" data-vtitle="Symptom-Based vs Cause-Based Alerting: Eliminating Alert Fatigue &amp; Flapping" data-vchannel="SREday" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Symptom-Based vs Cause-Based Alerting: Eliminating Alert Fatigue &amp; Flapping">🎬YT</a><a href="https://sre.google/sre-book/practical-alerting/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.7.5" data-name="synthetic monitoring blackbox probes multi region canaries tls dns checks">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Synthetic Monitoring &amp; Blackbox Probes: Multi-Region Canaries, TLS &amp; DNS Checks</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Catching external outage blind spots (DNS hijacks, expired TLS certs, WAF blocks, broken login flows) with Prometheus Blackbox Exporter and multi-region synthetic Playwright probes.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=wKHJdwYSXjA" data-vtitle="Synthetic Monitoring &amp; Blackbox Probes: Multi-Region Canaries, TLS &amp; DNS Checks" data-vchannel="OpenObserve" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Synthetic Monitoring &amp; Blackbox Probes: Multi-Region Canaries, TLS &amp; DNS Checks">🎬YT</a><a href="https://github.com/prometheus/blackbox_exporter" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">17.8</span>
+      <h3>Service Level Objectives (SLOs), SLIs &amp; Error Budget Governance</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Request-driven vs time-window SLIs, composite dependency availability math, error budget freeze policies, multi-window multi-burn-rate (MWMBR) alerting, and SLO-as-code with Sloth/Pyrra/OpenSLO.</div>
+    <ol class="concepts">
+      <li data-cid="17.8.1" data-name="defining meaningful slis request driven vs window based availability freshness">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Defining Meaningful SLIs: Request-Driven vs Window-Based Availability &amp; Freshness</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Measuring user happiness accurately via good/valid request ratios at the edge load balancer, latency thresholds (p99 &lt; 250ms), and pipeline data freshness SLIs.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Akri1BlGp10" data-vtitle="Defining Meaningful SLIs: Request-Driven vs Window-Based Availability &amp; Freshness" data-vchannel="Tech Tutorials with Piyush" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Defining Meaningful SLIs: Request-Driven vs Window-Based Availability &amp; Freshness">🎬YT</a><a href="https://sre.google/sre-book/service-level-objectives/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.8.2" data-name="slo targets composite availability math why 99 99 costs 10x more than 99 9">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">SLO Targets &amp; Composite Availability Math: Why 99.99% Costs 10x More Than 99.9%</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Computing serial dependency availability ceilings (3 serial 99.9% services = 99.7%), distinguishing internal SLOs from contractual SLAs, and quantifying monthly error minutes.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=uEqK11_LS-A" data-vtitle="SLO Targets &amp; Composite Availability Math: Why 99.99% Costs 10x More Than 99.9%" data-vchannel="Learn Tech With Al" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: SLO Targets &amp; Composite Availability Math: Why 99.99% Costs 10x More Than 99.9%">🎬YT</a><a href="https://sre.google/workbook/implementing-slos/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.8.3" data-name="error budgets release velocity freeze policies product sre alignment">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Error Budgets &amp; Release Velocity: Freeze Policies &amp; Product-SRE Alignment</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Converting reliability into an explicit 1 - SLO budget shared between Dev and SRE: shipping fast while budget remains, and halting non-critical deploys for reliability sprints when exhausted.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=LkuunG_GBfs" data-vtitle="Error Budgets &amp; Release Velocity: Freeze Policies &amp; Product-SRE Alignment" data-vchannel="Harness" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Error Budgets &amp; Release Velocity: Freeze Policies &amp; Product-SRE Alignment">🎬YT</a><a href="https://sre.google/workbook/error-budget-policy/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.8.4" data-name="multi window multi burn rate mwmbr alerting fast spikes slow leaks">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Multi-Window Multi-Burn-Rate (MWMBR) Alerting: Fast Spikes &amp; Slow Leaks</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Implementing Google SRE&#x27;s 14.4x (5m/1h) and 6x (30m/6h) dual-window burn-rate alerts so catastrophic outages page in 2 minutes while transient blips auto-reset without noise.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=5wMkeZ9iXik" data-vtitle="Multi-Window Multi-Burn-Rate (MWMBR) Alerting: Fast Spikes &amp; Slow Leaks" data-vchannel="TechStackD" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Multi-Window Multi-Burn-Rate (MWMBR) Alerting: Fast Spikes &amp; Slow Leaks">🎬YT</a><a href="https://sre.google/workbook/alerting-on-slos/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.8.5" data-name="slo as code sloth pyrra openslo generating prometheus rules automatically">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">SLO-as-Code: Sloth, Pyrra &amp; OpenSLO Generating Prometheus Rules Automatically</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Declaring human-readable OpenSLO/Sloth YAML specs in service repos to auto-generate Prometheus recording rules, MWMBR alerts, and Grafana SLO burn dashboards.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=sH21GYG57iM" data-vtitle="SLO-as-Code: Sloth, Pyrra &amp; OpenSLO Generating Prometheus Rules Automatically" data-vchannel="Nobl9" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: SLO-as-Code: Sloth, Pyrra &amp; OpenSLO Generating Prometheus Rules Automatically">🎬YT</a><a href="https://sloth.dev/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">17.9</span>
+      <h3>Chaos Engineering, Fault Injection &amp; Resilience Verification</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Steady-state hypotheses and blast-radius guardrails, Kubernetes Chaos Mesh &amp; AWS FIS, network latency/packet loss injection (tc netem, Istio, Toxiproxy), k6 soak testing, and GameDay DR drills.</div>
+    <ol class="concepts">
+      <li data-cid="17.9.1" data-name="chaos engineering principles steady state hypothesis blast radius containment">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Chaos Engineering Principles: Steady-State Hypothesis &amp; Blast Radius Containment</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Validating resilience empirically by defining measurable steady state, injecting real faults on minimal blast radius in staging/prod, and wiring automated emergency abort hooks.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=DAVWilnLTkY" data-vtitle="Chaos Engineering Principles: Steady-State Hypothesis &amp; Blast Radius Containment" data-vchannel="Uplatz" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Chaos Engineering Principles: Steady-State Hypothesis &amp; Blast Radius Containment">🎬YT</a><a href="https://principlesofchaos.org/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.9.2" data-name="kubernetes infrastructure chaos chaos mesh litmuschaos aws fis">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Kubernetes &amp; Infrastructure Chaos: Chaos Mesh, LitmusChaos &amp; AWS FIS</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Executing controlled pod-kill, CPU/memory stress, clock-skew, DNS failure, and AZ blackhole experiments via Chaos Mesh / LitmusChaos CRDs and AWS Fault Injection Service.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=5G7Ebd8pop8" data-vtitle="Kubernetes &amp; Infrastructure Chaos: Chaos Mesh, LitmusChaos &amp; AWS FIS" data-vchannel="SystemDR - Scalable System Design" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Kubernetes &amp; Infrastructure Chaos: Chaos Mesh, LitmusChaos &amp; AWS FIS">🎬YT</a><a href="https://chaos-mesh.org/docs/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.9.3" data-name="network application fault injection tc netem istio faults toxiproxy">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Network &amp; Application Fault Injection: tc netem, Istio Faults &amp; Toxiproxy</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Verifying client timeouts, retries, and circuit breakers under realistic 300ms jitter, 5% packet loss, and HTTP 503 aborts using Istio VirtualService faults, tc netem, and Toxiproxy.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=6clj2AjLTxI" data-vtitle="Network &amp; Application Fault Injection: tc netem, Istio Faults &amp; Toxiproxy" data-vchannel="SMAC Academy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Network &amp; Application Fault Injection: tc netem, Istio Faults &amp; Toxiproxy">🎬YT</a><a href="https://istio.io/latest/docs/tasks/traffic-management/fault-injection/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.9.4" data-name="load soak failure mode testing k6 steady state failover validation">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Load, Soak &amp; Failure-Mode Testing: k6 Steady-State &amp; Failover Validation</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Uncovering memory leaks, connection pool exhaustion, and file-descriptor drift via multi-hour k6 soak tests combined with active Chaos fault injection.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ghuo8m7AXEM" data-vtitle="Load, Soak &amp; Failure-Mode Testing: k6 Steady-State &amp; Failover Validation" data-vchannel="Alex Hyett" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Load, Soak &amp; Failure-Mode Testing: k6 Steady-State &amp; Failover Validation">🎬YT</a><a href="https://grafana.com/docs/k6/latest/testing-guides/test-types/soak-testing/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.9.5" data-name="gamedays dr verification az evacuation shuffle sharding failover drills">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">GameDays &amp; DR Verification: AZ Evacuation, Shuffle Sharding &amp; Failover Drills</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Running quarterly cross-team GameDays to exercise runbooks under pressure: simulating primary DB loss, regional failover, and shuffle-sharded blast-radius isolation.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=DrJ5jLrJIbo" data-vtitle="GameDays &amp; DR Verification: AZ Evacuation, Shuffle Sharding &amp; Failover Drills" data-vchannel="Engineering with Thamo" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: GameDays &amp; DR Verification: AZ Evacuation, Shuffle Sharding &amp; Failover Drills">🎬YT</a><a href="https://aws.amazon.com/builders-library/workload-isolation-using-shuffle-sharding/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">17.10</span>
+      <h3>Incident Management, Postmortems &amp; On-Call Engineering</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Incident Command System (ICS) roles and severity tiers, mitigation-first rollback/kill-switch tactics, blameless postmortems and action SLOs, sustainable on-call toil elimination, and observability FinOps.</div>
+    <ol class="concepts">
+      <li data-cid="17.10.1" data-name="incident command system ics ic comms lead ops lead severity tiers sev1 4">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Incident Command System (ICS): IC, Comms Lead, Ops Lead &amp; Severity Tiers (SEV1-4)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Separating command coordination from hands-on debugging during SEV1 outages using clear IC/Comms/Ops roles, live status-page cadences, and crisp handoff protocols.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=rDN9uojN6ow" data-vtitle="Incident Command System (ICS): IC, Comms Lead, Ops Lead &amp; Severity Tiers (SEV1-4)" data-vchannel="Scott Benson" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Incident Command System (ICS): IC, Comms Lead, Ops Lead &amp; Severity Tiers (SEV1-4)">🎬YT</a><a href="https://sre.google/sre-book/managing-incidents/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.10.2" data-name="rapid mitigation first feature flag kill switches canary rollbacks traffic shifting">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Rapid Mitigation First: Feature-Flag Kill Switches, Canary Rollbacks &amp; Traffic Shifting</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Prioritizing MTTR over root-cause perfection during live incidents: flipping circuit-breaker feature flags, reverting latest deploy SHAs, and draining unhealthy regions immediately.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=tEp1vET5E88" data-vtitle="Rapid Mitigation First: Feature-Flag Kill Switches, Canary Rollbacks &amp; Traffic Shifting" data-vchannel="Schemas Axiom Institute" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Rapid Mitigation First: Feature-Flag Kill Switches, Canary Rollbacks &amp; Traffic Shifting">🎬YT</a><a href="https://response.pagerduty.com/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.10.3" data-name="blameless postmortems moving beyond five whys timelines action item slos">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Blameless Postmortems: Moving Beyond Five Whys, Timelines &amp; Action Item SLOs</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Treating human error as a symptom of systemic missing guardrails; reconstructing exact detection/mitigation timelines and enforcing tracked remediation SLOs on P0 fixes.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=uWA9gQBCbAY" data-vtitle="Blameless Postmortems: Moving Beyond Five Whys, Timelines &amp; Action Item SLOs" data-vchannel="Platform Signals" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Blameless Postmortems: Moving Beyond Five Whys, Timelines &amp; Action Item SLOs">🎬YT</a><a href="https://sre.google/sre-book/postmortem-culture/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.10.4" data-name="sustainable on call operations runbook automation toil reduction handoffs">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Sustainable On-Call Operations: Runbook Automation, Toil Reduction &amp; Handoffs</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Capping manual operational toil below 50% of SRE engineering time, embedding clickable executable runbooks into alerts, and rotating multi-timezone shifts without burnout.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Tkc1phWDGtE" data-vtitle="Sustainable On-Call Operations: Runbook Automation, Toil Reduction &amp; Handoffs" data-vchannel="ReliableSystems" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Sustainable On-Call Operations: Runbook Automation, Toil Reduction &amp; Handoffs">🎬YT</a><a href="https://sre.google/sre-book/eliminating-toil/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.10.5" data-name="observability finops cardinality caps ingestion quotas cost attribution">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Observability FinOps: Cardinality Caps, Ingestion Quotas &amp; Cost Attribution</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Controlling runaway Datadog/cloud telemetry bills via Collector drop rules, pre-aggregated span metrics, aggressive debug-log sampling, and per-team chargeback dashboards.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=sjKkepz2Ug4" data-vtitle="Observability FinOps: Cardinality Caps, Ingestion Quotas &amp; Cost Attribution" data-vchannel="MoteeshMedia" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Observability FinOps: Cardinality Caps, Ingestion Quotas &amp; Cost Attribution">🎬YT</a><a href="https://opentelemetry.io/docs/collector/management/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">17.11</span>
+      <h3>Production SRE Diagnostics, Capacity Planning &amp; Triage Runbooks</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Capacity planning with Little&#x27;s Law, detecting gray failures &amp; asymmetric drops, telemetry pipeline outage rescue, p99 tail-latency spike triage, and Staff SRE production readiness checklists.</div>
+    <ol class="concepts">
+      <li data-cid="17.11.1" data-name="capacity planning saturation modeling little s law load test extrapolation">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Capacity Planning &amp; Saturation Modeling: Little&#x27;s Law &amp; Load-Test Extrapolation</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Predicting concurrency and pool saturation (L = lambda * W), planning N+1 / N+2 failover headroom before peak events (Black Friday), and validating autoscaler lag.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=BAqf5QVd-RM" data-vtitle="Capacity Planning &amp; Saturation Modeling: Little&#x27;s Law &amp; Load-Test Extrapolation" data-vchannel="Systemdrllp5" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Capacity Planning &amp; Saturation Modeling: Little&#x27;s Law &amp; Load-Test Extrapolation">🎬YT</a><a href="https://sre.google/sre-book/software-engineering-in-sre/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.11.2" data-name="gray failures partial outages detecting asymmetric drops zombie instances">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Gray Failures &amp; Partial Outages: Detecting Asymmetric Drops &amp; Zombie Instances</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Catching silent brownouts where shallow /healthz returns 200 OK while callers time out—comparing client-side vs server-side SLIs and ejecting degraded pods via outlier detection.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=S_cizfXDd3w" data-vtitle="Gray Failures &amp; Partial Outages: Detecting Asymmetric Drops &amp; Zombie Instances" data-vchannel="Ben Dicken" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Gray Failures &amp; Partial Outages: Detecting Asymmetric Drops &amp; Zombie Instances">🎬YT</a><a href="https://sre.google/sre-book/addressing-cascading-failures/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.11.3" data-name="telemetry pipeline outage runbook otel drop queues prometheus oom loki 429s">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Telemetry Pipeline Outage Runbook: OTel Drop Queues, Prometheus OOM &amp; Loki 429s</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Debugging telemetry blindspots live via Collector self-telemetry (otelcol_exporter_send_failed_spans), rescuing Prometheus TSDB OOM loops, and handling Loki/Mimir 429 ingestion bursts.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=ZE00ixfQBX4" data-vtitle="Telemetry Pipeline Outage Runbook: OTel Drop Queues, Prometheus OOM &amp; Loki 429s" data-vchannel="OpenObserve" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Telemetry Pipeline Outage Runbook: OTel Drop Queues, Prometheus OOM &amp; Loki 429s">🎬YT</a><a href="https://opentelemetry.io/docs/collector/troubleshooting/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.11.4" data-name="tail latency spike triage p99 regression gc lock contention noisy neighbors">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Tail-Latency Spike Triage (p99 Regression): GC, Lock Contention &amp; Noisy Neighbors</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Isolating sudden p99 jumps by correlating trace critical paths against CPU throttling (cfs_throttled), GC pauses, Hikari/DB pool queueing, and host noisy-neighbor PSI.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=hpFqElHNLaY" data-vtitle="Tail-Latency Spike Triage (p99 Regression): GC, Lock Contention &amp; Noisy Neighbors" data-vchannel="CNCF [Cloud Native Computing Foundation]" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Tail-Latency Spike Triage (p99 Regression): GC, Lock Contention &amp; Noisy Neighbors">🎬YT</a><a href="https://www.brendangregg.com/usemethod.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="17.11.5" data-name="staff observability sre readiness checklist golden signals slos dr proof">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Staff Observability &amp; SRE Readiness Checklist: Golden Signals, SLOs &amp; DR Proof</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Production launch sign-off: RED/USE dashboards, MWMBR SLO alerts, OTel W3C trace propagation, structured JSON correlation, executable runbooks, and verified chaos/failover drills.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=2MTV0OQg3pI" data-vtitle="Staff Observability &amp; SRE Readiness Checklist: Golden Signals, SLOs &amp; DR Proof" data-vchannel="Ops Reloaded" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Staff Observability &amp; SRE Readiness Checklist: Golden Signals, SLOs &amp; DR Proof">🎬YT</a><a href="https://sre.google/sre-book/production-environment/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+</section>
+              <div class="sister-guides-card">
+    <div class="sister-title">🚀 Complete Engineering &amp; Cloud Masterclasses</div>
+    <div class="sister-grid">
+      <a class="sister-link" href="tech_aws.html">☁️ AWS Cloud</a>
+      <a class="sister-link" href="tech_azure.html">🔷 Microsoft Azure</a>
+      <a class="sister-link" href="tech_gcp.html">🌐 Google Cloud Platform</a>
+      <a class="sister-link" href="tech_linux.html">🐧 Linux &amp; CLI</a>
+      <a class="sister-link" href="tech_git.html">🌿 Git &amp; GitHub</a>
+      <a class="sister-link" href="tech_docker_k8s.html">🐳 Docker &amp; Kubernetes</a>
+      <a class="sister-link" href="tech_cicd.html">🚀 CI/CD Pipelines</a>
+      <a class="sister-link" href="tech_terraform.html">🏗️ Terraform IaC</a>
+      <a class="sister-link" href="tech_kafka.html">⚡ Apache Kafka</a>
+      <a class="sister-link" href="tech_spark.html">📊 Apache Spark</a>
+      <a class="sister-link" href="tech_postgres.html">🐘 PostgreSQL</a>
+      <a class="sister-link" href="tech_redis.html">🔴 Redis Caching</a>
+      <a class="sister-link" href="tech_java.html">☕ Java &amp; Spring Boot</a>
+      <a class="sister-link" href="tech_fastapi.html">🐍 Python &amp; FastAPI</a>
+      <a class="sister-link" href="tech_apis.html">🔌 Production APIs</a>
+      <a class="sister-link" href="tech_observability.html">🔭 Observability &amp; SRE</a>
+      <a class="sister-link active-hub" href="cloud_aws_azure.html">☁️ Cloud Platforms Hub &rarr;</a>
+      <a class="sister-link active-hub" href="all_tech.html">🌐 All-in-One Tech Portal &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<script>
+window.SITE_SLUG = "cloud";
+</script>
+<script>
+
+(function() {
+  const SLUG = 'cloud';
+  const KEY_DONE = 'hub_done_' + SLUG;
+  const KEY_BM = 'hub_bm_' + SLUG;
+  const KEY_THEME = 'learning_hub_theme';
+
+  function applyTheme(t) {
+    if (t === 'light') {
+      document.documentElement.classList.add('light');
+      document.documentElement.classList.remove('dark', 'black');
+    } else if (t === 'black') {
+      document.documentElement.classList.add('black');
+      document.documentElement.classList.remove('light', 'dark');
+    } else {
+      document.documentElement.classList.add('dark');
+      document.documentElement.classList.remove('light', 'black');
+    }
+  }
+  applyTheme(localStorage.getItem(KEY_THEME) || localStorage.getItem('hub_theme') || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
+
+  const themeBtn = document.getElementById('theme-toggle');
+  if (themeBtn) themeBtn.addEventListener('click', () => {
+    const navBtn = document.querySelector('[data-hub-theme]');
+    if (navBtn) { navBtn.click(); return; }
+    let cur = localStorage.getItem(KEY_THEME) || 'dark';
+    let next = cur === 'light' ? 'dark' : (cur === 'dark' ? 'black' : 'light');
+    localStorage.setItem(KEY_THEME, next);
+    localStorage.setItem('hub_theme', next);
+    applyTheme(next);
+  });
+
+  let doneSet = new Set(JSON.parse(localStorage.getItem(KEY_DONE) || '[]'));
+  let bmSet = new Set(JSON.parse(localStorage.getItem(KEY_BM) || '[]'));
+
+  function saveState() {
+    localStorage.setItem(KEY_DONE, JSON.stringify(Array.from(doneSet)));
+    localStorage.setItem(KEY_BM, JSON.stringify(Array.from(bmSet)));
+    updateProgress();
+  }
+
+  function updateProgress() {
+    const all = document.querySelectorAll('.concepts li[data-cid]');
+    let d = 0;
+    all.forEach(li => {
+      if (doneSet.has(li.dataset.cid)) d++;
+    });
+    const pct = all.length ? Math.round((d / all.length) * 100) : 0;
+    const bar = document.getElementById('overall-bar');
+    const txt = document.getElementById('overall-pct');
+    if (bar) bar.style.width = pct + '%';
+    if (txt) txt.textContent = d + ' / ' + all.length;
+    document.querySelectorAll('.section.domain-section').forEach(sec => {
+      const items = sec.querySelectorAll('.concepts li[data-cid]');
+      if (!items.length) return;
+      let sDone = 0;
+      items.forEach(li => { if (doneSet.has(li.dataset.cid)) sDone++; });
+      const sPct = Math.round((sDone / items.length) * 100);
+      const pTxt = sec.querySelector('[data-pp-text]');
+      if (pTxt) pTxt.textContent = sDone + ' / ' + items.length;
+      const pFill = sec.querySelector('[data-pp-fill]');
+      if (pFill) pFill.style.width = sPct + '%';
+    });
+  }
+
+  document.querySelectorAll('.concepts li[data-cid]').forEach(li => {
+    const cid = li.dataset.cid;
+    const check = li.querySelector('.done-check');
+    const star = li.querySelector('.bookmark-star');
+
+    if (doneSet.has(cid)) {
+      li.classList.add('done');
+      if (check) check.classList.add('checked');
+    }
+    if (bmSet.has(cid)) {
+      if (star) star.classList.add('active');
+    }
+
+    if (check) check.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (doneSet.has(cid)) {
+        doneSet.delete(cid);
+        li.classList.remove('done');
+        check.classList.remove('checked');
+      } else {
+        doneSet.add(cid);
+        li.classList.add('done');
+        check.classList.add('checked');
+      }
+      saveState();
+      applyFilters();
+    });
+
+    if (star) star.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (bmSet.has(cid)) {
+        bmSet.delete(cid);
+        star.classList.remove('active');
+      } else {
+        bmSet.add(cid);
+        star.classList.add('active');
+      }
+      saveState();
+      applyFilters();
+    });
+  });
+
+  const filters = { status: null, search: '' };
+  function applyFilters() {
+    const q = filters.search.toLowerCase();
+    document.querySelectorAll('.concepts li[data-cid]').forEach(li => {
+      const cid = li.dataset.cid;
+      const isDone = doneSet.has(cid);
+      const isBm = bmSet.has(cid);
+      const text = li.textContent.toLowerCase();
+
+      let show = true;
+      if (filters.status === 'done' && !isDone) show = false;
+      if (filters.status === 'undone' && isDone) show = false;
+      if (filters.status === 'bookmarked' && !isBm) show = false;
+      if (q && !text.includes(q)) show = false;
+
+      li.classList.toggle('hidden', !show);
+    });
+  }
+
+  document.querySelectorAll('.filter-btn[data-filter]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const val = btn.dataset.val;
+      if (filters.status === val) {
+        filters.status = null;
+        btn.classList.remove('active');
+      } else {
+        document.querySelectorAll('.filter-btn[data-filter]').forEach(b => b.classList.remove('active'));
+        filters.status = val;
+        btn.classList.add('active');
+      }
+      applyFilters();
+    });
+  });
+
+  const clearBtn = document.getElementById('clear-filters');
+  if (clearBtn) clearBtn.addEventListener('click', () => {
+    filters.status = null;
+    filters.search = '';
+    const sInput = document.getElementById('search-input');
+    if (sInput) sInput.value = '';
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    applyFilters();
+  });
+
+  const sInput = document.getElementById('search-input');
+  if (sInput) sInput.addEventListener('input', e => {
+    filters.search = e.target.value;
+    applyFilters();
+  });
+
+  const randBtn = document.getElementById('random-btn');
+  if (randBtn) randBtn.addEventListener('click', () => {
+    const visible = Array.from(document.querySelectorAll('.concepts li[data-cid]:not(.hidden)'));
+    if (!visible.length) return;
+    const chosen = visible[Math.floor(Math.random() * visible.length)];
+    chosen.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    chosen.style.transition = 'box-shadow 0.4s';
+    chosen.style.boxShadow = '0 0 0 3px var(--accent)';
+    setTimeout(() => { chosen.style.boxShadow = ''; }, 2000);
+  });
+
+  updateProgress();
+})();
+
+</script>
+</body>
+</html>
