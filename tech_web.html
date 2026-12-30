@@ -1,0 +1,1686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TypeScript, React &amp; Modern Web Architecture Masterclass | Taran's Learning Hub</title>
+<link rel="stylesheet" href="assets/learning-hub-shared.css">
+<script src="assets/learning-hub-shared.js"></script>
+<style>
+
+
+/* All-in-One Tech Portal Design System */
+:root {
+  --bg: #f7f8fb;
+  --surface: #ffffff;
+  --surface-2: #eef2f7;
+  --surface-3: #e4eaf2;
+  --text: #172033;
+  --muted: #5b6578;
+  --faint: #7a8599;
+  --border: #dbe2ec;
+  --navy: #172554;
+  --navy-2: #1e3a8a;
+  --blue: #2563eb;
+  --amber: #f59e0b;
+  --green: #0f9f6e;
+  --red: #dc4c64;
+  --violet: #7c3aed;
+  --shadow: 0 4px 16px rgba(23, 32, 51, 0.06);
+  --shadow-lift: 0 12px 32px rgba(23, 32, 51, 0.12);
+  --bg-elev: var(--surface-2);
+  --bg-card: var(--surface);
+  --bg-row-alt: var(--surface-2);
+  --text-dim: var(--muted);
+  --text-faint: var(--faint);
+  --border-strong: var(--border);
+  --accent: var(--blue);
+  --accent-dim: rgba(37, 99, 235, 0.1);
+  --link: var(--blue);
+  --quote-bg: rgba(37, 99, 235, 0.05);
+  --done: var(--green);
+  --done-bg: rgba(15, 159, 110, 0.12);
+  --shadow-card: var(--shadow);
+  --shadow-banner: 0 4px 14px rgba(0,0,0,0.08);
+}
+html.dark, html[data-theme="dark"] {
+  --bg: #0b1120;
+  --surface: #151f32;
+  --surface-2: #1e293b;
+  --surface-3: #27354a;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --faint: #64748b;
+  --border: #1e293b;
+  --navy: #1e293b;
+  --navy-2: #243552;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  --shadow-lift: 0 12px 32px rgba(0, 0, 0, 0.5);
+  --bg-elev: #151f32;
+  --bg-card: #151f32;
+  --bg-row-alt: #1a263d;
+  --text-dim: #94a3b8;
+  --text-faint: #64748b;
+  --border-strong: #334155;
+  --accent: #38bdf8;
+  --accent-dim: rgba(56, 189, 248, 0.15);
+  --link: #38bdf8;
+  --quote-bg: rgba(56, 189, 248, 0.08);
+  --done: #10b981;
+  --done-bg: rgba(16, 185, 129, 0.15);
+}
+html.black, html[data-theme="black"] {
+  --bg: #000000;
+  --surface: #0a0a0a;
+  --surface-2: #141414;
+  --surface-3: #1f1f1f;
+  --text: #ffffff;
+  --muted: #888888;
+  --faint: #555555;
+  --border: #222222;
+  --navy: #0e0e0e;
+  --navy-2: #181818;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.7);
+  --shadow-lift: 0 12px 32px rgba(0, 0, 0, 0.9);
+  --bg-elev: #0e0e0e;
+  --bg-card: #0a0a0a;
+  --bg-row-alt: #121212;
+  --text-dim: #888888;
+  --text-faint: #555555;
+  --border-strong: #2c2c2c;
+  --accent: #60a5fa;
+  --accent-dim: rgba(96, 165, 250, 0.18);
+  --link: #60a5fa;
+  --quote-bg: rgba(96, 165, 250, 0.08);
+  --done: #22c55e;
+  --done-bg: rgba(34, 197, 94, 0.15);
+}
+.wrap { max-width: 1440px; margin: 0 auto; padding: 20px 20px 80px; }
+.tech-breadcrumb {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 13px; font-weight: 700;
+  margin: 0 0 16px; padding: 6px 12px;
+  background: var(--surface-2); border: 1px solid var(--border);
+  border-radius: 8px; width: fit-content;
+}
+.tech-bc-home { color: var(--accent); text-decoration: none; }
+.tech-bc-home:hover { text-decoration: underline; }
+.tech-bc-sep { color: var(--faint); }
+.tech-bc-curr { color: var(--text); }
+.domain-deck-section { margin: 24px 0 28px; }
+.domain-deck-head {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 12px; margin-bottom: 14px;
+}
+.domain-deck-head h2 {
+  font-size: 20px; margin: 0; font-weight: 800; letter-spacing: -0.01em; color: var(--text);
+}
+.domain-deck-subtitle {
+  font-size: 13px; color: var(--muted); margin: 2px 0 0;
+}
+.domain-deck {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 14px;
+}
+.domain-card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; padding: 16px; display: flex; flex-direction: column;
+  box-shadow: var(--shadow); transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  position: relative; cursor: pointer;
+}
+.domain-card:hover {
+  transform: translateY(-2px); border-color: var(--accent); box-shadow: var(--shadow-lift);
+}
+.domain-card.active-deck-card {
+  border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent), var(--shadow-lift);
+}
+.domain-card-head { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+.domain-card-icon {
+  font-size: 24px; line-height: 1; flex-shrink: 0;
+  background: var(--surface-2); padding: 8px; border-radius: 10px; border: 1px solid var(--border);
+}
+.domain-card-meta { flex: 1; min-width: 0; }
+.domain-card-idx {
+  font-size: 10.5px; font-weight: 800; color: var(--accent);
+  text-transform: uppercase; letter-spacing: 0.08em;
+}
+.domain-card-title {
+  font-size: 15.5px; font-weight: 800; margin: 2px 0 0; color: var(--text); line-height: 1.3;
+}
+.domain-card-desc {
+  font-size: 12px; color: var(--muted); line-height: 1.5; margin: 0 0 12px; flex: 1;
+}
+.domain-card-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.d-chip {
+  font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+  background: var(--surface-2); border: 1px solid var(--border); color: var(--text-dim);
+}
+.d-chip.masterclass-badge {
+  background: rgba(37, 99, 235, 0.12); border-color: var(--accent); color: var(--accent);
+}
+.domain-card-actions { display: flex; gap: 8px; align-items: center; margin-top: auto; }
+.d-act-btn {
+  flex: 1; min-height: 32px; padding: 5px 10px; border-radius: 7px;
+  border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
+  font-size: 12px; font-weight: 700; cursor: pointer; display: inline-flex;
+  align-items: center; justify-content: center; gap: 4px; transition: all 0.15s ease;
+}
+.d-act-btn:hover { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+.d-act-link {
+  min-height: 32px; padding: 5px 11px; border-radius: 7px; border: 1px solid var(--accent);
+  background: var(--accent); color: #ffffff; font-size: 12px; font-weight: 800;
+  text-decoration: none; display: inline-flex; align-items: center; justify-content: center;
+  gap: 4px; transition: all 0.15s ease; white-space: nowrap;
+}
+.d-act-link:hover { opacity: 0.9; transform: translateY(-1px); }
+.domain-nav-bar {
+  position: sticky; top: 53px; z-index: 60; background: var(--surface);
+  border-bottom: 1px solid var(--border); border-top: 1px solid var(--border);
+  padding: 8px 12px; margin: 0 -20px 22px; backdrop-filter: blur(12px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.domain-nav-scroll {
+  display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
+  -webkit-overflow-scrolling: touch; max-width: 1440px; margin: 0 auto; padding: 0 8px;
+}
+.domain-nav-scroll::-webkit-scrollbar { display: none; }
+.d-nav-pill {
+  display: inline-flex; align-items: center; gap: 5px; min-height: 32px;
+  padding: 4px 12px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--surface-2); color: var(--muted); font-size: 12px;
+  font-weight: 700; cursor: pointer; white-space: nowrap; transition: all 0.15s ease;
+}
+.d-nav-pill:hover { border-color: var(--accent); color: var(--text); transform: translateY(-1px); }
+.d-nav-pill.active {
+  background: var(--accent); border-color: var(--accent); color: #ffffff;
+  box-shadow: 0 2px 10px rgba(37, 99, 235, 0.35);
+}
+.domain-focus-bar {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 12px; padding: 12px 18px; margin-bottom: 16px;
+  background: var(--surface); border: 1px solid var(--accent);
+  border-radius: 10px; box-shadow: var(--shadow);
+}
+.focus-bar-left { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.focus-bar-pill {
+  font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em;
+  padding: 3px 8px; border-radius: 6px; background: var(--accent-dim);
+  color: var(--accent); border: 1px solid var(--accent);
+}
+.focus-bar-title { font-size: 15px; font-weight: 800; color: var(--text); }
+.focus-bar-stats { font-size: 12px; color: var(--muted); font-weight: 600; }
+.focus-bar-right { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.focus-btn {
+  min-height: 30px; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border);
+  background: var(--surface-2); color: var(--text); font-size: 12px; font-weight: 700;
+  cursor: pointer; transition: all 0.15s ease;
+}
+.focus-btn:hover { background: var(--border); color: var(--text); }
+.focus-btn.view-all-btn {
+  background: var(--accent-dim); border-color: var(--accent); color: var(--accent);
+}
+.focus-btn.view-all-btn:hover { background: var(--accent); color: #ffffff; }
+.focus-btn.masterclass-btn {
+  background: var(--accent); border-color: var(--accent); color: #ffffff;
+  text-decoration: none; display: inline-flex; align-items: center; gap: 4px;
+}
+.section.hidden-domain { display: none !important; }
+.sister-guides-card {
+  margin: 40px 0 20px; padding: 20px 24px;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; box-shadow: var(--shadow);
+}
+.sister-title { font-size: 15px; font-weight: 800; color: var(--text); margin-bottom: 12px; }
+.sister-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+.sister-link {
+  display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px;
+  border-radius: 8px; background: var(--surface-2); border: 1px solid var(--border);
+  color: var(--text); text-decoration: none; font-size: 12.5px; font-weight: 700;
+  transition: all 0.15s ease;
+}
+.sister-link:hover { border-color: var(--accent); background: var(--accent-dim); transform: translateY(-1px); }
+.sister-link.active-hub { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+@media (max-width: 768px) {
+  .hero h1 { font-size: 26px; }
+  .domain-nav-bar { margin: 0 -12px 18px; }
+  .domain-focus-bar { flex-direction: column; align-items: flex-start; }
+}
+
+:root {
+  --bg: #0f1115; --bg-elev: #161922; --bg-card: #1c2030; --bg-row-alt: #1a1d2a;
+  --text: #e6e8ee; --text-dim: #9aa0b0; --text-faint: #6b7080;
+  --border: #2a2f42; --border-strong: #3a3f55;
+  --accent: #0786a3; --accent-dim: rgba(7,134,163,0.15);
+  --link: #38bdf8;
+  --quote-bg: rgba(7,134,163,0.06);
+  --done: #00b894; --done-bg: rgba(0,184,148,0.12);
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.2);
+  --shadow-banner: 0 4px 14px rgba(0,0,0,0.25);
+}
+html.light {
+  --bg: #fafbfc; --bg-elev: #ffffff; --bg-card: #ffffff; --bg-row-alt: #f8f9fb;
+  --text: #1a1d24; --text-dim: #5a6072; --text-faint: #8b91a3;
+  --border: #e4e7ee; --border-strong: #d0d4de;
+  --accent: #0284c7; --accent-dim: rgba(2,132,199,0.1);
+  --link: #0369a1;
+  --quote-bg: rgba(2,132,199,0.05);
+  --done: #00a884; --done-bg: rgba(0,168,132,0.12);
+  --shadow-card: 0 1px 3px rgba(0,0,0,0.04);
+  --shadow-banner: 0 4px 14px rgba(0,0,0,0.08);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; line-height: 1.55;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--bg); color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.2s, color 0.2s;
+}
+.wrap { max-width: 1240px; margin: 0 auto; padding: 24px 20px 80px; }
+.hero { text-align: center; padding: 16px 0 24px; border-bottom: 1px solid var(--border); margin-bottom: 20px; }
+.hero h1 { font-size: 32px; margin: 6px 0 4px; letter-spacing: -0.02em; }
+.hero .subtitle { color: var(--text-dim); margin: 0; font-size: 14px; }
+.hero .edition {
+  display: inline-block; color: var(--accent); font-weight: 700; font-size: 11px;
+  text-transform: uppercase; letter-spacing: 0.12em;
+  background: var(--accent-dim); padding: 4px 10px; border-radius: 4px;
+}
+.stats { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-top: 20px; }
+.stat {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 10px; padding: 8px 14px; min-width: 80px;
+  box-shadow: var(--shadow-card);
+}
+.stat .n { font-size: 20px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.stat .l { font-size: 10px; color: var(--text-faint); text-transform: uppercase; letter-spacing: 0.1em; margin-top: 2px; }
+
+.overall-progress {
+  background: var(--bg-elev); border: 1px solid var(--border);
+  border-radius: 10px; padding: 14px 20px; margin: 18px 0 18px;
+  display: flex; align-items: center; gap: 16px;
+}
+.overall-progress .lbl { font-size: 12px; color: var(--text-faint); text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; }
+.overall-progress .bar-track {
+  flex: 1; height: 10px; background: var(--bg-card);
+  border-radius: 5px; overflow: hidden; border: 1px solid var(--border);
+}
+.overall-progress .bar-fill {
+  height: 100%; background: linear-gradient(90deg, var(--done), var(--accent));
+  transition: width 0.3s ease; width: 0%;
+}
+.overall-progress .pct { font-weight: 700; font-variant-numeric: tabular-nums; font-size: 14px; min-width: 80px; text-align: right; }
+
+.controls {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--bg); backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 0; margin: 0 0 20px;
+}
+.controls-row {
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+  background: var(--bg-elev); border: 1px solid var(--border);
+  border-radius: 10px; padding: 10px 14px;
+}
+.controls-row .label {
+  font-size: 10px; color: var(--text-faint);
+  text-transform: uppercase; letter-spacing: 0.08em;
+  font-weight: 700; margin-right: 2px;
+}
+.search { flex: 1; min-width: 180px; }
+.search input {
+  width: 100%; padding: 6px 11px; font-size: 13px;
+  background: var(--bg-card); border: 1px solid var(--border); color: var(--text);
+  border-radius: 5px;
+}
+.search input:focus { outline: none; border-color: var(--accent); }
+.icon-btn {
+  padding: 5px 9px; font-size: 14px;
+  background: var(--bg-card); border: 1px solid var(--border);
+  color: var(--text-dim); border-radius: 5px; cursor: pointer;
+  transition: all 0.12s;
+}
+.icon-btn:hover { background: var(--accent); color: white; border-color: var(--accent); }
+.filter-btn {
+  padding: 5px 10px; font-size: 11px; font-weight: 700;
+  background: var(--bg-card); border: 1px solid var(--border);
+  color: var(--text-dim); border-radius: 5px; cursor: pointer;
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  transition: all 0.12s; letter-spacing: 0.02em;
+}
+.filter-btn:hover { background: var(--bg); color: var(--text); }
+.filter-btn.active { background: var(--accent); color: white; border-color: var(--accent); }
+.filter-btn.status-bookmarked.active { background: #ffa94d; border-color: #ffa94d; }
+.filter-btn.status-done.active { background: var(--done); border-color: var(--done); }
+.sep { width: 1px; height: 20px; background: var(--border); margin: 0 2px; }
+
+.toc {
+  background: var(--bg-elev); border: 1px solid var(--border);
+  border-radius: 12px; padding: 16px 22px; margin-bottom: 28px;
+}
+.toc h2 {
+  font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em;
+  color: var(--text-faint); margin: 0 0 12px; font-weight: 700;
+}
+.toc-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 3px 12px;
+}
+.toc a {
+  display: flex; align-items: center; gap: 10px;
+  padding: 6px 8px; border-radius: 6px; color: var(--text);
+  text-decoration: none; font-size: 12.5px;
+  transition: background 0.12s;
+}
+.toc a:hover { background: var(--bg-card); }
+.toc .roman {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 10px; color: var(--text-faint); min-width: 28px;
+}
+.toc .name { flex: 1; }
+.toc .cnt {
+  font-size: 9.5px; color: var(--text-faint);
+  font-variant-numeric: tabular-nums;
+  background: var(--bg-card); padding: 1px 6px; border-radius: 3px;
+}
+
+.section { margin: 48px 0 0; }
+.section-banner {
+  border-radius: 12px; padding: 18px 24px; color: white;
+  display: flex; align-items: center; gap: 16px;
+  box-shadow: var(--shadow-banner);
+}
+.section-banner .num {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 22px; font-weight: 700; opacity: 0.95;
+  min-width: 56px; text-align: center;
+  padding: 6px 10px; background: rgba(255,255,255,0.18);
+  border-radius: 7px;
+}
+.section-banner .info { flex: 1; min-width: 0; }
+.section-banner .label {
+  font-size: 10px; text-transform: uppercase; letter-spacing: 0.14em;
+  opacity: 0.85; margin-bottom: 1px;
+}
+.section-banner h2 { margin: 0; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
+.section-banner .meta { font-size: 11.5px; opacity: 0.9; margin-top: 3px; }
+.section-banner .ppg { min-width: 140px; text-align: right; }
+.section-banner .ppg .pct-text { font-size: 13px; font-weight: 700; margin-bottom: 4px; font-variant-numeric: tabular-nums; }
+.section-banner .ppg .pp-track { height: 6px; background: rgba(255,255,255,0.25); border-radius: 3px; overflow: hidden; }
+.section-banner .ppg .pp-fill { height: 100%; background: white; border-radius: 3px; width: 0%; transition: width 0.3s; }
+
+.section-desc {
+  background: var(--quote-bg);
+  border-left: 4px solid var(--section-color, var(--accent));
+  border-radius: 0 8px 8px 0;
+  padding: 12px 18px; margin: 14px 0 6px 24px; font-size: 13.5px;
+}
+.section-desc .tagline { font-size: 14.5px; font-weight: 700; color: var(--text); margin: 0 0 6px; }
+.section-desc .row { margin: 4px 0; color: var(--text-dim); }
+.section-desc .row b { color: var(--text); }
+
+.subsection {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-left: 4px solid var(--section-color, var(--accent));
+  border-radius: 10px; margin: 16px 0 0 24px; padding: 14px 18px 16px;
+  box-shadow: var(--shadow-card);
+}
+.subsection-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 6px; flex-wrap: wrap; }
+.subsection-tag {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 10px; background: var(--bg-elev); border: 1px solid var(--border);
+  color: var(--text-dim); padding: 2px 7px; border-radius: 4px;
+  font-weight: 700; letter-spacing: 0.04em;
+}
+.subsection h3 { margin: 0; font-size: 14.5px; font-weight: 700; flex: 1; min-width: 0; color: var(--text); }
+.subsection-desc {
+  font-size: 12.5px; color: var(--text-dim); margin: 4px 0 8px;
+  padding: 7px 11px; background: var(--bg-elev); border-radius: 6px; line-height: 1.5;
+}
+
+.concepts {
+  list-style: none; padding: 0; margin: 8px 0 0;
+  border-radius: 8px; overflow: hidden;
+  border: 1px solid var(--border);
+}
+.concepts li {
+  display: grid;
+  grid-template-columns: 28px 22px 1fr auto;
+  gap: 10px; align-items: center;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg-elev);
+  transition: background 0.12s;
+}
+.concepts li:last-child { border-bottom: none; }
+.concepts li:nth-child(even) { background: var(--bg-row-alt); }
+.concepts li:hover { background: var(--accent-dim); }
+.concepts li.hidden { display: none; }
+.concepts li.done { background: var(--done-bg); }
+.concepts li.done .cname { color: var(--text-dim); text-decoration: line-through; }
+.done-check {
+  width: 22px; height: 22px; cursor: pointer;
+  border: 2px solid var(--border-strong); border-radius: 5px;
+  background: var(--bg-card);
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.15s; flex-shrink: 0;
+}
+.done-check:hover { border-color: var(--done); }
+.done-check.checked { background: var(--done); border-color: var(--done); color: white; }
+.done-check.checked::after { content: '✓'; font-weight: 700; font-size: 14px; }
+.bookmark-star {
+  cursor: pointer; font-size: 16px; color: var(--border-strong);
+  user-select: none; transition: color 0.15s, transform 0.15s; flex-shrink: 0;
+}
+.bookmark-star:hover { color: #ffa94d; transform: scale(1.15); }
+.bookmark-star.active { color: #ffa94d; }
+.cname { color: var(--text); font-size: 13.5px; font-weight: 600; }
+.cname b { color: var(--accent); }
+.res-links { display: flex; gap: 4px; flex-shrink: 0; flex-wrap: wrap; }
+.res-links a {
+  font-size: 10.5px; padding: 3px 7px; border-radius: 4px;
+  background: var(--bg-card); border: 1px solid var(--border);
+  color: var(--text-dim); text-decoration: none;
+  white-space: nowrap; font-weight: 600;
+  transition: all 0.12s;
+}
+.res-links a:hover { background: var(--accent); color: white; border-color: var(--accent); }
+.res-links a.video:hover { background: #ff0000; border-color: #ff0000; }
+
+.resources-section {
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: 10px; padding: 12px 16px; margin: 10px 0 8px 24px;
+}
+.resources-section .head {
+  display: flex; align-items: center; justify-content: space-between;
+  cursor: pointer; user-select: none;
+}
+.resources-section .head h4 {
+  margin: 0; font-size: 11.5px; color: var(--text-faint);
+  text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700;
+}
+.resources-section .head .count {
+  font-size: 10.5px; color: var(--text-faint);
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+}
+.resources-section .head .chevron {
+  color: var(--text-faint); font-size: 11px; margin-left: 8px;
+  transition: transform 0.18s; display: inline-block;
+}
+.resources-section.open .chevron { transform: rotate(90deg); }
+.resources-body { display: none; margin-top: 10px; }
+.resources-section.open .resources-body { display: block; }
+.res-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 5px 8px;
+}
+.res-link {
+  display: flex; align-items: center; gap: 8px;
+  padding: 6px 10px; border-radius: 6px;
+  background: var(--bg-elev); border: 1px solid var(--border);
+  text-decoration: none; color: var(--text);
+  font-size: 12.5px; transition: all 0.12s;
+}
+.res-link:hover { background: var(--accent); color: white; border-color: var(--accent); }
+.res-link:hover .res-source { color: rgba(255,255,255,0.8); }
+.res-icon { font-size: 13px; flex-shrink: 0; }
+.res-title { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.res-source { font-size: 9.5px; color: var(--text-faint); margin-left: auto; padding-left: 6px; white-space: nowrap; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+
+.top {
+  position: fixed; bottom: 20px; right: 20px;
+  background: var(--accent); color: white;
+  padding: 10px 14px; border-radius: 8px;
+  text-decoration: none; font-size: 13px; font-weight: 600;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.2); z-index: 100;
+}
+
+@media (max-width: 900px) {
+  .wrap { padding: 16px 12px 80px; }
+  .subsection, .section-desc, .resources-section { margin-left: 0; }
+  .section-banner { flex-direction: column; align-items: flex-start; }
+  .section-banner .ppg { min-width: 100%; text-align: left; }
+  .hero h1 { font-size: 24px; }
+  .concepts li { grid-template-columns: 24px 20px 1fr; gap: 6px; padding: 6px 8px; }
+  .concepts li .res-links { display: none; }
+}
+@media print {
+  body { background: white; color: black; }
+  .controls, .top, .filter-btn, .icon-btn { display: none !important; }
+  .resources-section .resources-body { display: block !important; }
+  .section { page-break-inside: avoid; }
+  a { color: black; text-decoration: underline; }
+}
+
+
+/* All-in-One Tech Portal Design System */
+:root {
+  --bg: #f7f8fb;
+  --surface: #ffffff;
+  --surface-2: #eef2f7;
+  --surface-3: #e4eaf2;
+  --text: #172033;
+  --muted: #5b6578;
+  --faint: #7a8599;
+  --border: #dbe2ec;
+  --navy: #172554;
+  --navy-2: #1e3a8a;
+  --blue: #2563eb;
+  --amber: #f59e0b;
+  --green: #0f9f6e;
+  --red: #dc4c64;
+  --violet: #7c3aed;
+  --shadow: 0 4px 16px rgba(23, 32, 51, 0.06);
+  --shadow-lift: 0 12px 32px rgba(23, 32, 51, 0.12);
+  --bg-elev: var(--surface-2);
+  --bg-card: var(--surface);
+  --bg-row-alt: var(--surface-2);
+  --text-dim: var(--muted);
+  --text-faint: var(--faint);
+  --border-strong: var(--border);
+  --accent: var(--blue);
+  --accent-dim: rgba(37, 99, 235, 0.1);
+  --link: var(--blue);
+  --quote-bg: rgba(37, 99, 235, 0.05);
+  --done: var(--green);
+  --done-bg: rgba(15, 159, 110, 0.12);
+  --shadow-card: var(--shadow);
+  --shadow-banner: 0 4px 14px rgba(0,0,0,0.08);
+}
+html.dark, html[data-theme="dark"] {
+  --bg: #0b1120;
+  --surface: #151f32;
+  --surface-2: #1e293b;
+  --surface-3: #27354a;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --faint: #64748b;
+  --border: #1e293b;
+  --navy: #1e293b;
+  --navy-2: #243552;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  --shadow-lift: 0 12px 32px rgba(0, 0, 0, 0.5);
+  --bg-elev: #151f32;
+  --bg-card: #151f32;
+  --bg-row-alt: #1a263d;
+  --text-dim: #94a3b8;
+  --text-faint: #64748b;
+  --border-strong: #334155;
+  --accent: #38bdf8;
+  --accent-dim: rgba(56, 189, 248, 0.15);
+  --link: #38bdf8;
+  --quote-bg: rgba(56, 189, 248, 0.08);
+  --done: #10b981;
+  --done-bg: rgba(16, 185, 129, 0.15);
+}
+html.black, html[data-theme="black"] {
+  --bg: #000000;
+  --surface: #0a0a0a;
+  --surface-2: #141414;
+  --surface-3: #1f1f1f;
+  --text: #ffffff;
+  --muted: #888888;
+  --faint: #555555;
+  --border: #222222;
+  --navy: #0e0e0e;
+  --navy-2: #181818;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.7);
+  --shadow-lift: 0 12px 32px rgba(0, 0, 0, 0.9);
+  --bg-elev: #0e0e0e;
+  --bg-card: #0a0a0a;
+  --bg-row-alt: #121212;
+  --text-dim: #888888;
+  --text-faint: #555555;
+  --border-strong: #2c2c2c;
+  --accent: #60a5fa;
+  --accent-dim: rgba(96, 165, 250, 0.18);
+  --link: #60a5fa;
+  --quote-bg: rgba(96, 165, 250, 0.08);
+  --done: #22c55e;
+  --done-bg: rgba(34, 197, 94, 0.15);
+}
+.wrap { max-width: 1440px; margin: 0 auto; padding: 20px 20px 80px; }
+.tech-breadcrumb {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 13px; font-weight: 700;
+  margin: 0 0 16px; padding: 6px 12px;
+  background: var(--surface-2); border: 1px solid var(--border);
+  border-radius: 8px; width: fit-content;
+}
+.tech-bc-home { color: var(--accent); text-decoration: none; }
+.tech-bc-home:hover { text-decoration: underline; }
+.tech-bc-sep { color: var(--faint); }
+.tech-bc-curr { color: var(--text); }
+.domain-deck-section { margin: 24px 0 28px; }
+.domain-deck-head {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 12px; margin-bottom: 14px;
+}
+.domain-deck-head h2 {
+  font-size: 20px; margin: 0; font-weight: 800; letter-spacing: -0.01em; color: var(--text);
+}
+.domain-deck-subtitle {
+  font-size: 13px; color: var(--muted); margin: 2px 0 0;
+}
+.domain-deck {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 14px;
+}
+.domain-card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; padding: 16px; display: flex; flex-direction: column;
+  box-shadow: var(--shadow); transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  position: relative; cursor: pointer;
+}
+.domain-card:hover {
+  transform: translateY(-2px); border-color: var(--accent); box-shadow: var(--shadow-lift);
+}
+.domain-card.active-deck-card {
+  border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent), var(--shadow-lift);
+}
+.domain-card-head { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+.domain-card-icon {
+  font-size: 24px; line-height: 1; flex-shrink: 0;
+  background: var(--surface-2); padding: 8px; border-radius: 10px; border: 1px solid var(--border);
+}
+.domain-card-meta { flex: 1; min-width: 0; }
+.domain-card-idx {
+  font-size: 10.5px; font-weight: 800; color: var(--accent);
+  text-transform: uppercase; letter-spacing: 0.08em;
+}
+.domain-card-title {
+  font-size: 15.5px; font-weight: 800; margin: 2px 0 0; color: var(--text); line-height: 1.3;
+}
+.domain-card-desc {
+  font-size: 12px; color: var(--muted); line-height: 1.5; margin: 0 0 12px; flex: 1;
+}
+.domain-card-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.d-chip {
+  font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+  background: var(--surface-2); border: 1px solid var(--border); color: var(--text-dim);
+}
+.d-chip.masterclass-badge {
+  background: rgba(37, 99, 235, 0.12); border-color: var(--accent); color: var(--accent);
+}
+.domain-card-actions { display: flex; gap: 8px; align-items: center; margin-top: auto; }
+.d-act-btn {
+  flex: 1; min-height: 32px; padding: 5px 10px; border-radius: 7px;
+  border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
+  font-size: 12px; font-weight: 700; cursor: pointer; display: inline-flex;
+  align-items: center; justify-content: center; gap: 4px; transition: all 0.15s ease;
+}
+.d-act-btn:hover { background: var(--accent); color: #ffffff; border-color: var(--accent); }
+.d-act-link {
+  min-height: 32px; padding: 5px 11px; border-radius: 7px; border: 1px solid var(--accent);
+  background: var(--accent); color: #ffffff; font-size: 12px; font-weight: 800;
+  text-decoration: none; display: inline-flex; align-items: center; justify-content: center;
+  gap: 4px; transition: all 0.15s ease; white-space: nowrap;
+}
+.d-act-link:hover { opacity: 0.9; transform: translateY(-1px); }
+.domain-nav-bar {
+  position: sticky; top: 53px; z-index: 60; background: var(--surface);
+  border-bottom: 1px solid var(--border); border-top: 1px solid var(--border);
+  padding: 8px 12px; margin: 0 -20px 22px; backdrop-filter: blur(12px);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.domain-nav-scroll {
+  display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none;
+  -webkit-overflow-scrolling: touch; max-width: 1440px; margin: 0 auto; padding: 0 8px;
+}
+.domain-nav-scroll::-webkit-scrollbar { display: none; }
+.d-nav-pill {
+  display: inline-flex; align-items: center; gap: 5px; min-height: 32px;
+  padding: 4px 12px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--surface-2); color: var(--muted); font-size: 12px;
+  font-weight: 700; cursor: pointer; white-space: nowrap; transition: all 0.15s ease;
+}
+.d-nav-pill:hover { border-color: var(--accent); color: var(--text); transform: translateY(-1px); }
+.d-nav-pill.active {
+  background: var(--accent); border-color: var(--accent); color: #ffffff;
+  box-shadow: 0 2px 10px rgba(37, 99, 235, 0.35);
+}
+.domain-focus-bar {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 12px; padding: 12px 18px; margin-bottom: 16px;
+  background: var(--surface); border: 1px solid var(--accent);
+  border-radius: 10px; box-shadow: var(--shadow);
+}
+.focus-bar-left { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.focus-bar-pill {
+  font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em;
+  padding: 3px 8px; border-radius: 6px; background: var(--accent-dim);
+  color: var(--accent); border: 1px solid var(--accent);
+}
+.focus-bar-title { font-size: 15px; font-weight: 800; color: var(--text); }
+.focus-bar-stats { font-size: 12px; color: var(--muted); font-weight: 600; }
+.focus-bar-right { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.focus-btn {
+  min-height: 30px; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border);
+  background: var(--surface-2); color: var(--text); font-size: 12px; font-weight: 700;
+  cursor: pointer; transition: all 0.15s ease;
+}
+.focus-btn:hover { background: var(--border); color: var(--text); }
+.focus-btn.view-all-btn {
+  background: var(--accent-dim); border-color: var(--accent); color: var(--accent);
+}
+.focus-btn.view-all-btn:hover { background: var(--accent); color: #ffffff; }
+.focus-btn.masterclass-btn {
+  background: var(--accent); border-color: var(--accent); color: #ffffff;
+  text-decoration: none; display: inline-flex; align-items: center; gap: 4px;
+}
+.section.hidden-domain { display: none !important; }
+.sister-guides-card {
+  margin: 40px 0 20px; padding: 20px 24px;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; box-shadow: var(--shadow);
+}
+.sister-title { font-size: 15px; font-weight: 800; color: var(--text); margin-bottom: 12px; }
+.sister-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+.sister-link {
+  display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px;
+  border-radius: 8px; background: var(--surface-2); border: 1px solid var(--border);
+  color: var(--text); text-decoration: none; font-size: 12.5px; font-weight: 700;
+  transition: all 0.15s ease;
+}
+.sister-link:hover { border-color: var(--accent); background: var(--accent-dim); transform: translateY(-1px); }
+.sister-link.active-hub { background: var(--accent); border-color: var(--accent); color: #ffffff; }
+@media (max-width: 768px) {
+  .hero h1 { font-size: 26px; }
+  .domain-nav-bar { margin: 0 -12px 18px; }
+  .domain-focus-bar { flex-direction: column; align-items: flex-start; }
+}
+
+</style>
+</head>
+<body data-site="cloud">
+<div class="wrap">
+  <div class="tech-breadcrumb">
+    <a href="all_tech.html" class="tech-bc-home">← All-in-One Tech Portal</a>
+    <span class="tech-bc-sep">/</span>
+    <span class="tech-bc-curr">TypeScript, React &amp; Modern Web Architecture Masterclass</span>
+  </div>
+
+  <div class="hero">
+    <div class="edition">Frontend &amp; Full-Stack Web &middot; Masterclass 15 &middot; 11 Subsections &middot; 55 Concepts</div>
+    <h1>TypeScript, React &amp; Modern Web Architecture Masterclass</h1>
+    <p class="subtitle">Full-stack web &amp; frontend systems engineering: Browser CRP/V8/Event Loop/Web Workers, Semantic HTML5/WCAG 2.2/Grid-Subgrid/@layer/Tailwind, TypeScript generics/infer/Zod, React Fiber/Hooks/Concurrent 19/Compiler, TanStack Query/Zustand/XState/RHF, Next.js RSC/Streaming SSR/tRPC, Vite/Code Splitting/Turborepo/Biome, Core Web Vitals (LCP/INP/CLS)/TanStack Virtual/Workbox, CSP/HttpOnly/CORS/npm supply-chain, Vitest/MSW/Playwright/Storybook/Sentry, and i18n/Edge/Hydration runbooks.</p>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="n">11</div><div class="l">Subsections</div></div>
+    <div class="stat"><div class="n">55</div><div class="l">Concepts</div></div>
+    <div class="stat"><div class="n">100%</div><div class="l">Curated</div></div>
+    <div class="stat"><div class="n">60+</div><div class="l">Verified Docs &amp; Labs</div></div>
+  </div>
+
+  <div class="overall-progress">
+    <span class="lbl">Masterclass Progress</span>
+    <div class="bar-track"><div class="bar-fill" id="overall-bar"></div></div>
+    <span class="pct" id="overall-pct">0 / 55</span>
+  </div>
+
+  <div class="controls">
+    <div class="controls-row">
+      <span class="label">Filter:</span>
+      <button class="filter-btn status-done" data-filter="status" data-val="done">Done</button>
+      <button class="filter-btn" data-filter="status" data-val="undone">Not Done</button>
+      <button class="filter-btn status-bookmarked" data-filter="status" data-val="bookmarked">★ Bookmarked</button>
+      <span class="sep"></span>
+      <div class="search"><input id="search-input" placeholder="Search 55 concepts…" type="search"/></div>
+      <button class="icon-btn" id="random-btn" title="Random concept">🎲</button>
+      <button class="icon-btn" id="theme-toggle" title="Toggle theme">🌓</button>
+      <button class="icon-btn" onclick="window.print()" title="Print">🖨️</button>
+      <button class="filter-btn" id="clear-filters">Clear</button>
+    </div>
+  </div>
+
+  <section class="section domain-section" data-domain="web" id="section-18" style="--section-color:hsl(202, 85%, 48%)">
+<div id="web"></div>
+<div class="domain-focus-bar">
+<div class="focus-bar-left">
+<span class="focus-bar-pill">Domain 18 of 18</span>
+<span class="focus-bar-title">TypeScript, React &amp; Modern Web Architecture</span>
+<span class="focus-bar-stats">55 concepts &bull; 11 subsections</span>
+</div>
+</div>
+<div class="section-banner" style="background:linear-gradient(135deg, hsl(202, 88%, 42%), hsl(225, 78%, 36%))">
+<div class="num">18</div>
+<div class="info">
+<div class="label">Section 18 of 18</div>
+<h2>18. TypeScript, React &amp; Modern Web Architecture</h2>
+<div class="meta">11 subsections · 55 concepts</div>
+</div>
+<div class="ppg">
+<div class="pct-text" data-pp-text="18">0 / 55</div>
+<div class="pp-track"><div class="pp-fill" data-pp-fill="18"></div></div>
+</div>
+</div>
+<div class="section-desc">
+    <div class="tagline">End-to-end TypeScript, React &amp; Modern Web Architecture: Browser CRP/V8/Event Loop/Web Workers, Semantic HTML5/WCAG 2.2 ARIA/CSS Grid-Subgrid-@layer-@container/Tailwind, TypeScript narrowing/generics/conditional types/tsconfig/Zod, React Fiber/Hooks/useEffect/Concurrent 19/Compiler, TanStack Query/Zustand/XState/React Hook Form/IndexedDB, Next.js SSR-ISR-PPR/RSC/Streaming Suspense/tRPC, Vite/Rolldown/Code Splitting/Turborepo/Module Federation/Biome, Core Web Vitals (LCP/INP/CLS)/TanStack Virtual/Workbox/DevTools, CSP/HttpOnly+CSRF/CORS+SRI/npm provenance/Partytown, Vitest/MSW/Playwright/Storybook/Sentry RUM, and i18n/Edge Workers/Hydration &amp; Stale-Chunk runbooks.</div>
+    <div class="row"><b>Core Focus:</b> V8 &amp; rendering-path fluency, strict TypeScript + Zod runtime boundaries, React Fiber &amp; TanStack Query server caching, Next.js RSC streaming, Core Web Vitals (LCP/INP/CLS), CSP/HttpOnly web security, and Playwright/MSW testing.</div>
+    <div class="row"><b>Production Trade-offs:</b> CSR simplicity vs SSR/RSC streaming TTFB, TanStack Query server cache vs client Zustand/Jotai state, Monorepo Turborepo packages vs Module Federation micro-frontends, and runtime CSS-in-JS vs zero-runtime Tailwind/CSS Modules.</div>
+  </div>
+  <div class="resources-section">
+    <div class="head" onclick="this.parentElement.classList.toggle('open')">
+      <h4>📚 Learn this domain</h4>
+      <div><span class="count">6 curated resources</span><span class="chevron">▶</span></div>
+    </div>
+    <div class="resources-body">
+      <div class="res-grid">
+        <a class="res-link" href="https://react.dev/learn" target="_blank" rel="noopener"><span class="res-icon">⚛️</span><span class="res-title">React Official Documentation &amp; Learn</span><span class="res-source">React</span></a>
+        <a class="res-link" href="https://www.typescriptlang.org/docs/" target="_blank" rel="noopener"><span class="res-icon">🔷</span><span class="res-title">TypeScript Handbook &amp; Compiler Reference</span><span class="res-source">TypeScript</span></a>
+        <a class="res-link" href="https://developer.mozilla.org/en-US/docs/Web" target="_blank" rel="noopener"><span class="res-icon">🌐</span><span class="res-title">MDN Web Docs (HTML, CSS, JS, Web APIs)</span><span class="res-source">MDN</span></a>
+        <a class="res-link" href="https://web.dev/learn/performance" target="_blank" rel="noopener"><span class="res-icon">⚡</span><span class="res-title">web.dev Core Web Vitals &amp; Performance</span><span class="res-source">Google Chrome</span></a>
+        <a class="res-link" href="https://nextjs.org/docs" target="_blank" rel="noopener"><span class="res-icon">▲</span><span class="res-title">Next.js App Router &amp; Server Components</span><span class="res-source">Vercel</span></a>
+        <a class="res-link" href="https://playwright.dev/docs/intro" target="_blank" rel="noopener"><span class="res-icon">🎭</span><span class="res-title">Playwright End-to-End Testing Docs</span><span class="res-source">Microsoft</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">18.1</span>
+      <h3>Browser Internals, Rendering Pipeline &amp; JavaScript Runtime</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Critical Rendering Path (DOM/CSSOM/Layout/Paint/Composite), V8 hidden classes &amp; GC, event loop macrotasks vs microtasks &amp; rAF, modern ESM/closures/WeakMap, and Web Workers / Service Workers.</div>
+    <ol class="concepts">
+      <li data-cid="18.1.1" data-name="critical rendering path crp dom cssom render tree layout paint composite">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Critical Rendering Path (CRP): DOM, CSSOM, Render Tree, Layout, Paint &amp; Composite</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How browsers parse HTML/CSS into Render Trees, why layout thrashing (forced synchronous reflow) kills 60fps jank, and promoting transform/opacity animations to GPU compositor layers.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=CHwwSgKfXDE" data-vtitle="Critical Rendering Path (CRP): DOM, CSSOM, Render Tree, Layout, Paint &amp; Composite" data-vchannel="Udacity" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Critical Rendering Path (CRP): DOM, CSSOM, Render Tree, Layout, Paint &amp; Composite">🎬YT</a><a href="https://web.dev/articles/critical-rendering-path/render-tree-construction" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.1.2" data-name="v8 js engine internals call stack heap hidden classes inline caches gc">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">V8 &amp; JS Engine Internals: Call Stack, Heap, Hidden Classes, Inline Caches &amp; GC</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Understanding Ignition bytecode, TurboFan JIT optimization, monomorphic vs megamorphic Inline Caches (Hidden Classes/Shapes), and generational Orinoco garbage collection pauses.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=BzQUTNs5RCM" data-vtitle="V8 &amp; JS Engine Internals: Call Stack, Heap, Hidden Classes, Inline Caches &amp; GC" data-vchannel="hashseed" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: V8 &amp; JS Engine Internals: Call Stack, Heap, Hidden Classes, Inline Caches &amp; GC">🎬YT</a><a href="https://v8.dev/blog/fast-properties" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.1.3" data-name="event loop mechanics macrotasks microtask queue promise raf long tasks">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Event Loop Mechanics: Macrotasks, Microtask Queue (Promise), rAF &amp; Long Tasks</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Exact ordering between call stack drains, Promise/queueMicrotask starvation, requestAnimationFrame paint ticks, and splitting &gt;50ms Long Tasks to preserve responsiveness.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=cCOL7MC4Pl0" data-vtitle="Event Loop Mechanics: Macrotasks, Microtask Queue (Promise), rAF &amp; Long Tasks" data-vchannel="JSConf" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Event Loop Mechanics: Macrotasks, Microtask Queue (Promise), rAF &amp; Long Tasks">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Event_loop" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.1.4" data-name="modern ecmascript foundations closures prototypes esm modules weakmap">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Modern ECMAScript Foundations: Closures, Prototypes, ESM Modules &amp; WeakMap</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Lexical closure scopes and memory retention traps, prototype delegation chains, static ES Module live bindings &amp; top-level await, and GC-friendly WeakMap/WeakRef caches.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=47SPG8TvUXA" data-vtitle="Modern ECMAScript Foundations: Closures, Prototypes, ESM Modules &amp; WeakMap" data-vchannel="Web Dev Simplified" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Modern ECMAScript Foundations: Closures, Prototypes, ESM Modules &amp; WeakMap">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.1.5" data-name="web workers sharedarraybuffer service workers off main thread compute">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Web Workers, SharedArrayBuffer, Service Workers &amp; Off-Main-Thread Compute</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Offloading heavy parsing/crypto/WASM off the UI thread with Web Workers + Comlink, Atomics over SharedArrayBuffer, and Service Worker network proxy lifecycles.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Iz5f3ctn1W8" data-vtitle="Web Workers, SharedArrayBuffer, Service Workers &amp; Off-Main-Thread Compute" data-vchannel="Monsterlessons Academy" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Web Workers, SharedArrayBuffer, Service Workers &amp; Off-Main-Thread Compute">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">18.2</span>
+      <h3>Semantic HTML, Accessibility (WCAG) &amp; Modern CSS Layout</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Semantic HTML5 landmarks and native Popover/Dialog top-layer APIs, WCAG 2.2 ARIA &amp; keyboard accessibility, Flexbox/Grid/Subgrid layouts, CSS @layer/@container queries, and Tailwind/CSS Modules design systems.</div>
+    <ol class="concepts">
+      <li data-cid="18.2.1" data-name="semantic html5 document landmarks forms native popover dialog apis">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Semantic HTML5, Document Landmarks, Forms &amp; Native Popover / Dialog APIs</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Structuring accessible main/nav/article landmarks, native constraint validation, and zero-JS top-layer modals/tooltips via &lt;dialog showModal()&gt; and the Popover API.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=0_wgyB64a8I" data-vtitle="Semantic HTML5, Document Landmarks, Forms &amp; Native Popover / Dialog APIs" data-vchannel="camelCase" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Semantic HTML5, Document Landmarks, Forms &amp; Native Popover / Dialog APIs">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.2.2" data-name="accessibility engineering wcag 2 2 aria roles focus management screen readers">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Accessibility Engineering (WCAG 2.2): ARIA Roles, Focus Management &amp; Screen Readers</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">First rule of ARIA (prefer native HTML), managing roving tabindex and modal focus traps, live regions (aria-live), color contrast ratios (4.5:1), and visible focus indicators.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=VyWRmepESoQ" data-vtitle="Accessibility Engineering (WCAG 2.2): ARIA Roles, Focus Management &amp; Screen Readers" data-vchannel="RoadsideCoder" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Accessibility Engineering (WCAG 2.2): ARIA Roles, Focus Management &amp; Screen Readers">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.2.3" data-name="modern css layout systems flexbox css grid subgrid intrinsic sizing">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Modern CSS Layout Systems: Flexbox, CSS Grid, Subgrid &amp; Intrinsic Sizing</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">1D Flexbox alignment vs 2D CSS Grid tracks, inheriting parent grid tracks cleanly with Subgrid, and responsive fluid layouts without media-query sprawl via minmax() and clamp().</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=aEj6k-gi9-s" data-vtitle="Modern CSS Layout Systems: Flexbox, CSS Grid, Subgrid &amp; Intrinsic Sizing" data-vchannel="Coding2GO" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Modern CSS Layout Systems: Flexbox, CSS Grid, Subgrid &amp; Intrinsic Sizing">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_grid_layout/Subgrid" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.2.4" data-name="css cascade layers layer specificity custom properties container queries">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">CSS Cascade Layers (@layer), Specificity, Custom Properties &amp; @container Queries</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Controlling third-party stylesheet specificity conflicts deterministically with @layer, dynamic runtime CSS variables, and component-driven @container / :has() responsive styling.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=vK8vj1l_oRk" data-vtitle="CSS Cascade Layers (@layer), Specificity, Custom Properties &amp; @container Queries" data-vchannel="W3C" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: CSS Cascade Layers (@layer), Specificity, Custom Properties &amp; @container Queries">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/@layer" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.2.5" data-name="design systems styling architectures tailwind css v4 css modules tokens">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Design Systems &amp; Styling Architectures: Tailwind CSS v4, CSS Modules &amp; Tokens</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Comparing utility-first CSS (Tailwind CSS v4 @theme tokens), scoped CSS Modules, and zero-runtime CSS-in-JS for multi-brand theming and minimal runtime style recalculation.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=60wjnljcoGU" data-vtitle="Design Systems &amp; Styling Architectures: Tailwind CSS v4, CSS Modules &amp; Tokens" data-vchannel="Chris Good" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Design Systems &amp; Styling Architectures: Tailwind CSS v4, CSS Modules &amp; Tokens">🎬YT</a><a href="https://tailwindcss.com/docs/theme" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">18.3</span>
+      <h3>TypeScript Type System &amp; Compiler Engineering</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Structural typing, discriminated unions and satisfies, generics and variance, conditional/infer/mapped type-level programming, strict tsconfig.json flags, and Zod runtime boundary validation.</div>
+    <ol class="concepts">
+      <li data-cid="18.3.1" data-name="structural typing discriminated unions unknown vs any satisfies">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Structural Typing, Discriminated Unions, unknown vs any &amp; satisfies</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Designing impossible-to-represent-invalid states via tagged union narrowing and exhaustive never checks, replacing unsafe any with unknown, and preserving literal inference via satisfies.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=d9dgzEA5Zw4" data-vtitle="Structural Typing, Discriminated Unions, unknown vs any &amp; satisfies" data-vchannel="Steve (Builder.io)" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Structural Typing, Discriminated Unions, unknown vs any &amp; satisfies">🎬YT</a><a href="https://www.typescriptlang.org/docs/handbook/2/narrowing.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.3.2" data-name="generics variance in out constraints type safe builder patterns">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Generics, Variance (in/out), Constraints &amp; Type-Safe Builder Patterns</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Writing reusable generic functions and components with extends constraints, explicit variance annotations (in T, out T) for compiler speed, and fluent builder APIs.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=EGeMcg2hUq8" data-vtitle="Generics, Variance (in/out), Constraints &amp; Type-Safe Builder Patterns" data-vchannel="Tech Tube" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Generics, Variance (in/out), Constraints &amp; Type-Safe Builder Patterns">🎬YT</a><a href="https://www.typescriptlang.org/docs/handbook/2/generics.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.3.3" data-name="type level programming conditional types infer mapped types template literals">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Type-Level Programming: Conditional Types, infer, Mapped Types &amp; Template Literals</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Extracting return/promise/route parameter types dynamically using conditional extends + infer, transforming keys with homomorphic mapped types, and typed route/event string patterns.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=IUyEyeEUVO0" data-vtitle="Type-Level Programming: Conditional Types, infer, Mapped Types &amp; Template Literals" data-vchannel="code.coffee.repeat" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Type-Level Programming: Conditional Types, infer, Mapped Types &amp; Template Literals">🎬YT</a><a href="https://www.typescriptlang.org/docs/handbook/2/conditional-types.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.3.4" data-name="tsconfig json strictness nouncheckedindexedaccess declaration files d ts">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">tsconfig.json Strictness (noUncheckedIndexedAccess) &amp; Declaration Files (.d.ts)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Hardening builds with strict, noUncheckedIndexedAccess, exactOptionalPropertyTypes, isolatedModules/verbatimModuleSyntax for fast bundlers, and authoring clean .d.ts module augmentations.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=s_CZeWuEZ_s" data-vtitle="tsconfig.json Strictness (noUncheckedIndexedAccess) &amp; Declaration Files (.d.ts)" data-vchannel="Maksim Ivanov" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: tsconfig.json Strictness (noUncheckedIndexedAccess) &amp; Declaration Files (.d.ts)">🎬YT</a><a href="https://www.typescriptlang.org/tsconfig/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.3.5" data-name="runtime boundary validation bridging static typescript with zod valibot">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Runtime Boundary Validation: Bridging Static TypeScript with Zod / Valibot</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Remembering TypeScript erases types at runtime—parsing untrusted JSON API responses, URL search params, and env vars safely through Zod/Valibot schemas with z.infer&lt;typeof S&gt;.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=9DO4RbFH4YI" data-vtitle="Runtime Boundary Validation: Bridging Static TypeScript with Zod / Valibot" data-vchannel="Interview Browser" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Runtime Boundary Validation: Bridging Static TypeScript with Zod / Valibot">🎬YT</a><a href="https://zod.dev/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">18.4</span>
+      <h3>React Core Internals, Fiber &amp; Concurrent Rendering</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Virtual DOM reconciliation and Fiber cooperative scheduling, hooks linked-list internals &amp; stale closures, useEffect discipline, React 19 concurrent transitions/Suspense/useOptimistic, and React Compiler.</div>
+    <ol class="concepts">
+      <li data-cid="18.4.1" data-name="react virtual dom reconciliation keys fiber cooperative scheduling">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">React Virtual DOM, Reconciliation Keys &amp; Fiber Cooperative Scheduling</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">How React diffs component trees in O(n), why stable key props prevent state corruption and DOM remounts, and how Fiber interruptible work-in-progress trees keep UI input responsive.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=6okP_QuX4uM" data-vtitle="React Virtual DOM, Reconciliation Keys &amp; Fiber Cooperative Scheduling" data-vchannel="Power Programmer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: React Virtual DOM, Reconciliation Keys &amp; Fiber Cooperative Scheduling">🎬YT</a><a href="https://react.dev/learn/preserving-and-resetting-state" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.4.2" data-name="hooks internals rules usestate vs usereducer stale closures custom hooks">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Hooks Internals &amp; Rules: useState vs useReducer, Stale Closures &amp; Custom Hooks</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why hooks rely on deterministic call order, avoiding stale closure bugs via functional state updates (prev =&gt; ...), modeling complex transitions with useReducer, and composable custom hooks.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=rgp_iCVS8ys" data-vtitle="Hooks Internals &amp; Rules: useState vs useReducer, Stale Closures &amp; Custom Hooks" data-vchannel="Cosden Solutions" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Hooks Internals &amp; Rules: useState vs useReducer, Stale Closures &amp; Custom Hooks">🎬YT</a><a href="https://react.dev/reference/react/hooks" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.4.3" data-name="useeffect discipline external synchronization vs event handlers derived state">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">useEffect Discipline: External Synchronization vs Event Handlers &amp; Derived State</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating redundant cascading re-renders by deriving values inline during render, moving user-triggered logic to event handlers, and writing race-condition-free effect cleanups.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=MFj_S0Nof90" data-vtitle="useEffect Discipline: External Synchronization vs Event Handlers &amp; Derived State" data-vchannel="Web Dev Simplified" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: useEffect Discipline: External Synchronization vs Event Handlers &amp; Derived State">🎬YT</a><a href="https://react.dev/learn/you-might-not-need-an-effect" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.4.4" data-name="concurrent react 19 usetransition usedeferredvalue suspense useoptimistic">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Concurrent React 19: useTransition, useDeferredValue, Suspense &amp; useOptimistic</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Marking non-urgent filter/route updates as interruptible transitions, orchestrating declarative loading fallbacks with Suspense, and instant UI feedback via useOptimistic.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=M3mGY0pgFk0" data-vtitle="Concurrent React 19: useTransition, useDeferredValue, Suspense &amp; useOptimistic" data-vchannel="Web Dev Simplified" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Concurrent React 19: useTransition, useDeferredValue, Suspense &amp; useOptimistic">🎬YT</a><a href="https://react.dev/reference/react/useTransition" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.4.5" data-name="memoization react compiler react memo usememo usecallback auto memo">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Memoization &amp; React Compiler: React.memo, useMemo, useCallback &amp; Auto-Memo</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Understanding when referential identity actually matters, why manual useMemo/useCallback clutter fails on unstable props, and how React Compiler auto-memoizes fine-grained JSX.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Yh2eH4fXgbU" data-vtitle="Memoization &amp; React Compiler: React.memo, useMemo, useCallback &amp; Auto-Memo" data-vchannel="Theo - t3.gg" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Memoization &amp; React Compiler: React.memo, useMemo, useCallback &amp; Auto-Memo">🎬YT</a><a href="https://react.dev/learn/react-compiler" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">18.5</span>
+      <h3>State Management, Server Cache &amp; Client Data Fetching</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Separating client UI state from async server cache, TanStack Query SWR/invalidation/optimistic updates, Zustand/Jotai/XState, React Hook Form + Zod, and WebSockets/SSE/IndexedDB sync.</div>
+    <ol class="concepts">
+      <li data-cid="18.5.1" data-name="client ui state vs server cache why context redux struggles with remote data">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Client UI State vs Server Cache: Why Context/Redux Struggles with Remote Data</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why Context API broadcasts re-renders to all consumers and manual fetch+Redux boilerplate breaks down on caching, deduplication, stale retries, and window-focus revalidation.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=HmilJ-JkSMw" data-vtitle="Client UI State vs Server Cache: Why Context/Redux Struggles with Remote Data" data-vchannel="GoAIRm" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Client UI State vs Server Cache: Why Context/Redux Struggles with Remote Data">🎬YT</a><a href="https://react.dev/learn/managing-state" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.5.2" data-name="tanstack query react query stale while revalidate invalidation optimistic ui">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">TanStack Query (React Query): Stale-While-Revalidate, Invalidation &amp; Optimistic UI</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Managing query keys cleanly, staleTime vs gcTime caching lifecycles, request deduplication, infinite scroll pagination, and rollback-safe optimistic mutations.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=vd1FibkKI78" data-vtitle="TanStack Query (React Query): Stale-While-Revalidate, Invalidation &amp; Optimistic UI" data-vchannel="MyConceptCraft" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: TanStack Query (React Query): Stale-While-Revalidate, Invalidation &amp; Optimistic UI">🎬YT</a><a href="https://tanstack.com/query/latest/docs/framework/react/overview" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.5.3" data-name="scalable client state zustand jotai atomic state xstate finite state machines">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Scalable Client State: Zustand, Jotai Atomic State &amp; XState Finite State Machines</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Selector-subscribed Zustand stores avoiding context re-renders, bottom-up Jotai atoms for high-frequency grids/canvas UIs, and eliminating impossible multi-step states with XState.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Kbq6n-iJffs" data-vtitle="Scalable Client State: Zustand, Jotai Atomic State &amp; XState Finite State Machines" data-vchannel="FrontendClass" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Scalable Client State: Zustand, Jotai Atomic State &amp; XState Finite State Machines">🎬YT</a><a href="https://zustand.docs.pmnd.rs/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.5.4" data-name="complex forms validation react hook form uncontrolled refs server errors">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Complex Forms &amp; Validation: React Hook Form, Uncontrolled Refs &amp; Server Errors</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Building 60fps large forms via uncontrolled DOM refs (zero keystroke re-renders), Zod resolver validation, dynamic useFieldArray lists, and mapping 422 backend field errors.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=cc_xmawJ8Kg" data-vtitle="Complex Forms &amp; Validation: React Hook Form, Uncontrolled Refs &amp; Server Errors" data-vchannel="Cosden Solutions" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Complex Forms &amp; Validation: React Hook Form, Uncontrolled Refs &amp; Server Errors">🎬YT</a><a href="https://react-hook-form.com/get-started" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.5.5" data-name="real time client sync websockets sse streams indexeddb offline first">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Real-Time Client Sync: WebSockets, SSE Streams &amp; IndexedDB Offline-First</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Patching TanStack Query caches incrementally from WebSocket/SSE events, buffering LLM token streams smoothly, and persisting local-first mutation queues in IndexedDB.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=X_DdIXrmWOo" data-vtitle="Real-Time Client Sync: WebSockets, SSE Streams &amp; IndexedDB Offline-First" data-vchannel="System Design School" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Real-Time Client Sync: WebSockets, SSE Streams &amp; IndexedDB Offline-First">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">18.6</span>
+      <h3>Full-Stack React: Next.js, Server Components &amp; Edge Rendering</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">CSR/SSR/SSG/ISR/PPR rendering spectrum, React Server Components &amp; Server Actions, streaming SSR with Suspense, Next.js App Router caching &amp; middleware, and end-to-end typed tRPC/OpenAPI.</div>
+    <ol class="concepts">
+      <li data-cid="18.6.1" data-name="rendering spectrum csr ssr ssg incremental static regeneration isr ppr">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Rendering Spectrum: CSR, SSR, SSG, Incremental Static Regeneration (ISR) &amp; PPR</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Choosing Client-Side Rendering for internal apps vs SSR/Streaming for dynamic SEO/TTFB vs SSG/ISR/Partial Prerendering combining static shells with dynamic edge holes.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=XwswPqIXYoI" data-vtitle="Rendering Spectrum: CSR, SSR, SSG, Incremental Static Regeneration (ISR) &amp; PPR" data-vchannel="basarat" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Rendering Spectrum: CSR, SSR, SSG, Incremental Static Regeneration (ISR) &amp; PPR">🎬YT</a><a href="https://nextjs.org/docs/app/building-your-application/rendering" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.6.2" data-name="react server components rsc server actions zero bundle server execution">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">React Server Components (RSC) &amp; Server Actions: Zero-Bundle Server Execution</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Running DB/ORM queries directly inside async Server Components with zero client JS shipped, crossing &#x27;use client&#x27; serialization boundaries safely, and progressive Server Actions.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=VIwWgV3Lc6s" data-vtitle="React Server Components (RSC) &amp; Server Actions: Zero-Bundle Server Execution" data-vchannel="Theo - t3.gg" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: React Server Components (RSC) &amp; Server Actions: Zero-Bundle Server Execution">🎬YT</a><a href="https://react.dev/reference/rsc/server-components" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.6.3" data-name="streaming ssr nested suspense boundaries eliminating request waterfalls">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Streaming SSR &amp; Nested Suspense Boundaries: Eliminating Request Waterfalls</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Sending the HTML shell immediately while slow data fetches stream out-of-order into Suspense boundaries, and parallelizing data loading via Promise.all / preload patterns.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=cwjsoOZVK34" data-vtitle="Streaming SSR &amp; Nested Suspense Boundaries: Eliminating Request Waterfalls" data-vchannel="Codevolution" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Streaming SSR &amp; Nested Suspense Boundaries: Eliminating Request Waterfalls">🎬YT</a><a href="https://nextjs.org/docs/app/building-your-application/routing/loading-ui-and-streaming" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.6.4" data-name="next js app router internals layouts route handlers middleware caching">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Next.js App Router Internals: Layouts, Route Handlers, Middleware &amp; Caching</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Mastering nested persistent layouts, Edge Middleware auth/routing gates, Request Memoization vs Data Cache vs Full Route Cache, and on-demand revalidateTag invalidation.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=1afNuqtb7q8" data-vtitle="Next.js App Router Internals: Layouts, Route Handlers, Middleware &amp; Caching" data-vchannel="Codevolution" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Next.js App Router Internals: Layouts, Route Handlers, Middleware &amp; Caching">🎬YT</a><a href="https://nextjs.org/docs/app/building-your-application/caching" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.6.5" data-name="full stack type safety end to end typed contracts with trpc openapi codegen">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Full-Stack Type Safety: End-to-End Typed Contracts with tRPC &amp; OpenAPI Codegen</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Sharing backend router schemas directly with frontend React hooks via tRPC (zero codegen) or generating typed TanStack Query clients from OpenAPI / GraphQL codegen.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=qBXrwFsFK1Q" data-vtitle="Full-Stack Type Safety: End-to-End Typed Contracts with tRPC &amp; OpenAPI Codegen" data-vchannel="Prisma" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Full-Stack Type Safety: End-to-End Typed Contracts with tRPC &amp; OpenAPI Codegen">🎬YT</a><a href="https://trpc.io/docs" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">18.7</span>
+      <h3>Build Tooling, Bundlers &amp; Monorepo Architecture</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">ESM vs CJS, Vite/esbuild/Rollup/Rolldown tree shaking &amp; HMR, dynamic import() code splitting, pnpm workspaces + Turborepo/Nx monorepos, Module Federation trade-offs, and Biome/Oxlint/Knip.</div>
+    <ol class="concepts">
+      <li data-cid="18.7.1" data-name="module formats bundlers esm vs cjs tree shaking esbuild rollup vite hmr">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Module Formats &amp; Bundlers: ESM vs CJS, Tree Shaking, esbuild, Rollup &amp; Vite HMR</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why CommonJS blocks static tree shaking, how Vite serves native ESM with esbuild pre-bundling for instant HMR, and Rollup/Rolldown production bundle optimization.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=9c4HLqk1ExA" data-vtitle="Module Formats &amp; Bundlers: ESM vs CJS, Tree Shaking, esbuild, Rollup &amp; Vite HMR" data-vchannel="Alexander Lichter" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Module Formats &amp; Bundlers: ESM vs CJS, Tree Shaking, esbuild, Rollup &amp; Vite HMR">🎬YT</a><a href="https://vite.dev/guide/why.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.7.2" data-name="code splitting chunking dynamic import route lazy loading vendor caching">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Code Splitting &amp; Chunking: Dynamic import(), Route Lazy Loading &amp; Vendor Caching</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Shrinking initial JS payloads via React.lazy + dynamic import(), separating stable vendor chunks from volatile app code, and inspecting bloat via bundle visualizers.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=trYfDFel8e8" data-vtitle="Code Splitting &amp; Chunking: Dynamic import(), Route Lazy Loading &amp; Vendor Caching" data-vchannel="Web Tech Talk" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Code Splitting &amp; Chunking: Dynamic import(), Route Lazy Loading &amp; Vendor Caching">🎬YT</a><a href="https://vite.dev/guide/features.html#async-chunk-loading-optimization" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.7.3" data-name="frontend monorepos pnpm workspaces turborepo nx remote caching shared ui">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Frontend Monorepos: pnpm Workspaces, Turborepo / Nx Remote Caching &amp; Shared UI</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Managing apps + shared UI/config packages cleanly with pnpm content-addressable store, workspace:* links, and Turborepo/Nx content-hashed remote build caching.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=9iU_IE6vnJ8" data-vtitle="Frontend Monorepos: pnpm Workspaces, Turborepo / Nx Remote Caching &amp; Shared UI" data-vchannel="Fireship" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Frontend Monorepos: pnpm Workspaces, Turborepo / Nx Remote Caching &amp; Shared UI">🎬YT</a><a href="https://turborepo.com/docs" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.7.4" data-name="micro frontends composition module federation vs monolith trade offs">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Micro-Frontends &amp; Composition: Module Federation vs Monolith Trade-Offs</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Sharing runtime dependencies and independent team deployments with Webpack/Rspack Module Federation—and when simpler monorepo packages or reverse-proxy routing beat micro-frontends.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=vKIfA3ToPSE" data-vtitle="Micro-Frontends &amp; Composition: Module Federation vs Monolith Trade-Offs" data-vchannel="Hands On Course Demo" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Micro-Frontends &amp; Composition: Module Federation vs Monolith Trade-Offs">🎬YT</a><a href="https://webpack.js.org/concepts/module-federation/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.7.5" data-name="code quality automation eslint flat config biome oxlint prettier knip">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Code Quality &amp; Automation: ESLint Flat Config, Biome/Oxlint, Prettier &amp; Knip</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Replacing sluggish JS linters with Rust-powered Biome/Oxlint, enforcing React Hook &amp; A11y lint rules, and deleting unused files/exports/dependencies automatically with Knip.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=x5kwmIaPty8" data-vtitle="Code Quality &amp; Automation: ESLint Flat Config, Biome/Oxlint, Prettier &amp; Knip" data-vchannel="Web Dev Simplified" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Code Quality &amp; Automation: ESLint Flat Config, Biome/Oxlint, Prettier &amp; Knip">🎬YT</a><a href="https://biomejs.dev/guides/getting-started/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">18.8</span>
+      <h3>Web Performance &amp; Core Web Vitals Engineering</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Optimizing LCP, INP, and CLS Core Web Vitals, preload/fetchpriority/AVIF/font strategies, TanStack Virtual &amp; main-thread yielding, Workbox HTTP/SW caching, and Chrome DevTools Performance flamegraphs.</div>
+    <ol class="concepts">
+      <li data-cid="18.8.1" data-name="core web vitals lcp largest contentful paint inp cls optimization">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Core Web Vitals: LCP (Largest Contentful Paint), INP &amp; CLS Optimization</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Diagnosing the three real-user field vitals: cutting hero LCP (&lt;2.5s), eliminating main-thread event-handler lag for INP (&lt;200ms), and reserving explicit aspect-ratios for CLS (&lt;0.1).</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=H4Lw3TmwYSE" data-vtitle="Core Web Vitals: LCP (Largest Contentful Paint), INP &amp; CLS Optimization" data-vchannel="MetricVault" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Core Web Vitals: LCP (Largest Contentful Paint), INP &amp; CLS Optimization">🎬YT</a><a href="https://web.dev/articles/vitals" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.8.2" data-name="network asset optimization preload preconnect fetchpriority avif fonts">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Network &amp; Asset Optimization: Preload, Preconnect, fetchpriority, AVIF &amp; Fonts</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Breaking network discovery chains with link rel=preconnect and fetchpriority=&#x27;high&#x27; on hero images, responsive srcset AVIF/WebP delivery, and size-adjusted font-display: swap.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=sF2P84kgXog" data-vtitle="Network &amp; Asset Optimization: Preload, Preconnect, fetchpriority, AVIF &amp; Fonts" data-vchannel="Elementive" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Network &amp; Asset Optimization: Preload, Preconnect, fetchpriority, AVIF &amp; Fonts">🎬YT</a><a href="https://web.dev/articles/fetch-priority" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.8.3" data-name="main thread list optimization tanstack virtual debouncing scheduler yield">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Main-Thread &amp; List Optimization: TanStack Virtual, Debouncing &amp; scheduler.yield()</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Rendering 100,000-row tables at 60fps by mounting only visible viewport windows via TanStack Virtual, and yielding heavy client work back to browser input with scheduler.yield().</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=DBdo7mmuGx4" data-vtitle="Main-Thread &amp; List Optimization: TanStack Virtual, Debouncing &amp; scheduler.yield()" data-vchannel="Austin Davis" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Main-Thread &amp; List Optimization: TanStack Virtual, Debouncing &amp; scheduler.yield()">🎬YT</a><a href="https://web.dev/articles/optimize-long-tasks" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.8.4" data-name="http browser caching compression service worker workbox strategies">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">HTTP/Browser Caching, Compression &amp; Service Worker Workbox Strategies</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Combining Cache-Control: public, max-age=31536000, immutable on hashed assets with no-cache HTML entrypoints, and Workbox StaleWhileRevalidate / NetworkFirst caching.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=cTUIsvTDGHs" data-vtitle="HTTP/Browser Caching, Compression &amp; Service Worker Workbox Strategies" data-vchannel="Microsoft Developer" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: HTTP/Browser Caching, Compression &amp; Service Worker Workbox Strategies">🎬YT</a><a href="https://developer.chrome.com/docs/workbox" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.8.5" data-name="performance profiling chrome devtools flamegraphs lighthouse ci heap snapshots">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Performance Profiling: Chrome DevTools Flamegraphs, Lighthouse CI &amp; Heap Snapshots</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Capturing CPU throttling traces in DevTools Performance panel, spotting React commit bottlenecks and detached DOM node memory leaks, and enforcing bundle/CWV budgets in Lighthouse CI.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=BHqxD9qr6Gw" data-vtitle="Performance Profiling: Chrome DevTools Flamegraphs, Lighthouse CI &amp; Heap Snapshots" data-vchannel="Chrome for Developers" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Performance Profiling: Chrome DevTools Flamegraphs, Lighthouse CI &amp; Heap Snapshots">🎬YT</a><a href="https://developer.chrome.com/docs/devtools/performance" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">18.9</span>
+      <h3>Web Security, Browser Isolation &amp; Identity Flows</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">XSS neutralization and strict nonce CSP/Trusted Types, HttpOnly cookies vs localStorage + CSRF/BFF auth, CORS preflight/SRI/clickjacking, npm provenance &amp; prototype pollution, and Partytown third-party isolation.</div>
+    <ol class="concepts">
+      <li data-cid="18.9.1" data-name="xss prevention content security policy csp nonces strict dynamic trusted types">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">XSS Prevention &amp; Content Security Policy (CSP): Nonces, strict-dynamic &amp; Trusted Types</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Blocking stored/DOM XSS beyond React&#x27;s JSX escaping (dangerouslySetInnerHTML, javascript: hrefs) via cryptographic per-request CSP nonces, strict-dynamic, and DOMPurify + Trusted Types.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=txHc4zk6w3s" data-vtitle="XSS Prevention &amp; Content Security Policy (CSP): Nonces, strict-dynamic &amp; Trusted Types" data-vchannel="Jan Goebel" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: XSS Prevention &amp; Content Security Policy (CSP): Nonces, strict-dynamic &amp; Trusted Types">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.9.2" data-name="browser authentication httponly samesite cookies vs localstorage csrf bff">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Browser Authentication: HttpOnly/SameSite Cookies vs localStorage, CSRF &amp; BFF</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Why storing JWTs in localStorage exposes tokens to any XSS script/dependency, securing sessions with HttpOnly + Secure + SameSite=Lax cookies, CSRF tokens, and BFF proxies.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=NuVYDs16S2I" data-vtitle="Browser Authentication: HttpOnly/SameSite Cookies vs localStorage, CSRF &amp; BFF" data-vchannel="NodeZero CS &amp; Systems" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Browser Authentication: HttpOnly/SameSite Cookies vs localStorage, CSRF &amp; BFF">🎬YT</a><a href="https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.9.3" data-name="cors preflight caching subresource integrity sri clickjacking defense">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">CORS Preflight Caching, Subresource Integrity (SRI) &amp; Clickjacking Defense</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Minimizing preflight OPTIONS latency via Access-Control-Max-Age, hashing third-party CDN scripts with integrity=&#x27;sha384-...&#x27;, and blocking iframe clickjacking via CSP frame-ancestors.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=9_S2MsfQJQI" data-vtitle="CORS Preflight Caching, Subresource Integrity (SRI) &amp; Clickjacking Defense" data-vchannel="kinomi_dev_log_EN" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: CORS Preflight Caching, Subresource Integrity (SRI) &amp; Clickjacking Defense">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/Security/Subresource_Integrity" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.9.4" data-name="supply chain defense npm provenance lockfiles dependabot prototype pollution">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Supply-Chain Defense: npm Provenance, Lockfiles, Dependabot &amp; Prototype Pollution</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Preventing malicious postinstall scripts (--ignore-scripts), verifying npm provenance attestations, enforcing frozen lockfiles in CI, and guarding against __proto__ pollution.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Rnb0jmy4PuI" data-vtitle="Supply-Chain Defense: npm Provenance, Lockfiles, Dependabot &amp; Prototype Pollution" data-vchannel="Jonathan DeLaigle" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Supply-Chain Defense: npm Provenance, Lockfiles, Dependabot &amp; Prototype Pollution">🎬YT</a><a href="https://docs.npmjs.com/generating-provenance-statements" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.9.5" data-name="privacy third party isolation partytown web workers pii masking consent">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Privacy &amp; Third-Party Isolation: Partytown Web Workers, PII Masking &amp; Consent</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Quarantining heavy analytics/marketing scripts inside Web Workers via Partytown or sandboxed iframes so third-party tags cannot stall INP or scrape sensitive DOM inputs.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=zqOnySYnGrQ" data-vtitle="Privacy &amp; Third-Party Isolation: Partytown Web Workers, PII Masking &amp; Consent" data-vchannel="This Dot Media" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Privacy &amp; Third-Party Isolation: Partytown Web Workers, PII Masking &amp; Consent">🎬YT</a><a href="https://partytown.qwik.dev/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">18.10</span>
+      <h3>Frontend Testing Pyramid, Visual Regression &amp; Observability</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">Vitest + React Testing Library behavior-driven tests, Mock Service Worker (MSW) interception, Playwright auto-waiting &amp; Trace Viewer, Storybook visual &amp; Axe A11y gates, and Sentry/RUM observability.</div>
+    <ol class="concepts">
+      <li data-cid="18.10.1" data-name="unit component testing vitest react testing library accessible queries">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Unit &amp; Component Testing: Vitest, React Testing Library &amp; Accessible Queries</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Testing user-visible behavior via getByRole/userEvent instead of brittle internal state snapshots, running blazing-fast Vitest suites with jsdom/happy-dom or Browser Mode.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=CxSL0knFxAs" data-vtitle="Unit &amp; Component Testing: Vitest, React Testing Library &amp; Accessible Queries" data-vchannel="PedroTech" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Unit &amp; Component Testing: Vitest, React Testing Library &amp; Accessible Queries">🎬YT</a><a href="https://vitest.dev/guide/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.10.2" data-name="deterministic network mocking mock service worker msw across tests storybook">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Deterministic Network Mocking: Mock Service Worker (MSW) Across Tests &amp; Storybook</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Intercepting real fetch/Axios/TanStack Query requests at the network layer once with MSW handlers reused seamlessly across Vitest, Storybook stories, and local dev.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=e8lbbqSa4e4" data-vtitle="Deterministic Network Mocking: Mock Service Worker (MSW) Across Tests &amp; Storybook" data-vchannel="Mock Service Worker" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Deterministic Network Mocking: Mock Service Worker (MSW) Across Tests &amp; Storybook">🎬YT</a><a href="https://mswjs.io/docs/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.10.3" data-name="end to end testing playwright auto waiting trace viewer parallel ci sharding">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">End-to-End Testing: Playwright Auto-Waiting, Trace Viewer &amp; Parallel CI Sharding</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Eliminating flaky sleep() E2E tests via Playwright actionability auto-waiting, network route fixtures, multi-shard CI execution, and time-travel Trace Viewer debugging.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=4haDDgia9oA" data-vtitle="End-to-End Testing: Playwright Auto-Waiting, Trace Viewer &amp; Parallel CI Sharding" data-vchannel="CodeWave Insights" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: End-to-End Testing: Playwright Auto-Waiting, Trace Viewer &amp; Parallel CI Sharding">🎬YT</a><a href="https://playwright.dev/docs/intro" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.10.4" data-name="visual regression component docs storybook chromatic axe a11y gates">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Visual Regression &amp; Component Docs: Storybook, Chromatic &amp; Axe A11y Gates</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Documenting isolated design-system states in Storybook, catching 1px CSS regressions via visual snapshot diffs, and failing PRs automatically on axe-core WCAG violations.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=63nQ9qC3Tck" data-vtitle="Visual Regression &amp; Component Docs: Storybook, Chromatic &amp; Axe A11y Gates" data-vchannel="newline" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Visual Regression &amp; Component Docs: Storybook, Chromatic &amp; Axe A11y Gates">🎬YT</a><a href="https://storybook.js.org/docs/writing-tests" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.10.5" data-name="frontend observability sentry source maps error boundaries rum telemetry">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Frontend Observability: Sentry Source Maps, Error Boundaries &amp; RUM Telemetry</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Uploading private source maps during CI for readable stack traces, capturing React ErrorBoundary crashes, tracking real-user web-vitals RUM, and scrubbing PII in session replays.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=JwPJ8M6NimQ" data-vtitle="Frontend Observability: Sentry Source Maps, Error Boundaries &amp; RUM Telemetry" data-vchannel="Datadog" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Frontend Observability: Sentry Source Maps, Error Boundaries &amp; RUM Telemetry">🎬YT</a><a href="https://docs.sentry.io/platforms/javascript/guides/react/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+  <div class="subsection">
+    <div class="subsection-head">
+      <span class="subsection-tag">18.11</span>
+      <h3>Production Web Architecture, Edge Deployment &amp; Triage Runbooks</h3>
+      <span style="font-size:11px;color:var(--text-faint);">5 concepts</span>
+    </div>
+    <div class="subsection-desc">i18n/RTL &amp; native Intl formatting, Edge/CDN asset fingerprinting &amp; skew protection, progressive enhancement &amp; feature flags, hydration mismatch &amp; stale-chunk runbooks, and Staff Frontend checklist.</div>
+    <ol class="concepts">
+      <li data-cid="18.11.1" data-name="internationalization i18n l10n logical css rtl layouts native intl apis">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Internationalization (i18n/l10n), Logical CSS RTL Layouts &amp; Native Intl APIs</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Using native browser Intl.DateTimeFormat/NumberFormat/PluralRules (zero moment.js bloat), CSS logical properties (margin-inline-start) for instant RTL, and lazy-loaded locale bundles.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=FsoBnIs7kxE" data-vtitle="Internationalization (i18n/l10n), Logical CSS RTL Layouts &amp; Native Intl APIs" data-vchannel="Programming with Umair" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Internationalization (i18n/l10n), Logical CSS RTL Layouts &amp; Native Intl APIs">🎬YT</a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.11.2" data-name="edge cdn deployment cloudflare workers vercel asset hashing skew protection">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Edge &amp; CDN Deployment: Cloudflare Workers/Vercel, Asset Hashing &amp; Skew Protection</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Serving fingerprinted immutable static assets globally, running dynamic SSR/auth at the edge, and preventing version-skew ChunkLoadErrors during rolling deploys.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=Ja_ycZsYH0o" data-vtitle="Edge &amp; CDN Deployment: Cloudflare Workers/Vercel, Asset Hashing &amp; Skew Protection" data-vchannel="Cloudflare Developers" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Edge &amp; CDN Deployment: Cloudflare Workers/Vercel, Asset Hashing &amp; Skew Protection">🎬YT</a><a href="https://developers.cloudflare.com/workers/" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.11.3" data-name="progressive enhancement feature flags graceful error recovery errorboundary">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Progressive Enhancement, Feature Flags &amp; Graceful Error Recovery (ErrorBoundary)</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Wrapping isolated widget subtrees in react-error-boundary with retry resets so one broken chart never white-screens the whole app, plus zero-flicker edge feature flags.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=_FuDMEgIy7I" data-vtitle="Progressive Enhancement, Feature Flags &amp; Graceful Error Recovery (ErrorBoundary)" data-vchannel="Web Dev Simplified" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Progressive Enhancement, Feature Flags &amp; Graceful Error Recovery (ErrorBoundary)">🎬YT</a><a href="https://react.dev/reference/react/Component#catching-rendering-errors-with-an-error-boundary" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.11.4" data-name="hydration mismatch infinite re render loop stale chunk incident runbooks">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Hydration Mismatch, Infinite Re-Render Loop &amp; Stale-Chunk Incident Runbooks</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">Diagnosing SSR/CSR DOM mismatches (Date.now(), browser extensions, invalid HTML nesting), catching useEffect dependency loops, and auto-reloading stale lazy chunks gracefully.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=p86L9Z-rLPQ" data-vtitle="Hydration Mismatch, Infinite Re-Render Loop &amp; Stale-Chunk Incident Runbooks" data-vchannel="Akilesh Rao" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Hydration Mismatch, Infinite Re-Render Loop &amp; Stale-Chunk Incident Runbooks">🎬YT</a><a href="https://react.dev/reference/react-dom/client/hydrateRoot" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+      <li data-cid="18.11.5" data-name="staff frontend architecture review checklist bundle a11y cwv security sign off">
+        <div class="done-check" title="Mark as done"></div>
+        <div class="bookmark-star" title="Bookmark">☆</div>
+        <div>
+          <div class="cname">Staff Frontend Architecture Review Checklist: Bundle, A11y, CWV &amp; Security Sign-Off</div>
+          <div style="font-size:11.5px;color:var(--text-faint);margin-top:2px">End-to-end production sign-off: strict TS + Zod boundaries, &lt;170KB gzipped initial JS budget, WCAG 2.2 keyboard/contrast pass, LCP/INP/CLS targets, CSP/HttpOnly auth, and Playwright CI.</div>
+        </div>
+        <div class="res-links"><a class="video" href="https://www.youtube.com/watch?v=OWq74_L5vn0" data-vtitle="Staff Frontend Architecture Review Checklist: Bundle, A11y, CWV &amp; Security Sign-Off" data-vchannel="theSeniorDev" data-start="0" data-vdur="" target="_blank" rel="noopener" title="Watch walkthrough: Staff Frontend Architecture Review Checklist: Bundle, A11y, CWV &amp; Security Sign-Off">🎬YT</a><a href="https://web.dev/learn/performance" target="_blank" rel="noopener" title="Official Documentation">🌐Doc</a></div>
+      </li>
+    </ol>
+  </div>
+</section>
+                      <div class="sister-guides-card">
+    <div class="sister-title">🚀 Complete Engineering &amp; Cloud Masterclasses</div>
+    <div class="sister-grid">
+      <a class="sister-link" href="tech_aws.html">☁️ AWS Cloud</a>
+      <a class="sister-link" href="tech_azure.html">🔷 Microsoft Azure</a>
+      <a class="sister-link" href="tech_gcp.html">🌐 Google Cloud Platform</a>
+      <a class="sister-link" href="tech_linux.html">🐧 Linux &amp; CLI</a>
+      <a class="sister-link" href="tech_git.html">🌿 Git &amp; GitHub</a>
+      <a class="sister-link" href="tech_docker_k8s.html">🐳 Docker &amp; Kubernetes</a>
+      <a class="sister-link" href="tech_cicd.html">🚀 CI/CD Pipelines</a>
+      <a class="sister-link" href="tech_terraform.html">🏗️ Terraform IaC</a>
+      <a class="sister-link" href="tech_kafka.html">⚡ Apache Kafka</a>
+      <a class="sister-link" href="tech_spark.html">📊 Apache Spark</a>
+      <a class="sister-link" href="tech_postgres.html">🐘 PostgreSQL</a>
+      <a class="sister-link" href="tech_redis.html">🔴 Redis Caching</a>
+      <a class="sister-link" href="tech_java.html">☕ Java &amp; Spring Boot</a>
+      <a class="sister-link" href="tech_fastapi.html">🐍 Python &amp; FastAPI</a>
+      <a class="sister-link" href="tech_apis.html">🔌 Production APIs</a>
+      <a class="sister-link" href="tech_observability.html">🔭 Observability &amp; SRE</a>
+      <a class="sister-link" href="tech_web.html">⚛️ TypeScript &amp; React</a>
+      <a class="sister-link active-hub" href="cloud_aws_azure.html">☁️ Cloud Platforms Hub &rarr;</a>
+      <a class="sister-link active-hub" href="all_tech.html">🌐 All-in-One Tech Portal &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<script>
+window.SITE_SLUG = "cloud";
+</script>
+<script>
+
+(function() {
+  const SLUG = 'cloud';
+  const KEY_DONE = 'hub_done_' + SLUG;
+  const KEY_BM = 'hub_bm_' + SLUG;
+  const KEY_THEME = 'learning_hub_theme';
+
+  function applyTheme(t) {
+    if (t === 'light') {
+      document.documentElement.classList.add('light');
+      document.documentElement.classList.remove('dark', 'black');
+    } else if (t === 'black') {
+      document.documentElement.classList.add('black');
+      document.documentElement.classList.remove('light', 'dark');
+    } else {
+      document.documentElement.classList.add('dark');
+      document.documentElement.classList.remove('light', 'black');
+    }
+  }
+  applyTheme(localStorage.getItem(KEY_THEME) || localStorage.getItem('hub_theme') || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'));
+
+  const themeBtn = document.getElementById('theme-toggle');
+  if (themeBtn) themeBtn.addEventListener('click', () => {
+    const navBtn = document.querySelector('[data-hub-theme]');
+    if (navBtn) { navBtn.click(); return; }
+    let cur = localStorage.getItem(KEY_THEME) || 'dark';
+    let next = cur === 'light' ? 'dark' : (cur === 'dark' ? 'black' : 'light');
+    localStorage.setItem(KEY_THEME, next);
+    localStorage.setItem('hub_theme', next);
+    applyTheme(next);
+  });
+
+  let doneSet = new Set(JSON.parse(localStorage.getItem(KEY_DONE) || '[]'));
+  let bmSet = new Set(JSON.parse(localStorage.getItem(KEY_BM) || '[]'));
+
+  function saveState() {
+    localStorage.setItem(KEY_DONE, JSON.stringify(Array.from(doneSet)));
+    localStorage.setItem(KEY_BM, JSON.stringify(Array.from(bmSet)));
+    updateProgress();
+  }
+
+  function updateProgress() {
+    const all = document.querySelectorAll('.concepts li[data-cid]');
+    let d = 0;
+    all.forEach(li => {
+      if (doneSet.has(li.dataset.cid)) d++;
+    });
+    const pct = all.length ? Math.round((d / all.length) * 100) : 0;
+    const bar = document.getElementById('overall-bar');
+    const txt = document.getElementById('overall-pct');
+    if (bar) bar.style.width = pct + '%';
+    if (txt) txt.textContent = d + ' / ' + all.length;
+    document.querySelectorAll('.section.domain-section').forEach(sec => {
+      const items = sec.querySelectorAll('.concepts li[data-cid]');
+      if (!items.length) return;
+      let sDone = 0;
+      items.forEach(li => { if (doneSet.has(li.dataset.cid)) sDone++; });
+      const sPct = Math.round((sDone / items.length) * 100);
+      const pTxt = sec.querySelector('[data-pp-text]');
+      if (pTxt) pTxt.textContent = sDone + ' / ' + items.length;
+      const pFill = sec.querySelector('[data-pp-fill]');
+      if (pFill) pFill.style.width = sPct + '%';
+    });
+  }
+
+  document.querySelectorAll('.concepts li[data-cid]').forEach(li => {
+    const cid = li.dataset.cid;
+    const check = li.querySelector('.done-check');
+    const star = li.querySelector('.bookmark-star');
+
+    if (doneSet.has(cid)) {
+      li.classList.add('done');
+      if (check) check.classList.add('checked');
+    }
+    if (bmSet.has(cid)) {
+      if (star) star.classList.add('active');
+    }
+
+    if (check) check.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (doneSet.has(cid)) {
+        doneSet.delete(cid);
+        li.classList.remove('done');
+        check.classList.remove('checked');
+      } else {
+        doneSet.add(cid);
+        li.classList.add('done');
+        check.classList.add('checked');
+      }
+      saveState();
+      applyFilters();
+    });
+
+    if (star) star.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (bmSet.has(cid)) {
+        bmSet.delete(cid);
+        star.classList.remove('active');
+      } else {
+        bmSet.add(cid);
+        star.classList.add('active');
+      }
+      saveState();
+      applyFilters();
+    });
+  });
+
+  const filters = { status: null, search: '' };
+  function applyFilters() {
+    const q = filters.search.toLowerCase();
+    document.querySelectorAll('.concepts li[data-cid]').forEach(li => {
+      const cid = li.dataset.cid;
+      const isDone = doneSet.has(cid);
+      const isBm = bmSet.has(cid);
+      const text = li.textContent.toLowerCase();
+
+      let show = true;
+      if (filters.status === 'done' && !isDone) show = false;
+      if (filters.status === 'undone' && isDone) show = false;
+      if (filters.status === 'bookmarked' && !isBm) show = false;
+      if (q && !text.includes(q)) show = false;
+
+      li.classList.toggle('hidden', !show);
+    });
+  }
+
+  document.querySelectorAll('.filter-btn[data-filter]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const val = btn.dataset.val;
+      if (filters.status === val) {
+        filters.status = null;
+        btn.classList.remove('active');
+      } else {
+        document.querySelectorAll('.filter-btn[data-filter]').forEach(b => b.classList.remove('active'));
+        filters.status = val;
+        btn.classList.add('active');
+      }
+      applyFilters();
+    });
+  });
+
+  const clearBtn = document.getElementById('clear-filters');
+  if (clearBtn) clearBtn.addEventListener('click', () => {
+    filters.status = null;
+    filters.search = '';
+    const sInput = document.getElementById('search-input');
+    if (sInput) sInput.value = '';
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    applyFilters();
+  });
+
+  const sInput = document.getElementById('search-input');
+  if (sInput) sInput.addEventListener('input', e => {
+    filters.search = e.target.value;
+    applyFilters();
+  });
+
+  const randBtn = document.getElementById('random-btn');
+  if (randBtn) randBtn.addEventListener('click', () => {
+    const visible = Array.from(document.querySelectorAll('.concepts li[data-cid]:not(.hidden)'));
+    if (!visible.length) return;
+    const chosen = visible[Math.floor(Math.random() * visible.length)];
+    chosen.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    chosen.style.transition = 'box-shadow 0.4s';
+    chosen.style.boxShadow = '0 0 0 3px var(--accent)';
+    setTimeout(() => { chosen.style.boxShadow = ''; }, 2000);
+  });
+
+  updateProgress();
+})();
+
+</script>
+</body>
+</html>
