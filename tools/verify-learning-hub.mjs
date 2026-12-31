@@ -32,6 +32,7 @@ const pages = [
   "tech_apis.html",
   "tech_observability.html",
   "tech_web.html",
+  "tech_security.html",
   "tech_ml.html",
   "tech_data_science.html",
   "tech_data_eng.html",
